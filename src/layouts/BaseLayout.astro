@@ -1,5 +1,6 @@
 ---
 import { SITE, absoluteUrl, organizationJsonLd } from '../lib/site';
+import { getHubs } from '../lib/directory-data';
 
 interface Crumb { name: string; href: string }
 interface Props {
@@ -31,6 +32,8 @@ if (breadcrumbs.length > 0) {
     })),
   });
 }
+// The directory link appears only once at least one ranked list is published.
+const hasDirectory = getHubs().length > 0;
 const ldJson = graph.length
   ? JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')
   : null;
@@ -68,6 +71,7 @@ const ldJson = graph.length
           <a href="/brands/">Brands</a>
           <a href="/collections/">Collections</a>
           <a href="/tools/indian-thali-calculator/">Thali Calculator</a>
+          {hasDirectory && <a href="/best/">Best Food Near You</a>}
         </nav>
       </div>
     </header>

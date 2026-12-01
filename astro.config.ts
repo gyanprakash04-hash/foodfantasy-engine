@@ -22,7 +22,11 @@ export default defineConfig({
   compressHTML: true,
   integrations: [
     sitemap({
-      filter: (page) => !noindexPaths.has(new URL(page).pathname),
+      // /best/ and /place/ live in their own /sitemap-pseo.xml (src/pages/sitemap-pseo.xml.ts).
+      filter: (page) => {
+        const p = new URL(page).pathname;
+        return !noindexPaths.has(p) && !p.startsWith('/best/') && !p.startsWith('/place/');
+      },
       serialize(item) {
         const lastmod = lastmodByPath.get(new URL(item.url).pathname);
         return lastmod ? { ...item, lastmod: new Date(`${lastmod}T00:00:00Z`).toISOString() } : item;

@@ -16,7 +16,10 @@
     "prelaunch": "tsx scripts/prelaunch-check.ts",
     "source:mcdonalds-india": "tsx pipeline/sources/mcdonalds-india-2024/build.ts",
     "ship": "tsx scripts/ship.ts",
-    "source:usda": "tsx pipeline/sources/usda-fdc/build.ts"
+    "source:usda": "tsx pipeline/sources/usda-fdc/build.ts",
+    "test:py": "python3 -m unittest discover -s scripts/tests -p \"test_*.py\"",
+    "directory:ingest": "python3 scripts/pseo_food_pipeline.py --ingest pipeline/raw/directory/",
+    "directory:publish": "python3 scripts/pseo_food_pipeline.py --publish-limit 30 --export"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",

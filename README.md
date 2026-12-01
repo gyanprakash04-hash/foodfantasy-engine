@@ -51,3 +51,19 @@ Drop verified batches into `pipeline/raw/` (JSON array or `;`/`,` CSV, header na
 - `src/lib/site.ts`: real contact mailbox, operator legal name, jurisdiction.
 - `src/pages/about.astro`: add the real people behind the site.
 - Update the privacy policy before adding analytics or ads.
+
+## Hyperlocal dish & outlet directory (`/best/`, `/place/`)
+
+Static, no runtime database. `scripts/pseo_food_pipeline.py` (Python 3 standard library) stages outlets in `pipeline/directory.db` (git-ignored SQLite), dedupes them (same city + same normalised phone, or < 50 m apart with a fuzzy name match), scores them with a Bayesian average `((3.8 × 30) + (rating × ratings)) ÷ (30 + ratings)`, drip-publishes the best drafts and exports `published` records to `src/data/directory/approved/*.json` (committed; it is the record of what is live), with the 3 nearest published outlets within 3 km precomputed.
+
+| Command | What it does |
+| --- | --- |
+| `npm run directory:ingest` | Validate and upsert every batch in `pipeline/raw/directory/` as draft. Rejections and reasons go to `pipeline/directory-ingest-report.json`. |
+| `npm run directory:publish` | `--publish-limit 30 --export`: promote up to 30 top drafts, then export. |
+| `npm run test:py` | Python `unittest` suite (dedupe, Bayesian math, drip limit, export, CLI). |
+
+- **Routes**: `/best/{dish}-in-{locality}/`, `/best/pure-veg-family-restaurants-in-{city}/`, `/best/rooftop-cafes-in-{locality}/`, `/best/late-night-food-in-{locality}/` (one route file, `src/pages/best/[slug].astro`), and `/place/{outlet}-{locality}/`. A hub is generated **only** when at least 3 published outlets qualify (`MIN_HUB_OUTLETS` in `src/lib/directory.ts`); otherwise the route does not exist.
+- **Sitemaps**: `/best/` and `/place/` URLs are only in `/sitemap-pseo.xml` (listed in `robots.txt`); the nutrition `sitemap-index.xml` is unchanged. `/llms.txt` summarises the site for AI search engines.
+- **Schema**: hubs use `CollectionPage` + `ItemList` (no `FAQPage`); outlets use `Restaurant` / `CafeOrCoffeeShop` / `FoodEstablishment`. `AggregateRating` is emitted only for ratings FoodFantasy.in collected itself (`rating_source` = `foodfantasy_*`), never for licensed third-party ratings.
+- **Daily drip**: `.github/workflows/daily-drip-publish.yml` (cron 06:00 IST + manual) rebuilds state from the committed exports and raw batches, publishes up to 30, checks the build and commits only if new outlets went live.
+- **Data rule**: the directory ships empty. Accepted sources are FoodFantasy field visits, owner submissions through the Claim form, and licensed datasets. See `pipeline/raw/directory/README.md`.

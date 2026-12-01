@@ -1,0 +1,189 @@
+---
+// /place/{outlet-slug}-{locality-slug}/ : one page per published outlet.
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NutritionCallout from '../../components/directory/NutritionCallout.astro';
+import OutletBadges from '../../components/directory/OutletBadges.astro';
+import ScoreLine from '../../components/directory/ScoreLine.astro';
+import {
+  OUTLET_TYPE_LABEL, badgeHtml, formatRupees, hubPath, hubsForOutlet, isFirstPartyRating, placeJsonLd, placePath,
+  type Outlet,
+} from '../../lib/directory';
+import { getHubs, getOutlets } from '../../lib/directory-data';
+import { formatDate } from '../../lib/format';
+import { SITE, absoluteUrl } from '../../lib/site';
+
+export const getStaticPaths = (() => getOutlets().map((outlet) => ({ params: { slug: outlet.slug }, props: { outlet } }))) satisfies GetStaticPaths;
+
+interface Props { outlet: Outlet }
+const { outlet: o } = Astro.props;
+const url = placePath(o);
+const abs = absoluteUrl(url);
+const listedIn = hubsForOutlet(getHubs(), o);
+const maxMentions = Math.max(1, ...o.must_try_dishes.map((d) => d.mention_count));
+const topDish = o.must_try_dishes[0];
+const badge = badgeHtml(o, abs);
+const sourceLabel = {
+  field_visit: 'a FoodFantasy field visit',
+  owner_submission: 'details submitted and confirmed by the outlet owner',
+  licensed_dataset: 'a licensed dataset',
+}[o.data_source];
+
+const tagList = [
+  o.tags.family_friendly && 'Family friendly',
+  o.tags.parking_available && 'Parking available',
+  o.tags.late_night && 'Open late',
+  o.tags.rooftop && 'Rooftop seating',
+  o.tags.avg_wait_time && `Typical wait: ${o.tags.avg_wait_time}`,
+  o.tags.hygiene_note && `Hygiene: ${o.tags.hygiene_note}`,
+].filter(Boolean) as string[];
+
+const title = `${o.name}, ${o.locality}, ${o.city}: Must-Try Dishes, Price for Two & Nearby`;
+const description = `${o.name} (${OUTLET_TYPE_LABEL[o.outlet_type].toLowerCase()}) in ${o.locality}, ${o.city}. Must try: ${o.must_try_dishes
+  .slice(0, 3)
+  .map((d) => d.dish_name)
+  .join(', ')}. ${formatRupees(o.price_for_two)} for two${o.is_pure_veg ? ', pure veg' : ''}.`;
+
+const mailSubject = encodeURIComponent(`Claim listing: ${o.name} (${url})`);
+const mailBody = encodeURIComponent(
+  `Outlet: ${o.name}\nPage: ${abs}\nYour name and role at the outlet:\nPhone number listed publicly for the outlet:\nCorrections (hours, price for two, dishes, photos):\n`
+);
+---
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={url}
+  jsonLd={[placeJsonLd(o, abs)]}
+  breadcrumbs={[{ name: 'Best Food', href: '/best/' }, { name: o.name, href: url }]}
+>
+  <h1>{o.name}</h1>
+  <p class="meta"><OutletBadges outlet={o} /> <span class="muted">{o.locality}, {o.city} · {formatRupees(o.price_for_two)} for two</span></p>
+  <p><ScoreLine outlet={o} /></p>
+
+  <section class="panel dishes" aria-labelledby="mrd">
+    <h2 id="mrd">Most recommended dishes</h2>
+    <ul>
+      {o.must_try_dishes.map((d) => (
+        <li>
+          <span class="dname">{d.dish_name}</span>
+          <span class="bar" aria-hidden="true"><span style={`width:${Math.round((d.mention_count / maxMentions) * 100)}%`}></span></span>
+          <span class="muted count">{d.mention_count} {d.mention_count === 1 ? 'mention' : 'mentions'}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  {tagList.length > 0 && <ul class="tags">{tagList.map((t) => <li class="pill">{t}</li>)}</ul>}
+
+  <h2>Our take</h2>
+  <p class="prose">{o.editorial_summary}</p>
+
+  <div class="pc">
+    <div><h3>Pros</h3><ul>{o.pros.map((p) => <li>{p}</li>)}</ul></div>
+    <div><h3>Cons</h3><ul>{o.cons.map((c) => <li>{c}</li>)}</ul></div>
+  </div>
+
+  {topDish && <NutritionCallout dish={topDish} />}
+
+  <h2>Address{o.phone ? ' and phone' : ''}</h2>
+  <p>{o.address}<br />{o.locality}, {o.city}, {o.state}{o.phone && <><br /><a href={`tel:${o.phone.replace(/[^\d+]/g, '')}`}>{o.phone}</a></>}</p>
+
+  <h2>Questions about {o.name}</h2>
+  <div class="faq">
+    {o.faqs.map((f) => (
+      <details>
+        <summary>{f.question}</summary>
+        <p>{f.answer}</p>
+      </details>
+    ))}
+  </div>
+
+  {o.nearby.length > 0 && (
+    <>
+      <h2>{o.nearby.length === 1 ? 'Nearest food spot' : `${o.nearby.length} nearest food spots`} within 3 km</h2>
+      <ul class="grid">
+        {o.nearby.map((n) => (
+          <li><a class="card" href={`/place/${n.slug}/`}><strong>{n.name}</strong><small>{OUTLET_TYPE_LABEL[n.outlet_type]} · {n.locality} · {n.distance_km.toFixed(1)} km away</small></a></li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {listedIn.length > 0 && (
+    <>
+      <h2>Featured in</h2>
+      <ul class="grid">
+        {listedIn.map((h) => <li><a class="card" href={hubPath(h)}><strong>{h.h1}</strong><small>Ranked #{h.outlets.findIndex((x) => x.id === o.id) + 1} of {h.outlets.length}</small></a></li>)}
+      </ul>
+    </>
+  )}
+
+  <p class="muted source">
+    Source: {sourceLabel}. Details last verified {formatDate(o.verified_at)}.
+    {o.rating !== null && !isFirstPartyRating(o) && ' The rating comes from a licensed third-party dataset, not from FoodFantasy readers.'}
+  </p>
+
+  <section class="owner panel">
+    <h2>Own or manage {o.name}?</h2>
+    <p>{o.is_claimed ? 'This listing is managed by the owner.' : 'Claim this listing to correct details and add your official number.'} You can also add a badge to your website.</p>
+    <p class="owner-actions">
+      {!o.is_claimed && <a class="btn" href={`mailto:${SITE.contactEmail}?subject=${mailSubject}&body=${mailBody}`}>Claim this listing</a>}
+      <button type="button" class="btn" data-open-badge>Get embed badge</button>
+    </p>
+  </section>
+
+  <dialog id="badge-dialog" aria-labelledby="badge-title">
+    <form method="dialog">
+      <h2 id="badge-title">Embed your FoodFantasy badge</h2>
+      <p>Preview:</p>
+      <div class="badge-preview" set:html={badge} />
+      <label for="badge-code">Copy this HTML into your website:</label>
+      <textarea id="badge-code" rows="5" readonly>{badge}</textarea>
+      <p class="owner-actions">
+        <button type="button" class="btn" data-copy-badge>Copy code</button>
+        <button value="close" class="btn secondary">Close</button>
+        <span class="muted" data-copy-status role="status"></span>
+      </p>
+    </form>
+  </dialog>
+</BaseLayout>
+
+<script is:inline>
+  (() => {
+    const d = document.getElementById('badge-dialog');
+    const ta = document.getElementById('badge-code');
+    document.querySelector('[data-open-badge]')?.addEventListener('click', () => d.showModal());
+    document.querySelector('[data-copy-badge]')?.addEventListener('click', async () => {
+      const status = document.querySelector('[data-copy-status]');
+      try { await navigator.clipboard.writeText(ta.value); status.textContent = 'Copied.'; }
+      catch { ta.select(); status.textContent = 'Press Ctrl+C (or Cmd+C) to copy.'; }
+    });
+  })();
+</script>
+
+<style>
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .dishes h2 { margin-top: 0; }
+  .dishes ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .dishes li { display: grid; grid-template-columns: minmax(120px, 1fr) 2fr auto; gap: 10px; align-items: center; }
+  .bar { height: 10px; background: var(--line); border-radius: 999px; overflow: hidden; }
+  .bar span { display: block; height: 100%; background: var(--brand); }
+  .count { font-size: .85rem; }
+  .tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 0; }
+  .pc { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .pc h3 { font-size: 1rem; margin: 8px 0 4px; }
+  .pc ul { margin: 0; padding-left: 18px; }
+  .faq details { border-bottom: 1px solid var(--line); padding: 10px 0; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .source { margin-top: 24px; font-size: .9rem; }
+  .owner { margin-top: 24px; }
+  .owner h2 { margin-top: 0; }
+  .owner-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn { display: inline-block; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--brand); background: var(--brand); color: var(--bg); text-decoration: none; font-weight: 600; }
+  .btn.secondary { background: transparent; color: var(--brand); }
+  dialog { max-width: min(560px, calc(100vw - 32px)); border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--fg); }
+  dialog::backdrop { background: rgb(0 0 0 / .45); }
+  dialog textarea { width: 100%; font-family: ui-monospace, monospace; font-size: .85rem; }
+  dialog h2 { margin-top: 0; }
+  .badge-preview { margin-bottom: 12px; }
+</style>

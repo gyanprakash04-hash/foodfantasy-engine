@@ -1,0 +1,14 @@
+---
+import { OUTLET_TYPE_LABEL, type Outlet } from '../../lib/directory';
+interface Props { outlet: Outlet }
+const { outlet: o } = Astro.props;
+---
+<span class="badges">
+  <span class="pill">{OUTLET_TYPE_LABEL[o.outlet_type]}</span>
+  {o.is_pure_veg && <span class="pill veg">Pure Veg</span>}
+  {o.is_claimed && <span class="pill">Owner verified</span>}
+</span>
+<style>
+  .badges { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+  .veg { border-color: var(--veg); color: var(--veg); font-weight: 600; }
+</style>

@@ -1,0 +1,21 @@
+---
+import { nutritionLinksForDish, type MustTryDish } from '../../lib/directory';
+import { nutritionCatalogue } from '../../lib/directory-data';
+interface Props { dish: MustTryDish }
+const { dish } = Astro.props;
+const links = nutritionLinksForDish(dish.dish_name, nutritionCatalogue());
+---
+<aside class="nutri" aria-label={`Estimated nutrition for ${dish.dish_name}`}>
+  <strong>Estimated dish nutrition: {dish.dish_name}</strong>
+  {dish.estimated_kcal_note
+    ? <p>{dish.estimated_kcal_note} <span class="muted">(An estimate. Real values depend on recipe and portion.)</span></p>
+    : <p class="muted">No verified estimate for this outlet's portion yet. Restaurant portions vary widely.</p>}
+  <ul>
+    {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+  </ul>
+</aside>
+<style>
+  .nutri { border-left: 4px solid var(--accent); background: var(--panel); padding: 10px 14px; border-radius: 6px; margin-top: 12px; font-size: .95rem; }
+  .nutri p { margin: 4px 0; }
+  .nutri ul { margin: 4px 0 0; padding-left: 18px; }
+</style>

@@ -9,3 +9,10 @@ src/data/quarantine/*
 !src/data/quarantine/.gitkeep
 .env
 .DS_Store
+# Directory pipeline staging (scripts/pseo_food_pipeline.py). The exported JSON in
+# src/data/directory/approved/ IS committed: it is the durable record of what is live.
+pipeline/directory.db
+pipeline/directory.db-journal
+pipeline/directory-ingest-report.json
+src/data/directory/.approved-*
+__pycache__/

@@ -1,0 +1,8 @@
+---
+import { RATING_SOURCE_LABEL, type Outlet } from '../../lib/directory';
+interface Props { outlet: Outlet }
+const { outlet: o } = Astro.props;
+---
+{o.rating === null
+  ? <span class="muted">Not yet rated</span>
+  : <span><strong>{o.bayesian_score.toFixed(2)}</strong>/5 weighted score <span class="muted">({o.rating.toFixed(1)}★ from {o.review_count.toLocaleString('en-IN')} ratings, source: {RATING_SOURCE_LABEL[o.rating_source]})</span></span>}

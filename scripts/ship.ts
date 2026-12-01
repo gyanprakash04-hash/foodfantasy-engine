@@ -1,4 +1,4 @@
-// `npm run ship`: test → ingest → prelaunch → build, then one summary.
+// `npm run ship`: Python pipeline tests → Vitest → ingest → prelaunch → build → directory checks, then one summary.
 // Stops at the first failing step and says which one.
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -25,11 +25,54 @@ function step(label: string, cmd: string, args: string[]) {
 }
 
 const before = listApproved();
-step('Pipeline tests', 'npm', ['run', 'test:pipeline', '--silent']);
+step('Directory pipeline tests (Python unittest)', 'npm', ['run', 'test:py', '--silent']);
+step('Vitest suite', 'npm', ['run', 'test:pipeline', '--silent']);
 step('Ingest verified batches', 'npm', ['run', 'ingest', '--silent']);
 step('Pre-launch checks', 'npm', ['run', 'prelaunch', '--silent']);
 // ingest already ran; build the site directly so the release is not re-ingested.
 step('Static build', 'npx', ['astro', 'build', '--silent']);
+
+// ---- Post-build checks for the directory, sitemaps and llms.txt. Any failure stops the ship. ----
+console.log('\n▶ Directory, sitemap and llms.txt checks');
+const errors: string[] = [];
+const read = (f: string) => (fs.existsSync(path.join('dist', f)) ? fs.readFileSync(path.join('dist', f), 'utf-8') : null);
+const locs = (xml: string | null) => [...(xml ?? '').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
+const pageHtml = (p: string) => read(path.join(p, 'index.html'));
+
+const pseoXml = read('sitemap-pseo.xml');
+if (!pseoXml) errors.push('dist/sitemap-pseo.xml is missing');
+const pseoPaths = locs(pseoXml);
+for (const p of pseoPaths) {
+  const html = pageHtml(p);
+  if (!html) errors.push(`sitemap-pseo.xml lists ${p} but no page was built`);
+  else if (html.includes('name="robots" content="noindex')) errors.push(`sitemap-pseo.xml lists noindex page ${p}`);
+}
+const builtDirPages = ['best', 'place'].flatMap((d) =>
+  fs.existsSync(path.join('dist', d))
+    ? fs.readdirSync(path.join('dist', d), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => `/${d}/${e.name}/`)
+    : []
+);
+for (const p of builtDirPages) if (!pseoPaths.includes(p)) errors.push(`${p} was built but is missing from sitemap-pseo.xml`);
+const mainSitemapPaths = fs.readdirSync('dist').filter((f) => /^sitemap-\d+\.xml$/.test(f)).flatMap((f) => locs(read(f)));
+for (const p of mainSitemapPaths) if (/^\/(best|place)\//.test(p)) errors.push(`${p} leaked into the nutrition sitemap`);
+for (const p of builtDirPages.filter((x) => x.startsWith('/best/'))) {
+  const html = pageHtml(p) ?? '';
+  if (html.includes('"FAQPage"')) errors.push(`${p} carries FAQPage schema (not allowed on directory pages)`);
+  if (!html.includes('"ItemList"')) errors.push(`${p} has no ItemList schema`);
+  const rows = (html.match(/<tr>/g) ?? []).length - 1; // minus header row
+  if (rows < 3) errors.push(`${p} lists ${rows} outlet(s); hubs need at least 3`);
+}
+const robots = read('robots.txt') ?? '';
+if (!robots.includes('/sitemap-pseo.xml')) errors.push('robots.txt does not reference /sitemap-pseo.xml');
+if (!robots.includes('/sitemap-index.xml')) errors.push('robots.txt no longer references /sitemap-index.xml');
+const llms = read('llms.txt');
+if (!llms || !llms.startsWith('# ') || !llms.includes('## Data provenance standards')) errors.push('dist/llms.txt is missing or malformed');
+for (const e of errors) console.error(`FAIL  ${e}`);
+if (errors.length) {
+  console.error(`\n✖ ship stopped: ${errors.length} directory check(s) failed. Nothing was deployed.`);
+  process.exit(1);
+}
+console.log(`ok: ${pseoPaths.length} directory URL(s) in sitemap-pseo.xml, robots.txt and llms.txt valid`);
 
 const after = listApproved();
 const added = [...after].filter((s) => !before.has(s)).sort();
@@ -54,6 +97,7 @@ console.log(`  restaurant / packaged / foods pages: ${sub('restaurant')} / ${sub
 console.log(`Collections / comparisons ${sub('collections')} / ${sub('compare')}`);
 console.log(`HTML pages built         ${countFiles('dist', '.html')}`);
 console.log(`Sitemap URLs             ${sitemapUrls}`);
+console.log(`Directory outlets / hubs ${sub('place')} / ${sub('best')}  (sitemap-pseo.xml URLs: ${pseoPaths.length})`);
 console.log(`Quarantined records      ${quarantine.length}`);
 for (const q of quarantine.slice(0, 25)) console.log(`  - ${q.raw.slug ?? q.raw.id ?? q.raw.productName ?? '?'}: ${q.errors.join(' | ')}`);
 if (quarantine.length > 25) console.log(`  … ${quarantine.length - 25} more in ${path.relative(process.cwd(), REPORT)}`);

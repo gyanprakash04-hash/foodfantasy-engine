@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://foodfantasy.in/sitemap-index.xml
+Sitemap: https://foodfantasy.in/sitemap-pseo.xml

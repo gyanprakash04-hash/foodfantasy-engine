@@ -1,0 +1,146 @@
+---
+// /best/{dish}-in-{locality}/ and the micro-silos (/best/pure-veg-family-restaurants-in-{city}/,
+// /best/rooftop-cafes-in-{locality}/, /best/late-night-food-in-{locality}/).
+// One route file because they share a URL shape; buildHubs() only returns hubs with
+// >= MIN_HUB_OUTLETS published outlets, so thin combinations are never generated at all.
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NutritionCallout from '../../components/directory/NutritionCallout.astro';
+import OutletBadges from '../../components/directory/OutletBadges.astro';
+import ScoreLine from '../../components/directory/ScoreLine.astro';
+import { formatRupees, hubFaqs, hubPath, placePath, spotlightDish, type Hub } from '../../lib/directory';
+import { getHubs, lastUpdated } from '../../lib/directory-data';
+import { formatDate } from '../../lib/format';
+import { SITE, absoluteUrl } from '../../lib/site';
+
+export const getStaticPaths = (() => getHubs().map((hub) => ({ params: { slug: hub.slug }, props: { hub } }))) satisfies GetStaticPaths;
+
+interface Props { hub: Hub }
+const { hub } = Astro.props;
+const url = hubPath(hub);
+const faqs = hubFaqs(hub);
+const updated = lastUpdated(hub.outlets);
+const related = getHubs()
+  .filter((h) => h.slug !== hub.slug && h.citySlug === hub.citySlug && (h.locality === hub.locality || h.dish?.slug === hub.dish?.slug))
+  .slice(0, 8);
+
+// ItemList only. FAQPage markup is deliberately not used on commercial directory pages.
+const jsonLd = [
+  {
+    '@type': 'CollectionPage',
+    '@id': `${absoluteUrl(url)}#page`,
+    name: hub.h1,
+    url: absoluteUrl(url),
+    dateModified: updated ?? undefined,
+    publisher: { '@id': `${SITE.url}/#org` },
+    mainEntity: {
+      '@type': 'ItemList',
+      name: hub.h1,
+      numberOfItems: hub.outlets.length,
+      itemListOrder: 'https://schema.org/ItemListOrderDescending',
+      itemListElement: hub.outlets.map((o, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        url: absoluteUrl(placePath(o)),
+        name: o.name,
+      })),
+    },
+  },
+];
+---
+<BaseLayout
+  title={hub.title}
+  description={hub.description}
+  canonicalPath={url}
+  jsonLd={jsonLd}
+  breadcrumbs={[{ name: 'Best Food', href: '/best/' }, { name: hub.h1, href: url }]}
+>
+  <h1>{hub.h1}</h1>
+  <p class="lede">
+    {hub.outlets.length} places, ranked by a weighted score that balances rating and number of ratings.
+    {updated && <> Details verified up to {formatDate(updated)}.</>}
+  </p>
+
+  <div class="table-scroll">
+    <table class="compare">
+      <caption class="muted">Quick comparison</caption>
+      <thead>
+        <tr><th class="num">Rank</th><th>Outlet</th><th class="num">Score</th><th>Must-try</th><th class="num">Price for two</th><th>Locality</th></tr>
+      </thead>
+      <tbody>
+        {hub.outlets.map((o, i) => (
+          <tr>
+            <td class="num">{i + 1}</td>
+            <td><a href={`#rank-${i + 1}`}>{o.name}</a>{o.is_pure_veg && <span class="veg-dot" title="Pure Veg" aria-label="Pure Veg"> ●</span>}</td>
+            <td class="num">{o.rating === null ? '—' : o.bayesian_score.toFixed(2)}</td>
+            <td>{spotlightDish(o, hub)?.dish_name}</td>
+            <td class="num">{formatRupees(o.price_for_two)}</td>
+            <td>{o.locality}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <ol class="ranked">
+    {hub.outlets.map((o, i) => {
+      const dish = spotlightDish(o, hub);
+      return (
+        <li id={`rank-${i + 1}`} class="panel outlet">
+          <h2><span class="rank">#{i + 1}</span> <a href={placePath(o)}>{o.name}</a></h2>
+          <p class="meta"><OutletBadges outlet={o} /> <span class="muted">{o.locality}, {o.city} · {formatRupees(o.price_for_two)} for two</span></p>
+          <p><ScoreLine outlet={o} /></p>
+          <p>{o.editorial_summary}</p>
+          <div class="pc">
+            <div><h3>Pros</h3><ul>{o.pros.map((p) => <li>{p}</li>)}</ul></div>
+            <div><h3>Cons</h3><ul>{o.cons.map((c) => <li>{c}</li>)}</ul></div>
+          </div>
+          {dish && <NutritionCallout dish={dish} />}
+          <p><a href={placePath(o)}>Full profile, must-try dishes and nearby spots for {o.name} →</a></p>
+        </li>
+      );
+    })}
+  </ol>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    {faqs.map((f) => (
+      <details>
+        <summary>{f.question}</summary>
+        <p>{f.answer}</p>
+      </details>
+    ))}
+  </div>
+
+  <h2>How this list is ranked</h2>
+  <p class="prose">
+    Each outlet's weighted score is <code>((3.8 × 30) + (rating × ratings)) ÷ (30 + ratings)</code>: a Bayesian average
+    that pulls places with few ratings toward the site-wide mean of 3.8. Only outlets whose details were verified through a
+    FoodFantasy field visit, an owner submission or a licensed dataset are listed, and a list is published only when at
+    least three such places qualify. See our <a href="/editorial-policy/">editorial policy</a>.
+  </p>
+
+  {related.length > 0 && (
+    <>
+      <h2>Related lists</h2>
+      <ul class="grid">
+        {related.map((h) => <li><a class="card" href={hubPath(h)}><strong>{h.h1}</strong><small>{h.outlets.length} places</small></a></li>)}
+      </ul>
+    </>
+  )}
+</BaseLayout>
+
+<style>
+  .lede { font-size: 1.05rem; }
+  .compare caption { text-align: left; padding-bottom: 6px; }
+  .veg-dot { color: var(--veg); }
+  .ranked { list-style: none; padding: 0; display: grid; gap: 16px; margin-top: 24px; }
+  .outlet h2 { margin: 0 0 6px; font-size: 1.2rem; }
+  .rank { color: var(--accent); }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 6px; }
+  .pc { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .pc h3 { font-size: 1rem; margin: 8px 0 4px; }
+  .pc ul { margin: 0; padding-left: 18px; }
+  .faq details { border-bottom: 1px solid var(--line); padding: 10px 0; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+</style>

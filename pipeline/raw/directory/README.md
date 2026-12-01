@@ -1,0 +1,35 @@
+# Directory input batches
+
+Drop verified outlet batches here as `.csv` or `.json` (array of objects). Files starting with `_` are templates and are skipped.
+`_template-outlets.csv` has the exact header. Then run:
+
+```bash
+npm run directory:ingest             # validate, dedupe, score, upsert into pipeline/directory.db as draft
+npm run directory:publish            # promote the top 30 drafts and export src/data/directory/approved/
+```
+
+**Never add an outlet, rating, review count or phone number you did not get from one of the three accepted sources below.**
+Copying listings, ratings or review text from Google Maps, Zomato, Swiggy, Justdial or similar sites breaks their terms and is rejected by policy.
+
+| Column | Required | Rules |
+| --- | --- | --- |
+| `id` | no | Stable id if you have one; otherwise derived from name + locality + coordinates. |
+| `name` | yes | Outlet name as shown on its signboard. |
+| `outlet_type` | yes | `restaurant`, `cafe`, `dhaba`, `cloud_kitchen` or `sweet_shop`. |
+| `city`, `locality`, `state`, `address` | yes | `city_slug` / `locality_slug` are derived when blank. |
+| `lat`, `lng` | yes | Decimal degrees, must be inside India. Used for dedupe (< 50 m + similar name) and "nearest within 3 km". |
+| `phone` | no | Only the outlet's public business number. Normalised to national digits for dedupe. Leave blank if unknown. |
+| `price_for_two` | yes | Whole rupees. |
+| `is_pure_veg`, `is_claimed` | yes / no | `true` / `false`. |
+| `rating`, `review_count` | no | Leave both blank unless you have real ratings. |
+| `rating_source` | if rated | `foodfantasy_field_visit` or `foodfantasy_user_ratings` (collected by FoodFantasy.in: shown as AggregateRating schema and on the owner badge), or `licensed_third_party` (shown with attribution, never marked up). |
+| `must_try_dishes_json` | yes | `[{"dish_name":"Chole Bhature","mention_count":12,"estimated_kcal_note":"..."}]`. `dish_slug` is derived. `mention_count` = times recommended in your own visit notes or first-party reader feedback. `estimated_kcal_note` only if it cites a basis (e.g. a FoodFantasy nutrition page). |
+| `tags_json` | no | `{"family_friendly":true,"parking_available":false,"late_night":false,"rooftop":false,"avg_wait_time":"10-15 min","hygiene_note":"Open kitchen"}` |
+| `editorial_summary` | yes | 90 to 120 words of original Indian English written from the visit. No pasted review text (long quotations are rejected). |
+| `pros_json` / `cons_json` | yes | Exactly 3 / exactly 2 strings. |
+| `faqs_json` | yes | Exactly 3 `{"question","answer"}` objects specific to the outlet and its dishes. |
+| `data_source` | yes | `field_visit`, `owner_submission` (owner confirmed via the Claim form) or `licensed_dataset`. |
+| `source_reference` | yes | Visit log id, owner email thread / form id, or licence + dataset version. Not published on the site. |
+| `verified_at` | yes | `YYYY-MM-DD` the details were last checked. |
+
+Rejected rows, with reasons, are written to `pipeline/directory-ingest-report.json` (git-ignored).

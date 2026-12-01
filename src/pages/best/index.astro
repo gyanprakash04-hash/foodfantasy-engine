@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { hubPath, placePath, OUTLET_TYPE_LABEL } from '../../lib/directory';
+import { getHubs, getOutlets } from '../../lib/directory-data';
+
+const hubs = getHubs();
+const outlets = getOutlets();
+const cities = [...new Set([...hubs.map((h) => h.city), ...outlets.map((o) => o.city)])].sort();
+// Nothing published yet -> keep the page out of the index until it has real lists.
+const noindex = hubs.length === 0;
+---
+<BaseLayout
+  title="Best Food Near You: Dish and Outlet Lists by Locality"
+  description="Ranked lists of the best places for popular Indian dishes, locality by locality, built only from verified outlet details."
+  canonicalPath="/best/"
+  noindex={noindex}
+  breadcrumbs={[{ name: 'Best Food', href: '/best/' }]}
+>
+  <h1>Best food, locality by locality</h1>
+  <p class="prose">
+    Ranked lists of places for popular dishes, built only from outlets verified through a FoodFantasy field visit, an owner
+    submission or a licensed dataset. A list appears only when at least three verified places qualify.
+  </p>
+  {cities.length === 0 && <p class="panel">The directory is being built. Verified outlet lists will appear here as they are published.</p>}
+  {cities.map((city) => {
+    const cityHubs = hubs.filter((h) => h.city === city);
+    const cityOutlets = outlets.filter((o) => o.city === city).sort((a, b) => a.name.localeCompare(b.name));
+    return (
+      <section>
+        <h2>{city}</h2>
+        {cityHubs.length > 0 && (
+          <ul class="grid">
+            {cityHubs.map((h) => <li><a class="card" href={hubPath(h)}><strong>{h.h1}</strong><small>{h.outlets.length} places</small></a></li>)}
+          </ul>
+        )}
+        <details>
+          <summary>All {cityOutlets.length} listed outlets in {city}</summary>
+          <ul class="cols">
+            {cityOutlets.map((o) => <li><a href={placePath(o)}>{o.name}</a> <span class="muted">{OUTLET_TYPE_LABEL[o.outlet_type]}, {o.locality}</span></li>)}
+          </ul>
+        </details>
+      </section>
+    );
+  })}
+</BaseLayout>
+<style>
+  details { margin-top: 12px; }
+  summary { cursor: pointer; font-weight: 600; }
+  .cols { columns: 2 260px; padding-left: 18px; }
+</style>

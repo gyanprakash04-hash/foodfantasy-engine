@@ -1,0 +1,80 @@
+name: Daily directory drip publish
+
+# Promotes up to 30 of the best-scoring draft outlets per day and commits the new
+# src/data/directory/approved/*.json. Cloudflare Pages then rebuilds from that commit.
+# The runner has no SQLite DB, so state is rebuilt from the committed exports (what is
+# already live) plus the committed verified batches in pipeline/raw/directory/.
+on:
+  schedule:
+    - cron: '30 0 * * *' # 06:00 IST daily
+  workflow_dispatch:
+    inputs:
+      publish_limit:
+        description: 'Max drafts to publish in this run'
+        required: false
+        default: '30'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-drip-publish
+  cancel-in-progress: false
+
+jobs:
+  drip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: npm
+
+      - name: Pipeline unit tests
+        run: python3 -m unittest discover -s scripts/tests -p "test_*.py"
+
+      - name: Rebuild state, publish drip, export
+        env:
+          LIMIT: ${{ github.event.inputs.publish_limit || '30' }}
+        run: |
+          python3 scripts/pseo_food_pipeline.py \
+            --sync-from-export \
+            --ingest pipeline/raw/directory/ \
+            --publish-limit "$LIMIT" \
+            --export
+
+      - name: Check for newly promoted pages
+        id: diff
+        run: |
+          git add -A src/data/directory/approved
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No new outlets promoted."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git diff --cached --stat
+          fi
+
+      - name: Verify the site still builds
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          npm ci --no-audit --no-fund
+          npx vitest run
+          npm run ingest
+          npx astro build
+
+      - name: Commit and push
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "foodfantasy-drip-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          n=$(git diff --cached --name-only --diff-filter=A -- src/data/directory/approved | grep -c '\.json$' || true)
+          git commit -m "Directory drip: publish ${n} outlet(s) $(date -u +%Y-%m-%d)"
+          git push
