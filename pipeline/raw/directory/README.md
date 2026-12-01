@@ -6,7 +6,13 @@ Drop verified outlet batches here as `.csv` or `.json` (array of objects). Files
 ```bash
 npm run directory:ingest             # validate, dedupe, score, upsert into pipeline/directory.db as draft
 npm run directory:publish            # promote the top 30 drafts and export src/data/directory/approved/
+# or one file, anywhere:  python3 scripts/pseo_food_pipeline.py --ingest my-outlets.csv
 ```
+
+On GitHub, committing a batch here to `main` triggers `.github/workflows/daily-drip-publish.yml`: it validates the batch at once
+(the run fails and lists every rejected row) and refreshes outlets that are already live. New outlets go live 30 per day through the
+daily 06:00 IST run, or any number through a manual run (Actions → Daily directory drip publish → Run workflow).
+An exported spreadsheet ingests as-is once its header row matches `_template-outlets.csv` exactly.
 
 **Never add an outlet, rating, review count or phone number you did not get from one of the three accepted sources below.**
 Copying listings, ratings or review text from Google Maps, Zomato, Swiggy, Justdial or similar sites breaks their terms and is rejected by policy.

@@ -18,3 +18,47 @@ fdcId	slug	productName	veg	energyKcal	proteinG	totalFatG	carbohydrateG	fiberG	su
 173412	anhydrous-butter-oil-ghee-type	Anhydrous Butter Oil (Ghee-type)	true	876	0.28	99.5	0	0	0	61.9	2	Butter oil, anhydrous
 172337	mustard-oil	Mustard Oil (Sarson Tel)	true	884	0	100	0	0		11.6	0	Oil, mustard
 171265	whole-milk-3-25-percent-fat	Whole Cow's Milk (3.25% Fat)	true	61	3.15	3.25	4.8	0	5.05	1.86	43	Milk, whole, 3.25% milkfat, with added vitamin D
+171844	chapati-roti-plain-commercial	Chapati or Roti, Plain (Commercially Prepared)	true	297	11.2	7.45	46.4	4.9	2.72	1.95	409	Bread, chapati or roti, plain, commercially prepared
+174075	chapati-roti-whole-wheat-frozen	Chapati or Roti, Whole Wheat (Commercially Prepared, Frozen)	true	299	7.85	9.2	46.1	9.7	2.93	3.31	298	Bread, chapati or roti, whole wheat, commercially prepared, frozen
+174076	paratha-whole-wheat-frozen	Paratha, Whole Wheat (Commercially Prepared, Frozen)	true	326	6.36	13.2	45.4	9.6	4.15	5.83	452	Bread, paratha, whole wheat, commercially prepared, frozen
+174077	naan-whole-wheat-refrigerated	Naan, Whole Wheat (Commercially Prepared, Refrigerated)	true	286	10.2	6.7	46.2	4.8	3.4	2.91	467	Bread, naan, whole wheat, commercially prepared, refrigerated
+168933	semolina-sooji-rava-unenriched	Semolina (Sooji/Rava), Unenriched	true	360	12.7	1.05	72.8	3.9		0.15	1	Semolina, unenriched
+174288	chickpea-flour-besan	Chickpea Flour (Besan)	true	387	22.4	6.69	57.8	10.8	10.8	0.693	64	Chickpea flour (besan)
+173410	butter-salted	Butter, Salted	true	717	0.85	81.1	0.06	0	0.06	51.4	643	Butter, salted
+173430	butter-unsalted	Butter, Without Salt	true	717	0.85	81.1	0.06	0	0.06	50.5	11	Butter, without salt
+171412	coconut-oil	Coconut Oil	true	892	0	99.1	0	0	0	82.5	0	Oil, coconut
+170886	plain-yogurt-curd-low-fat	Plain Yogurt (Curd), Low Fat	true	63	5.25	1.55	7.04	0	7.04	1	70	Yogurt, plain, low fat
+171267	milk-reduced-fat-2-percent	Milk, Reduced Fat (2% Milkfat)	true	50	3.3	1.98	4.8	0	5.06	1.26	47	Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D
+174275	soy-flour-defatted	Soy Flour, Defatted	true	327	51.5	1.22	33.9	17.5	16.4	0.136	20	Soy flour, defatted
+173177	whey-protein-isolate-powder	Whey Protein Isolate Powder	true	359	58.1	1.16	29.1	0	1.16	0.581	372	Beverages, Whey protein powder isolate
+173944	banana-raw	Banana, Raw	true	89	1.09	0.33	22.8	2.6	12.2	0.112	1	Bananas, raw
+169910	mango-raw	Mango, Raw	true	60	0.82	0.38	15	1.6	13.7	0.092	1	Mangos, raw
+170026	potato-raw-with-skin	Potato, Raw (Flesh and Skin)	true	77	2.05	0.09	17.5	2.1	0.82	0.025	6	Potatoes, flesh and skin, raw
+170000	onion-raw	Onion, Raw	true	40	1.1	0.1	9.34	1.7	4.24	0.042	4	Onions, raw
+170457	tomato-red-ripe-raw	Tomato, Red, Ripe, Raw	true	18	0.88	0.2	3.89	1.2	2.63	0.028	5	Tomatoes, red, ripe, raw, year round average
+173806	peanuts-dry-roasted-unsalted	Peanuts, Dry-Roasted, Unsalted	true	587	24.4	49.7	21.3	8.4	4.9	7.72	6	Peanuts, all types, dry-roasted, without salt
+172475	tofu-firm-raw	Tofu, Firm, Raw (Calcium Sulfate)	true	144	17.3	8.72	2.78	2.3		1.26	14	Tofu, raw, firm, prepared with calcium sulfate
+168462	spinach-palak-raw	Spinach (Palak), Raw	true	23	2.86	0.39	3.63	2.2	0.42	0.063	79	Spinach, raw
+169986	cauliflower-gobi-raw	Cauliflower (Gobi), Raw	true	25	1.92	0.28	4.97	2	1.91	0.13	30	Cauliflower, raw
+169975	cabbage-raw	Cabbage, Raw	true	25	1.28	0.1	5.8	2.5	3.2	0.034	18	Cabbage, raw
+169260	okra-bhindi-raw	Okra (Bhindi), Raw	true	33	1.93	0.19	7.45	3.2	1.48	0.026	7	Okra, raw
+169228	eggplant-baingan-raw	Eggplant (Baingan), Raw	true	25	0.98	0.18	5.88	3	3.53	0.034	2	Eggplant, raw
+170419	green-peas-matar-raw	Green Peas (Matar), Raw	true	81	5.42	0.4	14.4	5.7	5.67	0.071	5	Peas, green, raw
+170393	carrot-raw	Carrot, Raw	true	41	0.93	0.24	9.58	2.8	4.74	0.032	69	Carrots, raw
+173044	guava-raw	Guava, Common, Raw	true	68	2.55	0.95	14.3	5.4	8.92	0.272	2	Guavas, common, raw
+169926	papaya-raw	Papaya, Raw	true	43	0.47	0.26	10.8	1.7	7.82	0.081	8	Papayas, raw
+170162	cashew-nuts-kaju-raw	Cashew Nuts (Kaju), Raw	true	553	18.2	43.8	30.2	3.3	5.91	7.78	12	Nuts, cashew nuts, raw
+169702	millet-raw	Millet, Raw	true	378	11	4.22	72.8	8.5		0.723	5	Millet, raw
+169716	sorghum-jowar-grain	Sorghum (Jowar) Grain	true	329	10.6	3.46	72.1	6.7	2.53	0.61	2	Sorghum grain
+172183	egg-white-raw	Egg White, Raw	false	52	10.9	0.17	0.73	0	0.71	0	166	Egg, white, raw, fresh
+173757	chickpeas-kabuli-chana-boiled	Chickpeas (Kabuli Chana), Boiled, No Salt	true	164	8.86	2.59	27.4	7.6	4.8	0.269	7	Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt
+172421	lentils-boiled	Lentils, Boiled, No Salt	true	116	9.02	0.38	20.1	7.9	1.8	0.053	2	Lentils, mature seeds, cooked, boiled, without salt
+174257	whole-moong-mung-beans-boiled	Whole Moong (Mung Beans), Boiled, No Salt	true	105	7.02	0.38	19.2	7.6	2	0.116	2	Mung beans, mature seeds, cooked, boiled, without salt
+175194	red-kidney-beans-rajma-boiled	Red Kidney Beans (Rajma), Boiled, No Salt	true	127	8.67	0.5	22.8	7.4	0.32	0.072	2	Beans, kidney, red, mature seeds, cooked, boiled, without salt
+172437	whole-toor-pigeon-peas-boiled	Whole Toor (Pigeon Peas), Boiled, No Salt	true	121	6.76	0.38	23.2	6.7		0.083	5	Pigeon peas (red gram), mature seeds, cooked, boiled, without salt
+174270	soybeans-raw	Soybeans, Mature Seeds, Raw	true	446	36.5	19.9	30.2	9.3	7.33	2.88	2	Soybeans, mature seeds, raw
+170169	coconut-meat-raw	Coconut Meat, Raw	true	354	3.33	33.5	15.2	9	6.23	29.7	20	Nuts, coconut meat, raw
+170554	chia-seeds-dried	Chia Seeds, Dried	true	486	16.5	30.7	42.1	34.4		3.33	16	Seeds, chia seeds, dried
+169414	flaxseed-alsi	Flaxseed (Alsi)	true	534	18.3	42.2	28.9	27.3	1.55	3.66	30	Seeds, flaxseed
+169759	parboiled-rice-long-grain-cooked	Parboiled Rice, Long-Grain, Cooked	true	123	2.91	0.37	26	0.9	0.11	0.074	2	Rice, white, long-grain, parboiled, unenriched, cooked
+168874	quinoa-uncooked	Quinoa, Uncooked	true	368	14.1	6.07	64.2	7		0.706	5	Quinoa, uncooked

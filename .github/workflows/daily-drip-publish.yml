@@ -5,6 +5,12 @@ name: Daily directory drip publish
 # The runner has no SQLite DB, so state is rebuilt from the committed exports (what is
 # already live) plus the committed verified batches in pipeline/raw/directory/.
 on:
+  # New or edited outlet batches: validate them at once (fails on any rejected row) and
+  # refresh already-live outlets. New outlets still go live only through the daily drip.
+  push:
+    branches: [main]
+    paths:
+      - 'pipeline/raw/directory/**'
   schedule:
     - cron: '30 0 * * *' # 06:00 IST daily
   workflow_dispatch:
@@ -42,13 +48,17 @@ jobs:
 
       - name: Rebuild state, publish drip, export
         env:
-          LIMIT: ${{ github.event.inputs.publish_limit || '30' }}
+          # push: validate + refresh only (0 new); schedule: 30; manual: the input.
+          LIMIT: ${{ github.event_name == 'push' && '0' || github.event.inputs.publish_limit || '30' }}
+          STRICT: ${{ github.event_name == 'push' && '--strict' || '' }}
         run: |
           python3 scripts/pseo_food_pipeline.py \
             --sync-from-export \
             --ingest pipeline/raw/directory/ \
             --publish-limit "$LIMIT" \
-            --export
+            --export $STRICT || rc=$?
+          cat pipeline/directory-ingest-report.json
+          exit ${rc:-0}
 
       - name: Check for newly promoted pages
         id: diff
@@ -76,5 +86,6 @@ jobs:
           git config user.name "foodfantasy-drip-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           n=$(git diff --cached --name-only --diff-filter=A -- src/data/directory/approved | grep -c '\.json$' || true)
-          git commit -m "Directory drip: publish ${n} outlet(s) $(date -u +%Y-%m-%d)"
-          git push
+          git commit -m "Directory drip (${{ github.event_name }}): ${n} new outlet(s) $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push origin HEAD:main

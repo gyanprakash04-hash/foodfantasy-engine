@@ -7,7 +7,26 @@ import { brandSlug, displayName, getApprovedProducts, type Product } from './app
  * Plus any hand-picked pairs listed in EXTRA_PAIRS. Each unordered pair gets one URL.
  */
 export const EXTRA_PAIRS: Array<[string, string]> = [
-  // ['slug-a', 'slug-b'],
+  // Hand-picked, high-intent staple comparisons. Like-for-like states only (raw vs raw,
+  // cooked vs cooked), all from USDA FoodData Central. Pairs whose slugs are missing are skipped.
+  ['brown-rice-long-grain-cooked-usda', 'white-rice-long-grain-cooked-usda'],
+  ['parboiled-rice-long-grain-cooked-usda', 'white-rice-long-grain-cooked-usda'],
+  ['anhydrous-butter-oil-ghee-type-usda', 'butter-unsalted-usda'],
+  ['whole-toor-pigeon-peas-boiled-usda', 'whole-moong-mung-beans-boiled-usda'],
+  ['chickpeas-kabuli-chana-boiled-usda', 'red-kidney-beans-rajma-boiled-usda'],
+  ['almonds-badam-raw-usda', 'peanuts-raw-usda'],
+  ['almonds-badam-raw-usda', 'cashew-nuts-kaju-raw-usda'],
+  ['tofu-firm-raw-usda', 'chicken-breast-skinless-raw-usda'],
+  ['egg-white-raw-usda', 'whole-egg-raw-usda'],
+  ['coconut-oil-usda', 'mustard-oil-usda'],
+  ['chapati-roti-whole-wheat-frozen-usda', 'paratha-whole-wheat-frozen-usda'],
+  ['chapati-roti-plain-commercial-usda', 'naan-whole-wheat-refrigerated-usda'],
+  ['plain-yogurt-curd-whole-milk-usda', 'plain-yogurt-curd-low-fat-usda'],
+  ['whole-milk-3-25-percent-fat-usda', 'milk-reduced-fat-2-percent-usda'],
+  ['millet-raw-usda', 'sorghum-jowar-grain-usda'],
+  ['quinoa-uncooked-usda', 'rolled-oats-dry-usda'],
+  ['chia-seeds-dried-usda', 'flaxseed-alsi-usda'],
+  ['banana-raw-usda', 'mango-raw-usda'],
 ];
 
 const TYPES = ['hot cake', 'burger', 'wrap', 'fries', 'nuggets', 'wings', 'fried chicken', 'mcflurry', 'sundae', 'soft serve', 'shake', 'cake', 'sauce', 'dip', 'biscuit', 'chips', 'namkeen', 'milk', 'chocolate'];

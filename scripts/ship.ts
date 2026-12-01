@@ -3,6 +3,7 @@
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import { EXTRA_PAIRS, getComparePairs } from '../src/lib/compare';
 
 const APPROVED = path.resolve('src/data/approved');
 const REPORT = path.resolve('src/data/quarantine/quarantine-report.json');
@@ -67,6 +68,11 @@ if (!robots.includes('/sitemap-pseo.xml')) errors.push('robots.txt does not refe
 if (!robots.includes('/sitemap-index.xml')) errors.push('robots.txt no longer references /sitemap-index.xml');
 const llms = read('llms.txt');
 if (!llms || !llms.startsWith('# ') || !llms.includes('## Data provenance standards')) errors.push('dist/llms.txt is missing or malformed');
+// Every hand-picked comparison must resolve to a built page (a typo'd slug is otherwise skipped silently).
+const builtPairs = new Set(getComparePairs().map((x) => [x.a.slug, x.b.slug].sort().join('|')));
+for (const [a, b] of EXTRA_PAIRS) {
+  if (!builtPairs.has([a, b].sort().join('|'))) errors.push(`EXTRA_PAIRS entry ${a} vs ${b} did not produce a comparison page`);
+}
 for (const e of errors) console.error(`FAIL  ${e}`);
 if (errors.length) {
   console.error(`\n✖ ship stopped: ${errors.length} directory check(s) failed. Nothing was deployed.`);
