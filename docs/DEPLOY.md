@@ -36,12 +36,14 @@ Pages project → Custom domains → add `foodfantasy.in` and `www.foodfantasy.i
 Rules → Redirect Rules → `www.foodfantasy.in/*` → `https://foodfantasy.in/${1}`, 301.
 
 ## 4. contact@foodfantasy.in (free, via Cloudflare Email Routing)
-1. Cloudflare dashboard → the `foodfantasy.in` zone → Email → Email Routing → Enable. It adds the MX and SPF records.
-2. Add destination address (your real inbox) and confirm the verification email.
-3. Create a custom address `contact@foodfantasy.in` → forward to that inbox.
-4. Send a test email to contact@foodfantasy.in from another account. When it arrives, set `contactEmailVerified: true` in `src/lib/site.ts`.
+The site only ever shows `contact@foodfantasy.in`. Mail to it is forwarded to the owner's personal inbox, which is **never written into this repo, the site, or any schema** (`npm run prelaunch` scans the build for personal mailbox addresses and fails if it finds one).
 
-Email Routing only receives. To *reply as* contact@foodfantasy.in, add it as a "Send mail as" address in Gmail (or use a mail provider such as Zoho Mail / Google Workspace).
+1. Cloudflare dashboard → the `foodfantasy.in` zone → Email → Email Routing → Enable. It adds the MX and SPF records.
+2. Destination addresses → add the owner's personal inbox and click the link in the verification email Cloudflare sends there.
+3. Routing rules → Custom address `contact@foodfantasy.in` → Send to → that destination.
+4. Send a test email to contact@foodfantasy.in from a different account. When it arrives, set `contactEmailVerified: true` in `src/lib/site.ts`.
+
+**Replying without exposing the personal address.** Forwarded mail lands in the personal inbox, and a normal reply would come *from* that personal address. To reply as contact@foodfantasy.in from Gmail: Settings → Accounts → "Send mail as" → add `contact@foodfantasy.in`, then always pick it in the From field (set it as default). Gmail's own SMTP option for this needs an app password on the personal account; alternatively use a mail provider that sends for the domain (e.g. Zoho Mail free tier). Until that is set up, do not reply from the personal inbox if you want it kept private.
 
 ## 5. Search Console
 Add a **Domain property** for `foodfantasy.in` (DNS TXT verification in Cloudflare), then submit `https://foodfantasy.in/sitemap-index.xml`.

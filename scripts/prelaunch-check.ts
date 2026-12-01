@@ -1,5 +1,7 @@
 // Run before pointing the domain at the site: `npm run prelaunch`.
 // Exits non-zero while any owner-supplied publisher detail is still missing.
+import fs from 'node:fs';
+import path from 'node:path';
 import { SITE } from '../src/lib/site';
 import { getApprovedProducts, isIndexable } from '../src/lib/approved-data';
 
@@ -18,6 +20,22 @@ const products = getApprovedProducts();
 const indexable = products.filter(isIndexable).length;
 if (products.length === 0) problems.push('No approved products: run `npm run ingest` with verified batches in pipeline/raw/.');
 else if (indexable < 50) warnings.push(`Only ${indexable} indexable product pages. Launching with very few pages is fine, but expect slow initial crawling.`);
+
+// Personal mailboxes must never ship: the only public address is the domain contact address.
+const PERSONAL_MAIL = /[A-Za-z0-9._%+-]+@(gmail|googlemail|yahoo|hotmail|outlook|live|icloud|rediffmail|proton(mail)?)\.[a-z.]+/i;
+function scan(dir: string) {
+  if (!fs.existsSync(dir)) return;
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) scan(full);
+    else if (/\.(html|xml|json|txt|js|css|ts|astro|md|toml)$/.test(entry.name)) {
+      const hit = fs.readFileSync(full, 'utf-8').match(PERSONAL_MAIL);
+      if (hit) problems.push(`Personal email address found in ${path.relative(process.cwd(), full)}. Only ${SITE.contactEmail} may be published.`);
+    }
+  }
+}
+for (const d of ['dist', 'src', 'public', 'docs', 'templates', 'pipeline/raw']) scan(path.resolve(d));
+if (!fs.existsSync('dist')) warnings.push('No dist/ yet: run `npm run build` first so the built site is scanned too.');
 
 for (const w of warnings) console.warn(`WARN  ${w}`);
 for (const p of problems) console.error(`FAIL  ${p}`);
