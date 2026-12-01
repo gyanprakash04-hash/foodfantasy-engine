@@ -58,6 +58,17 @@ const ldJson = graph.length
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     {ldJson && <script type="application/ld+json" set:html={ldJson} />}
+    {SITE.ga4MeasurementId && (
+      <>
+        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.ga4MeasurementId}`}></script>
+        <script is:inline define:vars={{ id: SITE.ga4MeasurementId }}>
+          window.dataLayer = window.dataLayer || [];
+          function gtag() { dataLayer.push(arguments); }
+          gtag('js', new Date());
+          gtag('config', id, { allow_google_signals: false, allow_ad_personalization_signals: false });
+        </script>
+      </>
+    )}
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>

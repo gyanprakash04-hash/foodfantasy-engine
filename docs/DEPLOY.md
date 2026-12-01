@@ -24,7 +24,9 @@ Every deploy runs `npm run ingest` first, which rebuilds `src/data/approved` fro
 
 Check a deploy locally without uploading: `npm run build && npx wrangler deploy --dry-run`.
 
-**Preview URLs**: `*.workers.dev` URLs are public. Once the custom domain works, turn off the `workers.dev` route (Worker → Settings → Domains & Routes) so search engines only see `foodfantasy.in`.
+**Domains**: `wrangler.jsonc` attaches `foodfantasy.in` and `www.foodfantasy.in` as custom domains and sets `workers_dev: false` and `preview_urls: false`, so there is no public `*.workers.dev` copy of the site. `www` → apex is a Cloudflare Redirect Rule (301), see step 3.
+
+**Analytics**: Google Analytics 4 (`G-M3Q0ZSYBE5`) is set in `SITE.ga4MeasurementId` (`src/lib/site.ts`); set it to `null` to remove the tag. The privacy policy describes it.
 
 **Using Cloudflare Pages instead?** Set Build command `npm run build` and output directory `dist` in the Pages dashboard. Do not keep both a Pages project and a Worker serving the same domain.
 

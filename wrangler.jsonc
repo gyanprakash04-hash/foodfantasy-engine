@@ -9,5 +9,15 @@
     "directory": "./dist",
     // Unknown paths get dist/404.html with a real 404 status.
     "not_found_handling": "404-page"
-  }
+  },
+  // Serve only on the real domain: no public *.workers.dev URL and no per-version preview URLs,
+  // so search engines never see duplicate copies of the site.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "foodfantasy.in", "custom_domain": true },
+    // www is attached so it resolves; a Cloudflare Redirect Rule sends it to the apex with a 301
+    // (canonical URLs on every page already point at https://foodfantasy.in).
+    { "pattern": "www.foodfantasy.in", "custom_domain": true }
+  ]
 }

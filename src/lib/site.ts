@@ -48,6 +48,8 @@ export const SITE = {
     },
   ] as Editor[],
   jurisdiction: 'India',
+  /** Google Analytics 4. Set to null to remove the tag from every page. Privacy policy describes it. */
+  ga4MeasurementId: 'G-M3Q0ZSYBE5' as string | null,
 } as const;
 
 export const publisherName = () => SITE.publisher.legalName ?? SITE.name;
