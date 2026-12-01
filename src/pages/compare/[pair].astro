@@ -1,0 +1,79 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CategoryIcon from '../../components/CategoryIcon.astro';
+import { getComparePairs, pairTitle, type Pair } from '../../lib/compare';
+import { CATEGORY_LABEL, displayName, productPath, type Product } from '../../lib/approved-data';
+import { NUTRIENTS, fmt, formatDate } from '../../lib/format';
+import { SITE, absoluteUrl } from '../../lib/site';
+
+export const getStaticPaths = (() => getComparePairs().map((x) => ({ params: { pair: x.slug }, props: { x } }))) satisfies GetStaticPaths;
+const { x } = Astro.props as { x: Pair };
+const { a, b } = x;
+const path = `/compare/${x.slug}/`;
+const na = displayName(a), nb = displayName(b);
+const sa = a.nutritionPerServing!, sb = b.nutritionPerServing!;
+const rows = NUTRIENTS.filter((k) => a.nutritionPer100g[k.key] !== undefined && b.nutritionPer100g[k.key] !== undefined);
+
+const diff = (va?: number, vb?: number, unit = 'g') => {
+  if (va === undefined || vb === undefined) return '—';
+  const d = vb - va;
+  const r = unit === 'kcal' || unit === 'mg' ? Math.round(d) : Math.round(d * 10) / 10;
+  return r === 0 ? 'same' : `${r > 0 ? '+' : ''}${r.toLocaleString('en-IN')} ${unit}`;
+};
+
+// Plain factual comparison sentences built from the numbers.
+const kA = Math.round(sa.energyKcal), kB = Math.round(sb.energyKcal);
+const facts: string[] = [];
+facts.push(kA === kB ? `Per serving, both have about ${kA} kcal.` : `Per serving, ${kA < kB ? na : nb} has fewer calories: ${Math.min(kA, kB)} kcal vs ${Math.max(kA, kB)} kcal (servings of ${a.servingSizeG} g and ${b.servingSizeG} g).`);
+const pA = a.nutritionPer100g.proteinG, pB = b.nutritionPer100g.proteinG;
+if (Math.abs(pA - pB) >= 0.5) facts.push(`Per 100 g, ${pA > pB ? na : nb} has more protein (${Math.max(pA, pB).toFixed(1)} g vs ${Math.min(pA, pB).toFixed(1)} g).`);
+if (sa.sodiumMg !== undefined && sb.sodiumMg !== undefined && Math.abs(sa.sodiumMg - sb.sodiumMg) >= 20)
+  facts.push(`Per serving, ${sa.sodiumMg < sb.sodiumMg ? na : nb} has less sodium (${Math.round(Math.min(sa.sodiumMg, sb.sodiumMg))} mg vs ${Math.round(Math.max(sa.sodiumMg, sb.sodiumMg))} mg).`);
+const title = `${pairTitle(x)}: Calories, Protein & Nutrition Compared`;
+const description = `${na} vs ${nb}: ${facts[0]} Side-by-side per-serving and per-100 g nutrition from the official sources.`;
+const verified = [a.verifiedAt, b.verifiedAt].sort().at(-1);
+const col = (p: Product) => p.nutritionPerServing!;
+---
+<BaseLayout
+  title={title}
+  description={description}
+  breadcrumbs={[{ name: 'Compare', href: '/compare/' }, { name: pairTitle(x), href: path }]}
+  jsonLd={[{
+    '@type': 'WebPage', '@id': absoluteUrl(path), name: title, description, dateModified: verified,
+    isPartOf: { '@id': `${SITE.url}/#website` }, publisher: { '@id': `${SITE.url}/#org` },
+    about: [{ '@type': 'Thing', name: na, url: absoluteUrl(productPath(a)) }, { '@type': 'Thing', name: nb, url: absoluteUrl(productPath(b)) }],
+  }]}
+>
+  <h1><CategoryIcon category={a.category} size={28} /> {na} vs {nb}</h1>
+  <ul class="facts">{facts.map((f) => <li>{f}</li>)}</ul>
+
+  <h2>Per serving</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Nutrient</th><th class="num"><a href={productPath(a)}>{na}</a><br /><small class="muted">{a.servingLabel}</small></th><th class="num"><a href={productPath(b)}>{nb}</a><br /><small class="muted">{b.servingLabel}</small></th><th class="num">Difference</th></tr></thead>
+      <tbody>{rows.map((r) => <tr><th scope="row" style="font-weight:normal">{r.label}</th><td class="num">{fmt(col(a)[r.key], r.unit)}</td><td class="num">{fmt(col(b)[r.key], r.unit)}</td><td class="num">{diff(col(a)[r.key], col(b)[r.key], r.unit)}</td></tr>)}</tbody>
+    </table>
+  </div>
+
+  <h2>Per 100 g</h2>
+  <p class="muted">Per-100 g values compare the foods themselves, regardless of serving size.</p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Nutrient</th><th class="num">{na}</th><th class="num">{nb}</th><th class="num">Difference</th></tr></thead>
+      <tbody>{rows.map((r) => <tr><th scope="row" style="font-weight:normal">{r.label}</th><td class="num">{fmt(a.nutritionPer100g[r.key], r.unit)}</td><td class="num">{fmt(b.nutritionPer100g[r.key], r.unit)}</td><td class="num">{diff(a.nutritionPer100g[r.key], b.nutritionPer100g[r.key], r.unit)}</td></tr>)}</tbody>
+    </table>
+  </div>
+
+  <h2>Sources</h2>
+  <p>
+    Both items are {CATEGORY_LABEL[a.category].toLowerCase()} entries. {na}: <a href={a.sourceUrl} rel="nofollow noopener" target="_blank">source</a>, verified {formatDate(a.verifiedAt)}.
+    {nb}: <a href={b.sourceUrl} rel="nofollow noopener" target="_blank">source</a>, verified {formatDate(b.verifiedAt)}.
+    "Difference" is the second item minus the first. This is a comparison of declared values, not dietary advice.
+  </p>
+  <p><a href={productPath(a)}>Full {na} nutrition →</a><br /><a href={productPath(b)}>Full {nb} nutrition →</a></p>
+</BaseLayout>
+<style>
+  h1 { display: flex; gap: 10px; align-items: center; } h1 :global(.cat-icon) { flex: none; color: var(--brand); }
+  .facts { padding-left: 20px; } .facts li { margin-bottom: 6px; }
+</style>

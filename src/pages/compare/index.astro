@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getComparePairs, pairTitle } from '../../lib/compare';
+import { CATEGORY_LABEL } from '../../lib/approved-data';
+const pairs = getComparePairs();
+const groups = new Map<string, typeof pairs>();
+for (const x of pairs) {
+  const k = `${x.a.brand}: ${CATEGORY_LABEL[x.a.category]}`;
+  groups.set(k, [...(groups.get(k) ?? []), x]);
+}
+---
+<BaseLayout
+  title="Nutrition Comparisons: Side-by-Side Calories & Macros"
+  description="Head-to-head nutrition comparisons of similar Indian foods and menu items, per serving and per 100 g, from verified sources."
+  breadcrumbs={[{ name: 'Compare', href: '/compare/' }]}
+>
+  <h1>Compare foods side by side</h1>
+  <p class="prose">Each comparison pairs two items of the same type from the same brand (burger vs burger, McFlurry vs McFlurry) that are closest in calories, and shows every declared nutrient per serving and per 100 g.</p>
+  {[...groups.entries()].map(([g, list]) => (
+    <section><h2>{g}</h2><ul>{list.map((x) => <li><a href={`/compare/${x.slug}/`}>{pairTitle(x)}</a></li>)}</ul></section>
+  ))}
+</BaseLayout>

@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollections } from '../../lib/collections';
+const all = getCollections();
+---
+<BaseLayout
+  title="Food Collections: Calories, Protein, Sugar & Sodium Lists"
+  description="Lists of verified Indian foods and restaurant items filtered by clear thresholds: under 200 kcal, 10 g+ protein per 100 g, 5 g sugar or less, and more."
+  breadcrumbs={[{ name: 'Collections', href: '/collections/' }]}
+>
+  <h1>Collections</h1>
+  <p class="prose">Each list applies one plain numeric threshold to our verified catalogue and links to the full nutrition page of every item. A list is published only when at least five verified items qualify.</p>
+  {all.length === 0 ? <p class="panel">No collection has enough verified items yet.</p> : (
+    <ul class="grid">
+      {all.map((c) => <li><a class="card" href={`/collections/${c.slug}/`}><strong>{c.title}</strong><small>{c.items.length} items</small></a></li>)}
+    </ul>
+  )}
+</BaseLayout>

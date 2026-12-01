@@ -9,6 +9,8 @@ import {
   hasBrand, relatedFromBrand, sectionFor, type Product,
 } from '../lib/approved-data';
 import { formatDate } from '../lib/format';
+import { collectionsFor } from '../lib/collections';
+import { pairsFor, pairTitle } from '../lib/compare';
 import { SITE, absoluteUrl } from '../lib/site';
 
 interface Props { product: Product }
@@ -22,6 +24,8 @@ const s = p.nutritionPerServing!;
 const c = p.computed;
 const related = relatedFromBrand(p);
 const indexable = isIndexable(p);
+const inCollections = collectionsFor(p);
+const comparisons = pairsFor(p);
 
 const sourceLabel = {
   'official-label': 'the official product label',
@@ -185,6 +189,19 @@ const jsonLd = [
             <li><a href={productPath({ slug: alt.slug, category: p.category })}>{alt.brand} {alt.productName}</a>: {alt.energyKcal} kcal ({alt.calorieDeltaVsCurrent} kcal)</li>
           ))}
         </ul>
+      </>
+    )}
+
+    {comparisons.length > 0 && (
+      <>
+        <h2>Head-to-head comparisons</h2>
+        <ul>{comparisons.map((x) => <li><a href={`/compare/${x.slug}/`}>{pairTitle(x)}</a></li>)}</ul>
+      </>
+    )}
+    {inCollections.length > 0 && (
+      <>
+        <h2>Appears in</h2>
+        <p>{inCollections.map((col, i) => <>{i > 0 && ' · '}<a href={`/collections/${col.slug}/`}>{col.title}</a></>)}</p>
       </>
     )}
 

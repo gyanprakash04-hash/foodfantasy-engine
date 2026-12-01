@@ -1,0 +1,52 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CategoryIcon from '../../components/CategoryIcon.astro';
+import { getCollections, type Collection } from '../../lib/collections';
+import { displayName, productPath } from '../../lib/approved-data';
+import { SITE, absoluteUrl } from '../../lib/site';
+
+export const getStaticPaths = (() => getCollections().map((c) => ({ params: { slug: c.slug }, props: { c } }))) satisfies GetStaticPaths;
+const { c } = Astro.props as { c: Collection };
+const path = `/collections/${c.slug}/`;
+const top = c.items.slice(0, 3).map((p) => displayName(p)).join(', ');
+const latest = c.items.map((p) => p.verifiedAt).sort().at(-1);
+---
+<BaseLayout
+  title={`${c.title} (${c.items.length} Items)`}
+  description={`${c.intro} Includes ${top}. Every value is source-verified.`}
+  breadcrumbs={[{ name: 'Collections', href: '/collections/' }, { name: c.title, href: path }]}
+  jsonLd={[
+    {
+      '@type': 'CollectionPage',
+      '@id': absoluteUrl(path),
+      name: c.title,
+      description: c.intro,
+      dateModified: latest,
+      isPartOf: { '@id': `${SITE.url}/#website` },
+      publisher: { '@id': `${SITE.url}/#org` },
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: c.items.length,
+        itemListElement: c.items.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: absoluteUrl(productPath(p)), name: displayName(p) })),
+      },
+    },
+  ]}
+>
+  <h1>{c.title}</h1>
+  <p class="prose">{c.intro} Part of <a href={c.scopeHref}>{c.scopeLabel}</a>. Thresholds describe the numbers only; they are not health claims.</p>
+  <ol class="rank">
+    {c.items.map((p) => (
+      <li>
+        <a href={productPath(p)}><CategoryIcon category={p.category} size={18} /> {displayName(p)}</a>
+        <span class="muted">{c.metric(p)}</span>
+      </li>
+    ))}
+  </ol>
+  <p><a href="/collections/">All collections →</a></p>
+</BaseLayout>
+<style>
+  .rank { padding-left: 24px; } .rank li { margin-bottom: 10px; }
+  .rank a { display: inline-flex; gap: 6px; align-items: center; font-weight: 600; }
+  .rank span { display: block; font-size: .9rem; }
+</style>

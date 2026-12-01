@@ -3,6 +3,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ProductCard from '../components/ProductCard.astro';
 import { getApprovedProducts, productsByBrand, productsInSection } from '../lib/approved-data';
 import { SITE } from '../lib/site';
+import { getCollections } from '../lib/collections';
+const collections = getCollections().slice(0, 8);
 
 const all = getApprovedProducts();
 const latest = [...all].sort((a, b) => b.verifiedAt.localeCompare(a.verifiedAt) || a.slug.localeCompare(b.slug)).slice(0, 12);
@@ -33,6 +35,13 @@ const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.len
     <>
       <h2>Recently verified</h2>
       <ul class="grid">{latest.map((p) => <li><ProductCard product={p} /></li>)}</ul>
+    </>
+  )}
+  {collections.length > 0 && (
+    <>
+      <h2>Collections</h2>
+      <ul class="grid">{collections.map((c) => <li><a class="card" href={`/collections/${c.slug}/`}><strong>{c.title}</strong><small>{c.items.length} items</small></a></li>)}</ul>
+      <p><a href="/collections/">All collections →</a></p>
     </>
   )}
   {brands.length > 0 && (
