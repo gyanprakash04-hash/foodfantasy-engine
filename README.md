@@ -1,6 +1,6 @@
 # FoodFantasy Engine (foodfantasy.in)
 
-Static Astro + TypeScript site of **source-verified** nutrition facts for Indian packaged foods and restaurant menus, deployed to Cloudflare Pages. No server and no runtime database.
+Static Astro + TypeScript site of **source-verified** nutrition facts for Indian packaged foods and restaurant menus, deployed to Cloudflare Workers Static Assets (`wrangler.jsonc`). No server and no runtime database.
 
 ## Commands
 
@@ -17,7 +17,7 @@ Drop verified batches into `pipeline/raw/` (JSON array or `;`/`,` CSV, header na
 
 ## Deploying and launching
 
-- Cloudflare Pages, custom domain, contact@ email routing, Search Console: **docs/DEPLOY.md**.
+- Cloudflare Workers (Static Assets), custom domain, contact@ email routing, Search Console: **docs/DEPLOY.md**.
 - Owner details that must be filled before launch (`npm run prelaunch` checks them): **docs/LAUNCH-CHECKLIST.md**.
 - Data-entry templates for restaurant charts and IFCT 2017: **templates/README.md**.
 

@@ -1,0 +1,13 @@
+// Cloudflare Workers Static Assets: serves the prebuilt Astro site in ./dist with no Worker script.
+// Workers Builds settings: build command `npm run build`, deploy command `npx wrangler deploy`,
+// build variable NODE_VERSION=22.23.5. See docs/DEPLOY.md.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "foodfantasy-engine",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // Unknown paths get dist/404.html with a real 404 status.
+    "not_found_handling": "404-page"
+  }
+}

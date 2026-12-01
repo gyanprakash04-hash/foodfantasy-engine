@@ -1,37 +1,35 @@
-# Deploying to Cloudflare Pages
+# Deploying to Cloudflare (Workers Static Assets)
+
+The site is pure static HTML in `dist/`, served by Cloudflare Workers Static Assets from `wrangler.jsonc`
+(no Worker script, no runtime database). Unknown paths return `dist/404.html` with a 404 status; `public/_headers`
+is applied as usual.
 
 ## 1. Push to GitHub
-Create a **private** repo (e.g. `foodfantasy-engine`), then from this folder:
+Repo: `gyanprakash04-hash/foodfantasy-engine`, branch `main`.
 
-```bash
-git remote add origin git@github.com:<you>/foodfantasy-engine.git
-git push -u origin main
-```
-
-## 2. Create the Pages project
-Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git → pick the repo.
+## 2. Connect the Worker (Workers Builds)
+Cloudflare dashboard → Workers & Pages → Create → Import a repository → pick the repo.
 
 | Setting | Value |
 | --- | --- |
-| Framework preset | Astro |
+| Project / Worker name | `foodfantasy-engine` (must match `name` in `wrangler.jsonc`) |
 | Build command | `npm run build` |
-| Build output directory | `dist` |
+| Deploy command | `npx wrangler deploy` |
 | Root directory | *(empty)* |
-| Environment variable (Production **and** Preview) | `NODE_VERSION` = `22.23.5` |
+| Build variable | `NODE_VERSION` = `22.23.5` |
 
-`22.23.5` is the current Node 22 LTS release (checked against nodejs.org on 2026-12-01). Astro 7 needs ≥ 22.23.4, so do not go lower. `.nvmrc` pins the same version.
+`22.23.5` is the current Node 22 LTS release (checked against nodejs.org on 2026-12-01). Astro 7 needs ≥ 22.23.4, so do not go lower. `.nvmrc` pins the same version. `wrangler` is a pinned devDependency, so `npx wrangler deploy` uses that version.
 
 Every deploy runs `npm run ingest` first, which rebuilds `src/data/approved` from `pipeline/raw/` inside the build container. Nothing generated is committed, so symlink handling on Cloudflare is not a concern.
 
-**Preview deployments**: Cloudflare serves `*.pages.dev` previews. Add a `_headers` rule if you want them hidden from search (recommended once live):
+Check a deploy locally without uploading: `npm run build && npx wrangler deploy --dry-run`.
 
-```
-https://:project.pages.dev/*
-  X-Robots-Tag: noindex
-```
+**Preview URLs**: `*.workers.dev` URLs are public. Once the custom domain works, turn off the `workers.dev` route (Worker → Settings → Domains & Routes) so search engines only see `foodfantasy.in`.
+
+**Using Cloudflare Pages instead?** Set Build command `npm run build` and output directory `dist` in the Pages dashboard. Do not keep both a Pages project and a Worker serving the same domain.
 
 ## 3. Custom domain
-Pages project → Custom domains → add `foodfantasy.in` and `www.foodfantasy.in`. If the domain's DNS is on Cloudflare this is one click. Then add a redirect so only one host is canonical (the site's canonical URLs use the apex `https://foodfantasy.in`):
+Worker → Settings → Domains & Routes → Add → Custom domain: add `foodfantasy.in` and `www.foodfantasy.in`. If the domain's DNS is on Cloudflare this is one click. Then add a redirect so only one host is canonical (the site's canonical URLs use the apex `https://foodfantasy.in`):
 
 Rules → Redirect Rules → `www.foodfantasy.in/*` → `https://foodfantasy.in/${1}`, 301.
 
