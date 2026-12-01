@@ -1,0 +1,114 @@
+---
+/**
+ * Nutrition table + serving selector. One URL per product: every serving/pack option is
+ * rendered server-side as an <option>, and a small vanilla-TS island rescales the table
+ * client-side. The default (server-rendered) column is the primary serving, so crawlers
+ * and no-JS users see real values.
+ */
+import { NUTRIENTS, fmt } from '../lib/format';
+import type { Product } from '../lib/approved-data';
+interface Props { product: Product }
+const { product: p } = Astro.props;
+
+const per100 = p.nutritionPer100g;
+const primary = p.nutritionPerServing!;
+const options = [
+  { label: p.servingLabel, grams: p.servingSizeG, declared: true },
+  ...p.additionalServings.map((s) => ({ label: s.label, grams: s.grams, declared: false })),
+  ...p.packSizesG.map((g) => ({ label: `Whole pack (${g} g)`, grams: g, declared: false })),
+  { label: '100 g', grams: 100, declared: false },
+];
+// De-duplicate identical label+grams pairs while keeping order.
+const seen = new Set<string>();
+const uniqueOptions = options.filter((o) => {
+  const k = `${o.label.toLowerCase()}|${o.grams}`;
+  if (seen.has(k)) return false;
+  seen.add(k);
+  return true;
+});
+---
+<section class="panel nutrition" data-serving-root data-per100={JSON.stringify(per100)} data-primary={JSON.stringify(primary)} data-primary-grams={p.servingSizeG}>
+  <h2 id="nutrition-facts" style="margin-top:0">Nutrition facts</h2>
+  <div class="controls">
+    <label>
+      Serving
+      <select data-serving-select>
+        {uniqueOptions.map((o, i) => (
+          <option value={String(o.grams)} data-declared={o.declared ? '1' : '0'} selected={i === 0}>{o.label}</option>
+        ))}
+        <option value="custom">Custom grams…</option>
+      </select>
+    </label>
+    <label data-custom-wrap hidden>
+      Grams <input type="number" min="1" max="5000" step="1" inputmode="numeric" data-custom-grams value={p.servingSizeG} />
+    </label>
+  </div>
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr><th scope="col">Nutrient</th><th scope="col" class="num" data-serving-heading>Per {p.servingLabel}</th><th scope="col" class="num">Per 100 g</th></tr>
+      </thead>
+      <tbody>
+        {NUTRIENTS.filter((n) => per100[n.key] !== undefined).map((n) => (
+          <tr>
+            <th scope="row" style={n.indent ? 'padding-left:24px;font-weight:normal' : 'font-weight:normal'}>{n.label}</th>
+            <td class="num" data-nutrient={n.key} data-unit={n.unit}>{fmt(primary[n.key], n.unit)}</td>
+            <td class="num">{fmt(per100[n.key], n.unit)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="muted" data-serving-note style="font-size:.85rem;margin-bottom:0">Per-serving values for “{p.servingLabel}” are as declared by the source.</p>
+</section>
+
+<style>
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+  .controls label { display: flex; gap: 8px; align-items: center; }
+  .controls label[hidden] { display: none; }
+</style>
+
+<script>
+  type Facts = Record<string, number | undefined>;
+
+  const format = (v: number | undefined, unit: string) => {
+    if (v === undefined || Number.isNaN(v)) return '—';
+    const r = unit === 'kcal' || unit === 'mg' ? Math.round(v) : Math.round(v * 10) / 10;
+    return `${r.toLocaleString('en-IN')} ${unit}`;
+  };
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-serving-root]')) {
+    const per100: Facts = JSON.parse(root.dataset.per100 ?? '{}');
+    const primary: Facts = JSON.parse(root.dataset.primary ?? '{}');
+    const primaryGrams = Number(root.dataset.primaryGrams);
+    const select = root.querySelector<HTMLSelectElement>('[data-serving-select]')!;
+    const customWrap = root.querySelector<HTMLElement>('[data-custom-wrap]')!;
+    const customInput = root.querySelector<HTMLInputElement>('[data-custom-grams]')!;
+    const heading = root.querySelector<HTMLElement>('[data-serving-heading]')!;
+    const note = root.querySelector<HTMLElement>('[data-serving-note]')!;
+    const cells = root.querySelectorAll<HTMLElement>('[data-nutrient]');
+    const declaredNote = note.textContent;
+
+    const render = () => {
+      const isCustom = select.value === 'custom';
+      customWrap.hidden = !isCustom;
+      const grams = isCustom ? Number(customInput.value) : Number(select.value);
+      if (!Number.isFinite(grams) || grams <= 0) return;
+      const opt = select.selectedOptions[0];
+      const declared = !isCustom && opt.dataset.declared === '1' && grams === primaryGrams;
+      cells.forEach((cell) => {
+        const key = cell.dataset.nutrient!;
+        const unit = cell.dataset.unit!;
+        const value = declared ? primary[key] : per100[key] !== undefined ? (per100[key]! * grams) / 100 : undefined;
+        cell.textContent = format(value, unit);
+      });
+      heading.textContent = isCustom ? `Per ${grams} g` : `Per ${opt.textContent}`;
+      note.textContent = declared
+        ? declaredNote
+        : `Calculated from the per-100 g values for ${grams} g. Rounded; may differ slightly from figures printed on the pack.`;
+    };
+
+    select.addEventListener('change', render);
+    customInput.addEventListener('input', render);
+  }
+</script>

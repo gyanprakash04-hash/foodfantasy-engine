@@ -1,0 +1,17 @@
+---
+import TrustPage from '../layouts/TrustPage.astro';
+import { SITE } from '../lib/site';
+---
+<TrustPage title="Terms of Use" description={`The terms for using ${SITE.name}.`} updated="2026-12-01">
+  <p>By using {SITE.name} you agree to these terms.</p>
+  <h2>Use of information</h2>
+  <p>Content is provided for personal, non-commercial reference, as described in our <a href="/disclaimer/">disclaimer</a>. You may quote individual values with a link to the page they came from. Bulk copying or automated scraping of the site is not permitted without written permission.</p>
+  <h2>No warranty</h2>
+  <p>The site is provided "as is". We work to keep it accurate but do not guarantee that every value is current or error-free, and we are not liable for decisions made using it.</p>
+  <h2>Third-party links</h2>
+  <p>Source links go to sites we do not control.</p>
+  <h2>Governing law</h2>
+  <p>These terms are governed by the laws of {SITE.jurisdiction}. {SITE.name} is operated by {SITE.operator}.</p>
+  <h2>Contact</h2>
+  <p><a href="/contact/">Contact us</a> with any questions about these terms.</p>
+</TrustPage>

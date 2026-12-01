@@ -1,0 +1,12 @@
+---
+import type { GetStaticPaths } from 'astro';
+import ListingPage from '../../../components/ListingPage.astro';
+import { extraPageNumbers, paginateSection } from '../../../lib/approved-data';
+
+export const getStaticPaths = (() =>
+  extraPageNumbers('restaurant').map((n) => ({ params: { page: String(n) }, props: { n } }))) satisfies GetStaticPaths;
+
+const { n } = Astro.props;
+const page = paginateSection('restaurant', n);
+---
+<ListingPage section="restaurant" page={page} intro="Calories and macros for menu items from restaurant and quick-service chains in India, taken from each chain's officially published nutrition information and dated." />

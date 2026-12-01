@@ -1,0 +1,25 @@
+---
+import TrustPage from '../layouts/TrustPage.astro';
+---
+<TrustPage title="Editorial Policy" description="How FoodFantasy sources, verifies, corrects and publishes nutrition data." updated="2026-12-01">
+  <h2>Accepted sources</h2>
+  <p>We publish a value only if it comes from one of three source types, recorded on every page:</p>
+  <ul>
+    <li><strong>Official label:</strong> the nutrition panel printed on the product pack, or the manufacturer's own product page reproducing it.</li>
+    <li><strong>Official menu:</strong> nutrition information published by a restaurant or quick-service chain for its own menu.</li>
+    <li><strong>Database:</strong> a published food-composition database from a recognised public or academic body.</li>
+  </ul>
+  <p>We do not publish values estimated from recipes, photos, AI tools or third-party aggregators.</p>
+  <h2>Verification</h2>
+  <p>Each record carries a link to its source and the date it was verified. Before publishing, every record passes automated checks: required fields must be present, sub-values cannot exceed their totals (saturated fat cannot exceed total fat, sugars cannot exceed carbohydrate), declared energy must be consistent with protein, carbohydrate and fat within a tolerance set per food category, and declared per-serving values must match the per-100 g values. Records that fail are held for manual review and are not published.</p>
+  <h2>Duplicates and pack sizes</h2>
+  <p>Different pack sizes of the same product appear on one page. If two sources disagree about the same product's per-100 g values, we publish neither until a person has resolved the conflict.</p>
+  <h2>Calculated values</h2>
+  <p>Per-pack totals, values for servings the source does not print, macro energy shares and comparisons are calculated from the source's per-100 g values and are labelled as calculated.</p>
+  <h2>No health claims</h2>
+  <p>We describe what is in a food. We do not make medical, weight-loss or fitness claims, and we do not label foods as "healthy" or "unhealthy".</p>
+  <h2>Corrections</h2>
+  <p>If you find a value that does not match the current pack or menu, please <a href="/contact/">tell us</a> with a photo of the label or a link. We re-verify and update the page and its verification date.</p>
+  <h2>Independence</h2>
+  <p>Brands cannot pay to change their data or their position in comparisons. Comparisons are sorted by the numbers alone.</p>
+</TrustPage>

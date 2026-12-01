@@ -1,0 +1,6 @@
+---
+import ListingPage from '../../components/ListingPage.astro';
+import { paginateSection } from '../../lib/approved-data';
+const page = paginateSection('packaged-foods', 1);
+---
+<ListingPage section="packaged-foods" page={page} intro="Calories, protein, carbs, fat, sugar and sodium for Indian packaged snacks, biscuits, dairy, beverages and ready meals, each taken from the official label or a published database and dated." />

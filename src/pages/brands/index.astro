@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { productsByBrand } from '../../lib/approved-data';
+const brands = [...productsByBrand().entries()].sort((a, b) => a[1].name.localeCompare(b[1].name));
+---
+<BaseLayout
+  title="Food Brands in India: Nutrition Facts by Brand"
+  description="Browse verified nutrition facts for Indian food brands and restaurant chains, organised by brand."
+  breadcrumbs={[{ name: 'Brands', href: '/brands/' }]}
+>
+  <h1>Browse by brand</h1>
+  {brands.length === 0 ? <p class="panel">No brands published yet.</p> : (
+    <ul class="grid">
+      {brands.map(([slug, b]) => (
+        <li><a class="card" href={`/brands/${slug}/`}><strong>{b.name}</strong><small>{b.products.length} verified items</small></a></li>
+      ))}
+    </ul>
+  )}
+</BaseLayout>

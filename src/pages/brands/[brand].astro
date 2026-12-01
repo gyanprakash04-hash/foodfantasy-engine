@@ -1,0 +1,38 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import { CATEGORY_LABEL, isIndexable, productsByBrand, type Product } from '../../lib/approved-data';
+
+export const getStaticPaths = (() =>
+  [...productsByBrand().entries()].map(([brand, b]) => ({ params: { brand }, props: { name: b.name, products: b.products } }))) satisfies GetStaticPaths;
+
+const { name, products } = Astro.props as { name: string; products: Product[] };
+const byCategory = new Map<string, Product[]>();
+for (const p of products) {
+  const k = CATEGORY_LABEL[p.category];
+  byCategory.set(k, [...(byCategory.get(k) ?? []), p]);
+}
+const lowest = [...products].sort((a, b) => a.nutritionPer100g.energyKcal - b.nutritionPer100g.energyKcal)[0];
+const highestProtein = [...products].sort((a, b) => b.nutritionPer100g.proteinG - a.nutritionPer100g.proteinG)[0];
+// A brand hub with a single thin item adds little; keep it out of the index until it grows.
+const indexable = products.filter(isIndexable).length >= 2;
+---
+<BaseLayout
+  title={`${name} Nutrition Facts & Calories (${products.length} Items)`}
+  description={`Verified calories, protein, carbs and fat for ${products.length} ${name} products and menu items, each with its source and verification date.`}
+  noindex={!indexable}
+  breadcrumbs={[{ name: 'Brands', href: '/brands/' }, { name, href: Astro.url.pathname }]}
+>
+  <h1>{name} nutrition facts</h1>
+  <p class="prose">
+    {products.length} verified {name} items.
+    {products.length > 1 && <>Lowest in calories per 100 g: <a href={`#${lowest.slug}`}>{lowest.productName}</a> ({lowest.nutritionPer100g.energyKcal} kcal). Highest in protein per 100 g: <a href={`#${highestProtein.slug}`}>{highestProtein.productName}</a> ({highestProtein.nutritionPer100g.proteinG} g).</>}
+  </p>
+  {[...byCategory.entries()].map(([cat, items]) => (
+    <section>
+      <h2>{cat}</h2>
+      <ul class="grid">{items.map((p) => <li id={p.slug}><ProductCard product={p} /></li>)}</ul>
+    </section>
+  ))}
+</BaseLayout>

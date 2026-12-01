@@ -1,0 +1,14 @@
+---
+import TrustPage from '../layouts/TrustPage.astro';
+import { SITE } from '../lib/site';
+---
+<TrustPage title="Disclaimer" description="Important limits on how FoodFantasy nutrition information should be used." updated="2026-12-01">
+  <p>{SITE.name} reproduces nutrition information from manufacturers, restaurant chains and published databases for general information only.</p>
+  <ul>
+    <li><strong>Not medical advice.</strong> Nothing on this site is medical, dietary or fitness advice. If you have diabetes, kidney disease, allergies, are pregnant, or follow a clinical diet, consult a doctor or registered dietitian.</li>
+    <li><strong>Allergens.</strong> Always read the allergen statement on the actual pack or ask the restaurant. Formulations change and cross-contamination warnings may not be reflected here.</li>
+    <li><strong>Accuracy.</strong> We verify against the cited source on the date shown, but manufacturers change recipes and labels can contain errors. The physical label or the restaurant's current information takes precedence.</li>
+    <li><strong>Calculated values.</strong> Values for custom servings, pack totals and meal totals are arithmetic on per-100 g figures and are rounded.</li>
+    <li><strong>Trademarks.</strong> Brand and product names belong to their owners and are used only to identify the products described. {SITE.name} is not affiliated with or endorsed by them.</li>
+  </ul>
+</TrustPage>

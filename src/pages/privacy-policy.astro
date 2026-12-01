@@ -1,0 +1,18 @@
+---
+import TrustPage from '../layouts/TrustPage.astro';
+import { SITE } from '../lib/site';
+// TODO(owner): update this page before adding analytics, ads, newsletters or any form that collects data.
+---
+<TrustPage title="Privacy Policy" description={`How ${SITE.name} handles your data.`} updated="2026-12-01">
+  <p>{SITE.name} is a static website. We do not require accounts and we do not use cookies for tracking or advertising.</p>
+  <h2>What is collected</h2>
+  <ul>
+    <li><strong>Hosting logs.</strong> Our hosting and content-delivery provider (Cloudflare) processes standard request data such as IP address, browser type and the page requested, to deliver and protect the site.</li>
+    <li><strong>Calculator inputs.</strong> The thali calculator runs entirely in your browser. What you add to it is not sent to us.</li>
+    <li><strong>Email.</strong> If you email us, we use your address and message only to reply and to fix reported errors.</li>
+  </ul>
+  <h2>Your rights</h2>
+  <p>You can ask us to delete any correspondence you have sent us by writing to <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>. We will handle requests in line with India's Digital Personal Data Protection Act, 2023.</p>
+  <h2>Changes</h2>
+  <p>If we add analytics or other services, we will update this page and its date first.</p>
+</TrustPage>

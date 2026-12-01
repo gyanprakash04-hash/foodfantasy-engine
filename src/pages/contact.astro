@@ -1,0 +1,13 @@
+---
+import TrustPage from '../layouts/TrustPage.astro';
+import { SITE } from '../lib/site';
+---
+<TrustPage title="Contact" description={`How to reach ${SITE.name}, report a nutrition error or request a product.`} updated="2026-12-01">
+  <p>Email: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p>
+  <h2>Report an error</h2>
+  <p>Include the page link and a clear photo of the current nutrition panel (or a link to the brand's published nutrition information). We re-verify and update the page.</p>
+  <h2>Request a product</h2>
+  <p>Tell us the brand, product name and pack size. A photo of the nutrition panel speeds things up.</p>
+  <h2>Brands</h2>
+  <p>Manufacturers and restaurant chains can send updated official nutrition information. We publish it under the same <a href="/editorial-policy/">editorial policy</a> as everything else.</p>
+</TrustPage>

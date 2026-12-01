@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProductCard from '../components/ProductCard.astro';
+import { getApprovedProducts, productsByBrand, productsInSection } from '../lib/approved-data';
+import { SITE } from '../lib/site';
+
+const all = getApprovedProducts();
+const latest = [...all].sort((a, b) => b.verifiedAt.localeCompare(a.verifiedAt) || a.slug.localeCompare(b.slug)).slice(0, 12);
+const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.length - a[1].products.length).slice(0, 24);
+---
+<BaseLayout
+  title={`${SITE.name}: Verified Nutrition Facts for Indian Foods`}
+  description="Calories, protein, carbs, fat, sugar and sodium for Indian packaged foods and restaurant menus, taken from official labels and menu charts, with the source and verification date on every page."
+  jsonLd={[
+    { '@type': 'WebSite', '@id': `${SITE.url}/#website`, name: SITE.name, url: `${SITE.url}/`, inLanguage: SITE.lang },
+    { '@type': 'Organization', '@id': `${SITE.url}/#org`, name: SITE.name, url: `${SITE.url}/`, logo: `${SITE.url}/favicon.svg`, email: SITE.contactEmail },
+  ]}
+>
+  <h1>Verified nutrition facts for Indian foods</h1>
+  <p class="prose">
+    Every number on {SITE.name} comes from an official product label, a brand's published menu nutrition chart, or a
+    published food-composition database, and every page shows its source and the date we checked it. No estimates
+    dressed up as facts.
+  </p>
+  <ul class="grid">
+    <li><a class="card" href="/packaged-foods/"><strong>Packaged foods</strong><small>{productsInSection('packaged-foods').length} verified items</small></a></li>
+    <li><a class="card" href="/restaurant/"><strong>Restaurant &amp; QSR menus</strong><small>{productsInSection('restaurant').length} verified items</small></a></li>
+    <li><a class="card" href="/tools/indian-thali-calculator/"><strong>Thali calculator</strong><small>Add up a whole meal</small></a></li>
+    <li><a class="card" href="/editorial-policy/"><strong>How we verify</strong><small>Our sourcing rules</small></a></li>
+  </ul>
+
+  {latest.length > 0 && (
+    <>
+      <h2>Recently verified</h2>
+      <ul class="grid">{latest.map((p) => <li><ProductCard product={p} /></li>)}</ul>
+    </>
+  )}
+  {brands.length > 0 && (
+    <>
+      <h2>Popular brands</h2>
+      <p>{brands.map(([slug, b], i) => <>{i > 0 && ' · '}<a href={`/brands/${slug}/`}>{b.name}</a></>)}</p>
+      <p><a href="/brands/">All brands →</a></p>
+    </>
+  )}
+</BaseLayout>

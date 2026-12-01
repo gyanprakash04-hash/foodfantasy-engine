@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProductCard from './ProductCard.astro';
+import { SECTION_LABEL, type Product, type Section } from '../lib/approved-data';
+
+interface Props {
+  section: Section;
+  page: { data: Product[]; currentPage: number; lastPage: number; total: number; url: { prev?: string; next?: string } };
+  intro: string;
+}
+const { section, page, intro } = Astro.props;
+const label = SECTION_LABEL[section];
+const suffix = page.currentPage > 1 ? ` (page ${page.currentPage} of ${page.lastPage})` : '';
+const withSlash = (u?: string) => (u ? (u.endsWith('/') ? u : `${u}/`) : undefined);
+---
+<BaseLayout
+  title={`${label} Nutrition Facts & Calories${suffix}`}
+  description={`${intro}${suffix}`}
+  breadcrumbs={[{ name: label, href: `/${section}/` }]}
+>
+  <h1>{label}: verified nutrition facts{suffix}</h1>
+  <p class="prose">{intro}</p>
+  {page.total === 0 ? (
+    <p class="panel">No verified items have been published in this section yet. Every entry must pass source verification before it appears here.</p>
+  ) : (
+    <>
+      <p class="muted">{page.total} verified items.</p>
+      <ul class="grid">{page.data.map((p) => <li><ProductCard product={p} /></li>)}</ul>
+    </>
+  )}
+  {(page.url.prev || page.url.next) && (
+    <nav class="pager" aria-label="Pagination">
+      {page.url.prev ? <a href={withSlash(page.url.prev)} rel="prev">← Previous</a> : <span />}
+      {page.url.next ? <a href={withSlash(page.url.next)} rel="next">Next →</a> : <span />}
+    </nav>
+  )}
+</BaseLayout>

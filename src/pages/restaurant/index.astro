@@ -1,0 +1,6 @@
+---
+import ListingPage from '../../components/ListingPage.astro';
+import { paginateSection } from '../../lib/approved-data';
+const page = paginateSection('restaurant', 1);
+---
+<ListingPage section="restaurant" page={page} intro="Calories and macros for menu items from restaurant and quick-service chains in India, taken from each chain's officially published nutrition information and dated." />

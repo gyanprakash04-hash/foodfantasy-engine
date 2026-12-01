@@ -1,0 +1,206 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ServingSizeSelector from './ServingSizeSelector.astro';
+import ProductCard from './ProductCard.astro';
+import {
+  CATEGORY_LABEL, SECTION_LABEL, brandPath, displayName, isIndexable, productPath,
+  relatedFromBrand, sectionFor, type Product,
+} from '../lib/approved-data';
+import { formatDate } from '../lib/format';
+import { SITE, absoluteUrl } from '../lib/site';
+
+interface Props { product: Product }
+const { product: p } = Astro.props;
+
+const section = sectionFor(p.category);
+const name = displayName(p);
+const url = productPath(p);
+const n = p.nutritionPer100g;
+const s = p.nutritionPerServing!;
+const c = p.computed;
+const related = relatedFromBrand(p);
+const indexable = isIndexable(p);
+
+const sourceLabel = {
+  'official-label': 'the official product label',
+  'official-menu': 'the official published nutrition information',
+  database: 'a published food-composition database',
+}[p.sourceType];
+
+const title = `${name} Calories & Nutrition Facts (Per Serving & 100 g)`;
+const description =
+  `${name}: ${s.energyKcal} kcal, ${s.proteinG} g protein, ${s.carbohydrateG} g carbs and ${s.totalFatG} g fat per ${p.servingLabel}. ` +
+  `Per 100 g: ${n.energyKcal} kcal. Source-verified ${formatDate(p.verifiedAt)}.`;
+
+const g = (v?: number) => (v === undefined ? undefined : `${v} g`);
+const nutrition = {
+  '@type': 'NutritionInformation',
+  servingSize: `${p.servingLabel}`,
+  calories: `${s.energyKcal} kcal`,
+  proteinContent: g(s.proteinG),
+  carbohydrateContent: g(s.carbohydrateG),
+  fatContent: g(s.totalFatG),
+  saturatedFatContent: g(s.saturatedFatG),
+  sugarContent: g(s.sugarsG),
+  fiberContent: g(s.fiberG),
+  sodiumContent: s.sodiumMg === undefined ? undefined : `${s.sodiumMg} mg`,
+};
+
+const entity =
+  section === 'restaurant'
+    ? {
+        '@type': 'MenuItem',
+        '@id': `${absoluteUrl(url)}#item`,
+        name: p.productName,
+        description: `${p.productName} from ${p.brand}`,
+        nutrition,
+        ...(p.isVegetarian === true ? { suitableForDiet: 'https://schema.org/VegetarianDiet' } : {}),
+      }
+    : {
+        '@type': 'Product',
+        '@id': `${absoluteUrl(url)}#product`,
+        name,
+        brand: { '@type': 'Brand', name: p.brand },
+        category: CATEGORY_LABEL[p.category],
+        additionalProperty: [
+          { '@type': 'PropertyValue', name: 'Energy per 100 g', value: n.energyKcal, unitText: 'kcal' },
+          { '@type': 'PropertyValue', name: 'Protein per 100 g', value: n.proteinG, unitCode: 'GRM' },
+          { '@type': 'PropertyValue', name: 'Carbohydrate per 100 g', value: n.carbohydrateG, unitCode: 'GRM' },
+          { '@type': 'PropertyValue', name: 'Total fat per 100 g', value: n.totalFatG, unitCode: 'GRM' },
+          { '@type': 'PropertyValue', name: 'Serving size', value: p.servingSizeG, unitCode: 'GRM' },
+        ],
+      };
+
+const jsonLd = [
+  {
+    '@type': 'WebPage',
+    '@id': absoluteUrl(url),
+    url: absoluteUrl(url),
+    name: title,
+    description,
+    dateModified: p.verifiedAt,
+    isBasedOn: p.sourceUrl,
+    inLanguage: SITE.lang,
+    isPartOf: { '@type': 'WebSite', name: SITE.name, url: SITE.url },
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    mainEntity: { '@id': entity['@id'] },
+  },
+  JSON.parse(JSON.stringify(entity)), // strips undefined fields
+];
+---
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={url}
+  noindex={!indexable}
+  ogType="article"
+  jsonLd={jsonLd}
+  breadcrumbs={[
+    { name: SECTION_LABEL[section], href: `/${section}/` },
+    { name: p.brand, href: brandPath(p.brand) },
+    { name: p.productName, href: url },
+  ]}
+>
+  <article>
+    <h1>{name} nutrition facts</h1>
+    <p class="lead">
+      A serving of {name} ({p.servingLabel}) has <strong>{s.energyKcal} kcal</strong>, {s.proteinG} g protein,
+      {s.carbohydrateG} g carbohydrate and {s.totalFatG} g fat. Per 100 g it provides {n.energyKcal} kcal.
+    </p>
+    <p>
+      <span class="pill">{CATEGORY_LABEL[p.category]}</span>
+      {p.isVegetarian === true && <span class="pill" style="color:var(--veg)">● Vegetarian</span>}
+      {p.isVegetarian === false && <span class="pill" style="color:var(--nonveg)">▲ Non-vegetarian</span>}
+      <a class="pill" href={brandPath(p.brand)}>More from {p.brand}</a>
+    </p>
+
+    <ServingSizeSelector product={p} />
+
+    <h2>Where the calories come from</h2>
+    <p>
+      Based on per-100 g values, about <strong>{c.macroEnergySharePct.protein}%</strong> of energy from macronutrients comes
+      from protein, <strong>{c.macroEnergySharePct.carbs}%</strong> from carbohydrate and
+      <strong>{c.macroEnergySharePct.fat}%</strong> from fat. That is {c.proteinPer100Kcal} g of protein per 100 kcal.
+    </p>
+
+    {c.packNutritionBreakdown.length > 0 && (
+      <>
+        <h2>Nutrition per pack size</h2>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Pack</th><th class="num">Servings</th><th class="num">Energy</th><th class="num">Protein</th>{n.sugarsG !== undefined && <th class="num">Sugars</th>}{n.sodiumMg !== undefined && <th class="num">Sodium</th>}</tr></thead>
+            <tbody>
+              {c.packNutritionBreakdown.map((pk) => (
+                <tr>
+                  <td>{pk.packSizeG} g</td>
+                  <td class="num">{pk.servingsPerPack}</td>
+                  <td class="num">{pk.totalEnergyKcal} kcal</td>
+                  <td class="num">{pk.totalProteinG} g</td>
+                  {n.sugarsG !== undefined && <td class="num">{pk.totalSugarsG} g</td>}
+                  {n.sodiumMg !== undefined && <td class="num">{pk.totalSodiumMg} mg</td>}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </>
+    )}
+
+    {c.hasIngredientDisclosure && (
+      <>
+        <h2>Ingredients</h2>
+        <p>{p.ingredients!.join(', ')}</p>
+      </>
+    )}
+    {c.hasAllergenDisclosure && (
+      <>
+        <h2>Allergen information</h2>
+        <p>Declared allergens: {p.allergens!.join(', ')}.</p>
+      </>
+    )}
+    {p.preparationMethod && (<><h2>Preparation</h2><p>{p.preparationMethod}</p></>)}
+    {p.customizationNotes && (<><h2>Customisation notes</h2><p>{p.customizationNotes}</p></>)}
+
+    {(c.higherProteinAlternatives.length > 0 || c.lowerCalorieAlternatives.length > 0) && (
+      <h2>Compare with similar {CATEGORY_LABEL[p.category].toLowerCase()}</h2>
+    )}
+    {c.higherProteinAlternatives.length > 0 && (
+      <>
+        <h3>Higher in protein (per 100 g)</h3>
+        <ul>
+          {c.higherProteinAlternatives.map((alt) => (
+            <li><a href={productPath({ slug: alt.slug, category: p.category })}>{alt.brand} {alt.productName}</a>: {alt.proteinG} g protein (+{alt.proteinDeltaVsCurrent} g), {alt.energyKcal} kcal</li>
+          ))}
+        </ul>
+      </>
+    )}
+    {c.lowerCalorieAlternatives.length > 0 && (
+      <>
+        <h3>Lower in calories (per 100 g)</h3>
+        <ul>
+          {c.lowerCalorieAlternatives.map((alt) => (
+            <li><a href={productPath({ slug: alt.slug, category: p.category })}>{alt.brand} {alt.productName}</a>: {alt.energyKcal} kcal ({alt.calorieDeltaVsCurrent} kcal)</li>
+          ))}
+        </ul>
+      </>
+    )}
+
+    <h2>Source &amp; verification</h2>
+    <p>
+      Values on this page are reproduced from {sourceLabel}
+      (<a href={p.sourceUrl} rel="nofollow noopener" target="_blank">view source</a>) and were last verified on
+      <time datetime={p.verifiedAt}>{formatDate(p.verifiedAt)}</time>. Pack sizes and per-serving figures not printed by the
+      source are calculated from the per-100 g values. Recipes change; always check the pack you buy.
+      See our <a href="/editorial-policy/">editorial policy</a>.
+    </p>
+
+    {related.length > 0 && (
+      <>
+        <h2>More from {p.brand}</h2>
+        <ul class="grid">{related.map((r) => <li><ProductCard product={r} /></li>)}</ul>
+      </>
+    )}
+
+    <p><a href="/tools/indian-thali-calculator/">Add {name} to the thali calculator →</a></p>
+  </article>
+</BaseLayout>

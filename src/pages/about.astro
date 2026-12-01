@@ -1,0 +1,18 @@
+---
+import TrustPage from '../layouts/TrustPage.astro';
+import { SITE } from '../lib/site';
+// TODO(owner): add who runs the site (real names, relevant background, and photo if you wish).
+// Named, accountable people behind a nutrition site are a strong trust signal for both readers and search engines.
+---
+<TrustPage title="About FoodFantasy" description={`What ${SITE.name} is, who it is for, and how it is built.`} updated="2026-12-01">
+  <p>{SITE.name} is a reference for the nutrition content of foods people in India actually buy and eat: packaged snacks, biscuits, dairy and beverages, ready meals, and items on restaurant and quick-service menus.</p>
+  <h2>What makes it different</h2>
+  <ul>
+    <li><strong>Sourced, not guessed.</strong> Values come from the official product label, the brand's own published nutrition information, or a published food-composition database. Each page links to its source.</li>
+    <li><strong>Dated.</strong> Every page shows when the values were last verified, because recipes and labels change.</li>
+    <li><strong>Checked.</strong> Before publishing, an automated quality gate checks that the numbers are internally consistent (for example, that calories roughly match protein, carbohydrate and fat). Anything that fails goes to manual review instead of the site.</li>
+    <li><strong>One page per product.</strong> Different pack sizes of the same product share one page, with a serving selector, so you never have to compare near-identical pages.</li>
+  </ul>
+  <p>Read the full <a href="/editorial-policy/">editorial policy</a>, or <a href="/contact/">contact us</a> to report an error.</p>
+  <p>{SITE.name} is operated by {SITE.operator}.</p>
+</TrustPage>

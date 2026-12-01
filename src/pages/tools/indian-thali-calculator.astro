@@ -1,0 +1,191 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getApprovedProducts } from '../../lib/approved-data';
+import { SITE, absoluteUrl } from '../../lib/site';
+const count = getApprovedProducts().length;
+const path = '/tools/indian-thali-calculator/';
+---
+<BaseLayout
+  title="Indian Thali Calorie Calculator: Add Up a Full Meal"
+  description="Build a thali or meal from verified Indian foods and restaurant items, pick the serving for each, and see total calories, protein, carbs, fat, sugar and sodium."
+  breadcrumbs={[{ name: 'Tools', href: path }, { name: 'Indian Thali Calculator', href: path }]}
+  jsonLd={[{
+    '@type': 'WebApplication',
+    name: 'Indian Thali Calorie Calculator',
+    url: absoluteUrl(path),
+    applicationCategory: 'HealthApplication',
+    operatingSystem: 'Any',
+    isAccessibleForFree: true,
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  }]}
+>
+  <h1>Indian thali calorie calculator</h1>
+  <p class="prose">
+    Add each item on your plate, choose the serving, and the calculator totals the calories and macronutrients for the
+    whole meal. It only uses items from our verified catalogue ({count} items), so every number traces back to a dated
+    official label, menu chart or database entry.
+  </p>
+
+  <div class="panel" data-thali>
+    <label for="thali-search"><strong>Search food or dish</strong></label>
+    <input id="thali-search" type="search" autocomplete="off" placeholder="e.g. paneer, biscuit, burger" style="width:100%;margin-top:6px" disabled />
+    <ul data-results class="results" role="listbox" aria-label="Matching items"></ul>
+    <p data-status class="muted" aria-live="polite">Loading catalogue…</p>
+
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Item</th><th>Serving</th><th class="num">Qty</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Carbs</th><th class="num">Fat</th><th></th></tr></thead>
+        <tbody data-rows></tbody>
+        <tfoot>
+          <tr><th colspan="3">Total</th><th class="num" data-t="0">0</th><th class="num" data-t="1">0 g</th><th class="num" data-t="2">0 g</th><th class="num" data-t="3">0 g</th><th></th></tr>
+        </tfoot>
+      </table>
+    </div>
+    <p class="muted" data-extra style="font-size:.9rem"></p>
+  </div>
+
+  <section class="prose">
+    <h2>How the calculation works</h2>
+    <p>
+      Each item is stored per 100 g exactly as its source declares it. For the serving you pick, the calculator scales
+      those values by weight (grams ÷ 100) and multiplies by quantity, then sums every row. Figures are rounded: whole
+      kilocalories and milligrams, one decimal for grams. Sugar, fibre and sodium totals include only items whose source
+      declares them, and the note under the table says when an item is missing a value.
+    </p>
+    <h2>What this tool is not</h2>
+    <p>
+      It is a nutrition arithmetic aid, not dietary or medical advice. Home-cooked portions vary a lot, so for anything
+      clinical please talk to a registered dietitian. Read our <a href="/disclaimer/">disclaimer</a> and
+      <a href="/editorial-policy/">editorial policy</a>.
+    </p>
+  </section>
+</BaseLayout>
+
+<style>
+  .results { list-style: none; padding: 0; margin: 6px 0 0; max-height: 260px; overflow-y: auto; }
+  .results li button { width: 100%; text-align: left; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; }
+  .results li button:hover, .results li button:focus { background: var(--panel); }
+  td input { width: 4.5em; }
+</style>
+
+<script>
+  type Item = { n: string; u: string; s: [string, number][]; f: (number | null)[] };
+  type Row = { item: Item; grams: number; qty: number };
+
+  const root = document.querySelector<HTMLElement>('[data-thali]')!;
+  const search = root.querySelector<HTMLInputElement>('#thali-search')!;
+  const results = root.querySelector<HTMLUListElement>('[data-results]')!;
+  const status = root.querySelector<HTMLElement>('[data-status]')!;
+  const tbody = root.querySelector<HTMLElement>('[data-rows]')!;
+  const extra = root.querySelector<HTMLElement>('[data-extra]')!;
+  const rows: Row[] = [];
+  let items: Item[] = [];
+
+  const r1 = (v: number) => Math.round(v * 10) / 10;
+  const el = <K extends keyof HTMLElementTagNameMap>(tag: K, text?: string) => {
+    const e = document.createElement(tag);
+    if (text !== undefined) e.textContent = text;
+    return e;
+  };
+
+  function renderResults() {
+    const q = search.value.trim().toLowerCase();
+    results.replaceChildren();
+    if (q.length < 2) return;
+    const terms = q.split(/\s+/);
+    const hits = items.filter((it) => terms.every((t) => it.n.toLowerCase().includes(t))).slice(0, 20);
+    for (const it of hits) {
+      const li = el('li');
+      const b = el('button', it.n);
+      b.type = 'button';
+      b.addEventListener('click', () => {
+        rows.push({ item: it, grams: it.s[0][1], qty: 1 });
+        search.value = '';
+        results.replaceChildren();
+        renderRows();
+        search.focus();
+      });
+      li.append(b);
+      results.append(li);
+    }
+    if (hits.length === 0) results.append(el('li', 'No verified item matches yet.'));
+  }
+
+  function renderRows() {
+    tbody.replaceChildren();
+    const totals = [0, 0, 0, 0, 0, 0, 0];
+    const missing = [false, false, false];
+    rows.forEach((row, idx) => {
+      const tr = el('tr');
+      const name = el('td');
+      const a = el('a', row.item.n);
+      a.href = row.item.u;
+      name.append(a);
+
+      const servTd = el('td');
+      const sel = el('select');
+      row.item.s.forEach(([label, grams]) => {
+        const o = el('option', label);
+        o.value = String(grams);
+        if (grams === row.grams) o.selected = true;
+        sel.append(o);
+      });
+      sel.addEventListener('change', () => { row.grams = Number(sel.value); renderRows(); });
+      servTd.append(sel);
+
+      const qtyTd = el('td');
+      qtyTd.className = 'num';
+      const qty = el('input');
+      qty.type = 'number'; qty.min = '0.5'; qty.step = '0.5'; qty.value = String(row.qty);
+      qty.setAttribute('aria-label', `Quantity of ${row.item.n}`);
+      qty.addEventListener('change', () => { row.qty = Math.max(0, Number(qty.value) || 0); renderRows(); });
+      qtyTd.append(qty);
+
+      const factor = (row.grams / 100) * row.qty;
+      const vals = row.item.f.map((v) => (v === null ? null : v * factor));
+      vals.forEach((v, i) => {
+        if (v === null) { if (i >= 4) missing[i - 4] = true; } else totals[i] += v;
+      });
+
+      const cells = [
+        `${Math.round(vals[0] ?? 0)}`,
+        `${r1(vals[1] ?? 0)} g`,
+        `${r1(vals[2] ?? 0)} g`,
+        `${r1(vals[3] ?? 0)} g`,
+      ].map((t) => { const td = el('td', t); td.className = 'num'; return td; });
+
+      const rmTd = el('td');
+      const rm = el('button', '✕');
+      rm.type = 'button';
+      rm.setAttribute('aria-label', `Remove ${row.item.n}`);
+      rm.addEventListener('click', () => { rows.splice(idx, 1); renderRows(); });
+      rmTd.append(rm);
+
+      tr.append(name, servTd, qtyTd, ...cells, rmTd);
+      tbody.append(tr);
+    });
+
+    root.querySelector('[data-t="0"]')!.textContent = `${Math.round(totals[0])}`;
+    root.querySelector('[data-t="1"]')!.textContent = `${r1(totals[1])} g`;
+    root.querySelector('[data-t="2"]')!.textContent = `${r1(totals[2])} g`;
+    root.querySelector('[data-t="3"]')!.textContent = `${r1(totals[3])} g`;
+    extra.textContent = rows.length
+      ? `Sugars ${r1(totals[4])} g${missing[0] ? '*' : ''} · Fibre ${r1(totals[5])} g${missing[1] ? '*' : ''} · Sodium ${Math.round(totals[6])} mg${missing[2] ? '*' : ''}` +
+        (missing.some(Boolean) ? '  (* some items do not declare this value, so the total is a minimum)' : '')
+      : '';
+  }
+
+  fetch('/data/thali-index.json')
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    .then((data: { items: Item[] }) => {
+      items = data.items;
+      if (items.length === 0) {
+        status.textContent = 'The verified catalogue is still being built. Items will appear here as they are published.';
+        return;
+      }
+      search.disabled = false;
+      status.textContent = `${items.length} verified items available.`;
+      search.addEventListener('input', renderResults);
+    })
+    .catch(() => { status.textContent = 'Could not load the catalogue. Please refresh the page.'; });
+</script>

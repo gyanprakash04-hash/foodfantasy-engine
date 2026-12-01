@@ -1,0 +1,11 @@
+---
+import type { GetStaticPaths } from 'astro';
+import ProductPage from '../../components/ProductPage.astro';
+import { productsInSection } from '../../lib/approved-data';
+
+export const getStaticPaths = (() =>
+  productsInSection('packaged-foods').map((product) => ({ params: { slug: product.slug }, props: { product } }))) satisfies GetStaticPaths;
+
+const { product } = Astro.props;
+---
+<ProductPage product={product} />

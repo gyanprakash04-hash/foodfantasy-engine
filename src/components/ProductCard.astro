@@ -1,0 +1,9 @@
+---
+import { displayName, productPath, type Product } from '../lib/approved-data';
+interface Props { product: Product }
+const { product: p } = Astro.props;
+---
+<a class="card" href={productPath(p)}>
+  <strong>{displayName(p)}</strong>
+  <small>{p.nutritionPer100g.energyKcal} kcal · {p.nutritionPer100g.proteinG} g protein per 100 g</small>
+</a>
