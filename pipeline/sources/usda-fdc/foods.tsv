@@ -62,3 +62,36 @@ fdcId	slug	productName	veg	energyKcal	proteinG	totalFatG	carbohydrateG	fiberG	su
 169414	flaxseed-alsi	Flaxseed (Alsi)	true	534	18.3	42.2	28.9	27.3	1.55	3.66	30	Seeds, flaxseed
 169759	parboiled-rice-long-grain-cooked	Parboiled Rice, Long-Grain, Cooked	true	123	2.91	0.37	26	0.9	0.11	0.074	2	Rice, white, long-grain, parboiled, unenriched, cooked
 168874	quinoa-uncooked	Quinoa, Uncooked	true	368	14.1	6.07	64.2	7		0.706	5	Quinoa, uncooked
+168409	cucumber-kheera-with-peel-raw	Cucumber (Kheera), With Peel, Raw	true	15	0.65	0.11	3.63	0.5	1.67	0.037	2	Cucumber, with peel, raw
+169232	bottle-gourd-lauki-raw	Bottle Gourd (Lauki, Calabash), Raw	true	14	0.62	0.02	3.39	0.5		0.002	2	Gourd, white-flowered (calabash), raw
+168393	bitter-gourd-karela-raw	Bitter Gourd (Karela), Pods, Raw	true	17	1	0.17	3.7	2.8			5	Balsam-pear (bitter gourd), pods, raw
+171688	apple-with-skin-raw	Apple, Raw, With Skin	true	52	0.26	0.17	13.8	2.4	10.4	0.028	1	Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)
+169134	pomegranate-anar-raw	Pomegranate (Anar), Raw	true	83	1.67	1.17	18.7	4	13.7	0.12	3	Pomegranates, raw
+167765	watermelon-raw	Watermelon, Raw	true	30	0.61	0.15	7.55	0.4	6.2	0.016	1	Watermelon, raw
+170187	walnuts-akhrot-english	Walnuts (Akhrot), English	true	654	15.2	65.2	13.7	6.7	2.61	6.13	2	Nuts, walnuts, english
+168165	raisins-kishmish-dark-seedless	Raisins (Kishmish), Dark, Seedless	true	299	3.3	0.25	79.3	4.5	65.2	0.094	26	Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)
+169640	honey	Honey	true	304	0.3	0	82.4	0.2	82.1	0	4	Honey
+169655	sugar-granulated	Sugar, Granulated	true	387	0	0	100	0	99.8	0	1	Sugars, granulated
+174683	grapes-red-or-green-raw	Grapes, Red or Green, Raw	true	69	0.72	0.16	18.1	0.9	15.5	0.054	2	Grapes, red or green (European type, such as Thompson seedless), raw
+169097	orange-raw	Orange, Raw (All Commercial Varieties)	true	47	0.94	0.12	11.8	2.4	9.35	0.015	0	Oranges, raw, all commercial varieties
+169230	garlic-lahsun-raw	Garlic (Lahsun), Raw	true	149	6.36	0.5	33.1	2.1	1	0.089	17	Garlic, raw
+169231	ginger-adrak-root-raw	Ginger (Adrak) Root, Raw	true	80	1.82	0.75	17.8	2	1.7	0.203	13	Ginger root, raw
+170497	green-chilli-raw	Green Chilli (Hot Chili Pepper), Raw	true	40	2	0.2	9.46	1.5	5.1	0.021	7	Peppers, hot chili, green, raw
+169997	coriander-dhania-leaves-raw	Coriander (Dhania) Leaves, Raw	true	23	2.13	0.52	3.67	2.8	0.87	0.014	46	Coriander (cilantro) leaves, raw
+168482	sweet-potato-shakarkandi-raw	Sweet Potato (Shakarkandi), Raw	true	86	1.57	0.05	20.1	3	4.18	0.018	55	Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)
+170184	pistachios-pista-raw	Pistachios (Pista), Raw	true	560	20.2	45.3	27.2	10.6	7.66	5.91	1	Nuts, pistachio nuts, raw
+170150	sesame-seeds-til-whole-dried	Sesame Seeds (Til), Whole, Dried	true	573	17.7	49.7	23.4	11.8	0.3	6.96	11	Seeds, sesame seeds, whole, dried
+168191	dates-medjool	Dates, Medjool	true	277	1.81	0.15	75	6.7	66.5		1	Dates, medjool
+169998	sweet-corn-yellow-raw	Sweet Corn, Yellow, Raw	true	86	3.27	1.35	18.7	2	6.26	0.325	15	Corn, sweet, yellow, raw
+170284	barley-jau-pearled-raw	Barley (Jau), Pearled, Raw	true	352	9.91	1.16	77.7	15.6	0.8	0.244	9	Barley, pearled, raw
+170682	amaranth-rajgira-grain-uncooked	Amaranth (Rajgira) Grain, Uncooked	true	371	13.6	7.02	65.2	6.7	1.69	1.46	4	Amaranth grain, uncooked
+169276	radish-raw	Radish, Raw	true	16	0.68	0.1	3.4	1.6	1.86	0.032	39	Radishes, raw
+169145	beetroot-raw	Beetroot, Raw	true	43	1.61	0.17	9.56	2.8	6.76	0.027	78	Beets, raw
+168448	pumpkin-raw	Pumpkin, Raw	true	26	1	0.1	6.5	0.5	2.76	0.052	1	Pumpkin, raw
+169124	pineapple-raw	Pineapple, Raw	true	50	0.54	0.12	13.1	1.4	9.85	0.009	1	Pineapple, raw, all varieties
+170483	drumstick-moringa-pods-raw	Drumstick (Moringa) Pods, Raw	true	37	2.1	0.2	8.53	3.2		0.033	42	Drumstick pods, raw
+169961	green-beans-raw	Green Beans (Snap), Raw	true	31	1.83	0.22	6.97	2.7	3.26	0.05	6	Beans, snap, green, raw
+170174	coconut-water	Coconut Water	true	19	0.72	0.2	3.71	1.1	2.61	0.176	105	Nuts, coconut water (liquid from coconuts)
+172446	soy-milk-unfortified	Soy Milk, Original, Unfortified	true	54	3.27	1.75	6.28	0.6	3.99	0.205	51	Soymilk, original and vanilla, unfortified
+174832	almond-milk-unsweetened	Almond Milk, Unsweetened	true	15	0.4	0.96	1.31	0.2	0.81	0.08	72	Beverages, almond milk, unsweetened, shelf stable
+173614	chicken-drumstick-meat-only-raw	Chicken Drumstick, Meat Only, Raw	false	116	19.4	3.71	0	0	0	0.949	114	Chicken, broilers or fryers, dark meat, drumstick, meat only, raw

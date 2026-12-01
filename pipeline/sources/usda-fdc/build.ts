@@ -4,7 +4,7 @@
  * Source: USDA FoodData Central, SR Legacy data type. Public domain (CC0 1.0); USDA asks that
  * FoodData Central be cited, which every record does via sourceCitation. Values in foods.tsv
  * are copied verbatim (per 100 g) from each food's page at https://fdc.nal.usda.gov/food-details/<fdcId>/nutrients
- * on 2026-12-01 (batch 1, 19 foods) and 2026-12-01 (batch 3, 44 foods, read from the FDC portal JSON for each ID). Empty cells = not reported by USDA for that food.
+ * on 2026-12-01 (batch 1, 19 foods) and 2026-12-01 (batch 3, 44 foods) and 2026-12-01 (batch 4, 33 foods), both read from the FDC portal JSON for each ID. Empty cells = not reported by USDA for that food.
  *
  * These are US-analysed reference foods, not Indian brand or IFCT data, and every page says so.
  */

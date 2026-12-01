@@ -27,6 +27,22 @@ export const EXTRA_PAIRS: Array<[string, string]> = [
   ['quinoa-uncooked-usda', 'rolled-oats-dry-usda'],
   ['chia-seeds-dried-usda', 'flaxseed-alsi-usda'],
   ['banana-raw-usda', 'mango-raw-usda'],
+  // Batch 4
+  ['almonds-badam-raw-usda', 'walnuts-akhrot-english-usda'],
+  ['banana-raw-usda', 'apple-with-skin-raw-usda'],
+  ['spinach-palak-raw-usda', 'cauliflower-gobi-raw-usda'],
+  ['pistachios-pista-raw-usda', 'cashew-nuts-kaju-raw-usda'],
+  ['honey-usda', 'sugar-granulated-usda'],
+  ['raisins-kishmish-dark-seedless-usda', 'dates-medjool-usda'],
+  ['soy-milk-unfortified-usda', 'almond-milk-unsweetened-usda'],
+  ['soy-milk-unfortified-usda', 'milk-reduced-fat-2-percent-usda'],
+  ['chicken-drumstick-meat-only-raw-usda', 'chicken-breast-skinless-raw-usda'],
+  ['sweet-potato-shakarkandi-raw-usda', 'potato-raw-with-skin-usda'],
+  ['guava-raw-usda', 'orange-raw-usda'],
+  ['apple-with-skin-raw-usda', 'pomegranate-anar-raw-usda'],
+  ['amaranth-rajgira-grain-uncooked-usda', 'quinoa-uncooked-usda'],
+  ['bottle-gourd-lauki-raw-usda', 'bitter-gourd-karela-raw-usda'],
+  ['sesame-seeds-til-whole-dried-usda', 'flaxseed-alsi-usda'],
 ];
 
 const TYPES = ['hot cake', 'burger', 'wrap', 'fries', 'nuggets', 'wings', 'fried chicken', 'mcflurry', 'sundae', 'soft serve', 'shake', 'cake', 'sauce', 'dip', 'biscuit', 'chips', 'namkeen', 'milk', 'chocolate'];
