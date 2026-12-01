@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4241264489",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.630395,
+  "lng": 77.220094,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "McDonald's",
+  "nearby": [
+    {
+      "distance_km": 0.19,
+      "locality": "Connaught Place",
+      "name": "Blue Tokai Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-coffee-roasters-connaught-place"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "Connaught Place",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-connaught-place-new-delhi"
+    },
+    {
+      "distance_km": 0.31,
+      "locality": "Connaught Place",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-connaught-place-new-delhi-2"
+    }
+  ],
+  "opening_hours": "Mo-Su 10:00-12:00",
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-01T16:15:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "mcdonalds-connaught-place-new-delhi",
+  "source_reference": "https://www.openstreetmap.org/node/11622913369",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-08-09",
+  "website": null
+}

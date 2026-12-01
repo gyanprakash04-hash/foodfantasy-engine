@@ -3,7 +3,7 @@ import TrustPage from '../layouts/TrustPage.astro';
 import EditorList from '../components/EditorList.astro';
 import { SITE } from '../lib/site';
 ---
-<TrustPage title="Editorial Policy" description="How FoodFantasy sources, verifies, corrects and publishes nutrition data." updated="2026-12-01">
+<TrustPage title="Editorial Policy" description="How FoodFantasy sources, verifies, corrects and publishes nutrition data and food directory listings." updated="2026-12-01">
   {SITE.editors.length > 0 && (<><h2>Who is responsible</h2><p>These people review data before it is published and handle corrections:</p><EditorList /></>)}
   <h2>Accepted sources</h2>
   <p>We publish a value only if it comes from one of three source types, recorded on every page:</p>
@@ -21,6 +21,9 @@ import { SITE } from '../lib/site';
   <p>Where a restaurant publishes values per serving only, we calculate per-100 g values from the declared serving weight and say so on the page. Per-pack totals, values for servings the source does not print, macro energy shares and comparisons are calculated from the source's per-100 g values and are labelled as calculated.</p>
   <h2>No health claims</h2>
   <p>We describe what is in a food. We do not make medical, weight-loss or fitness claims, and we do not label foods as "healthy" or "unhealthy".</p>
+  <h2>Restaurant and cafe listings</h2>
+  <p>The <a href="/best/">food directory</a> lists an outlet only when its details come from a FoodFantasy field visit, the outlet's owner, a licensed dataset, or <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a>. We never copy listings, ratings or reviews from review or delivery apps.</p>
+  <p>OpenStreetMap listings show only what OpenStreetMap records: name, location, address, cuisine, opening hours, phone, website and a few facilities. We add no prices, ratings, dishes or opinions to them, and we say on each page that we have not visited. Lists built from them are alphabetical, not rankings. That data is © OpenStreetMap contributors under the Open Database License, and our copy is free to reuse under the same licence at <a href="/data/openstreetmap-outlets.json">/data/openstreetmap-outlets.json</a>. To fix a listing, edit it on OpenStreetMap or <a href="/contact/">tell us</a>.</p>
   <h2>Corrections</h2>
   <p>If you find a value that does not match the current pack or menu, please <a href="/contact/">tell us</a> with a photo of the label or a link. We re-verify and update the page and its verification date.</p>
   <h2>Independence</h2>

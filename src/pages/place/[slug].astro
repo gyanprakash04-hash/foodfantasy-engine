@@ -2,12 +2,14 @@
 // /place/{outlet-slug}-{locality-slug}/ : one page per published outlet.
 import type { GetStaticPaths } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CuisineNutrition from '../../components/directory/CuisineNutrition.astro';
 import NutritionCallout from '../../components/directory/NutritionCallout.astro';
+import OsmAttribution from '../../components/directory/OsmAttribution.astro';
 import OutletBadges from '../../components/directory/OutletBadges.astro';
 import ScoreLine from '../../components/directory/ScoreLine.astro';
 import {
-  OUTLET_TYPE_LABEL, badgeHtml, formatRupees, hubPath, hubsForOutlet, isFirstPartyRating, placeJsonLd, placePath,
-  type Outlet,
+  AMENITY_LABEL, CUISINES, OUTLET_TYPE_LABEL, badgeHtml, cuisineLabel, formatRupees, hubPath, hubsForOutlet, isFirstPartyRating,
+  isIndexablePlace, isOsm, placeJsonLd, placePath, type Outlet,
 } from '../../lib/directory';
 import { getHubs, getOutlets } from '../../lib/directory-data';
 import { formatDate } from '../../lib/format';
@@ -27,7 +29,15 @@ const sourceLabel = {
   field_visit: 'a FoodFantasy field visit',
   owner_submission: 'details submitted and confirmed by the outlet owner',
   licensed_dataset: 'a licensed dataset',
+  openstreetmap: 'OpenStreetMap, the open map edited by volunteers. FoodFantasy has not visited this outlet',
 }[o.data_source];
+const osm = isOsm(o);
+const cuisineNames = o.cuisines.map(cuisineLabel);
+const calorieCuisine = o.cuisines.map((c) => CUISINES.get(c)).find((c) => c?.nutrition_query) ?? CUISINES.get(o.cuisines[0]);
+const amenityList = Object.entries(o.amenities)
+  .filter(([k]) => AMENITY_LABEL[k])
+  .map(([k, v]) => `${AMENITY_LABEL[k]}: ${v === 'only' ? 'only' : v}`);
+const mapUrl = `https://www.openstreetmap.org/?mlat=${o.lat}&mlon=${o.lng}#map=19/${o.lat}/${o.lng}`;
 
 const tagList = [
   o.tags.family_friendly && 'Family friendly',
@@ -38,11 +48,15 @@ const tagList = [
   o.tags.hygiene_note && `Hygiene: ${o.tags.hygiene_note}`,
 ].filter(Boolean) as string[];
 
-const title = `${o.name}, ${o.locality}, ${o.city}: Must-Try Dishes, Price for Two & Nearby`;
-const description = `${o.name} (${OUTLET_TYPE_LABEL[o.outlet_type].toLowerCase()}) in ${o.locality}, ${o.city}. Must try: ${o.must_try_dishes
-  .slice(0, 3)
-  .map((d) => d.dish_name)
-  .join(', ')}. ${formatRupees(o.price_for_two)} for two${o.is_pure_veg ? ', pure veg' : ''}.`;
+const title = o.must_try_dishes.length
+  ? `${o.name}, ${o.locality}, ${o.city}: Must-Try Dishes, Price for Two & Nearby`
+  : `${o.name}, ${o.locality}, ${o.city}: ${cuisineNames.slice(0, 2).join(' & ') || 'Food'}, Address${o.opening_hours ? ', Hours' : ''} & Nearby`;
+const description = o.must_try_dishes.length
+  ? `${o.name} (${OUTLET_TYPE_LABEL[o.outlet_type].toLowerCase()}) in ${o.locality}, ${o.city}. Must try: ${o.must_try_dishes
+      .slice(0, 3)
+      .map((d) => d.dish_name)
+      .join(', ')}.${o.price_for_two !== null ? ` ${formatRupees(o.price_for_two)} for two` : ''}${o.is_pure_veg ? ', pure veg' : ''}.`
+  : `${o.name} is a ${OUTLET_TYPE_LABEL[o.outlet_type].toLowerCase()} in ${o.locality}, ${o.city}${cuisineNames.length ? ` serving ${cuisineNames.join(', ').toLowerCase()}` : ''}${o.is_pure_veg ? ' (pure veg)' : ''}.${o.address ? ` Address: ${o.address}.` : ''}${o.opening_hours ? ` Hours: ${o.opening_hours}.` : ''}`;
 
 const mailSubject = encodeURIComponent(`Claim listing: ${o.name} (${url})`);
 const mailBody = encodeURIComponent(
@@ -53,50 +67,85 @@ const mailBody = encodeURIComponent(
   title={title}
   description={description}
   canonicalPath={url}
+  noindex={!isIndexablePlace(o)}
   jsonLd={[placeJsonLd(o, abs)]}
   breadcrumbs={[{ name: 'Best Food', href: '/best/' }, { name: o.name, href: url }]}
 >
   <h1>{o.name}</h1>
-  <p class="meta"><OutletBadges outlet={o} /> <span class="muted">{o.locality}, {o.city} · {formatRupees(o.price_for_two)} for two</span></p>
+  <p class="meta">
+    <OutletBadges outlet={o} />
+    <span class="muted">{o.locality}, {o.city}{o.price_for_two !== null && <> · {formatRupees(o.price_for_two)} for two</>}</span>
+  </p>
   <p><ScoreLine outlet={o} /></p>
 
-  <section class="panel dishes" aria-labelledby="mrd">
-    <h2 id="mrd">Most recommended dishes</h2>
-    <ul>
-      {o.must_try_dishes.map((d) => (
-        <li>
-          <span class="dname">{d.dish_name}</span>
-          <span class="bar" aria-hidden="true"><span style={`width:${Math.round((d.mention_count / maxMentions) * 100)}%`}></span></span>
-          <span class="muted count">{d.mention_count} {d.mention_count === 1 ? 'mention' : 'mentions'}</span>
-        </li>
-      ))}
-    </ul>
-  </section>
+  {cuisineNames.length > 0 && (
+    <p><strong>Cuisine:</strong> {cuisineNames.join(', ')}{osm && <span class="muted"> (as tagged on OpenStreetMap)</span>}</p>
+  )}
+
+  {o.must_try_dishes.length > 0 && (
+    <section class="panel dishes" aria-labelledby="mrd">
+      <h2 id="mrd">Most recommended dishes</h2>
+      <ul>
+        {o.must_try_dishes.map((d) => (
+          <li>
+            <span class="dname">{d.dish_name}</span>
+            <span class="bar" aria-hidden="true"><span style={`width:${Math.round((d.mention_count / maxMentions) * 100)}%`}></span></span>
+            <span class="muted count">{d.mention_count} {d.mention_count === 1 ? 'mention' : 'mentions'}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
 
   {tagList.length > 0 && <ul class="tags">{tagList.map((t) => <li class="pill">{t}</li>)}</ul>}
 
-  <h2>Our take</h2>
-  <p class="prose">{o.editorial_summary}</p>
+  {o.editorial_summary && (
+    <>
+      <h2>Our take</h2>
+      <p class="prose">{o.editorial_summary}</p>
+    </>
+  )}
 
-  <div class="pc">
-    <div><h3>Pros</h3><ul>{o.pros.map((p) => <li>{p}</li>)}</ul></div>
-    <div><h3>Cons</h3><ul>{o.cons.map((c) => <li>{c}</li>)}</ul></div>
-  </div>
+  {(o.pros.length > 0 || o.cons.length > 0) && (
+    <div class="pc">
+      <div><h3>Pros</h3><ul>{o.pros.map((p) => <li>{p}</li>)}</ul></div>
+      <div><h3>Cons</h3><ul>{o.cons.map((c) => <li>{c}</li>)}</ul></div>
+    </div>
+  )}
 
-  {topDish && <NutritionCallout dish={topDish} />}
+  {topDish ? <NutritionCallout dish={topDish} /> : calorieCuisine && <CuisineNutrition cuisine={calorieCuisine} />}
 
   <h2>Address{o.phone ? ' and phone' : ''}</h2>
-  <p>{o.address}<br />{o.locality}, {o.city}, {o.state}{o.phone && <><br /><a href={`tel:${o.phone.replace(/[^\d+]/g, '')}`}>{o.phone}</a></>}</p>
+  <p>
+    {o.address ?? <span class="muted">Street address not recorded yet.</span>}<br />{o.locality}, {o.city}, {o.state}
+    {o.phone && <><br /><a href={`tel:${o.phone.replace(/[^\d+]/g, '')}`}>{o.phone}</a></>}
+    <br /><a href={mapUrl} rel="noopener">View on the map</a>
+  </p>
 
-  <h2>Questions about {o.name}</h2>
-  <div class="faq">
-    {o.faqs.map((f) => (
-      <details>
-        <summary>{f.question}</summary>
-        <p>{f.answer}</p>
-      </details>
-    ))}
-  </div>
+  {(o.opening_hours || o.website || amenityList.length > 0) && (
+    <>
+      <h2>Hours and facilities</h2>
+      <ul class="facts">
+        {o.opening_hours && <li><strong>Opening hours:</strong> <code>{o.opening_hours}</code> <span class="muted">(as recorded; check before you go)</span></li>}
+        {o.website && <li><strong>Website:</strong> <a href={o.website} rel="nofollow noopener">{o.website.replace(/^https?:\/\//, '').replace(/\/$/, '')}</a></li>}
+        {amenityList.map((a) => <li>{a}</li>)}
+      </ul>
+    </>
+  )}
+
+  {o.faqs.length > 0 && (
+    <>
+      <h2>Questions about {o.name}</h2>
+      <div class="faq">
+        {o.faqs.map((f) => (
+          <details>
+            <summary>{f.question}</summary>
+            <p>{f.answer}</p>
+          </details>
+        ))}
+      </div>
+    </>
+  )}
 
   {o.nearby.length > 0 && (
     <>
@@ -119,9 +168,13 @@ const mailBody = encodeURIComponent(
   )}
 
   <p class="muted source">
-    Source: {sourceLabel}. Details last verified {formatDate(o.verified_at)}.
+    Source: {sourceLabel}.
+    {osm
+      ? <> Last edited on OpenStreetMap {formatDate(o.verified_at)}{o.retrieved_at && <>, retrieved {formatDate(o.retrieved_at)}</>}.</>
+      : <> Details last verified {formatDate(o.verified_at)}.</>}
     {o.rating !== null && !isFirstPartyRating(o) && ' The rating comes from a licensed third-party dataset, not from FoodFantasy readers.'}
   </p>
+  {osm && <OsmAttribution elementUrl={o.source_reference} />}
 
   <section class="owner panel">
     <h2>Own or manage {o.name}?</h2>
@@ -173,6 +226,8 @@ const mailBody = encodeURIComponent(
   .pc { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
   .pc h3 { font-size: 1rem; margin: 8px 0 4px; }
   .pc ul { margin: 0; padding-left: 18px; }
+  .facts { padding-left: 18px; }
+  .facts code { font-size: .9rem; }
   .faq details { border-bottom: 1px solid var(--line); padding: 10px 0; }
   .faq summary { cursor: pointer; font-weight: 600; }
   .source { margin-top: 24px; font-size: .9rem; }

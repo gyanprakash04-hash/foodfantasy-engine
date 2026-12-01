@@ -1,0 +1,33 @@
+{
+  "_note": "Controlled cuisine vocabulary for the directory. scripts/fetch_osm_outlets.py maps OpenStreetMap cuisine=* values to these slugs (unmapped values are dropped), scripts/pseo_food_pipeline.py rejects unknown slugs, and src/lib/directory.ts builds one /best/{hub_slug}-in-{locality}/ hub per cuisine and locality once 3 published outlets share it. nutrition_query is matched against nutrition page names for the reference links; leave it null when no honest match exists.",
+  "cuisines": [
+    { "slug": "pizza", "label": "Pizza", "hub_label": "Pizza Places", "nutrition_query": "pizza", "osm": ["pizza", "italian_pizza"] },
+    { "slug": "burgers", "label": "Burgers", "hub_label": "Burger Places", "nutrition_query": "burger", "osm": ["burger"] },
+    { "slug": "coffee", "label": "Coffee", "hub_label": "Coffee Shops", "nutrition_query": "coffee", "osm": ["coffee_shop", "coffee"] },
+    { "slug": "tea", "label": "Chai and tea", "hub_label": "Chai and Tea Cafes", "nutrition_query": "tea", "osm": ["tea", "chai"] },
+    { "slug": "south-indian", "label": "South Indian", "hub_label": "South Indian Food", "nutrition_query": null, "osm": ["south_indian", "southern_indian", "dosa", "kerala", "keralite", "andhra", "chettinad", "udupi", "tamil"] },
+    { "slug": "north-indian", "label": "North Indian", "hub_label": "North Indian Food", "nutrition_query": null, "osm": ["north_indian", "punjabi", "mughlai", "rajasthani", "rajasthan", "awadhi"] },
+    { "slug": "indian", "label": "Indian", "hub_label": "Indian Restaurants", "nutrition_query": null, "osm": ["indian"] },
+    { "slug": "chinese", "label": "Chinese", "hub_label": "Chinese Food", "nutrition_query": null, "osm": ["chinese", "manchurian", "dim_sum", "cantonese", "sichuan"] },
+    { "slug": "italian", "label": "Italian", "hub_label": "Italian Food", "nutrition_query": "pasta", "osm": ["italian", "pasta"] },
+    { "slug": "japanese", "label": "Japanese", "hub_label": "Japanese Food", "nutrition_query": null, "osm": ["japanese", "sushi", "sushi_rolls", "ramen"] },
+    { "slug": "asian", "label": "Pan-Asian", "hub_label": "Pan-Asian Food", "nutrition_query": null, "osm": ["asian", "pan_asian", "malaysian", "indonesian", "vietnamese"] },
+    { "slug": "thai", "label": "Thai", "hub_label": "Thai Food", "nutrition_query": null, "osm": ["thai"] },
+    { "slug": "korean", "label": "Korean", "hub_label": "Korean Food", "nutrition_query": null, "osm": ["korean"] },
+    { "slug": "mexican", "label": "Mexican and Tex-Mex", "hub_label": "Mexican Food", "nutrition_query": "taco", "osm": ["mexican", "tex-mex", "burrito", "taco", "latin_american"] },
+    { "slug": "biryani", "label": "Biryani", "hub_label": "Biryani Places", "nutrition_query": "biryani", "osm": ["biryani", "hyderabadi"] },
+    { "slug": "chicken", "label": "Fried chicken", "hub_label": "Fried Chicken Places", "nutrition_query": "chicken", "osm": ["chicken", "fried_chicken", "wings"] },
+    { "slug": "sandwiches", "label": "Sandwiches", "hub_label": "Sandwich Shops", "nutrition_query": "sandwich", "osm": ["sandwich", "panini", "sub"] },
+    { "slug": "juices", "label": "Juices and shakes", "hub_label": "Juice and Shake Bars", "nutrition_query": "shake", "osm": ["juice", "shake", "smoothie", "lassi"] },
+    { "slug": "desserts", "label": "Desserts", "hub_label": "Dessert Places", "nutrition_query": null, "osm": ["ice_cream", "dessert", "cake", "donut", "waffle", "pancake", "frozen_yogurt"] },
+    { "slug": "momos", "label": "Momos and Himalayan", "hub_label": "Momo and Himalayan Food", "nutrition_query": null, "osm": ["momo", "tibetan", "nepalese", "nepali", "bhutanese"] },
+    { "slug": "kebabs", "label": "Kebabs and shawarma", "hub_label": "Kebab and Shawarma Places", "nutrition_query": null, "osm": ["kebab", "kabab", "shawarma", "doner", "tandoori"] },
+    { "slug": "rolls", "label": "Kathi rolls", "hub_label": "Kathi Roll Places", "nutrition_query": "wrap", "osm": ["roll", "rolls", "kathi_roll"] },
+    { "slug": "chaat", "label": "Chaat and street snacks", "hub_label": "Chaat and Street Snacks", "nutrition_query": null, "osm": ["chaat", "chat", "vada_pav", "pani_puri"] },
+    { "slug": "seafood", "label": "Seafood", "hub_label": "Seafood Restaurants", "nutrition_query": null, "osm": ["seafood", "fish", "coastal"] },
+    { "slug": "middle-eastern", "label": "Middle Eastern", "hub_label": "Middle Eastern Food", "nutrition_query": null, "osm": ["lebanese", "arab", "arabic", "mediterranean", "turkish", "persian", "middle_eastern"] },
+    { "slug": "bengali", "label": "Bengali", "hub_label": "Bengali Food", "nutrition_query": null, "osm": ["bengali", "calcutta", "kolkata"] },
+    { "slug": "american", "label": "American", "hub_label": "American Diners", "nutrition_query": null, "osm": ["american", "diner"] },
+    { "slug": "barbecue", "label": "Barbecue and grills", "hub_label": "Barbecue and Grill Places", "nutrition_query": null, "osm": ["barbecue", "bbq", "grill", "steak_house"] }
+  ]
+}

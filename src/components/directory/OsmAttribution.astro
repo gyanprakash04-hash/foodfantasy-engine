@@ -1,0 +1,15 @@
+---
+// Required credit for OpenStreetMap data (ODbL 1.0, section 4.3). Shown on every page that uses it.
+import { ODBL_URL, OSM_COPYRIGHT_URL, OSM_DATASET_PATH } from '../../lib/directory';
+interface Props { elementUrl?: string }
+const { elementUrl } = Astro.props;
+---
+<p class="osm-credit muted">
+  Outlet details: © <a href={OSM_COPYRIGHT_URL} rel="noopener">OpenStreetMap contributors</a>, available under the
+  <a href={ODBL_URL} rel="noopener">Open Database License</a>. Our copy of this data is free to reuse under the same licence:
+  <a href={OSM_DATASET_PATH}>download it</a>.
+  {elementUrl && <> Spotted something wrong or closed? <a href={elementUrl} rel="noopener">Fix it on OpenStreetMap</a> and it will reach this page at our next refresh.</>}
+</p>
+<style>
+  .osm-credit { font-size: .85rem; margin-top: 20px; }
+</style>

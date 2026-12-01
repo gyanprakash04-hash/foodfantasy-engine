@@ -1,8 +1,8 @@
 // Synthetic test fixtures only ("Test Outlet …"). Never copy into src/data or pipeline/raw.
 import { describe, expect, it } from 'vitest';
 import {
-  MIN_HUB_OUTLETS, badgeHtml, buildHubs, hubFaqs, isFirstPartyRating, nutritionLinksForDish, placeJsonLd, rankOutlets,
-  type Outlet,
+  MIN_HUB_OUTLETS, badgeHtml, buildHubs, hubFaqs, isFirstPartyRating, isIndexablePlace, nutritionLinksForDish, placeJsonLd,
+  rankOutlets, type Outlet,
 } from '../directory';
 
 let n = 0;
@@ -47,6 +47,11 @@ function outlet(over: Partial<Outlet> & { dishes?: string[] } = {}): Outlet {
     data_source: 'field_visit',
     source_reference: 'test',
     verified_at: '2026-11-30',
+    retrieved_at: null,
+    cuisines: [],
+    opening_hours: null,
+    website: null,
+    amenities: {},
     nearby: [],
     ...rest,
   };
@@ -147,5 +152,56 @@ describe('nutrition bridge', () => {
   it('links only on a full word match and always offers the calculator', () => {
     expect(nutritionLinksForDish('Rice', catalogue).map((l) => l.href)).toEqual(['/foods/rice/', '/tools/indian-thali-calculator/']);
     expect(nutritionLinksForDish('Chole Bhature', catalogue).map((l) => l.href)).toEqual(['/tools/indian-thali-calculator/']);
+  });
+});
+
+describe('OpenStreetMap outlets', () => {
+  const osm = (over: Partial<Outlet> = {}) =>
+    outlet({
+      dishes: [],
+      data_source: 'openstreetmap',
+      source_reference: 'https://www.openstreetmap.org/node/1',
+      price_for_two: null,
+      address: null,
+      editorial_summary: '',
+      pros: [],
+      cons: [],
+      cuisines: ['pizza'],
+      retrieved_at: '2026-12-01',
+      ...over,
+    });
+
+  it('builds a cuisine hub only at 3 outlets, unranked and alphabetical', () => {
+    expect(buildHubs([osm(), osm()])).toEqual([]);
+    const [hub] = buildHubs([osm({ name: 'Zeta Pizza' }), osm({ name: 'Alpha Pizza' }), osm({ name: 'Mid Pizza' })]);
+    expect(hub.slug).toBe('pizza-places-in-test-nagar');
+    expect(hub.kind).toBe('cuisine');
+    expect(hub.ranked).toBe(false);
+    expect(hub.title).not.toMatch(/Ranked/);
+    expect(hub.outlets.map((o) => o.name)).toEqual(['Alpha Pizza', 'Mid Pizza', 'Zeta Pizza']);
+  });
+
+  it('FAQs never invent a price or a ranking', () => {
+    const [hub] = buildHubs([osm({ opening_hours: 'Mo-Su 10:00-22:00' }), osm(), osm()]);
+    const faqs = hubFaqs(hub);
+    expect(faqs.map((f) => f.answer).join(' ')).not.toMatch(/₹|ranks first|weighted score/);
+    expect(faqs[0].answer).toContain('not a ranking');
+    expect(faqs[1].answer).toContain('Mo-Su 10:00-22:00');
+  });
+
+  it('JSON-LD omits unknown price and address but keeps cuisine', () => {
+    const ld = placeJsonLd(osm({ outlet_type: 'fast_food' }), 'u') as Record<string, any>;
+    expect(ld['@type']).toBe('FastFoodRestaurant');
+    expect(ld).not.toHaveProperty('priceRange');
+    expect(ld.address).not.toHaveProperty('streetAddress');
+    expect(ld.servesCuisine).toEqual(['Pizza']);
+    expect(ld).not.toHaveProperty('aggregateRating');
+  });
+
+  it('indexes an OSM place page only with an address plus hours, phone or website', () => {
+    expect(isIndexablePlace(osm())).toBe(false);
+    expect(isIndexablePlace(osm({ address: '12 Test Road' }))).toBe(false);
+    expect(isIndexablePlace(osm({ address: '12 Test Road', opening_hours: 'Mo-Su 10:00-22:00' }))).toBe(true);
+    expect(isIndexablePlace(outlet())).toBe(true);
   });
 });

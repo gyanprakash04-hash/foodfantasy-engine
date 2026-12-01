@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { hubPath, placePath, OUTLET_TYPE_LABEL } from '../../lib/directory';
+import OsmAttribution from '../../components/directory/OsmAttribution.astro';
+import { hubPath, isOsm, placePath, OUTLET_TYPE_LABEL } from '../../lib/directory';
 import { getHubs, getOutlets } from '../../lib/directory-data';
 
 const hubs = getHubs();
@@ -10,16 +11,17 @@ const cities = [...new Set([...hubs.map((h) => h.city), ...outlets.map((o) => o.
 const noindex = hubs.length === 0;
 ---
 <BaseLayout
-  title="Best Food Near You: Dish and Outlet Lists by Locality"
-  description="Ranked lists of the best places for popular Indian dishes, locality by locality, built only from verified outlet details."
+  title="Food Near You: Dish, Cuisine and Outlet Lists by Locality"
+  description="Lists of places to eat, locality by locality, built only from sourced outlet details: FoodFantasy visits, owners, licensed data and OpenStreetMap."
   canonicalPath="/best/"
   noindex={noindex}
   breadcrumbs={[{ name: 'Best Food', href: '/best/' }]}
 >
-  <h1>Best food, locality by locality</h1>
+  <h1>Food near you, locality by locality</h1>
   <p class="prose">
-    Ranked lists of places for popular dishes, built only from outlets verified through a FoodFantasy field visit, an owner
-    submission or a licensed dataset. A list appears only when at least three verified places qualify.
+    Lists of places to eat, built only from sourced outlet details: a FoodFantasy field visit, an owner submission, a licensed
+    dataset, or OpenStreetMap, the open map kept up to date by volunteers. Lists are ranked only where real ratings exist;
+    otherwise they are alphabetical. A list appears only when at least three places qualify.
   </p>
   {cities.length === 0 && <p class="panel">The directory is being built. Verified outlet lists will appear here as they are published.</p>}
   {cities.map((city) => {
@@ -42,6 +44,7 @@ const noindex = hubs.length === 0;
       </section>
     );
   })}
+  {outlets.some(isOsm) && <OsmAttribution />}
 </BaseLayout>
 <style>
   details { margin-top: 12px; }

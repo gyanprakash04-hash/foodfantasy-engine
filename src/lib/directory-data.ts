@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { buildHubs, hubPath, placePath, type Hub, type Outlet } from './directory';
+import { buildHubs, hubPath, isIndexablePlace, placePath, type Hub, type Outlet } from './directory';
 import { displayName, getApprovedProducts, productPath } from './approved-data';
 
 /**
@@ -26,11 +26,15 @@ function looksLikeOutlet(x: unknown): x is Outlet {
     typeof o.lng === 'number' &&
     typeof o.bayesian_score === 'number' &&
     Array.isArray(o.must_try_dishes) &&
-    o.must_try_dishes.length > 0 &&
+    // Curated records always name dishes; OpenStreetMap has none, so it must not carry any.
+    (o.data_source === 'openstreetmap' ? o.must_try_dishes.length === 0 : o.must_try_dishes.length > 0) &&
     Array.isArray(o.pros) &&
     Array.isArray(o.cons) &&
     Array.isArray(o.faqs) &&
     Array.isArray(o.nearby) &&
+    Array.isArray(o.cuisines) &&
+    !!o.amenities &&
+    typeof o.amenities === 'object' &&
     typeof o.data_source === 'string' &&
     typeof o.verified_at === 'string'
   );
@@ -58,14 +62,15 @@ export const lastUpdated = (outlets: Pick<Outlet, 'published_at' | 'verified_at'
 
 const day = (iso: string | null) => (iso ? iso.slice(0, 10) : null);
 
-/** Every URL for /sitemap-pseo.xml, sorted. All are indexable by construction. */
-
+/** Every URL for /sitemap-pseo.xml, sorted. Thin OSM place pages (noindex) are left out. */
 export function pseoEntries(): Array<{ loc: string; lastmod: string | null }> {
   const hubs = getHubs();
   const entries = [
     ...(hubs.length ? [{ loc: '/best/', lastmod: day(lastUpdated(getOutlets())) }] : []),
     ...hubs.map((h) => ({ loc: hubPath(h), lastmod: day(lastUpdated(h.outlets)) })),
-    ...getOutlets().map((o) => ({ loc: placePath(o), lastmod: day(o.verified_at) })),
+    ...getOutlets()
+      .filter(isIndexablePlace)
+      .map((o) => ({ loc: placePath(o), lastmod: day(o.verified_at) })),
   ];
   return entries.sort((a, b) => a.loc.localeCompare(b.loc));
 }

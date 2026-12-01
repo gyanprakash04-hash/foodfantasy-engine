@@ -53,14 +53,28 @@ const builtDirPages = ['best', 'place'].flatMap((d) =>
     ? fs.readdirSync(path.join('dist', d), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => `/${d}/${e.name}/`)
     : []
 );
-for (const p of builtDirPages) if (!pseoPaths.includes(p)) errors.push(`${p} was built but is missing from sitemap-pseo.xml`);
+// Thin OpenStreetMap place pages are built (hubs link to them) but carry noindex and stay out of the sitemap.
+for (const p of builtDirPages) {
+  if (pseoPaths.includes(p)) continue;
+  if (p.startsWith('/place/') && (pageHtml(p) ?? '').includes('name="robots" content="noindex')) continue;
+  errors.push(`${p} was built but is missing from sitemap-pseo.xml`);
+}
+// ODbL 4.3: every directory page that shows OpenStreetMap data must credit it.
+for (const p of builtDirPages) {
+  const html = pageHtml(p) ?? '';
+  if (html.includes('openstreetmap.org/node/') || html.includes('openstreetmap.org/way/') || html.includes('OpenStreetMap, the open map')) {
+    if (!html.includes('OpenStreetMap contributors') || !html.includes('opendatacommons.org/licenses/odbl')) errors.push(`${p} shows OpenStreetMap data without the ODbL credit`);
+  }
+}
+const osmData = read('data/openstreetmap-outlets.json');
+if (!osmData || !JSON.parse(osmData).license) errors.push('dist/data/openstreetmap-outlets.json (ODbL share-alike copy) is missing');
 const mainSitemapPaths = fs.readdirSync('dist').filter((f) => /^sitemap-\d+\.xml$/.test(f)).flatMap((f) => locs(read(f)));
 for (const p of mainSitemapPaths) if (/^\/(best|place)\//.test(p)) errors.push(`${p} leaked into the nutrition sitemap`);
 for (const p of builtDirPages.filter((x) => x.startsWith('/best/'))) {
   const html = pageHtml(p) ?? '';
   if (html.includes('"FAQPage"')) errors.push(`${p} carries FAQPage schema (not allowed on directory pages)`);
   if (!html.includes('"ItemList"')) errors.push(`${p} has no ItemList schema`);
-  const rows = (html.match(/<tr>/g) ?? []).length - 1; // minus header row
+  const rows = (html.match(/<tr[\s>]/g) ?? []).length - 1; // minus header row (scoped styles add attributes)
   if (rows < 3) errors.push(`${p} lists ${rows} outlet(s); hubs need at least 3`);
 }
 const robots = read('robots.txt') ?? '';

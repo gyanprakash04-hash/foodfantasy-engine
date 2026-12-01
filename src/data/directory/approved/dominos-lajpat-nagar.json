@@ -1,0 +1,73 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "outdoor_seating": "no",
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-6112995936",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.567028,
+  "lng": 77.246823,
+  "locality": "Lajpat Nagar",
+  "locality_slug": "lajpat-nagar",
+  "must_try_dishes": [],
+  "name": "Domino's",
+  "nearby": [
+    {
+      "distance_km": 0.79,
+      "locality": "Lajpat Nagar",
+      "name": "Chicago Pizza",
+      "outlet_type": "fast_food",
+      "slug": "chicago-pizza-lajpat-nagar"
+    },
+    {
+      "distance_km": 0.81,
+      "locality": "Lajpat Nagar",
+      "name": "Madras Coffee Hoise",
+      "outlet_type": "fast_food",
+      "slug": "madras-coffee-hoise-lajpat-nagar"
+    },
+    {
+      "distance_km": 0.9,
+      "locality": "Lajpat Nagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-lajpat-nagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-01T16:15:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "dominos-lajpat-nagar",
+  "source_reference": "https://www.openstreetmap.org/node/6112995936",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-07-22",
+  "website": "https://www.dominos.co.in"
+}

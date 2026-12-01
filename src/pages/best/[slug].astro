@@ -5,10 +5,14 @@
 // >= MIN_HUB_OUTLETS published outlets, so thin combinations are never generated at all.
 import type { GetStaticPaths } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CuisineNutrition from '../../components/directory/CuisineNutrition.astro';
 import NutritionCallout from '../../components/directory/NutritionCallout.astro';
+import OsmAttribution from '../../components/directory/OsmAttribution.astro';
 import OutletBadges from '../../components/directory/OutletBadges.astro';
 import ScoreLine from '../../components/directory/ScoreLine.astro';
-import { formatRupees, hubFaqs, hubPath, placePath, spotlightDish, type Hub } from '../../lib/directory';
+import {
+  OUTLET_TYPE_LABEL, cuisineLabel, formatRupees, hubFaqs, hubPath, isOsm, placePath, spotlightDish, type Hub,
+} from '../../lib/directory';
 import { getHubs, lastUpdated } from '../../lib/directory-data';
 import { formatDate } from '../../lib/format';
 import { SITE, absoluteUrl } from '../../lib/site';
@@ -20,6 +24,10 @@ const { hub } = Astro.props;
 const url = hubPath(hub);
 const faqs = hubFaqs(hub);
 const updated = lastUpdated(hub.outlets);
+const anyOsm = hub.outlets.some(isOsm);
+const allOsm = hub.outlets.every(isOsm);
+const showPrice = hub.outlets.some((o) => o.price_for_two !== null);
+const showDish = hub.outlets.some((o) => spotlightDish(o, hub));
 const related = getHubs()
   .filter((h) => h.slug !== hub.slug && h.citySlug === hub.citySlug && (h.locality === hub.locality || h.dish?.slug === hub.dish?.slug))
   .slice(0, 8);
@@ -57,25 +65,30 @@ const jsonLd = [
 >
   <h1>{hub.h1}</h1>
   <p class="lede">
-    {hub.outlets.length} places, ranked by a weighted score that balances rating and number of ratings.
-    {updated && <> Details verified up to {formatDate(updated)}.</>}
+    {hub.ranked
+      ? <>{hub.outlets.length} places, ranked by a weighted score that balances rating and number of ratings.</>
+      : <>{hub.outlets.length} places, listed alphabetically. None has a FoodFantasy rating yet, so this is a list, not a ranking.</>}
+    {updated && <> {allOsm ? 'OpenStreetMap details last edited up to' : 'Details verified up to'} {formatDate(updated)}.</>}
   </p>
 
   <div class="table-scroll">
     <table class="compare">
       <caption class="muted">Quick comparison</caption>
       <thead>
-        <tr><th class="num">Rank</th><th>Outlet</th><th class="num">Score</th><th>Must-try</th><th class="num">Price for two</th><th>Locality</th></tr>
+        <tr>
+          <th class="num">{hub.ranked ? 'Rank' : '#'}</th><th>Outlet</th>{hub.ranked && <th class="num">Score</th>}
+          {showDish ? <th>Must-try</th> : <th>Cuisine</th>}{showPrice && <th class="num">Price for two</th>}<th>Type</th>
+        </tr>
       </thead>
       <tbody>
         {hub.outlets.map((o, i) => (
           <tr>
             <td class="num">{i + 1}</td>
             <td><a href={`#rank-${i + 1}`}>{o.name}</a>{o.is_pure_veg && <span class="veg-dot" title="Pure Veg" aria-label="Pure Veg"> ●</span>}</td>
-            <td class="num">{o.rating === null ? '—' : o.bayesian_score.toFixed(2)}</td>
-            <td>{spotlightDish(o, hub)?.dish_name}</td>
-            <td class="num">{formatRupees(o.price_for_two)}</td>
-            <td>{o.locality}</td>
+            {hub.ranked && <td class="num">{o.rating === null ? '—' : o.bayesian_score.toFixed(2)}</td>}
+            <td>{showDish ? spotlightDish(o, hub)?.dish_name : o.cuisines.map(cuisineLabel).join(', ')}</td>
+            {showPrice && <td class="num">{o.price_for_two !== null ? formatRupees(o.price_for_two) : '—'}</td>}
+            <td>{OUTLET_TYPE_LABEL[o.outlet_type]}</td>
           </tr>
         ))}
       </tbody>
@@ -88,15 +101,25 @@ const jsonLd = [
       return (
         <li id={`rank-${i + 1}`} class="panel outlet">
           <h2><span class="rank">#{i + 1}</span> <a href={placePath(o)}>{o.name}</a></h2>
-          <p class="meta"><OutletBadges outlet={o} /> <span class="muted">{o.locality}, {o.city} · {formatRupees(o.price_for_two)} for two</span></p>
-          <p><ScoreLine outlet={o} /></p>
-          <p>{o.editorial_summary}</p>
-          <div class="pc">
-            <div><h3>Pros</h3><ul>{o.pros.map((p) => <li>{p}</li>)}</ul></div>
-            <div><h3>Cons</h3><ul>{o.cons.map((c) => <li>{c}</li>)}</ul></div>
-          </div>
+          <p class="meta">
+            <OutletBadges outlet={o} />
+            <span class="muted">{o.locality}, {o.city}{o.price_for_two !== null && <> · {formatRupees(o.price_for_two)} for two</>}</span>
+          </p>
+          {hub.ranked && <p><ScoreLine outlet={o} /></p>}
+          {o.editorial_summary && <p>{o.editorial_summary}</p>}
+          {(o.pros.length > 0 || o.cons.length > 0) && (
+            <div class="pc">
+              <div><h3>Pros</h3><ul>{o.pros.map((p) => <li>{p}</li>)}</ul></div>
+              <div><h3>Cons</h3><ul>{o.cons.map((c) => <li>{c}</li>)}</ul></div>
+            </div>
+          )}
+          <ul class="facts">
+            {o.cuisines.length > 0 && <li><strong>Cuisine:</strong> {o.cuisines.map(cuisineLabel).join(', ')}</li>}
+            <li><strong>Address:</strong> {o.address ?? <span class="muted">not recorded yet</span>}</li>
+            {o.opening_hours && <li><strong>Hours:</strong> <code>{o.opening_hours}</code></li>}
+          </ul>
           {dish && <NutritionCallout dish={dish} />}
-          <p><a href={placePath(o)}>Full profile, must-try dishes and nearby spots for {o.name} →</a></p>
+          <p><a href={placePath(o)}>{o.must_try_dishes.length ? 'Full profile, must-try dishes and nearby spots' : 'Address, map and nearby spots'} for {o.name} →</a></p>
         </li>
       );
     })}
@@ -112,13 +135,27 @@ const jsonLd = [
     ))}
   </div>
 
-  <h2>How this list is ranked</h2>
+  {hub.cuisine && <CuisineNutrition cuisine={hub.cuisine} />}
+
+  <h2>{hub.ranked ? 'How this list is ranked' : 'How this list is built'}</h2>
+  {hub.ranked && (
+    <p class="prose">
+      Each outlet's weighted score is <code>((3.8 × 30) + (rating × ratings)) ÷ (30 + ratings)</code>: a Bayesian average
+      that pulls places with few ratings toward the site-wide mean of 3.8.
+    </p>
+  )}
   <p class="prose">
-    Each outlet's weighted score is <code>((3.8 × 30) + (rating × ratings)) ÷ (30 + ratings)</code>: a Bayesian average
-    that pulls places with few ratings toward the site-wide mean of 3.8. Only outlets whose details were verified through a
-    FoodFantasy field visit, an owner submission or a licensed dataset are listed, and a list is published only when at
-    least three such places qualify. See our <a href="/editorial-policy/">editorial policy</a>.
+    {anyOsm
+      ? <>
+          {allOsm ? 'Every place here' : 'Some places here'} came from OpenStreetMap, the open map that volunteers keep up to date: it is
+          tagged there as serving {hub.cuisine ? hub.cuisine.label.toLowerCase() : 'this food'} and sits within about a kilometre of
+          the centre of {hub.locality ?? hub.city} as mapped on OpenStreetMap. FoodFantasy has not visited these outlets, and we do
+          not add prices, ratings or reviews that the source does not have.
+        </>
+      : <>Only outlets whose details were verified through a FoodFantasy field visit, an owner submission or a licensed dataset are listed.</>}
+    {' '}A list is published only when at least three places qualify. See our <a href="/editorial-policy/">editorial policy</a>.
   </p>
+  {anyOsm && <OsmAttribution />}
 
   {related.length > 0 && (
     <>
@@ -141,6 +178,8 @@ const jsonLd = [
   .pc { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
   .pc h3 { font-size: 1rem; margin: 8px 0 4px; }
   .pc ul { margin: 0; padding-left: 18px; }
+  .facts { margin: 6px 0; padding-left: 18px; }
+  .facts code { font-size: .9rem; }
   .faq details { border-bottom: 1px solid var(--line); padding: 10px 0; }
   .faq summary { cursor: pointer; font-weight: 600; }
 </style>

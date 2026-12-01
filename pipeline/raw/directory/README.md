@@ -39,3 +39,15 @@ Copying listings, ratings or review text from Google Maps, Zomato, Swiggy, Justd
 | `verified_at` | yes | `YYYY-MM-DD` the details were last checked. |
 
 Rejected rows, with reasons, are written to `pipeline/directory-ingest-report.json` (git-ignored).
+
+## OpenStreetMap batches (`osm-*.csv`)
+
+`scripts/fetch_osm_outlets.py` builds these from OpenStreetMap (ODbL 1.0) for the localities listed in the script. A live run queries Overpass and can save a snapshot (`--snapshot-out`); `--from-snapshot pipeline/sources/osm/<file>.json` rebuilds the CSV offline.
+
+Rules the pipeline enforces for `data_source=openstreetmap`:
+
+- Only fields OSM records: name, type, coordinates, address (from `addr:*` only), phone, website, `opening_hours`, cuisine tags, `diet:*` and amenity yes/no tags. Price, rating, dishes, summary, pros, cons and FAQs must stay empty.
+- `source_reference` is the OSM element URL, `verified_at` is the element's last edit date, `retrieved_at` is the download date.
+- `cuisines_json` uses slugs from `src/data/directory/cuisines.json`. A cuisine hub is built only once 3 published outlets in one locality share it, and it is listed alphabetically because nothing is rated.
+- Every page showing OSM data credits "© OpenStreetMap contributors" with the ODbL link, and the derived database is republished at `/data/openstreetmap-outlets.json` (share-alike).
+- An OSM place page is indexed only with an address plus hours, phone or website. Thinner ones are built as noindex and left out of `sitemap-pseo.xml`.

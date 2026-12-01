@@ -15,6 +15,11 @@ Standard library only. Typical runs:
 Data rule: every record must say where it came from (data_source + source_reference +
 verified_at). Nothing here invents outlets, ratings, reviews or phone numbers; records
 that fail validation are rejected with reasons and never reach the database.
+
+OpenStreetMap rows (data_source=openstreetmap, built by scripts/fetch_osm_outlets.py) carry
+only what OSM itself records: no price, no dishes, no ratings and no editorial copy. Those
+fields must be empty for OSM rows, so nothing written by us can pass as OSM data or the
+other way round. OSM data is (c) OpenStreetMap contributors under the ODbL 1.0.
 """
 from __future__ import annotations
 
@@ -49,9 +54,20 @@ NEARBY_RADIUS_KM = 3.0
 NEARBY_LIMIT = 3
 DEFAULT_PUBLISH_LIMIT = 30
 
-OUTLET_TYPES = ("restaurant", "cafe", "dhaba", "cloud_kitchen", "sweet_shop")
+OUTLET_TYPES = ("restaurant", "cafe", "fast_food", "dhaba", "cloud_kitchen", "sweet_shop")
 # Where the record itself came from. Scraped third-party listings are not a valid source.
-DATA_SOURCES = ("field_visit", "owner_submission", "licensed_dataset")
+# openstreetmap = an OSM element (ODbL 1.0), identified by its URL in source_reference.
+DATA_SOURCES = ("field_visit", "owner_submission", "licensed_dataset", "openstreetmap")
+OSM_SOURCE = "openstreetmap"
+OSM_REF = re.compile(r"^https://www\.openstreetmap\.org/(node|way)/[1-9][0-9]*$")
+# Factual yes/no style attributes an OSM row may carry (OSM key with ':' replaced by '_').
+AMENITY_KEYS = ("delivery", "takeaway", "outdoor_seating", "wheelchair", "air_conditioning", "diet_vegetarian", "diet_vegan")
+AMENITY_VALUES = ("yes", "no", "only", "limited", "separated")
+CUISINES_FILE = ROOT / "src" / "data" / "directory" / "cuisines.json"
+
+
+def cuisine_slugs() -> set[str]:
+    return {c["slug"] for c in json.loads(CUISINES_FILE.read_text(encoding="utf-8"))["cuisines"]}
 # Where the rating came from. Only the foodfantasy_* values may be marked up as AggregateRating.
 RATING_SOURCES = ("none", "foodfantasy_field_visit", "foodfantasy_user_ratings", "licensed_third_party")
 BOOL_TAGS = ("family_friendly", "parking_available", "late_night", "rooftop")
@@ -63,17 +79,17 @@ CREATE TABLE IF NOT EXISTS food_directory_entities (
     id TEXT PRIMARY KEY,
     slug TEXT UNIQUE NOT NULL,
     name TEXT NOT NULL,
-    outlet_type TEXT NOT NULL CHECK (outlet_type IN ('restaurant','cafe','dhaba','cloud_kitchen','sweet_shop')),
+    outlet_type TEXT NOT NULL CHECK (outlet_type IN ('restaurant','cafe','fast_food','dhaba','cloud_kitchen','sweet_shop')),
     city TEXT NOT NULL,
     city_slug TEXT NOT NULL,
     locality TEXT NOT NULL,
     locality_slug TEXT NOT NULL,
     state TEXT NOT NULL,
-    address TEXT NOT NULL,
+    address TEXT,
     lat REAL NOT NULL,
     lng REAL NOT NULL,
     phone TEXT,
-    price_for_two INTEGER NOT NULL,
+    price_for_two INTEGER,
     is_pure_veg BOOLEAN NOT NULL,
     rating REAL,
     review_count INTEGER NOT NULL DEFAULT 0,
@@ -91,7 +107,12 @@ CREATE TABLE IF NOT EXISTS food_directory_entities (
     data_source TEXT NOT NULL,
     source_reference TEXT NOT NULL,
     verified_at TEXT NOT NULL,
-    phone_normalized TEXT
+    phone_normalized TEXT,
+    cuisines_json TEXT NOT NULL DEFAULT '[]',
+    opening_hours TEXT,
+    website TEXT,
+    amenities_json TEXT NOT NULL DEFAULT '{}',
+    retrieved_at TEXT
 );
 CREATE INDEX IF NOT EXISTS idx_fde_status_score ON food_directory_entities (status, bayesian_score DESC);
 CREATE INDEX IF NOT EXISTS idx_fde_phone ON food_directory_entities (phone_normalized);
@@ -103,6 +124,7 @@ COLUMNS = (
     "bayesian_score", "must_try_dishes_json", "tags_json", "editorial_summary", "pros_json",
     "cons_json", "faqs_json", "is_claimed", "status", "published_at", "rating_source",
     "data_source", "source_reference", "verified_at", "phone_normalized",
+    "cuisines_json", "opening_hours", "website", "amenities_json", "retrieved_at",
 )
 
 
@@ -223,13 +245,16 @@ def validate_record(raw: dict[str, Any], today: date | None = None) -> dict[str,
     today = today or datetime.now(timezone.utc).date()
     e: list[str] = []
     out: dict[str, Any] = {}
+    is_osm = str(raw.get("data_source") or "").strip().lower() == OSM_SOURCE
 
     out["name"] = _text(raw, "name", e)
     out["outlet_type"] = _text(raw, "outlet_type", e).lower()
     if out["outlet_type"] and out["outlet_type"] not in OUTLET_TYPES:
         e.append(f"outlet_type must be one of {', '.join(OUTLET_TYPES)}")
-    for key in ("city", "locality", "state", "address"):
+    for key in ("city", "locality", "state"):
         out[key] = _text(raw, key, e)
+    # OSM often has coordinates but no street address; never make one up.
+    out["address"] = _text(raw, "address", e, required=not is_osm) or None
     out["city_slug"] = slugify(str(raw.get("city_slug") or out["city"]))
     out["locality_slug"] = slugify(str(raw.get("locality_slug") or out["locality"]))
 
@@ -248,12 +273,19 @@ def validate_record(raw: dict[str, Any], today: date | None = None) -> dict[str,
         e.append(str(exc))
         out["phone_normalized"] = None
 
-    try:
-        out["price_for_two"] = int(str(raw.get("price_for_two")).replace(",", "").strip())
-        if out["price_for_two"] <= 0:
-            e.append("price_for_two must be a positive number of rupees")
-    except (TypeError, ValueError):
-        e.append("price_for_two must be a whole number of rupees")
+    price_raw = raw.get("price_for_two")
+    if is_osm:
+        # OSM has no price data. A price on an OSM row could only have come from somewhere else.
+        out["price_for_two"] = None
+        if price_raw not in (None, ""):
+            e.append("price_for_two must be empty for openstreetmap rows (OSM records no prices)")
+    else:
+        try:
+            out["price_for_two"] = int(str(price_raw).replace(",", "").strip())
+            if out["price_for_two"] <= 0:
+                e.append("price_for_two must be a positive number of rupees")
+        except (TypeError, ValueError):
+            e.append("price_for_two must be a whole number of rupees")
     out["is_pure_veg"] = _bool(raw.get("is_pure_veg"), "is_pure_veg", e)
     out["is_claimed"] = _bool(raw.get("is_claimed"), "is_claimed", e, default=False)
 
@@ -288,7 +320,10 @@ def validate_record(raw: dict[str, Any], today: date | None = None) -> dict[str,
 
     dishes = _json_field(raw, "must_try_dishes", e)
     clean_dishes = []
-    if not isinstance(dishes, list) or not dishes:
+    if is_osm:
+        if dishes:
+            e.append("must_try_dishes must be empty for openstreetmap rows (OSM records no dish recommendations)")
+    elif not isinstance(dishes, list) or not dishes:
         e.append("must_try_dishes must be a non-empty list")
     else:
         for i, d in enumerate(dishes):
@@ -327,38 +362,84 @@ def validate_record(raw: dict[str, Any], today: date | None = None) -> dict[str,
                 clean_tags[k] = str(tags[k]).strip()
     out["tags"] = clean_tags
 
-    summary = re.sub(r"\s+", " ", _text(raw, "editorial_summary", e))
+    summary = re.sub(r"\s+", " ", _text(raw, "editorial_summary", e, required=not is_osm))
     words = len(summary.split()) if summary else 0
+    if is_osm and summary:
+        e.append("editorial_summary must be empty for openstreetmap rows (write one only after a field visit)")
     if summary and not SUMMARY_WORDS[0] <= words <= SUMMARY_WORDS[1]:
         e.append(f"editorial_summary must be {SUMMARY_WORDS[0]}-{SUMMARY_WORDS[1]} words (has {words})")
     if LONG_QUOTE.search(summary):
         e.append("editorial_summary contains a long quotation; write original copy, do not paste reviews")
     out["editorial_summary"] = summary
 
-    out["pros"] = _str_list(_json_field(raw, "pros", e), "pros", 3, e)
-    out["cons"] = _str_list(_json_field(raw, "cons", e), "cons", 2, e)
-    faqs = _json_field(raw, "faqs", e)
-    if (
-        not isinstance(faqs, list)
-        or len(faqs) != 3
-        or not all(isinstance(f, dict) and str(f.get("question", "")).strip() and str(f.get("answer", "")).strip() for f in faqs)
-    ):
-        e.append("faqs must be a list of exactly 3 {question, answer} objects")
-        out["faqs"] = []
+    if is_osm:
+        for key in ("pros", "cons", "faqs"):
+            if _json_field(raw, key, e):
+                e.append(f"{key} must be empty for openstreetmap rows (no editorial opinions on OSM data)")
+        out["pros"], out["cons"], out["faqs"] = [], [], []
     else:
-        out["faqs"] = [{"question": str(f["question"]).strip(), "answer": str(f["answer"]).strip()} for f in faqs]
+        out["pros"] = _str_list(_json_field(raw, "pros", e), "pros", 3, e)
+        out["cons"] = _str_list(_json_field(raw, "cons", e), "cons", 2, e)
+        faqs = _json_field(raw, "faqs", e)
+        if (
+            not isinstance(faqs, list)
+            or len(faqs) != 3
+            or not all(isinstance(f, dict) and str(f.get("question", "")).strip() and str(f.get("answer", "")).strip() for f in faqs)
+        ):
+            e.append("faqs must be a list of exactly 3 {question, answer} objects")
+            out["faqs"] = []
+        else:
+            out["faqs"] = [{"question": str(f["question"]).strip(), "answer": str(f["answer"]).strip()} for f in faqs]
 
     out["data_source"] = _text(raw, "data_source", e).lower()
     if out["data_source"] and out["data_source"] not in DATA_SOURCES:
         e.append(f"data_source must be one of {', '.join(DATA_SOURCES)} (scraped listings are not accepted)")
     out["source_reference"] = _text(raw, "source_reference", e)
+    if is_osm and out["source_reference"] and not OSM_REF.match(out["source_reference"]):
+        e.append("source_reference for openstreetmap rows must be https://www.openstreetmap.org/node/<id> or /way/<id>")
     out["verified_at"] = _text(raw, "verified_at", e)
-    if out["verified_at"]:
-        try:
-            if date.fromisoformat(out["verified_at"]) > today:
-                e.append("verified_at is in the future")
-        except ValueError:
-            e.append("verified_at must be YYYY-MM-DD")
+    out["retrieved_at"] = _text(raw, "retrieved_at", e, required=is_osm) or None
+    for key in ("verified_at", "retrieved_at"):
+        if out[key]:
+            try:
+                if date.fromisoformat(out[key]) > today:
+                    e.append(f"{key} is in the future")
+            except ValueError:
+                e.append(f"{key} must be YYYY-MM-DD")
+
+    cuisines = _json_field(raw, "cuisines", e) or []
+    known = cuisine_slugs()
+    if not isinstance(cuisines, list) or not all(isinstance(c, str) for c in cuisines):
+        e.append("cuisines must be a list of cuisine slugs")
+        cuisines = []
+    for c in cuisines:
+        if c not in known:
+            e.append(f"unknown cuisine '{c}' (see src/data/directory/cuisines.json)")
+    if len(set(cuisines)) != len(cuisines):
+        e.append("cuisines contains duplicates")
+    if is_osm and not cuisines:
+        e.append("openstreetmap rows need at least one cuisine")
+    out["cuisines"] = list(cuisines)
+
+    out["opening_hours"] = _text(raw, "opening_hours", e, required=False) or None
+    out["website"] = _text(raw, "website", e, required=False) or None
+    if out["website"] and not re.match(r"^https?://[^\s/$.?#][^\s]*$", out["website"]):
+        e.append("website must be an http(s) URL")
+    amenities = _json_field(raw, "amenities", e) or {}
+    if not isinstance(amenities, dict):
+        e.append("amenities must be an object")
+        amenities = {}
+    for k, v in amenities.items():
+        if k not in AMENITY_KEYS:
+            e.append(f"unknown amenity '{k}'")
+        elif v not in AMENITY_VALUES:
+            e.append(f"amenity {k} must be one of {', '.join(AMENITY_VALUES)}")
+    out["amenities"] = {k: amenities[k] for k in sorted(amenities)}
+    if is_osm:
+        if raw.get("rating") not in (None, ""):
+            e.append("rating must be empty for openstreetmap rows")
+        if out.get("is_claimed"):
+            e.append("is_claimed must be false for openstreetmap rows")
 
     if e:
         raise ValidationError(e)
@@ -407,6 +488,8 @@ def _to_row(entity: dict[str, Any]) -> dict[str, Any]:
     row["pros_json"] = json.dumps(entity["pros"], ensure_ascii=False)
     row["cons_json"] = json.dumps(entity["cons"], ensure_ascii=False)
     row["faqs_json"] = json.dumps(entity["faqs"], ensure_ascii=False, sort_keys=True)
+    row["cuisines_json"] = json.dumps(entity.get("cuisines", []), ensure_ascii=False)
+    row["amenities_json"] = json.dumps(entity.get("amenities", {}), ensure_ascii=False, sort_keys=True)
     row["is_pure_veg"] = int(bool(entity["is_pure_veg"]))
     row["is_claimed"] = int(bool(entity["is_claimed"]))
     return row
@@ -418,7 +501,9 @@ def find_duplicate(conn: sqlite3.Connection, entity: dict[str, Any]) -> sqlite3.
         hit = conn.execute("SELECT * FROM food_directory_entities WHERE id = ?", (entity["id"],)).fetchone()
         if hit:
             return hit
-    if entity.get("phone_normalized"):
+    # OSM rows are identified by their element id (above). Phone matching is skipped for them:
+    # chains in OSM often list one shared number for every branch in a city.
+    if entity.get("phone_normalized") and entity.get("data_source") != OSM_SOURCE:
         hit = conn.execute(
             # Same city only: chains often share one call-centre number across cities.
             "SELECT * FROM food_directory_entities WHERE phone_normalized = ? AND city_slug = ? ORDER BY id LIMIT 1",
@@ -485,15 +570,86 @@ def ingest(conn: sqlite3.Connection, records: Iterable[dict[str, Any]], source: 
     return report
 
 
+HUB_MIN = 3  # mirrors MIN_HUB_OUTLETS in src/lib/directory.ts
+# Broad labels that make weaker hubs than a specific cuisine; published after specific ones.
+GENERIC_CUISINES = {"indian"}
+
+
+def _completeness(row: sqlite3.Row) -> int:
+    return sum(1 for k in ("address", "opening_hours", "phone", "website") if row[k])
+
+
+def _hub_first_order(tier: list[sqlite3.Row], published: list[sqlite3.Row]) -> list[sqlite3.Row]:
+    """Order one tier of equally scored drafts so each drip completes cuisine hubs.
+
+    Unrated outlets (all OSM rows) all share the prior score, so plain score order would publish
+    them in id order and scatter them: 30 outlets, no locality with 3 of a kind, no hub. Instead:
+    1. clusters (city, locality, primary cuisine) that can reach the 3-outlet gate get just enough
+       outlets to reach it, cheapest first;
+    2. everything else follows round-robin across clusters, biggest first.
+    Within a cluster the most complete, most recently edited record goes first. Deterministic.
+    """
+    def key(r: sqlite3.Row) -> tuple:
+        c = json.loads(r["cuisines_json"] or "[]")
+        return (r["city_slug"], r["locality_slug"], c[0] if c else f"~{r['id']}")
+
+    live: dict[tuple, int] = {}
+    for r in published:
+        live[key(r)] = live.get(key(r), 0) + 1
+    clusters: dict[tuple, list[sqlite3.Row]] = {}
+    for r in tier:
+        clusters.setdefault(key(r), []).append(r)
+    for rows in clusters.values():
+        rows.sort(key=lambda r: (-_completeness(r), -(date.fromisoformat(r["verified_at"]).toordinal()), r["id"]))
+
+    first: list[sqlite3.Row] = []
+    need = {k: max(0, HUB_MIN - live.get(k, 0)) for k in clusters}
+    candidates = [k for k in clusters if need[k] > 0 and live.get(k, 0) + len(clusters[k]) >= HUB_MIN and not str(k[2]).startswith("~")]
+    # Spread new hubs across localities (round-robin), each locality's most specific, biggest cluster first.
+    per_loc: dict[tuple, list[tuple]] = {}
+    for k in sorted(candidates, key=lambda k: (need[k], k[2] in GENERIC_CUISINES, -len(clusters[k]), k)):
+        per_loc.setdefault(k[:2], []).append(k)
+    completable: list[tuple] = []
+    queues = [per_loc[loc] for loc in sorted(per_loc)]
+    while any(queues):
+        for q in queues:
+            if q:
+                completable.append(q.pop(0))
+    for k in completable:
+        first.extend(clusters[k][: need[k]])
+        clusters[k] = clusters[k][need[k]:]
+    rest: list[sqlite3.Row] = []
+    order = sorted(clusters, key=lambda k: (-len(clusters[k]), k))
+    while any(clusters[k] for k in order):
+        for k in order:
+            if clusters[k]:
+                rest.append(clusters[k].pop(0))
+    return first + rest
+
+
 def publish(conn: sqlite3.Connection, limit: int, now: datetime | None = None) -> list[str]:
-    """Promote up to `limit` best-scoring drafts. Ties break on review_count, then id (deterministic)."""
+    """Promote up to `limit` best-scoring drafts.
+
+    Higher Bayesian score first, then more reviews. Within a tier of equal score and review count
+    (e.g. every unrated outlet) the hub-first order above decides. Fully deterministic.
+    """
     if limit <= 0:
         return []
     stamp = (now or datetime.now(timezone.utc)).astimezone(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     with conn:
-        ids = [r["id"] for r in conn.execute(
-            "SELECT id FROM food_directory_entities WHERE status = 'draft' "
-            "ORDER BY bayesian_score DESC, review_count DESC, id ASC LIMIT ?", (limit,))]
+        drafts = conn.execute(
+            "SELECT * FROM food_directory_entities WHERE status = 'draft' "
+            "ORDER BY bayesian_score DESC, review_count DESC, id ASC").fetchall()
+        published = conn.execute("SELECT * FROM food_directory_entities WHERE status = 'published'").fetchall()
+        ordered: list[sqlite3.Row] = []
+        i = 0
+        while i < len(drafts) and len(ordered) < limit:
+            j = i
+            while j < len(drafts) and (drafts[j]["bayesian_score"], drafts[j]["review_count"]) == (drafts[i]["bayesian_score"], drafts[i]["review_count"]):
+                j += 1
+            ordered.extend(_hub_first_order(drafts[i:j], published) if j - i > 1 else drafts[i:j])
+            i = j
+        ids = [r["id"] for r in ordered[:limit]]
         conn.executemany(
             "UPDATE food_directory_entities SET status = 'published', published_at = ? WHERE id = ?",
             [(stamp, i) for i in ids],
@@ -536,6 +692,11 @@ def _entity_from_row(row: sqlite3.Row) -> dict[str, Any]:
         "data_source": row["data_source"],
         "source_reference": row["source_reference"],
         "verified_at": row["verified_at"],
+        "retrieved_at": row["retrieved_at"],
+        "cuisines": json.loads(row["cuisines_json"]),
+        "opening_hours": row["opening_hours"],
+        "website": row["website"],
+        "amenities": json.loads(row["amenities_json"]),
     }
 
 

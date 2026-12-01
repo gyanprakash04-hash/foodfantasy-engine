@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4063559076",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.945382,
+  "lng": 77.628942,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Bob's Chinese Fast Food",
+  "nearby": [
+    {
+      "distance_km": 1.34,
+      "locality": "Koramangala",
+      "name": "Chung wah",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-koramangala"
+    },
+    {
+      "distance_km": 1.51,
+      "locality": "Koramangala",
+      "name": "Fast Coffee",
+      "outlet_type": "cafe",
+      "slug": "fast-coffee-koramangala"
+    },
+    {
+      "distance_km": 1.73,
+      "locality": "Koramangala",
+      "name": "Momoz",
+      "outlet_type": "restaurant",
+      "slug": "momoz-koramangala"
+    }
+  ],
+  "opening_hours": "09:30-13:30,14:30-21:00",
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-01T16:15:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "bobs-chinese-fast-food-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/4063559076",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2016-03-16",
+  "website": null
+}

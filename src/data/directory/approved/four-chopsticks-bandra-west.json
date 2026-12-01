@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13067345239",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.053049,
+  "lng": 72.829177,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Four Chopsticks",
+  "nearby": [
+    {
+      "distance_km": 0.11,
+      "locality": "Bandra West",
+      "name": "Imbiss Meating Joint",
+      "outlet_type": "restaurant",
+      "slug": "imbiss-meating-joint-bandra-west"
+    },
+    {
+      "distance_km": 0.69,
+      "locality": "Bandra West",
+      "name": "Sahibaan",
+      "outlet_type": "restaurant",
+      "slug": "sahibaan-bandra-west"
+    },
+    {
+      "distance_km": 1.01,
+      "locality": "Bandra West",
+      "name": "Hakkasan",
+      "outlet_type": "restaurant",
+      "slug": "hakkasan-bandra-west"
+    }
+  ],
+  "opening_hours": "Mo-Su 12:00-15:30,19:00-23:30",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-01T16:15:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "four-chopsticks-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/13067345239",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-11-17",
+  "website": null
+}

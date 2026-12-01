@@ -1,7 +1,22 @@
 // Pure logic for the hyperlocal directory (/best/ hubs and /place/ profiles).
 // No filesystem access here, so it is unit-tested directly; directory-data.ts loads the JSON.
+import cuisineData from '../data/directory/cuisines.json';
 
-export type OutletType = 'restaurant' | 'cafe' | 'dhaba' | 'cloud_kitchen' | 'sweet_shop';
+export type OutletType = 'restaurant' | 'cafe' | 'fast_food' | 'dhaba' | 'cloud_kitchen' | 'sweet_shop';
+export type DataSource = 'field_visit' | 'owner_submission' | 'licensed_dataset' | 'openstreetmap';
+
+export interface Cuisine {
+  slug: string;
+  label: string;
+  hub_label: string;
+  nutrition_query: string | null;
+}
+
+/** Controlled cuisine vocabulary (src/data/directory/cuisines.json), keyed by slug. */
+export const CUISINES: ReadonlyMap<string, Cuisine> = new Map(
+  cuisineData.cuisines.map((c) => [c.slug, { slug: c.slug, label: c.label, hub_label: c.hub_label, nutrition_query: c.nutrition_query }])
+);
+export const cuisineLabel = (slug: string) => CUISINES.get(slug)?.label ?? slug;
 export type RatingSource = 'none' | 'foodfantasy_field_visit' | 'foodfantasy_user_ratings' | 'licensed_third_party';
 
 export interface MustTryDish {
@@ -29,11 +44,13 @@ export interface Outlet {
   locality: string;
   locality_slug: string;
   state: string;
-  address: string;
+  /** Null when the source (e.g. OpenStreetMap) records no street address. Never guessed. */
+  address: string | null;
   lat: number;
   lng: number;
   phone: string | null;
-  price_for_two: number;
+  /** Null when unknown (OpenStreetMap has no prices). */
+  price_for_two: number | null;
   is_pure_veg: boolean;
   rating: number | null;
   review_count: number;
@@ -55,11 +72,44 @@ export interface Outlet {
   is_claimed: boolean;
   status: 'published';
   published_at: string;
-  data_source: 'field_visit' | 'owner_submission' | 'licensed_dataset';
+  data_source: DataSource;
   source_reference: string;
+  /** Field visit / owner / licence: date last checked. OpenStreetMap: date the OSM element was last edited. */
   verified_at: string;
+  /** OpenStreetMap: date FoodFantasy downloaded the data. */
+  retrieved_at: string | null;
+  cuisines: string[];
+  /** Raw OSM opening_hours syntax, shown as recorded. */
+  opening_hours: string | null;
+  website: string | null;
+  /** Factual yes/no attributes as recorded by the source (delivery, takeaway, diet_vegetarian ...). */
+  amenities: Record<string, string>;
   nearby: NearbyLink[];
 }
+
+export const isOsm = (o: Pick<Outlet, 'data_source'>) => o.data_source === 'openstreetmap';
+
+/**
+ * A place page goes in the sitemap and the index only when it says something a searcher can use.
+ * Curated records always qualify. An OSM record needs a street address plus opening hours, a phone
+ * number or a website; thinner OSM records still get a (noindex) page so hubs can link to them.
+ */
+export const isIndexablePlace = (o: Pick<Outlet, 'data_source' | 'address' | 'opening_hours' | 'phone' | 'website'>) =>
+  !isOsm(o) || (!!o.address && !!(o.opening_hours || o.phone || o.website));
+
+export const OSM_COPYRIGHT_URL = 'https://www.openstreetmap.org/copyright';
+export const ODBL_URL = 'https://opendatacommons.org/licenses/odbl/1-0/';
+export const OSM_DATASET_PATH = '/data/openstreetmap-outlets.json';
+
+export const AMENITY_LABEL: Record<string, string> = {
+  delivery: 'Delivery',
+  takeaway: 'Takeaway',
+  outdoor_seating: 'Outdoor seating',
+  wheelchair: 'Wheelchair access',
+  air_conditioning: 'Air conditioning',
+  diet_vegetarian: 'Vegetarian food',
+  diet_vegan: 'Vegan food',
+};
 
 /** Thin-content gate: a hub exists only when at least this many published outlets match. */
 export const MIN_HUB_OUTLETS = 3;
@@ -67,6 +117,7 @@ export const MIN_HUB_OUTLETS = 3;
 export const OUTLET_TYPE_LABEL: Record<OutletType, string> = {
   restaurant: 'Restaurant',
   cafe: 'Cafe',
+  fast_food: 'Quick service',
   dhaba: 'Dhaba',
   cloud_kitchen: 'Cloud kitchen',
   sweet_shop: 'Sweet shop',
@@ -89,7 +140,7 @@ export const isFirstPartyRating = (o: Pick<Outlet, 'rating' | 'review_count' | '
 
 export const placePath = (o: Pick<Outlet, 'slug'>) => `/place/${o.slug}/`;
 
-export type HubKind = 'dish' | 'pure-veg-family' | 'rooftop-cafes' | 'late-night';
+export type HubKind = 'dish' | 'cuisine' | 'pure-veg-family' | 'rooftop-cafes' | 'late-night';
 
 export interface Hub {
   slug: string;
@@ -102,8 +153,14 @@ export interface Hub {
   locality: string | null;
   /** Dish hubs only. */
   dish: { name: string; slug: string } | null;
+  /** Cuisine hubs only. */
+  cuisine: Cuisine | null;
+  /** False when no outlet on the list has a rating: the list is then alphabetical, not a ranking. */
+  ranked: boolean;
   outlets: Outlet[];
 }
+
+const slugifyLabel = (s: string) => s.toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 export const hubPath = (h: Pick<Hub, 'slug'>) => `/best/${h.slug}/`;
 
@@ -184,7 +241,33 @@ export function buildHubs(outlets: Outlet[], min = MIN_HUB_OUTLETS): Hub[] {
         citySlug,
         locality,
         dish: { name, slug: dishSlug },
+        cuisine: null,
+        ranked: matching.some((o) => o.rating !== null),
         outlets: rankOutlets(matching, dishSlug),
+      });
+    }
+
+    // Cuisine x locality (cuisine tags, e.g. from OpenStreetMap). A factual grouping, never a ranking claim by itself.
+    const cuisineSlugs = [...new Set(locOutlets.flatMap((o) => o.cuisines ?? []))].sort();
+    for (const cSlug of cuisineSlugs) {
+      const cuisine = CUISINES.get(cSlug);
+      if (!cuisine) continue;
+      const matching = locOutlets.filter((o) => (o.cuisines ?? []).includes(cSlug));
+      if (matching.length < min) continue;
+      const ranked = matching.some((o) => o.rating !== null);
+      hubs.push({
+        slug: `${slugifyLabel(cuisine.hub_label)}-in-${placeSlug}`,
+        kind: 'cuisine',
+        h1: `${cuisine.hub_label} in ${where}`,
+        title: `${cuisine.hub_label} in ${locality}, ${city}: ${matching.length} Places${ranked ? ' Ranked' : ', Addresses and Hours'}`,
+        description: `${matching.length} places in ${where} serving ${cuisine.label.toLowerCase()}${ranked ? ', ranked by a transparent Bayesian score' : ''}, with addresses, opening hours where recorded, and calorie guides.`,
+        city,
+        citySlug,
+        locality,
+        dish: null,
+        cuisine,
+        ranked,
+        outlets: rankOutlets(matching),
       });
     }
 
@@ -200,6 +283,8 @@ export function buildHubs(outlets: Outlet[], min = MIN_HUB_OUTLETS): Hub[] {
         citySlug,
         locality,
         dish: null,
+        cuisine: null,
+        ranked: rooftop.some((o) => o.rating !== null),
         outlets: rankOutlets(rooftop),
       });
     }
@@ -216,6 +301,8 @@ export function buildHubs(outlets: Outlet[], min = MIN_HUB_OUTLETS): Hub[] {
         citySlug,
         locality,
         dish: null,
+        cuisine: null,
+        ranked: lateNight.some((o) => o.rating !== null),
         outlets: rankOutlets(lateNight),
       });
     }
@@ -238,6 +325,8 @@ export function buildHubs(outlets: Outlet[], min = MIN_HUB_OUTLETS): Hub[] {
       citySlug,
       locality: null,
       dish: null,
+      cuisine: null,
+      ranked: pv.some((o) => o.rating !== null),
       outlets: rankOutlets(pv),
     });
   }
@@ -262,30 +351,51 @@ const rupees = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 /** FAQs for a hub, every answer derived from the published records (nothing invented). */
 export function hubFaqs(h: Hub): { question: string; answer: string }[] {
   const where = h.locality ? `${h.locality}, ${h.city}` : h.city;
-  const subject = h.dish ? `${h.dish.name} in ${where}` : h.h1.replace(/^Best /, '').toLowerCase().replace(/^./, (c) => c.toUpperCase());
+  const subject = h.dish
+    ? `${h.dish.name} in ${where}`
+    : h.cuisine
+      ? `${h.cuisine.label.toLowerCase()} in ${where}`
+      : h.h1.replace(/^Best /, '').toLowerCase().replace(/^./, (c) => c.toUpperCase());
   const top = h.outlets[0];
-  const rated = h.outlets.filter((o) => o.rating !== null);
-  const prices = h.outlets.map((o) => o.price_for_two);
+  const prices = h.outlets.map((o) => o.price_for_two).filter((p): p is number => p !== null);
   const veg = h.outlets.filter((o) => o.is_pure_veg);
+  const withHours = h.outlets.filter((o) => o.opening_hours);
+  const first = h.ranked
+    ? {
+        question: h.dish ? `Which place ranks first for ${subject}?` : `Which place ranks first on this list?`,
+        answer: `${top.name} ranks first with a weighted score of ${top.bayesian_score.toFixed(2)} out of 5. The score blends each outlet's own rating with a site-wide average, so a place with only a handful of ratings cannot jump ahead of one with hundreds.`,
+      }
+    : h.dish
+      ? {
+          question: `Which place ranks first for ${subject}?`,
+          answer: `None of these ${h.outlets.length} places has a rating yet, so they are listed by how often visitors recommend ${h.dish.name}. ${top.name} is listed first.`,
+        }
+      : {
+          question: `How many places for ${subject} are listed?`,
+          answer: `${h.outlets.length} places, listed alphabetically from ${h.outlets[0].name} to ${h.outlets[h.outlets.length - 1].name}. None has a FoodFantasy rating yet, so the order is not a ranking.`,
+        };
+  const second = prices.length
+    ? {
+        question: `What is the price for two at these places?`,
+        answer:
+          Math.min(...prices) === Math.max(...prices)
+            ? `${prices.length === h.outlets.length ? `All ${h.outlets.length}` : `${prices.length} of the ${h.outlets.length}`} places list a price for two of about ${rupees(prices[0])}.`
+            : `Across the ${prices.length} places with a known price, the price for two ranges from ${rupees(Math.min(...prices))} to ${rupees(Math.max(...prices))}. Prices are as verified on the date shown on each outlet's page.`,
+      }
+    : {
+        question: `Which of these places list their opening hours?`,
+        answer: withHours.length
+          ? `${withHours.length} of the ${h.outlets.length} have opening hours recorded: ${withHours.map((o) => `${o.name} (${o.opening_hours})`).join('; ')}. Hours change, so check before you go.`
+          : `None of the ${h.outlets.length} places has opening hours recorded yet. Check with the outlet before you go.`,
+      };
   return [
-    {
-      question: h.dish ? `Which place ranks first for ${subject}?` : `Which place ranks first on this list?`,
-      answer: rated.length
-        ? `${top.name} ranks first with a weighted score of ${top.bayesian_score.toFixed(2)} out of 5. The score blends each outlet's own rating with a site-wide average, so a place with only a handful of ratings cannot jump ahead of one with hundreds.`
-        : `None of these ${h.outlets.length} places has a rating yet, so they are listed by how often visitors recommend ${h.dish ? h.dish.name : 'their signature dishes'}. ${top.name} is listed first.`,
-    },
-    {
-      question: `What is the price for two at these places?`,
-      answer:
-        Math.min(...prices) === Math.max(...prices)
-          ? `All ${h.outlets.length} places list a price for two of about ${rupees(prices[0])}.`
-          : `Across the ${h.outlets.length} places listed, the price for two ranges from ${rupees(Math.min(...prices))} to ${rupees(Math.max(...prices))}. Prices are as verified on the date shown on each outlet's page.`,
-    },
+    first,
+    second,
     {
       question: `Are there pure vegetarian options in ${where}?`,
       answer: veg.length
         ? `${veg.length} of the ${h.outlets.length} places on this list ${veg.length === 1 ? 'is' : 'are'} pure veg: ${veg.map((o) => o.name).join(', ')}.`
-        : `None of the ${h.outlets.length} places on this list is pure veg. Check each outlet's page for its vegetarian dishes.`,
+        : `None of the ${h.outlets.length} places on this list is recorded as pure veg. Check each outlet's page for its vegetarian dishes.`,
     },
   ];
 }
@@ -323,7 +433,13 @@ export function nutritionLinksForDish(
 
 /** schema.org type per outlet type. */
 export const schemaType = (t: OutletType) =>
-  t === 'restaurant' || t === 'dhaba' ? 'Restaurant' : t === 'cafe' ? 'CafeOrCoffeeShop' : 'FoodEstablishment';
+  t === 'restaurant' || t === 'dhaba'
+    ? 'Restaurant'
+    : t === 'cafe'
+      ? 'CafeOrCoffeeShop'
+      : t === 'fast_food'
+        ? 'FastFoodRestaurant'
+        : 'FoodEstablishment';
 
 export function placeJsonLd(o: Outlet, url: string): Record<string, unknown> {
   return JSON.parse(
@@ -334,15 +450,18 @@ export function placeJsonLd(o: Outlet, url: string): Record<string, unknown> {
       url,
       address: {
         '@type': 'PostalAddress',
-        streetAddress: o.address,
+        streetAddress: o.address ?? undefined,
         addressLocality: o.locality,
         addressRegion: o.state,
         addressCountry: 'IN',
       },
       geo: { '@type': 'GeoCoordinates', latitude: o.lat, longitude: o.lng },
       telephone: o.phone ?? undefined,
-      priceRange: `${rupees(o.price_for_two)} for two`,
-      servesCuisine: o.is_pure_veg ? 'Vegetarian' : undefined,
+      priceRange: o.price_for_two !== null ? `${rupees(o.price_for_two)} for two` : undefined,
+      servesCuisine: (() => {
+        const c = [...(o.cuisines ?? []).map(cuisineLabel), ...(o.is_pure_veg ? ['Vegetarian'] : [])];
+        return c.length ? c : undefined;
+      })(),
       aggregateRating: isFirstPartyRating(o)
         ? { '@type': 'AggregateRating', ratingValue: o.rating, reviewCount: o.review_count, bestRating: 5, worstRating: 1 }
         : undefined,

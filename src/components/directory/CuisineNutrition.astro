@@ -1,0 +1,21 @@
+---
+// Calorie reference links for a cuisine. Links only to existing FoodFantasy nutrition pages; it never
+// states a calorie figure for an outlet, because no outlet-specific data exists for OSM listings.
+import { nutritionLinksForDish, type Cuisine } from '../../lib/directory';
+import { nutritionCatalogue } from '../../lib/directory-data';
+interface Props { cuisine: Cuisine }
+const { cuisine } = Astro.props;
+const links = nutritionLinksForDish(cuisine.nutrition_query ?? '', nutritionCatalogue(), 3);
+---
+<aside class="nutri" aria-label={`Calorie guides for ${cuisine.label.toLowerCase()}`}>
+  <strong>Counting calories? {cuisine.label} reference values</strong>
+  <p class="muted">We have no nutrition data for these outlets' own recipes. Portions and recipes vary, so use these as a rough guide only.</p>
+  <ul>
+    {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+  </ul>
+</aside>
+<style>
+  .nutri { border-left: 4px solid var(--accent); background: var(--panel); padding: 10px 14px; border-radius: 6px; margin-top: 12px; font-size: .95rem; }
+  .nutri p { margin: 4px 0; }
+  .nutri ul { margin: 4px 0 0; padding-left: 18px; }
+</style>

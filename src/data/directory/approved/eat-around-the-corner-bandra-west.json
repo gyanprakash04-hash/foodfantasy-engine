@@ -1,0 +1,70 @@
+{
+  "address": "24th Road",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "burgers",
+    "chinese",
+    "sandwiches"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10608756006",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.062373,
+  "lng": 72.832773,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Eat Around the Corner",
+  "nearby": [
+    {
+      "distance_km": 0.27,
+      "locality": "Bandra West",
+      "name": "Hakkasan",
+      "outlet_type": "restaurant",
+      "slug": "hakkasan-bandra-west"
+    },
+    {
+      "distance_km": 0.42,
+      "locality": "Bandra West",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-bandra-west"
+    },
+    {
+      "distance_km": 0.49,
+      "locality": "Bandra West",
+      "name": "Sahibaan",
+      "outlet_type": "restaurant",
+      "slug": "sahibaan-bandra-west"
+    }
+  ],
+  "opening_hours": "Mo-Su 07:00-01:00",
+  "outlet_type": "fast_food",
+  "phone": "+91 98670 72226",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-01T16:15:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "eat-around-the-corner-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/10608756006",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-10-29",
+  "website": null
+}
