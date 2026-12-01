@@ -55,7 +55,7 @@ export function runIngestion(
   const files = fs.existsSync(rawDir)
     ? fs
         .readdirSync(rawDir)
-        .filter((f) => f.endsWith('.json') || f.endsWith('.csv'))
+        .filter((f) => !f.startsWith('_') && (f.endsWith('.json') || f.endsWith('.csv'))) // _-prefixed = templates/notes
         .sort()
     : [];
   const schemaValidRecords: ProductRecord[] = [];

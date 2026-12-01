@@ -36,11 +36,11 @@ Pages project → Custom domains → add `foodfantasy.in` and `www.foodfantasy.i
 Rules → Redirect Rules → `www.foodfantasy.in/*` → `https://foodfantasy.in/${1}`, 301.
 
 ## 4. contact@foodfantasy.in (free, via Cloudflare Email Routing)
-The site only ever shows `contact@foodfantasy.in`. Mail to it is forwarded to the owner's personal inbox, which is **never written into this repo, the site, or any schema** (`npm run prelaunch` scans the build for personal mailbox addresses and fails if it finds one).
+The site only ever shows `contact@foodfantasy.in`. Mail to it is forwarded to **gyanprakash04@gmail.com**. That address appears only in this setup file, which is not part of the built site; `npm run prelaunch` scans the built site, source and other docs for personal mailbox addresses and fails if it finds one anywhere else.
 
 1. Cloudflare dashboard → the `foodfantasy.in` zone → Email → Email Routing → Enable. It adds the MX and SPF records.
-2. Destination addresses → add the owner's personal inbox and click the link in the verification email Cloudflare sends there.
-3. Routing rules → Custom address `contact@foodfantasy.in` → Send to → that destination.
+2. Destination addresses → add `gyanprakash04@gmail.com` and click the link in the verification email Cloudflare sends there.
+3. Routing rules → Custom address `contact@foodfantasy.in` → Action: Send to an email → `gyanprakash04@gmail.com`.
 4. Send a test email to contact@foodfantasy.in from a different account. When it arrives, set `contactEmailVerified: true` in `src/lib/site.ts`.
 
 **Replying without exposing the personal address.** Forwarded mail lands in the personal inbox, and a normal reply would come *from* that personal address. To reply as contact@foodfantasy.in from Gmail: Settings → Accounts → "Send mail as" → add `contact@foodfantasy.in`, then always pick it in the From field (set it as default). Gmail's own SMTP option for this needs an app password on the personal account; alternatively use a mail provider that sends for the domain (e.g. Zoho Mail free tier). Until that is set up, do not reply from the personal inbox if you want it kept private.

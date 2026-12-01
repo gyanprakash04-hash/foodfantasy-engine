@@ -25,23 +25,36 @@ export const SITE = {
   // ---- OWNER INPUT REQUIRED (see docs/LAUNCH-CHECKLIST.md) ----
   contactEmail: 'contact@foodfantasy.in',
   /** Set to true only after a test email to contactEmail has actually arrived in an inbox. */
-  contactEmailVerified: false,
+  contactEmailVerified: true,
   publisher: {
     /** 'Organization' for a company/firm, 'Person' for an individual publisher. */
     type: 'Organization' as 'Organization' | 'Person',
     /** Registered business name or the individual's full name. null = not yet provided. */
-    legalName: null as string | null,
-    /** City and state, e.g. "Pune, Maharashtra". Shown on Contact and in Organization markup. */
-    locality: null as string | null,
-    /** Year the publication started, e.g. 2026. */
-    foundingYear: null as number | null,
+    legalName: 'Azzure Media Private Limited' as string | null,
+    /** City. Shown on Contact and in Organization markup. */
+    locality: 'Noida' as string | null,
+    region: 'Uttar Pradesh' as string | null,
+    country: 'India',
+    /** Year the publication started. */
+    foundingYear: 2026 as number | null,
   },
-  /** People accountable for the content. Keep empty until real people are named. */
-  editors: [] as Editor[],
+  /** People accountable for the content. Only real, named people. */
+  editors: [
+    {
+      name: 'Gyan Prakash Kumar',
+      role: 'Founder & Editorial Lead',
+      bio: 'Digital media and data systems operator managing structured consumer information platforms, specializing in verified nutrition label and QSR menu data aggregation.',
+      profileUrl: 'https://www.linkedin.com/in/gyanprakashkumar',
+    },
+  ] as Editor[],
   jurisdiction: 'India',
 } as const;
 
 export const publisherName = () => SITE.publisher.legalName ?? SITE.name;
+
+/** "Noida, Uttar Pradesh" (or null when not set). */
+export const publisherPlace = () =>
+  SITE.publisher.locality ? [SITE.publisher.locality, SITE.publisher.region].filter(Boolean).join(', ') : null;
 
 export const absoluteUrl = (pathname: string) => new URL(pathname, SITE.url).href;
 
@@ -57,7 +70,9 @@ export function organizationJsonLd(): Record<string, unknown> {
       logo: `${SITE.url}/favicon.svg`,
       email: SITE.contactEmailVerified ? SITE.contactEmail : undefined,
       foundingDate: p.foundingYear ? String(p.foundingYear) : undefined,
-      address: p.locality ? { '@type': 'PostalAddress', addressLocality: p.locality, addressCountry: 'IN' } : undefined,
+      address: p.locality
+        ? { '@type': 'PostalAddress', addressLocality: p.locality, addressRegion: p.region ?? undefined, addressCountry: 'IN' }
+        : undefined,
       publishingPrinciples: `${SITE.url}/editorial-policy/`,
       employee: SITE.editors.length
         ? SITE.editors.map((e) => ({ '@type': 'Person', name: e.name, jobTitle: e.role, url: e.profileUrl }))

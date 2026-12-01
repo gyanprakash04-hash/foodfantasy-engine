@@ -9,6 +9,25 @@ Copy a template into `pipeline/raw/` (rename it, e.g. `kfc-india-2026-12.csv`), 
 - `status` = `approved` only after a second look at the source; otherwise `review`.
 - Multi-value cells use `|`: `allergens` = `Gluten|Milk|Soy`; `additionalServings` = `Medium (109 g):109|Large (154 g):154`.
 
+## `pipeline/raw/_template-packaged-foods.csv` (pack labels: Amul, Britannia, Haldiram's, Nestlé, ITC …)
+Files starting with `_` in `pipeline/raw/` are skipped by ingest, so the template can live there. Copy it to e.g. `britannia-2026-12.csv` and fill one row per product **and pack size**; rows with the same slug (same brand + product name) merge onto one page, and conflicting per-100 g values are quarantined.
+
+| Column | Fill with |
+| --- | --- |
+| `id` | `<brand>-<product>-<pack g>`, e.g. `britannia-good-day-cashew-200` |
+| `slug` | Leave empty: generated from brand + productName |
+| `brand` / `productName` | As printed on the pack (no ™/®); keep pack size **out** of the name |
+| `category` | `packaged-snacks`, `biscuits-bakery`, `dairy-beverages`, `cooked-meals` or `health-supplements` |
+| `isVegetarian` | `true` for the green dot, `false` for brown; empty if no mark |
+| `servingSizeG` / `servingLabel` | The label's serving, e.g. `25` / `3 Biscuits (25g)` |
+| `packSizesG` | This pack's net weight, e.g. `200` (several: `75|200`) |
+| `per100g.*` | Per 100 g column of the label (required) |
+| `perServing.*` | Per-serve column if printed |
+| `ingredients` | In label order, `|`-separated |
+| `allergens` | From the allergen statement, `|`-separated |
+| `sourceUrl` | Brand's official product page or label image URL |
+| `sourceType` | `official-label` |
+
 ## `qsr-menu.template.csv` (restaurant / QSR charts)
 | Column | Fill with |
 | --- | --- |

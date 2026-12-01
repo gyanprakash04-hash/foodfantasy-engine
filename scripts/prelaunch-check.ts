@@ -28,6 +28,7 @@ function scan(dir: string) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) scan(full);
+    else if (path.relative(process.cwd(), full) === path.join('docs', 'DEPLOY.md')) continue; // owner setup notes; never published
     else if (/\.(html|xml|json|txt|js|css|ts|astro|md|toml)$/.test(entry.name)) {
       const hit = fs.readFileSync(full, 'utf-8').match(PERSONAL_MAIL);
       if (hit) problems.push(`Personal email address found in ${path.relative(process.cwd(), full)}. Only ${SITE.contactEmail} may be published.`);

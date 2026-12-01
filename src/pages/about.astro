@@ -1,6 +1,6 @@
 ---
 import TrustPage from '../layouts/TrustPage.astro';
-import { SITE, publisherName } from '../lib/site';
+import { SITE, publisherName, publisherPlace } from '../lib/site';
 import EditorList from '../components/EditorList.astro';
 // The team section appears only once SITE.editors in src/lib/site.ts holds real people.
 ---
@@ -15,5 +15,5 @@ import EditorList from '../components/EditorList.astro';
   </ul>
   <p>Read the full <a href="/editorial-policy/">editorial policy</a>, or <a href="/contact/">contact us</a> to report an error.</p>
   {SITE.editors.length > 0 && (<><h2>Who runs {SITE.name}</h2><EditorList /></>)}
-  {SITE.publisher.legalName && <p>{SITE.name} is published by {publisherName()}{SITE.publisher.locality && <>, {SITE.publisher.locality}</>}{SITE.publisher.foundingYear && <>, since {SITE.publisher.foundingYear}</>}.</p>}
+  {SITE.publisher.legalName && <p>{SITE.name} is published by {publisherName()}{publisherPlace() && <>, {publisherPlace()}</>}{SITE.publisher.foundingYear && <>, since {SITE.publisher.foundingYear}</>}.</p>}
 </TrustPage>
