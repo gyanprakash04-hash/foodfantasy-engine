@@ -15,7 +15,8 @@
     "check": "astro check",
     "prelaunch": "tsx scripts/prelaunch-check.ts",
     "source:mcdonalds-india": "tsx pipeline/sources/mcdonalds-india-2024/build.ts",
-    "ship": "tsx scripts/ship.ts"
+    "ship": "tsx scripts/ship.ts",
+    "source:usda": "tsx pipeline/sources/usda-fdc/build.ts"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",

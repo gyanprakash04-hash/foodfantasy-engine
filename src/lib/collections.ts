@@ -68,7 +68,7 @@ export const RULES: Rule[] = [
   {
     key: 'vegetarian',
     title: (sc) => `Vegetarian ${sc}`,
-    intro: (sc) => `${sc} items marked vegetarian (green dot) by their source. Items without a source marking are not included.`,
+    intro: (sc) => `${sc} items that are vegetarian: marked with the green dot by their source, or single-ingredient plant and dairy foods. Items without that information are not included.`,
     test: (p) => p.isVegetarian === true,
     sort: (a, b) => displayName(a).localeCompare(displayName(b)),
     metric: (p) => `${Math.round(s(p).energyKcal)} kcal per serving`,

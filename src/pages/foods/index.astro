@@ -3,4 +3,4 @@ import ListingPage from '../../components/ListingPage.astro';
 import { paginateSection } from '../../lib/approved-data';
 const page = paginateSection('foods', 1);
 ---
-<ListingPage section="foods" page={page} intro="Calories, protein, carbs, fat and fibre per 100 g for staple Indian foods and ingredients (cereals, pulses, vegetables, dairy), taken from published food-composition databases such as ICMR-NIN IFCT 2017." />
+<ListingPage section="foods" page={page} intro="Calories, protein, carbs, fat and fibre per 100 g for staple Indian foods and ingredients (cereals, pulses, vegetables, dairy), taken from public food-composition databases (currently USDA FoodData Central reference values, labelled as such on every page)." />
