@@ -95,3 +95,34 @@ fdcId	slug	productName	veg	energyKcal	proteinG	totalFatG	carbohydrateG	fiberG	su
 172446	soy-milk-unfortified	Soy Milk, Original, Unfortified	true	54	3.27	1.75	6.28	0.6	3.99	0.205	51	Soymilk, original and vanilla, unfortified
 174832	almond-milk-unsweetened	Almond Milk, Unsweetened	true	15	0.4	0.96	1.31	0.2	0.81	0.08	72	Beverages, almond milk, unsweetened, shelf stable
 173614	chicken-drumstick-meat-only-raw	Chicken Drumstick, Meat Only, Raw	false	116	19.4	3.71	0	0	0	0.949	114	Chicken, broilers or fryers, dark meat, drumstick, meat only, raw
+174259	urad-black-gram-whole-raw	Urad (Black Gram, Mungo Beans), Whole, Raw	true	341	25.2	1.64	59	18.3		0.114	38	Mungo beans, mature seeds, raw
+172427	urad-black-gram-whole-boiled	Urad (Black Gram, Mungo Beans), Whole, Boiled, No Salt	true	105	7.54	0.55	18.3	6.4	2.01	0.038	7	Mungo beans, mature seeds, cooked, boiled, without salt
+171304	greek-yogurt-plain-whole-milk	Greek Yogurt, Plain, Whole Milk	true	97	9	5	3.98	0	4	2.4	35	Yogurt, Greek, plain, whole milk
+170894	greek-yogurt-plain-nonfat	Greek Yogurt, Plain, Nonfat	true	59	10.2	0.39	3.6	0	3.24	0.117	36	Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)
+172231	turmeric-haldi-ground	Turmeric (Haldi), Ground	true	312	9.68	3.25	67.1	22.7	3.21	1.84	27	Spices, turmeric, ground
+170923	cumin-jeera-seed	Cumin (Jeera) Seed	true	375	17.8	22.3	44.2	10.5	2.25	1.54	168	Spices, cumin seed
+171324	fenugreek-methi-seed	Fenugreek (Methi) Seed	true	323	23	6.41	58.4	24.6		1.46	67	Spices, fenugreek seed
+170922	coriander-dhania-seed	Coriander (Dhania) Seed	true	298	12.4	17.8	55	41.9		0.99	35	Spices, coriander seed
+170931	black-pepper-kali-mirch	Black Pepper (Kali Mirch)	true	251	10.4	3.26	64	25.3	0.64	1.39	20	Spices, pepper, black
+170919	cardamom-elaichi	Cardamom (Elaichi)	true	311	10.8	6.7	68.5	28		0.68	18	Spices, cardamom
+171320	cinnamon-dalchini-ground	Cinnamon (Dalchini), Ground	true	247	3.99	1.24	80.6	53.1	2.17	0.345	10	Spices, cinnamon, ground
+170929	mustard-seed-rai-ground	Mustard Seed (Rai), Ground	true	508	26.1	36.2	28.1	12.2	6.79	1.99	13	Spices, mustard seed, ground
+170556	pumpkin-seeds-dried	Pumpkin Seeds (Kernels), Dried	true	559	30.2	49	10.7	6	1.4	8.66	7	Seeds, pumpkin and squash seed kernels, dried
+170562	sunflower-seeds-dried	Sunflower Seeds (Kernels), Dried	true	584	20.8	51.5	20	8.6	2.62	4.46	9	Seeds, sunflower seed kernels, dried
+174665	figs-anjeer-dried	Figs (Anjeer), Dried	true	249	3.3	0.93	63.9	9.8	47.9	0.144	10	Figs, dried, uncooked
+170170	desiccated-coconut-unsweetened	Desiccated Coconut (Nariyal), Unsweetened	true	660	6.88	64.5	23.6	16.3	7.35	57.2	37	Nuts, coconut meat, dried (desiccated), not sweetened
+167763	tamarind-imli-raw	Tamarind (Imli), Raw	true	239	2.8	0.6	62.5	5.1	38.8	0.272	28	Tamarinds, raw
+174687	jackfruit-kathal-raw	Jackfruit (Kathal), Raw	true	95	1.72	0.64	23.2	1.5	19.1	0.195	2	Jackfruit, raw
+169086	litchi-raw	Litchi, Raw	true	66	0.83	0.44	16.5	1.3	15.2	0.099	1	Litchis, raw
+172425	moth-beans-matki-raw	Moth Beans (Matki), Raw	true	343	22.9	1.61	61.5			0.364	30	Mothbeans, mature seeds, raw
+173758	black-eyed-peas-lobia-raw	Black-Eyed Peas (Lobia), Raw	true	336	23.5	1.26	60	10.6	6.9	0.331	16	Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw
+172179	cottage-cheese-creamed	Cottage Cheese, Creamed (US-Style, Not Paneer)	true	98	11.1	4.3	3.38	0	2.67	1.72	315	Cheese, cottage, creamed, large or small curd
+171016	sesame-oil-til-tel	Sesame Oil (Til Tel)	true	884	0	100	0	0	0	14.2	0	Oil, sesame, salad or cooking
+171013	rice-bran-oil	Rice Bran Oil	true	884	0	100	0	0	0	19.7	0	Oil, rice bran
+169957	moong-sprouts-raw	Moong Sprouts (Sprouted Mung Beans), Raw	true	30	3.04	0.18	5.94	1.8	4.13	0.046	6	Mung beans, mature seeds, sprouted, raw
+168153	kiwi-green-raw	Kiwi, Green, Raw	true	61	1.14	0.52	14.7	3	8.99	0.029	3	Kiwifruit, green, raw
+169118	pear-nashpati-raw	Pear (Nashpati), Raw	true	57	0.36	0.14	15.2	3.1	9.75	0.022	1	Pears, raw
+167762	strawberries-raw	Strawberries, Raw	true	32	0.67	0.3	7.68	2	4.89	0.015	1	Strawberries, raw
+172470	peanut-butter-smooth-unsalted	Peanut Butter, Smooth, Unsalted	true	598	22.2	51.4	22.3	5	10.5	10.3	17	Peanut butter, smooth style, without salt
+171330	poppy-seeds-khus-khus	Poppy Seeds (Khus Khus)	true	525	18	41.6	28.1	19.5	2.99	4.52	26	Spices, poppy seed
+171314	ghee-clarified-butter	Ghee (Clarified Butter)	true	900	0	100	0	0	0	60	0	Butter, Clarified butter (ghee)

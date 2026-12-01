@@ -43,6 +43,22 @@ export const EXTRA_PAIRS: Array<[string, string]> = [
   ['amaranth-rajgira-grain-uncooked-usda', 'quinoa-uncooked-usda'],
   ['bottle-gourd-lauki-raw-usda', 'bitter-gourd-karela-raw-usda'],
   ['sesame-seeds-til-whole-dried-usda', 'flaxseed-alsi-usda'],
+  // Batch 5
+  ['pumpkin-seeds-dried-usda', 'sunflower-seeds-dried-usda'],
+  ['greek-yogurt-plain-whole-milk-usda', 'plain-yogurt-curd-whole-milk-usda'],
+  ['greek-yogurt-plain-nonfat-usda', 'plain-yogurt-curd-low-fat-usda'],
+  ['figs-anjeer-dried-usda', 'dates-medjool-usda'],
+  ['figs-anjeer-dried-usda', 'raisins-kishmish-dark-seedless-usda'],
+  ['urad-black-gram-whole-boiled-usda', 'whole-moong-mung-beans-boiled-usda'],
+  ['ghee-clarified-butter-usda', 'butter-salted-usda'],
+  ['sesame-oil-til-tel-usda', 'mustard-oil-usda'],
+  ['rice-bran-oil-usda', 'mustard-oil-usda'],
+  ['desiccated-coconut-unsweetened-usda', 'coconut-meat-raw-usda'],
+  ['moth-beans-matki-raw-usda', 'black-eyed-peas-lobia-raw-usda'],
+  ['jackfruit-kathal-raw-usda', 'mango-raw-usda'],
+  ['kiwi-green-raw-usda', 'guava-raw-usda'],
+  ['pear-nashpati-raw-usda', 'apple-with-skin-raw-usda'],
+  ['cottage-cheese-creamed-usda', 'greek-yogurt-plain-whole-milk-usda'],
 ];
 
 const TYPES = ['hot cake', 'burger', 'wrap', 'fries', 'nuggets', 'wings', 'fried chicken', 'mcflurry', 'sundae', 'soft serve', 'shake', 'cake', 'sauce', 'dip', 'biscuit', 'chips', 'namkeen', 'milk', 'chocolate'];

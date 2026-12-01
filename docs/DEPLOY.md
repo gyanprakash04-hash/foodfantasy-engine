@@ -26,7 +26,7 @@ Check a deploy locally without uploading: `npm run build && npx wrangler deploy 
 
 **Domains**: `wrangler.jsonc` attaches `foodfantasy.in` and `www.foodfantasy.in` as custom domains and sets `workers_dev: false` and `preview_urls: false`, so there is no public `*.workers.dev` copy of the site. `www` → apex is a Cloudflare Redirect Rule (301), see step 3.
 
-**Analytics**: Google Analytics 4 (`G-M3Q0ZSYBE5`) is set in `SITE.ga4MeasurementId` (`src/lib/site.ts`); set it to `null` to remove the tag. The privacy policy describes it.
+**Analytics**: Google Analytics 4 is read at build time from `PUBLIC_GA_MEASUREMENT_ID` (Workers Builds > Settings > Build > Variables and secrets, or a local `.env`; see `.env.example`). If the variable is unset the build uses the production ID `G-M3Q0ZSYBE5`; set it to an empty value to build without the tag. The gtag script loads `async`, so it never blocks rendering. The privacy policy describes it.
 
 **Using Cloudflare Pages instead?** Set Build command `npm run build` and output directory `dist` in the Pages dashboard. Do not keep both a Pages project and a Worker serving the same domain.
 

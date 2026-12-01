@@ -15,6 +15,13 @@ export interface Editor {
   profileUrl?: string;
 }
 
+function resolveGaId(): string | null {
+  const fromVite = (import.meta as { env?: Record<string, string | undefined> }).env?.PUBLIC_GA_MEASUREMENT_ID;
+  const fromNode = typeof process !== 'undefined' ? process.env?.PUBLIC_GA_MEASUREMENT_ID : undefined;
+  const raw = (fromVite ?? fromNode ?? 'G-M3Q0ZSYBE5').trim();
+  return /^G-[A-Z0-9]{4,}$/.test(raw) ? raw : null;
+}
+
 export const SITE = {
   name: 'FoodFantasy',
   url: 'https://foodfantasy.in',
@@ -48,8 +55,12 @@ export const SITE = {
     },
   ] as Editor[],
   jurisdiction: 'India',
-  /** Google Analytics 4. Set to null to remove the tag from every page. Privacy policy describes it. */
-  ga4MeasurementId: 'G-M3Q0ZSYBE5' as string | null,
+  /**
+   * Google Analytics 4, read from PUBLIC_GA_MEASUREMENT_ID at build time (Cloudflare Workers Builds
+   * variable or .env). Unset falls back to the production ID; set it to an empty string to build
+   * without the tag. Anything that isn't a G-XXXX ID is ignored. Privacy policy describes it.
+   */
+  ga4MeasurementId: resolveGaId(),
 } as const;
 
 export const publisherName = () => SITE.publisher.legalName ?? SITE.name;
