@@ -13,7 +13,6 @@ const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.len
   description="Calories, protein, carbs, fat, sugar and sodium for Indian packaged foods and restaurant menus, taken from official labels and menu charts, with the source and verification date on every page."
   jsonLd={[
     { '@type': 'WebSite', '@id': `${SITE.url}/#website`, name: SITE.name, url: `${SITE.url}/`, inLanguage: SITE.lang },
-    { '@type': 'Organization', '@id': `${SITE.url}/#org`, name: SITE.name, url: `${SITE.url}/`, logo: `${SITE.url}/favicon.svg`, email: SITE.contactEmail },
   ]}
 >
   <h1>Verified nutrition facts for Indian foods</h1>
@@ -25,6 +24,7 @@ const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.len
   <ul class="grid">
     <li><a class="card" href="/packaged-foods/"><strong>Packaged foods</strong><small>{productsInSection('packaged-foods').length} verified items</small></a></li>
     <li><a class="card" href="/restaurant/"><strong>Restaurant &amp; QSR menus</strong><small>{productsInSection('restaurant').length} verified items</small></a></li>
+    <li><a class="card" href="/foods/"><strong>Staple foods</strong><small>{productsInSection('foods').length} verified items</small></a></li>
     <li><a class="card" href="/tools/indian-thali-calculator/"><strong>Thali calculator</strong><small>Add up a whole meal</small></a></li>
     <li><a class="card" href="/editorial-policy/"><strong>How we verify</strong><small>Our sourcing rules</small></a></li>
   </ul>

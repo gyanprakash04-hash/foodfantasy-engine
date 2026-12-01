@@ -1,6 +1,6 @@
 ---
 import TrustPage from '../layouts/TrustPage.astro';
-import { SITE } from '../lib/site';
+import { SITE, publisherName } from '../lib/site';
 ---
 <TrustPage title="Terms of Use" description={`The terms for using ${SITE.name}.`} updated="2026-12-01">
   <p>By using {SITE.name} you agree to these terms.</p>
@@ -11,7 +11,7 @@ import { SITE } from '../lib/site';
   <h2>Third-party links</h2>
   <p>Source links go to sites we do not control.</p>
   <h2>Governing law</h2>
-  <p>These terms are governed by the laws of {SITE.jurisdiction}. {SITE.name} is operated by {SITE.operator}.</p>
+  <p>These terms are governed by the laws of {SITE.jurisdiction}. {SITE.name} is published by {publisherName()}.</p>
   <h2>Contact</h2>
   <p><a href="/contact/">Contact us</a> with any questions about these terms.</p>
 </TrustPage>

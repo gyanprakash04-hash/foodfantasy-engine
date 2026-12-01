@@ -27,6 +27,7 @@ export const ProductCategorySchema = z.enum([
   'qsr-menu',
   'cooked-meals',
   'health-supplements',
+  'staple-ingredients',
 ]);
 
 export type ProductCategory = z.infer<typeof ProductCategorySchema>;
@@ -46,6 +47,8 @@ export const ProductRecordSchema = z.object({
 
   nutritionPer100g: NutritionFactsSchema,
   nutritionPerServing: NutritionFactsSchema.optional(),
+  /** True when the source publishes per-serving values only and per-100 g was calculated from them. */
+  per100gDerived: z.boolean().optional(),
 
   ingredients: z.array(z.string()).optional(),
   allergens: z.array(z.string()).optional(),
@@ -53,6 +56,8 @@ export const ProductRecordSchema = z.object({
   customizationNotes: z.string().optional(),
 
   sourceUrl: z.string().url(),
+  /** Human-readable citation, e.g. for a printed database such as ICMR-NIN IFCT 2017. */
+  sourceCitation: z.string().min(5).optional(),
   sourceType: z.enum(['official-label', 'official-menu', 'database']),
   verifiedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   status: z.enum(['draft', 'review', 'approved']),

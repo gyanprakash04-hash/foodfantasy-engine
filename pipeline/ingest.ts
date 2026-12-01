@@ -5,6 +5,7 @@ import { ProductRecordSchema, type ProductRecord } from './schemas/product.schem
 import {
   consolidateVariants,
   createCanonicalSlug,
+  derivePer100gFromServing,
   parseCsvToRawObjects,
 } from './lib/normalizer';
 import { runQualityGate } from './lib/validator';
@@ -70,7 +71,8 @@ export function runIngestion(
           return Array.isArray(parsedJson) ? parsedJson : [parsedJson];
         })();
 
-    for (const item of rawItems) {
+    for (const rawItem of rawItems) {
+      const item = derivePer100gFromServing(rawItem);
       if (!item.slug && item.brand && item.productName) {
         item.slug = createCanonicalSlug(String(item.brand), String(item.productName));
       }

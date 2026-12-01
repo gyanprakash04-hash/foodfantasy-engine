@@ -1,0 +1,5 @@
+# Cloudflare Pages project config (used by `wrangler pages deploy` and by Pages CI when
+# the repo is connected). Build settings themselves are set in the dashboard; see docs/DEPLOY.md.
+name = "foodfantasy"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-11-01"

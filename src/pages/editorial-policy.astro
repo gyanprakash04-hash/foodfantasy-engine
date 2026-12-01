@@ -1,13 +1,16 @@
 ---
 import TrustPage from '../layouts/TrustPage.astro';
+import EditorList from '../components/EditorList.astro';
+import { SITE } from '../lib/site';
 ---
 <TrustPage title="Editorial Policy" description="How FoodFantasy sources, verifies, corrects and publishes nutrition data." updated="2026-12-01">
+  {SITE.editors.length > 0 && (<><h2>Who is responsible</h2><p>These people review data before it is published and handle corrections:</p><EditorList /></>)}
   <h2>Accepted sources</h2>
   <p>We publish a value only if it comes from one of three source types, recorded on every page:</p>
   <ul>
     <li><strong>Official label:</strong> the nutrition panel printed on the product pack, or the manufacturer's own product page reproducing it.</li>
     <li><strong>Official menu:</strong> nutrition information published by a restaurant or quick-service chain for its own menu.</li>
-    <li><strong>Database:</strong> a published food-composition database from a recognised public or academic body.</li>
+    <li><strong>Database:</strong> a published food-composition database from a recognised public or academic body, such as the Indian Food Composition Tables (IFCT 2017) of ICMR-National Institute of Nutrition, cited on each page.</li>
   </ul>
   <p>We do not publish values estimated from recipes, photos, AI tools or third-party aggregators.</p>
   <h2>Verification</h2>
@@ -15,7 +18,7 @@ import TrustPage from '../layouts/TrustPage.astro';
   <h2>Duplicates and pack sizes</h2>
   <p>Different pack sizes of the same product appear on one page. If two sources disagree about the same product's per-100 g values, we publish neither until a person has resolved the conflict.</p>
   <h2>Calculated values</h2>
-  <p>Per-pack totals, values for servings the source does not print, macro energy shares and comparisons are calculated from the source's per-100 g values and are labelled as calculated.</p>
+  <p>Where a restaurant publishes values per serving only, we calculate per-100 g values from the declared serving weight and say so on the page. Per-pack totals, values for servings the source does not print, macro energy shares and comparisons are calculated from the source's per-100 g values and are labelled as calculated.</p>
   <h2>No health claims</h2>
   <p>We describe what is in a food. We do not make medical, weight-loss or fitness claims, and we do not label foods as "healthy" or "unhealthy".</p>
   <h2>Corrections</h2>

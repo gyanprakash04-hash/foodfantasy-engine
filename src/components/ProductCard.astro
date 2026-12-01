@@ -1,9 +1,17 @@
 ---
+import CategoryIcon from './CategoryIcon.astro';
 import { displayName, productPath, type Product } from '../lib/approved-data';
 interface Props { product: Product }
 const { product: p } = Astro.props;
 ---
-<a class="card" href={productPath(p)}>
-  <strong>{displayName(p)}</strong>
-  <small>{p.nutritionPer100g.energyKcal} kcal · {p.nutritionPer100g.proteinG} g protein per 100 g</small>
+<a class="card card-icon" href={productPath(p)}>
+  <CategoryIcon category={p.category} />
+  <span>
+    <strong>{displayName(p)}</strong>
+    <small>{Math.round(p.nutritionPer100g.energyKcal)} kcal · {p.nutritionPer100g.proteinG} g protein per 100 g</small>
+  </span>
 </a>
+<style>
+  .card-icon { display: flex; gap: 10px; align-items: flex-start; }
+  .card-icon :global(.cat-icon) { flex: none; color: var(--brand); margin-top: 2px; }
+</style>

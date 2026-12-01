@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { consolidateVariants, parseCsvToRawObjects, parseRfc4180Rows } from '../lib/normalizer';
+import { consolidateVariants, derivePer100gFromServing, parseCsvToRawObjects, parseRfc4180Rows } from '../lib/normalizer';
 import { runQualityGate } from '../lib/validator';
 import { enrichProduct } from '../lib/enrichment';
 import { runIngestion } from '../ingest';
@@ -222,5 +222,31 @@ describe('FoodFantasy Ingestion Pipeline', () => {
       expect(stats.approvedCount).toBe(0);
       expect(stats.quarantinedCount).toBe(1);
     });
+  });
+
+  it('derives per-100 g from per-serving values only when explicitly flagged', () => {
+    const raw = {
+      per100gDerived: true,
+      servingSizeG: 168,
+      nutritionPer100g: {},
+      nutritionPerServing: { energyKcal: 402.05, proteinG: 10.24, carbohydrateG: 56.54, totalFatG: 13.83 },
+    };
+    const out = derivePer100gFromServing(raw);
+    expect(out.nutritionPer100g).toEqual({ energyKcal: 239.32, proteinG: 6.1, carbohydrateG: 33.65, totalFatG: 8.23 });
+    // Not flagged -> untouched (schema will then reject the empty per-100 g block).
+    expect(derivePer100gFromServing({ ...raw, per100gDerived: undefined }).nutritionPer100g).toEqual({});
+    // Already has per-100 g -> never overwritten.
+    const withPer100 = { ...raw, nutritionPer100g: { energyKcal: 1 } };
+    expect(derivePer100gFromServing(withPer100).nutritionPer100g).toEqual({ energyKcal: 1 });
+  });
+
+  it('converts IFCT kJ energy to kcal and parses staple rows', () => {
+    const csv = [
+      'id,slug,brand,productName,category,servingSizeG,servingLabel,per100g.energyKj,per100g.proteinG,per100g.carbohydrateG,per100g.totalFatG,per100g.fiberG,sourceUrl,sourceType,sourceCitation,verifiedAt,status',
+      'ifct-test,test-grain,IFCT 2017,Test grain,staple-ingredients,100,100 g (edible portion),1000,10,60,2,5,https://example.com/ifct.pdf,database,Example citation text,2026-12-01,approved',
+    ].join('\n');
+    const [row] = parseCsvToRawObjects(csv);
+    expect((row.nutritionPer100g as Record<string, number>).energyKcal).toBe(239);
+    expect(row.sourceCitation).toBe('Example citation text');
   });
 });

@@ -12,7 +12,9 @@
     "dev": "astro dev",
     "build": "npm run ingest && astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "prelaunch": "tsx scripts/prelaunch-check.ts",
+    "source:mcdonalds-india": "tsx pipeline/sources/mcdonalds-india-2024/build.ts"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",

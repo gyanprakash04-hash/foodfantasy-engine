@@ -1,17 +1,67 @@
-// Single source of truth for site identity. Review every TODO before launch:
-// trust pages and schema.org Organization markup read from here.
+// Single source of truth for site identity. Trust pages and schema.org Organization markup
+// read from here. Fields set to null are rendered ONLY when filled in, so the site never
+// shows a placeholder name. `npm run prelaunch` fails until the required ones are set.
+
+export interface Editor {
+  /** Real full name, exactly as the person wants it published. */
+  name: string;
+  /** e.g. "Founder & Editor", "Data reviewer". */
+  role: string;
+  /** One or two factual sentences about relevant background. No invented credentials. */
+  bio: string;
+  /** Formal qualification, if any, e.g. "Registered Dietitian (IDA)". Leave out if none. */
+  credential?: string;
+  /** Public profile (LinkedIn, personal site) that confirms the person exists. */
+  profileUrl?: string;
+}
+
 export const SITE = {
   name: 'FoodFantasy',
   url: 'https://foodfantasy.in',
   tagline: 'Verified nutrition facts for Indian packaged foods and restaurant menus',
-  // TODO(owner): create this mailbox (or replace it) before launch. The Contact page shows it.
-  contactEmail: 'contact@foodfantasy.in',
-  // TODO(owner): legal name of the person or company that runs the site (shown on About/Terms).
-  operator: 'FoodFantasy',
-  // TODO(owner): jurisdiction for Terms of Use.
-  jurisdiction: 'India',
   locale: 'en_IN',
   lang: 'en-IN',
+
+  // ---- OWNER INPUT REQUIRED (see docs/LAUNCH-CHECKLIST.md) ----
+  contactEmail: 'contact@foodfantasy.in',
+  /** Set to true only after a test email to contactEmail has actually arrived in an inbox. */
+  contactEmailVerified: false,
+  publisher: {
+    /** 'Organization' for a company/firm, 'Person' for an individual publisher. */
+    type: 'Organization' as 'Organization' | 'Person',
+    /** Registered business name or the individual's full name. null = not yet provided. */
+    legalName: null as string | null,
+    /** City and state, e.g. "Pune, Maharashtra". Shown on Contact and in Organization markup. */
+    locality: null as string | null,
+    /** Year the publication started, e.g. 2026. */
+    foundingYear: null as number | null,
+  },
+  /** People accountable for the content. Keep empty until real people are named. */
+  editors: [] as Editor[],
+  jurisdiction: 'India',
 } as const;
 
+export const publisherName = () => SITE.publisher.legalName ?? SITE.name;
+
 export const absoluteUrl = (pathname: string) => new URL(pathname, SITE.url).href;
+
+export function organizationJsonLd(): Record<string, unknown> {
+  const p = SITE.publisher;
+  return JSON.parse(
+    JSON.stringify({
+      '@type': 'Organization',
+      '@id': `${SITE.url}/#org`,
+      name: SITE.name,
+      legalName: p.legalName ?? undefined,
+      url: `${SITE.url}/`,
+      logo: `${SITE.url}/favicon.svg`,
+      email: SITE.contactEmailVerified ? SITE.contactEmail : undefined,
+      foundingDate: p.foundingYear ? String(p.foundingYear) : undefined,
+      address: p.locality ? { '@type': 'PostalAddress', addressLocality: p.locality, addressCountry: 'IN' } : undefined,
+      publishingPrinciples: `${SITE.url}/editorial-policy/`,
+      employee: SITE.editors.length
+        ? SITE.editors.map((e) => ({ '@type': 'Person', name: e.name, jobTitle: e.role, url: e.profileUrl }))
+        : undefined,
+    })
+  );
+}

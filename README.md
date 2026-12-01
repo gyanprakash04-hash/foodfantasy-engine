@@ -15,11 +15,17 @@ Static Astro + TypeScript site of **source-verified** nutrition facts for Indian
 
 Drop verified batches into `pipeline/raw/` (JSON array or `;`/`,` CSV, header names as in `pipeline/__tests__/pipeline.test.ts`). Each record needs `sourceUrl`, `sourceType` (`official-label` | `official-menu` | `database`), `verifiedAt` (YYYY-MM-DD) and `status: "approved"`. Anything that fails goes to `src/data/quarantine/quarantine-report.json` with reasons. **Never add estimated values.** The repo ships with `pipeline/raw/` empty on purpose.
 
-## Cloudflare Pages settings
+## Deploying and launching
 
-- Framework preset: Astro. Build command: `npm run build`. Output directory: `dist`.
-- Environment variable **`NODE_VERSION=22.23.5`** (Astro 7 requires Node ≥ 22.23.4; `.nvmrc` is set too).
-- `src/data/approved` and `src/data/.approved-releases/` are **git-ignored**. CI rebuilds them from `pipeline/raw/` on every deploy, so no symlink ever travels through git.
+- Cloudflare Pages, custom domain, contact@ email routing, Search Console: **docs/DEPLOY.md**.
+- Owner details that must be filled before launch (`npm run prelaunch` checks them): **docs/LAUNCH-CHECKLIST.md**.
+- Data-entry templates for restaurant charts and IFCT 2017: **templates/README.md**.
+
+## Data sources in this repo
+
+| Batch | Source | Rows | Notes |
+| --- | --- | --- | --- |
+| `pipeline/raw/mcdonalds-india-2024.json` | [McDonald's India nutrition PDF](https://www.mcdonaldsindia.com/pdf/2024/nutrition-information.pdf) (West & South India) | 95 gram-weighted rows → 87 pages | Built by `npm run source:mcdonalds-india` from `pipeline/sources/mcdonalds-india-2024/extracted.tsv`. Every row checksum-matched against the PDF text. 2 rows held for apparent typos in the source (see `build.ts`). Drinks listed in ml are not included. |
 
 ## Changes vs. the original master prompt
 

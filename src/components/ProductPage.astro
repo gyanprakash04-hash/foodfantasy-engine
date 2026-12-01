@@ -2,9 +2,11 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ServingSizeSelector from './ServingSizeSelector.astro';
 import ProductCard from './ProductCard.astro';
+import CategoryIcon from './CategoryIcon.astro';
+import MacroBar from './MacroBar.astro';
 import {
   CATEGORY_LABEL, SECTION_LABEL, brandPath, displayName, isIndexable, productPath,
-  relatedFromBrand, sectionFor, type Product,
+  hasBrand, relatedFromBrand, sectionFor, type Product,
 } from '../lib/approved-data';
 import { formatDate } from '../lib/format';
 import { SITE, absoluteUrl } from '../lib/site';
@@ -27,62 +29,62 @@ const sourceLabel = {
   database: 'a published food-composition database',
 }[p.sourceType];
 
+const kc = (v: number) => Math.round(v);
+const gr = (v: number) => Math.round(v * 10) / 10;
+
 const title = `${name} Calories & Nutrition Facts (Per Serving & 100 g)`;
 const description =
-  `${name}: ${s.energyKcal} kcal, ${s.proteinG} g protein, ${s.carbohydrateG} g carbs and ${s.totalFatG} g fat per ${p.servingLabel}. ` +
-  `Per 100 g: ${n.energyKcal} kcal. Source-verified ${formatDate(p.verifiedAt)}.`;
+  `${name}: ${kc(s.energyKcal)} kcal, ${gr(s.proteinG)} g protein, ${gr(s.carbohydrateG)} g carbs and ${gr(s.totalFatG)} g fat per ${p.servingLabel}. ` +
+  `Per 100 g: ${kc(n.energyKcal)} kcal. Source-verified ${formatDate(p.verifiedAt)}.`;
 
-const g = (v?: number) => (v === undefined ? undefined : `${v} g`);
+const g = (v?: number) => (v === undefined ? undefined : `${gr(v)} g`);
 const nutrition = {
   '@type': 'NutritionInformation',
   servingSize: `${p.servingLabel}`,
-  calories: `${s.energyKcal} kcal`,
+  calories: `${kc(s.energyKcal)} kcal`,
   proteinContent: g(s.proteinG),
   carbohydrateContent: g(s.carbohydrateG),
   fatContent: g(s.totalFatG),
   saturatedFatContent: g(s.saturatedFatG),
   sugarContent: g(s.sugarsG),
   fiberContent: g(s.fiberG),
-  sodiumContent: s.sodiumMg === undefined ? undefined : `${s.sodiumMg} mg`,
+  sodiumContent: s.sodiumMg === undefined ? undefined : `${kc(s.sodiumMg)} mg`,
 };
 
+// Structured data: describe what the page really is (a nutrition reference page), never a
+// shoppable Product. Product markup without price/reviews only produces Search Console
+// warnings. MenuItem has no rich-result requirements and natively carries `nutrition`.
+const pageId = absoluteUrl(url);
 const entity =
   section === 'restaurant'
     ? {
         '@type': 'MenuItem',
-        '@id': `${absoluteUrl(url)}#item`,
+        '@id': `${pageId}#item`,
         name: p.productName,
         description: `${p.productName} from ${p.brand}`,
-        nutrition,
+        nutrition: { ...nutrition, '@id': `${pageId}#nutrition` },
         ...(p.isVegetarian === true ? { suitableForDiet: 'https://schema.org/VegetarianDiet' } : {}),
       }
     : {
-        '@type': 'Product',
-        '@id': `${absoluteUrl(url)}#product`,
-        name,
-        brand: { '@type': 'Brand', name: p.brand },
-        category: CATEGORY_LABEL[p.category],
-        additionalProperty: [
-          { '@type': 'PropertyValue', name: 'Energy per 100 g', value: n.energyKcal, unitText: 'kcal' },
-          { '@type': 'PropertyValue', name: 'Protein per 100 g', value: n.proteinG, unitCode: 'GRM' },
-          { '@type': 'PropertyValue', name: 'Carbohydrate per 100 g', value: n.carbohydrateG, unitCode: 'GRM' },
-          { '@type': 'PropertyValue', name: 'Total fat per 100 g', value: n.totalFatG, unitCode: 'GRM' },
-          { '@type': 'PropertyValue', name: 'Serving size', value: p.servingSizeG, unitCode: 'GRM' },
-        ],
+        ...nutrition,
+        '@id': `${pageId}#nutrition`,
+        name: `${name} nutrition per ${p.servingLabel}`,
       };
 
 const jsonLd = [
   {
     '@type': 'WebPage',
-    '@id': absoluteUrl(url),
-    url: absoluteUrl(url),
+    '@id': pageId,
+    url: pageId,
     name: title,
     description,
     dateModified: p.verifiedAt,
     isBasedOn: p.sourceUrl,
+    ...(p.sourceCitation ? { citation: p.sourceCitation } : {}),
     inLanguage: SITE.lang,
-    isPartOf: { '@type': 'WebSite', name: SITE.name, url: SITE.url },
-    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    isPartOf: { '@type': 'WebSite', '@id': `${SITE.url}/#website`, name: SITE.name, url: `${SITE.url}/` },
+    publisher: { '@id': `${SITE.url}/#org` },
+    about: { '@type': 'Thing', name },
     mainEntity: { '@id': entity['@id'] },
   },
   JSON.parse(JSON.stringify(entity)), // strips undefined fields
@@ -97,26 +99,27 @@ const jsonLd = [
   jsonLd={jsonLd}
   breadcrumbs={[
     { name: SECTION_LABEL[section], href: `/${section}/` },
-    { name: p.brand, href: brandPath(p.brand) },
+    ...(hasBrand(p) ? [{ name: p.brand, href: brandPath(p.brand) }] : []),
     { name: p.productName, href: url },
   ]}
 >
   <article>
-    <h1>{name} nutrition facts</h1>
+    <h1 class="title-icon"><CategoryIcon category={p.category} size={30} /> {name} nutrition facts</h1>
     <p class="lead">
-      A serving of {name} ({p.servingLabel}) has <strong>{s.energyKcal} kcal</strong>, {s.proteinG} g protein,
-      {s.carbohydrateG} g carbohydrate and {s.totalFatG} g fat. Per 100 g it provides {n.energyKcal} kcal.
+      Per {p.servingLabel}, {name} has <strong>{kc(s.energyKcal)} kcal</strong>, {gr(s.proteinG)} g protein,
+      {gr(s.carbohydrateG)} g carbohydrate and {gr(s.totalFatG)} g fat. Per 100 g it provides {kc(n.energyKcal)} kcal.
     </p>
     <p>
       <span class="pill">{CATEGORY_LABEL[p.category]}</span>
       {p.isVegetarian === true && <span class="pill" style="color:var(--veg)">● Vegetarian</span>}
       {p.isVegetarian === false && <span class="pill" style="color:var(--nonveg)">▲ Non-vegetarian</span>}
-      <a class="pill" href={brandPath(p.brand)}>More from {p.brand}</a>
+      {hasBrand(p) && <a class="pill" href={brandPath(p.brand)}>More from {p.brand}</a>}
     </p>
 
     <ServingSizeSelector product={p} />
 
     <h2>Where the calories come from</h2>
+    <MacroBar protein={c.macroEnergySharePct.protein} carbs={c.macroEnergySharePct.carbs} fat={c.macroEnergySharePct.fat} />
     <p>
       Based on per-100 g values, about <strong>{c.macroEnergySharePct.protein}%</strong> of energy from macronutrients comes
       from protein, <strong>{c.macroEnergySharePct.carbs}%</strong> from carbohydrate and
@@ -189,7 +192,10 @@ const jsonLd = [
     <p>
       Values on this page are reproduced from {sourceLabel}
       (<a href={p.sourceUrl} rel="nofollow noopener" target="_blank">view source</a>) and were last verified on
-      <time datetime={p.verifiedAt}>{formatDate(p.verifiedAt)}</time>. Pack sizes and per-serving figures not printed by the
+      <time datetime={p.verifiedAt}>{formatDate(p.verifiedAt)}</time>.
+      {p.sourceCitation && <> Citation: <cite>{p.sourceCitation}</cite>.</>}
+      {p.per100gDerived && <> The source publishes per-serving values only; the per-100 g column was calculated from them using the declared serving weight.</>}
+      Pack sizes and per-serving figures not printed by the
       source are calculated from the per-100 g values. Recipes change; always check the pack you buy.
       See our <a href="/editorial-policy/">editorial policy</a>.
     </p>
@@ -204,3 +210,8 @@ const jsonLd = [
     <p><a href="/tools/indian-thali-calculator/">Add {name} to the thali calculator →</a></p>
   </article>
 </BaseLayout>
+
+<style>
+  .title-icon { display: flex; gap: 10px; align-items: center; }
+  .title-icon :global(.cat-icon) { flex: none; color: var(--brand); }
+</style>

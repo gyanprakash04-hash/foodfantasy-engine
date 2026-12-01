@@ -1,0 +1,27 @@
+---
+/**
+ * Inline SVG category icons. We deliberately never show product/pack photos:
+ * pack artwork is the brand's copyright, and icons cost zero network requests.
+ */
+import type { ProductCategory } from '../../pipeline/schemas/product.schema';
+interface Props { category: ProductCategory; size?: number }
+const { category, size = 22 } = Astro.props;
+
+const paths: Record<ProductCategory, string> = {
+  // chips packet
+  'packaged-snacks': 'M7 3h10l-1 3 1 3-1 3 1 3-1 3 1 3H7l1-3-1-3 1-3-1-3 1-3-1-3z M10 10h4 M10 14h4',
+  // glass with straw
+  'dairy-beverages': 'M6 7h12l-1.5 13a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1z M14 7l2-4 M6.5 11h11',
+  // biscuit
+  'biscuits-bakery': 'M4 7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z M9 9h.01 M15 9h.01 M12 12h.01 M9 15h.01 M15 15h.01',
+  // burger
+  'qsr-menu': 'M4 10a8 5 0 0 1 16 0z M3 13h18 M4 16h16a0 0 0 0 1 0 0 3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z',
+  // bowl with steam
+  'cooked-meals': 'M3 12h18a9 7 0 0 1-18 0z M9 4c-1 1 1 2 0 4 M13 4c-1 1 1 2 0 4',
+  // capsule
+  'health-supplements': 'M8.5 15.5l7-7a3.5 3.5 0 0 0-5-5l-7 7a3.5 3.5 0 0 0 5 5z M7 7l5 5',
+  // wheat ear
+  'staple-ingredients': 'M12 21V8 M12 8c-2-1-3-3-2-5 2 1 3 3 2 5z M12 12c-2-1-4-1-5 1 2 1 4 1 5-1z M12 12c2-1 4-1 5 1-2 1-4 1-5-1z M12 16c-2-1-4-1-5 1 2 1 4 1 5-1z M12 16c2-1 4-1 5 1-2 1-4 1-5-1z',
+};
+---
+<svg class="cat-icon" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d={paths[category]} /></svg>

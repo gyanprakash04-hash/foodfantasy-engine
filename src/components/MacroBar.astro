@@ -1,0 +1,22 @@
+---
+/** Pure-CSS stacked bar of energy share from protein / carbohydrate / fat. No JS, no images. */
+interface Props { protein: number; carbs: number; fat: number }
+const { protein, carbs, fat } = Astro.props;
+const total = protein + carbs + fat || 1;
+const pct = (v: number) => `${((v / total) * 100).toFixed(1)}%`;
+---
+<div class="macro-bar" role="img" aria-label={`Energy from protein ${protein}%, carbohydrate ${carbs}%, fat ${fat}%`}>
+  <span class="m-p" style={`width:${pct(protein)}`}></span><span class="m-c" style={`width:${pct(carbs)}`}></span><span class="m-f" style={`width:${pct(fat)}`}></span>
+</div>
+<ul class="macro-legend">
+  <li><i class="m-p"></i>Protein {protein}%</li>
+  <li><i class="m-c"></i>Carbohydrate {carbs}%</li>
+  <li><i class="m-f"></i>Fat {fat}%</li>
+</ul>
+<style>
+  .macro-bar { display: flex; height: 14px; border-radius: 7px; overflow: hidden; background: var(--line); max-width: 520px; }
+  .macro-bar span { display: block; height: 100%; }
+  .macro-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; list-style: none; padding: 0; margin: 8px 0 0; font-size: .9rem; }
+  .macro-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: baseline; }
+  .m-p { background: #2f7d5b; } .m-c { background: #d39b2a; } .m-f { background: #c2552d; }
+</style>

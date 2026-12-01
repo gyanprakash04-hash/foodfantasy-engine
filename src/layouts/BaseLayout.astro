@@ -1,5 +1,5 @@
 ---
-import { SITE, absoluteUrl } from '../lib/site';
+import { SITE, absoluteUrl, organizationJsonLd } from '../lib/site';
 
 interface Crumb { name: string; href: string }
 interface Props {
@@ -18,7 +18,8 @@ const canonicalPath = Astro.props.canonicalPath ?? Astro.url.pathname;
 const canonical = absoluteUrl(canonicalPath);
 const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
 
-const graph: Record<string, unknown>[] = [...jsonLd];
+// The Organization node is on every page so `publisher: { '@id': …#org }` always resolves.
+const graph: Record<string, unknown>[] = [...jsonLd, organizationJsonLd()];
 if (breadcrumbs.length > 0) {
   graph.push({
     '@type': 'BreadcrumbList',
@@ -63,6 +64,7 @@ const ldJson = graph.length
         <nav aria-label="Primary">
           <a href="/packaged-foods/">Packaged Foods</a>
           <a href="/restaurant/">Restaurants</a>
+          <a href="/foods/">Staple Foods</a>
           <a href="/brands/">Brands</a>
           <a href="/tools/indian-thali-calculator/">Thali Calculator</a>
         </nav>

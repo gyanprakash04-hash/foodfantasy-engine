@@ -1,8 +1,8 @@
 ---
 import TrustPage from '../layouts/TrustPage.astro';
-import { SITE } from '../lib/site';
-// TODO(owner): add who runs the site (real names, relevant background, and photo if you wish).
-// Named, accountable people behind a nutrition site are a strong trust signal for both readers and search engines.
+import { SITE, publisherName } from '../lib/site';
+import EditorList from '../components/EditorList.astro';
+// The team section appears only once SITE.editors in src/lib/site.ts holds real people.
 ---
 <TrustPage title="About FoodFantasy" description={`What ${SITE.name} is, who it is for, and how it is built.`} updated="2026-12-01">
   <p>{SITE.name} is a reference for the nutrition content of foods people in India actually buy and eat: packaged snacks, biscuits, dairy and beverages, ready meals, and items on restaurant and quick-service menus.</p>
@@ -14,5 +14,6 @@ import { SITE } from '../lib/site';
     <li><strong>One page per product.</strong> Different pack sizes of the same product share one page, with a serving selector, so you never have to compare near-identical pages.</li>
   </ul>
   <p>Read the full <a href="/editorial-policy/">editorial policy</a>, or <a href="/contact/">contact us</a> to report an error.</p>
-  <p>{SITE.name} is operated by {SITE.operator}.</p>
+  {SITE.editors.length > 0 && (<><h2>Who runs {SITE.name}</h2><EditorList /></>)}
+  {SITE.publisher.legalName && <p>{SITE.name} is published by {publisherName()}{SITE.publisher.locality && <>, {SITE.publisher.locality}</>}{SITE.publisher.foundingYear && <>, since {SITE.publisher.foundingYear}</>}.</p>}
 </TrustPage>

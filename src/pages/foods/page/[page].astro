@@ -1,0 +1,12 @@
+---
+import type { GetStaticPaths } from 'astro';
+import ListingPage from '../../../components/ListingPage.astro';
+import { extraPageNumbers, paginateSection } from '../../../lib/approved-data';
+
+export const getStaticPaths = (() =>
+  extraPageNumbers('foods').map((n) => ({ params: { page: String(n) }, props: { n } }))) satisfies GetStaticPaths;
+
+const { n } = Astro.props;
+const page = paginateSection('foods', n);
+---
+<ListingPage section="foods" page={page} intro="Calories, protein, carbs, fat and fibre per 100 g for staple Indian foods and ingredients (cereals, pulses, vegetables, dairy), taken from published food-composition databases such as ICMR-NIN IFCT 2017." />

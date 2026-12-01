@@ -258,7 +258,10 @@ export function parseCsvToRawObjects(csvContent: string): Record<string, unknown
       const val = values[idx];
       if (val === undefined || val === '') return;
 
-      if (header.startsWith('per100g.')) {
+      if (header === 'per100g.energyKj') {
+        // IFCT publishes energy in kJ only. 1 kcal = 4.184 kJ (exact by definition).
+        nutritionPer100g.energyKcal = Math.round((Number(val) / 4.184) * 10) / 10;
+      } else if (header.startsWith('per100g.')) {
         nutritionPer100g[header.slice('per100g.'.length)] = Number(val);
       } else if (header.startsWith('perServing.')) {
         nutritionPerServing[header.slice('perServing.'.length)] = Number(val);
@@ -275,8 +278,8 @@ export function parseCsvToRawObjects(csvContent: string): Record<string, unknown
         });
       } else if (header === 'ingredients' || header === 'allergens') {
         flat[header] = val.split('|').map((s) => s.trim()).filter(Boolean);
-      } else if (header === 'isVegetarian') {
-        flat.isVegetarian = val.toLowerCase() === 'true';
+      } else if (header === 'isVegetarian' || header === 'per100gDerived') {
+        flat[header] = val.toLowerCase() === 'true';
       } else if (header === 'servingSizeG') {
         flat.servingSizeG = Number(val);
       } else {
@@ -290,4 +293,23 @@ export function parseCsvToRawObjects(csvContent: string): Record<string, unknown
     }
     return flat;
   });
+}
+
+/**
+ * Some restaurant charts publish per-serving values only. When a raw record explicitly sets
+ * `per100gDerived: true`, has NO per-100 g values, and has per-serving values plus a gram
+ * serving weight, compute per-100 g from them. Anything else is left untouched for the
+ * schema to accept or reject. Never guesses: millilitre servings are not convertible.
+ */
+export function derivePer100gFromServing(raw: Record<string, unknown>): Record<string, unknown> {
+  if (raw.per100gDerived !== true) return raw;
+  const per100 = raw.nutritionPer100g as Record<string, number> | undefined;
+  const perServing = raw.nutritionPerServing as Record<string, number> | undefined;
+  const grams = Number(raw.servingSizeG);
+  if ((per100 && Object.keys(per100).length > 0) || !perServing || !(grams > 0)) return raw;
+  const derived: Record<string, number> = {};
+  for (const [k, v] of Object.entries(perServing)) {
+    if (typeof v === 'number' && Number.isFinite(v)) derived[k] = Math.round((v * 100) / grams * 100) / 100;
+  }
+  return { ...raw, nutritionPer100g: derived };
 }

@@ -4,6 +4,7 @@ import { SITE } from '../lib/site';
 ---
 <TrustPage title="Contact" description={`How to reach ${SITE.name}, report a nutrition error or request a product.`} updated="2026-12-01">
   <p>Email: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p>
+  {SITE.publisher.legalName && <p>Publisher: {SITE.publisher.legalName}{SITE.publisher.locality && <>, {SITE.publisher.locality}, India</>}</p>}
   <h2>Report an error</h2>
   <p>Include the page link and a clear photo of the current nutrition panel (or a link to the brand's published nutrition information). We re-verify and update the page.</p>
   <h2>Request a product</h2>

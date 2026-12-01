@@ -65,11 +65,12 @@ export function getApprovedProducts(): Product[] {
 
 // ---------- routing ----------
 
-export type Section = 'packaged-foods' | 'restaurant';
+export type Section = 'packaged-foods' | 'restaurant' | 'foods';
 
 export const SECTION_LABEL: Record<Section, string> = {
   'packaged-foods': 'Packaged Foods',
   restaurant: 'Restaurant & QSR Menus',
+  foods: 'Staple Foods & Ingredients',
 };
 
 export const CATEGORY_LABEL: Record<ProductCategory, string> = {
@@ -79,10 +80,14 @@ export const CATEGORY_LABEL: Record<ProductCategory, string> = {
   'qsr-menu': 'Restaurant & QSR Menu',
   'cooked-meals': 'Ready Meals',
   'health-supplements': 'Health Supplements',
+  'staple-ingredients': 'Staple Foods & Ingredients',
 };
 
 export const sectionFor = (category: ProductCategory): Section =>
-  category === 'qsr-menu' ? 'restaurant' : 'packaged-foods';
+  category === 'qsr-menu' ? 'restaurant' : category === 'staple-ingredients' ? 'foods' : 'packaged-foods';
+
+/** Generic database foods (IFCT etc.) have no brand to browse by. */
+export const hasBrand = (p: { category: ProductCategory }) => p.category !== 'staple-ingredients';
 
 export const productPath = (p: { slug: string; category: ProductCategory }) =>
   `/${sectionFor(p.category)}/${p.slug}/`;
@@ -105,6 +110,7 @@ export function productsInSection(section: Section): Product[] {
 export function productsByBrand(): Map<string, { name: string; products: Product[] }> {
   const map = new Map<string, { name: string; products: Product[] }>();
   for (const p of getApprovedProducts()) {
+    if (!hasBrand(p)) continue;
     const key = brandSlug(p.brand);
     if (!key) continue;
     const entry = map.get(key) ?? { name: p.brand, products: [] };
@@ -118,7 +124,7 @@ export function productsByBrand(): Map<string, { name: string; products: Product
 /** Same brand + same category, excluding self. Deterministic order for stable HTML. */
 export function relatedFromBrand(p: Product, limit = 6): Product[] {
   return getApprovedProducts()
-    .filter((o) => o.slug !== p.slug && o.brand === p.brand)
+    .filter((o) => o.slug !== p.slug && hasBrand(p) && o.brand === p.brand)
     .sort((a, b) => Number(b.category === p.category) - Number(a.category === p.category) || a.slug.localeCompare(b.slug))
     .slice(0, limit);
 }
@@ -138,8 +144,10 @@ export function isIndexable(p: Product): boolean {
   return disclosure || optionalCount >= 2;
 }
 
-export const displayName = (p: Pick<Product, 'brand' | 'productName'>) =>
-  p.productName.toLowerCase().startsWith(p.brand.toLowerCase())
+export const displayName = (p: Pick<Product, 'brand' | 'productName' | 'category'>) =>
+  !hasBrand(p)
+    ? p.productName
+    : p.productName.toLowerCase().startsWith(p.brand.toLowerCase())
     ? p.productName.replace(/\s+/g, ' ')
     : `${p.brand} ${p.productName}`.replace(/\s+/g, ' ');
 

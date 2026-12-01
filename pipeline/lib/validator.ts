@@ -12,6 +12,8 @@ const CATEGORY_ATWATER_TOLERANCE: Record<ProductCategory, number> = {
   'cooked-meals': 0.16,
   'packaged-snacks': 0.20,
   'biscuits-bakery': 0.20,
+  // IFCT reports available carbohydrate (fibre excluded) and its own energy factors.
+  'staple-ingredients': 0.15,
 };
 
 export function runQualityGate(record: ProductRecord): ValidationOutcome {

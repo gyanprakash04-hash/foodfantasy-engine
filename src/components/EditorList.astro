@@ -1,0 +1,12 @@
+---
+import { SITE } from '../lib/site';
+---
+<ul class="editors">
+  {SITE.editors.map((e) => (
+    <li>
+      <strong>{e.profileUrl ? <a href={e.profileUrl} rel="me noopener">{e.name}</a> : e.name}</strong>, {e.role}{e.credential && <>, {e.credential}</>}
+      <br /><span class="muted">{e.bio}</span>
+    </li>
+  ))}
+</ul>
+<style>.editors { padding-left: 18px; } .editors li { margin-bottom: 10px; }</style>
