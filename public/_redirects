@@ -1,0 +1,28 @@
+# Retired comparison pages (cross-group pairs removed on 2026-12-02 by the food-group rule in
+# src/lib/food-groups.ts). Each goes to the product page of its first item with a 301, so the
+# URLs Google already knows keep their signals instead of turning into 404s.
+# Cloudflare Workers Static Assets reads this file from dist/. Never list a URL that still builds.
+/compare/aashirvaad-besan-vs-ladoo-usda/ /packaged-foods/aashirvaad-besan/ 301
+/compare/aashirvaad-besan-vs-organic-chana-dal/ /packaged-foods/aashirvaad-besan/ 301
+/compare/aashirvaad-organic-urad-dal-split-vs-papad-roasted-usda/ /packaged-foods/aashirvaad-organic-urad-dal-split/ 301
+/compare/amul-butter-vs-pure-milk-cheese-slice/ /packaged-foods/amul-butter/ 301
+/compare/barfi-usda-vs-hot-chocolate-cocoa-usda/ /foods/barfi-usda/ 301
+/compare/barfi-usda-vs-tea-with-milk-and-sugar-usda/ /foods/barfi-usda/ 301
+/compare/brown-rice-long-grain-cooked-usda-vs-puffed-rice-white-usda/ /foods/brown-rice-long-grain-cooked-usda/ 301
+/compare/chicken-fried-rice-usda-vs-rice-bran-oil-usda/ /foods/chicken-fried-rice-usda/ 301
+/compare/cinnamon-dalchini-ground-usda-vs-dal-cooked-lentils-usda/ /foods/cinnamon-dalchini-ground-usda/ 301
+/compare/coffee-with-milk-and-sugar-cafe-con-leche-usda-vs-plain-yogurt-curd-whole-milk-usda/ /foods/coffee-with-milk-and-sugar-cafe-con-leche-usda/ 301
+/compare/cottage-cheese-creamed-usda-vs-grilled-cheese-sandwich-white-bread-usda/ /foods/cottage-cheese-creamed-usda/ 301
+/compare/custard-egg-and-milk-usda-vs-hot-chocolate-cocoa-usda/ /foods/custard-egg-and-milk-usda/ 301
+/compare/custard-egg-and-milk-usda-vs-tea-with-milk-and-sugar-usda/ /foods/custard-egg-and-milk-usda/ 301
+/compare/egg-roll-meatless-fried-usda-vs-rolled-oats-dry-usda/ /foods/egg-roll-meatless-fried-usda/ 301
+/compare/egg-roll-meatless-fried-usda-vs-samosa-usda/ /foods/egg-roll-meatless-fried-usda/ 301
+/compare/firni-rice-pudding-usda-vs-fish-curry-with-rice-usda/ /foods/firni-rice-pudding-usda/ 301
+/compare/firni-rice-pudding-usda-vs-vegetable-curry-with-rice-usda/ /foods/firni-rice-pudding-usda/ 301
+/compare/greek-yogurt-plain-whole-milk-usda-vs-tea-with-milk-and-sugar-usda/ /foods/greek-yogurt-plain-whole-milk-usda/ 301
+/compare/idli-usda-vs-white-rice-long-grain-cooked-usda/ /foods/idli-usda/ 301
+/compare/kelloggs-oats-vs-maggi-2-minute-noodles-masala/ /packaged-foods/kelloggs-oats/ 301
+/compare/parboiled-rice-long-grain-cooked-usda-vs-puffed-rice-white-usda/ /foods/parboiled-rice-long-grain-cooked-usda/ 301
+/compare/puri-usda-vs-samosa-usda/ /foods/puri-usda/ 301
+/compare/rice-bran-oil-usda-vs-white-rice-long-grain-raw-usda/ /foods/rice-bran-oil-usda/ 301
+/compare/sesame-crunch-candy-usda-vs-sesame-seeds-til-whole-dried-usda/ /foods/sesame-crunch-candy-usda/ 301

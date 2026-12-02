@@ -89,6 +89,16 @@ const builtPairs = new Set(getComparePairs().map((x) => [x.a.slug, x.b.slug].sor
 for (const [a, b] of EXTRA_PAIRS) {
   if (!builtPairs.has([a, b].sort().join('|'))) errors.push(`EXTRA_PAIRS entry ${a} vs ${b} did not produce a comparison page`);
 }
+// Retired URLs in _redirects must not still build (the redirect would never fire) and must land on
+// a built page, so a removed comparison never becomes a 404 or a redirect chain.
+for (const line of (read('_redirects') ?? '').split('\n')) {
+  const t = line.trim();
+  if (!t || t.startsWith('#')) continue;
+  const [from, to, code] = t.split(/\s+/);
+  if (code !== '301') errors.push(`_redirects: ${from} must use 301`);
+  if (pageHtml(from)) errors.push(`_redirects: ${from} still builds, so its redirect would never fire`);
+  if (!pageHtml(to)) errors.push(`_redirects: target ${to} for ${from} was not built`);
+}
 
 // ---- Tools and guides: built, in the sitemap, and guides pass the anti-thin / anti-duplicate gate. ----
 for (const t of TOOLS) {
