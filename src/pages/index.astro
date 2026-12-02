@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import ProductCard from '../components/ProductCard.astro';
 import SiteSearch from '../components/SiteSearch.astro';
 import ThaliIllustration from '../components/home/ThaliIllustration.astro';
 import CategoryArt from '../components/home/CategoryArt.astro';
@@ -22,6 +21,10 @@ const chains = new Set(restaurant.map((p) => p.brand));
 const cities = new Set(outlets.map((o) => o.city));
 const localities = new Set(outlets.map((o) => `${o.city_slug}/${o.locality_slug}`));
 const n = (v: number) => v.toLocaleString('en-IN');
+// Each approved record lives in exactly one section, so the three counts must add up to the total.
+if (staples.length + packaged.length + restaurant.length !== all.length) {
+  throw new Error(`Homepage counts overlap or miss records: ${staples.length} + ${packaged.length} + ${restaurant.length} != ${all.length}`);
+}
 
 // ---- Sample thali: every number below is computed from approved USDA FoodData Central records. ----
 // The build fails (bySlug throws) if any of these records disappears.
@@ -33,6 +36,10 @@ const THALI = [
 ].map((x) => ({ ...x, p: bySlug(x.slug) }));
 const sum = (k: 'energyKcal' | 'proteinG' | 'carbohydrateG' | 'totalFatG' | 'fiberG') =>
   THALI.reduce((acc, x) => acc + ((x.p.nutritionPer100g[k] ?? 0) * x.grams) / 100, 0);
+const perItem = THALI.map((x) => ({
+  ...x,
+  kcal: Math.round((x.p.nutritionPer100g.energyKcal * x.grams) / 100),
+}));
 const thali = {
   kcal: Math.round(sum('energyKcal')),
   protein: Math.round(sum('proteinG')),
@@ -97,7 +104,7 @@ const shortName = (p: Parameters<typeof displayName>[0] & { brand: string }) => 
   return p.brand === 'USDA FoodData Central' ? d.replace(/\s*\([^)]*\)/g, '').trim() : d;
 };
 
-const latest = [...all].sort((a, b) => b.verifiedAt.localeCompare(a.verifiedAt) || a.slug.localeCompare(b.slug)).slice(0, 8);
+const latest = [...all].sort((a, b) => b.verifiedAt.localeCompare(a.verifiedAt) || a.slug.localeCompare(b.slug)).slice(0, 8); // 6–8 newest keeps this block level with Popular comparisons
 const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.length - a[1].products.length).slice(0, 24);
 ---
 <BaseLayout
@@ -123,8 +130,11 @@ const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.len
       <p class="eyebrow">Verified nutrition for Indian food</p>
       <h1 class="hero-title">Indian Food Nutrition, <em>Made Simple.</em></h1>
       <p class="hero-lede">
-        Calories and macros for {n(all.length)} staples, packaged foods and restaurant dishes, each one taken from an
-        official label, a brand's published menu chart or USDA FoodData Central, never estimated.
+        Calories and macros from official labels, brands' published menu charts and USDA FoodData Central, never estimated.
+      </p>
+      <p class="hero-count">
+        <strong>{n(all.length)} unique verified food &amp; menu items</strong>, each counted once:
+        <a href="/foods/">{n(staples.length)} staples</a> + <a href="/packaged-foods/">{n(packaged.length)} packaged foods</a> + <a href="/restaurant/">{n(restaurant.length)} restaurant dishes</a>.
       </p>
       <SiteSearch size="lg" />
       <div class="pills" aria-label="Popular searches">
@@ -134,7 +144,8 @@ const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.len
     </div>
 
     <figure class="hero-visual">
-      <a href={toolPath('indian-thali-calculator')} class="thali-wrap" aria-label="Open the thali calculator">
+      <a href={toolPath('indian-thali-calculator')} class="thali-wrap" aria-label="Open the thali calculator"
+        data-thali={JSON.stringify(THALI.map((x) => [x.slug, x.grams]))} data-thali-totals={JSON.stringify([thali.kcal, thali.protein, thali.carbs, thali.fat])}>
         <ThaliIllustration />
         <span class="badge badge-kcal"><strong>{n(thali.kcal)}</strong> kcal</span>
         <span class="badge badge-protein"><strong>{thali.protein} g</strong> protein</span>
@@ -143,9 +154,10 @@ const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.len
       </a>
       <figcaption>
         <span class="cap-title">Sample Thali • USDA FDC Reference</span>
-        <span class="cap-items">
-          {THALI.map((x, i) => <>{i > 0 && ' · '}<a href={productPath(x.p)}>{x.label} {x.grams} g</a></>)}
-        </span>
+        <ul class="cap-items" aria-label="Sample thali breakdown">
+          {perItem.map((x) => <li><a href={productPath(x.p)}>{x.label}</a> <span>{x.grams} g · {x.kcal} kcal</span></li>)}
+        </ul>
+        <span class="cap-note">Totals above = sum of these {THALI.length} USDA records at the weights shown, computed when the site is built.</span>
       </figcaption>
     </figure>
   </section>
@@ -190,36 +202,75 @@ const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.len
   </section>
 
   {FEATURED.length > 0 && (
-    <section>
+    <section class="compare-block" aria-labelledby="cmp-h">
       <div class="section-head">
-        <h2>Popular comparisons</h2>
+        <h2 id="cmp-h">Popular comparisons</h2>
         <a href="/compare/">All {n(pairs.length)} comparisons →</a>
       </div>
-      <ul class="vs-grid">
-        {FEATURED.map((x) => (
-          <li>
-            <a class="vs-card" href={`/compare/${x.slug}/`}>
-              <strong title={pairTitle(x)}>{shortName(x.a)} <span class="vs-word">vs</span> {shortName(x.b)}</strong>
-              <span class="vs-nums">
-                <span>{Math.round(x.a.nutritionPer100g.energyKcal)} <small>kcal</small></span>
-                <span class="vs">vs</span>
-                <span>{Math.round(x.b.nutritionPer100g.energyKcal)} <small>kcal</small></span>
-                <small class="per">per 100 g</small>
-              </span>
-            </a>
-          </li>
-        ))}
-      </ul>
+      <p class="muted section-sub">Pick a match-up to see it side by side, per 100 g, straight from each item's source.</p>
+      <div class="cmp" data-cmp>
+        <div class="cmp-tabs" role="tablist" aria-label="Choose a comparison">
+          {FEATURED.map((x, i) => (
+            <button type="button" role="tab" id={`cmp-tab-${i}`} aria-controls={`cmp-panel-${i}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>
+              {shortName(x.a)} <span class="vs-word">vs</span> {shortName(x.b)}
+            </button>
+          ))}
+        </div>
+        {FEATURED.map((x, i) => {
+          const rows = [
+            { k: 'Calories', u: 'kcal', a: x.a.nutritionPer100g.energyKcal, b: x.b.nutritionPer100g.energyKcal, d: 0 },
+            { k: 'Protein', u: 'g', a: x.a.nutritionPer100g.proteinG, b: x.b.nutritionPer100g.proteinG, d: 1 },
+            { k: 'Carbs', u: 'g', a: x.a.nutritionPer100g.carbohydrateG, b: x.b.nutritionPer100g.carbohydrateG, d: 1 },
+            { k: 'Fat', u: 'g', a: x.a.nutritionPer100g.totalFatG, b: x.b.nutritionPer100g.totalFatG, d: 1 },
+          ];
+          const f = (v: number, d: number) => (d ? String(Math.round(v * 10) / 10) : String(Math.round(v)));
+          const w = (v: number, m: number) => `${m > 0 ? Math.max(2, Math.round((v / m) * 100)) : 0}%`;
+          return (
+            <div class="cmp-panel" role="tabpanel" id={`cmp-panel-${i}`} aria-labelledby={`cmp-tab-${i}`} hidden={i !== 0}>
+              <div class="cmp-names">
+                <a href={productPath(x.a)} class="cmp-a">{shortName(x.a)}</a>
+                <span class="vs-word">vs</span>
+                <a href={productPath(x.b)} class="cmp-b">{shortName(x.b)}</a>
+              </div>
+              <table class="cmp-table">
+                <caption class="visually-hidden">{pairTitle(x)}, per 100 g</caption>
+                <tbody>
+                  {rows.map((r) => {
+                    const m = Math.max(r.a, r.b);
+                    return (
+                      <tr>
+                        <td class="num"><span class="bar bar-a" style={`--w:${w(r.a, m)}`}></span><b>{f(r.a, r.d)}</b> {r.u}</td>
+                        <th scope="row">{r.k}</th>
+                        <td><span class="bar bar-b" style={`--w:${w(r.b, m)}`}></span><b>{f(r.b, r.d)}</b> {r.u}</td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+              <a class="cmp-cta" href={`/compare/${x.slug}/`}>Full comparison with sugar, fibre, sodium and sources →</a>
+            </div>
+          );
+        })}
+      </div>
     </section>
   )}
 
   {latest.length > 0 && (
-    <section>
+    <section aria-labelledby="rv-h">
       <div class="section-head">
-        <h2>Recently verified</h2>
-        <a href="/packaged-foods/">Packaged foods ({n(packaged.length)}) →</a>
+        <h2 id="rv-h">Recently verified</h2>
+        <span class="view-all">View all verified foods → <a href="/foods/">Staples</a> · <a href="/packaged-foods/">Packaged</a> · <a href="/restaurant/">Restaurants</a></span>
       </div>
-      <ul class="grid">{latest.map((p) => <li><ProductCard product={p} /></li>)}</ul>
+      <ul class="rv-list">
+        {latest.map((p) => (
+          <li>
+            <a href={productPath(p)}>
+              <span class="rv-name">{shortName(p)}</span>
+              <span class="rv-meta">{Math.round(p.nutritionPer100g.energyKcal)} kcal · {Math.round(p.nutritionPer100g.proteinG * 10) / 10} g protein <small>/100 g</small></span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </section>
   )}
 
@@ -233,6 +284,28 @@ const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.len
     </section>
   )}
 </BaseLayout>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-cmp]')) {
+    const tabs = [...root.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+    const select = (i: number, focus = false) => {
+      tabs.forEach((t, j) => {
+        const on = i === j;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')!)!.hidden = !on;
+      });
+      if (focus) tabs[i].focus();
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => select(i));
+      t.addEventListener('keydown', (e) => {
+        const d = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
+        if (d) { e.preventDefault(); select((i + d + tabs.length) % tabs.length, true); }
+      });
+    });
+  }
+</script>
 
 <style>
   .hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 40px; align-items: center; padding-block: 24px 16px; }
@@ -257,7 +330,39 @@ const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.len
   .badge-protein strong { color: var(--brand); }
   figcaption { text-align: center; margin-top: 14px; font-size: .85rem; color: var(--muted); }
   .cap-title { display: block; font-weight: 600; color: var(--fg); letter-spacing: .02em; }
-  figcaption a { color: var(--muted); }
+  .cap-items { list-style: none; padding: 0; margin: 6px 0 4px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; }
+  .cap-items span { font-variant-numeric: tabular-nums; }
+  .cap-note { display: block; font-size: .78rem; max-width: 40ch; margin-inline: auto; }
+  figcaption a { color: var(--fg); }
+  .hero-count { margin: 0 0 22px; font-size: .95rem; color: var(--muted); max-width: 56ch; }
+  .hero-count strong { color: var(--fg); }
+  .hero-count a { color: var(--fg); text-decoration-color: var(--line); }
+
+  .section-sub { margin: 6px 0 0; }
+  .cmp { margin-top: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px; display: grid; grid-template-columns: minmax(220px, .8fr) minmax(0, 1.2fr); gap: 20px; }
+  .cmp-tabs { display: flex; flex-direction: column; gap: 6px; }
+  .cmp-tabs button { text-align: left; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); padding: 10px 12px; font-size: .92rem; line-height: 1.3; color: var(--fg); }
+  .cmp-tabs button[aria-selected='true'] { border-color: var(--brand); background: var(--panel); font-weight: 600; box-shadow: inset 3px 0 0 var(--brand); }
+  .cmp-panel { display: flex; flex-direction: column; gap: 12px; }
+  .cmp-panel[hidden] { display: none; }
+  .cmp-names { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; font-family: var(--serif); font-size: 1.2rem; line-height: 1.25; }
+  .cmp-names a { color: var(--fg); text-decoration: none; }
+  .cmp-a { text-align: right; } .cmp-a::after, .cmp-b::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin: 0 6px; vertical-align: middle; }
+  .cmp-a::after { background: var(--accent); } .cmp-b::before { background: var(--brand); }
+  .cmp-table { table-layout: fixed; }
+  .cmp-table th { text-align: center; width: 84px; color: var(--muted); font-weight: 500; font-size: .85rem; }
+  .cmp-table td { position: relative; font-variant-numeric: tabular-nums; padding-block: 10px; }
+  .cmp-table td b { position: relative; font-family: var(--serif); font-size: 1.1rem; }
+  .bar { position: absolute; top: 50%; height: 22px; transform: translateY(-50%); width: var(--w); border-radius: 6px; opacity: .16; }
+  .bar-a { right: 0; background: var(--accent); } .bar-b { left: 0; background: var(--brand); }
+  .cmp-cta { font-weight: 600; text-decoration: none; }
+
+  .view-all { font-size: .92rem; color: var(--muted); }
+  .rv-list { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; border-top: 1px solid var(--line); }
+  .rv-list a { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 11px 2px; border-bottom: 1px solid var(--line); color: var(--fg); text-decoration: none; }
+  .rv-list a:hover .rv-name { color: var(--brand); }
+  .rv-name { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .rv-meta { flex: none; font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 
   .trust { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 40px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
   .trust-item { display: flex; gap: 12px; padding: 20px; }
@@ -280,15 +385,7 @@ const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.len
   .cat-body small { display: block; margin-top: 4px; color: var(--muted); font-size: .9rem; line-height: 1.4; }
   .cat-arrow { position: absolute; right: 16px; bottom: 16px; color: var(--brand); }
 
-  .vs-grid { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
-  .vs-card { display: flex; flex-direction: column; gap: 10px; height: 100%; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; color: var(--fg); text-decoration: none; }
-  .vs-card:hover { border-color: var(--brand); }
-  .vs-card > strong { font-weight: 600; line-height: 1.35; }
-  .vs-nums { display: flex; align-items: baseline; gap: 10px; font-family: var(--serif); font-size: 1.3rem; margin-top: auto; flex-wrap: wrap; }
-  .vs-nums small { font-family: system-ui, sans-serif; font-size: .75rem; color: var(--muted); }
   .vs-word { color: var(--accent); font-style: italic; font-weight: 400; }
-  .vs-nums .vs { font-size: .85rem; color: var(--accent); font-style: italic; }
-  .vs-nums .per { margin-left: auto; }
 
   .brand-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
   .brand-list a { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); text-decoration: none; color: var(--fg); font-size: .9rem; }
@@ -300,14 +397,43 @@ const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.len
     .trust-item:nth-child(3) { border-left: 0; }
     .trust-item:nth-child(n + 3) { border-top: 1px solid var(--line); }
     .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cmp { grid-template-columns: 1fr; }
+    .cmp-tabs { flex-direction: row; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+    .cmp-tabs button { flex: none; width: 210px; white-space: normal; font-size: .85rem; }
   }
   @media (max-width: 560px) {
-    .trust { grid-template-columns: 1fr; }
-    .trust-item + .trust-item { border-left: 0; border-top: 1px solid var(--line); }
-    .cat-grid { grid-template-columns: 1fr; }
-    .thali-wrap { max-width: 320px; }
-    .badge { font-size: .78rem; padding: 5px 10px; }
-    .badge strong { font-size: .9rem; }
+    .hero { gap: 18px; padding-block: 8px 0; }
+    .eyebrow { margin-bottom: 8px; font-size: .72rem; }
+    .hero-title { font-size: 2.15rem; margin-bottom: 12px; }
+    .hero-lede { font-size: 1rem; margin-bottom: 8px; }
+    .hero-count { font-size: .88rem; margin-bottom: 16px; }
+    .pills { gap: 6px; margin-top: 12px; }
+    .pills-label { flex-basis: 100%; }
+    .pill-link { padding: 5px 11px; font-size: .85rem; }
+    .thali-wrap { max-width: 280px; }
+    .badge { font-size: .75rem; padding: 4px 9px; }
+    .badge strong { font-size: .88rem; }
     .badge-kcal { left: 0; } .badge-carbs { left: 0; } .badge-protein { right: 0; } .badge-fat { right: 0; }
+    figcaption { margin-top: 8px; }
+    .trust { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 24px; }
+    .trust-item { flex-direction: column; gap: 6px; padding: 12px; }
+    .trust-icon { width: 32px; height: 32px; } .trust-icon svg { width: 18px; height: 18px; }
+    .trust-item strong { font-size: .95rem; }
+    .trust-item p { font-size: .8rem; }
+    .section-head { margin-top: 32px; }
+    .section-head h2 { font-size: 1.4rem; }
+    .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+    .cat-card { border-radius: 12px; }
+    .cat-body { padding: 10px 12px 12px; }
+    .cat-body strong { font-size: 1.02rem; }
+    .cat-body small { font-size: .78rem; }
+    .cat-arrow { display: none; }
+    .cmp { padding: 12px; gap: 12px; }
+    .cmp-names { font-size: 1rem; }
+    .cmp-table th { width: 64px; }
+    .rv-list { grid-template-columns: 1fr; }
+    .rv-list a { padding-block: 9px; flex-direction: column; align-items: flex-start; gap: 2px; }
+    .rv-name { white-space: normal; }
+    .rv-meta { font-size: .8rem; }
   }
 </style>

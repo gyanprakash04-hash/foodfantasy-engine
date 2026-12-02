@@ -144,6 +144,27 @@ for (const [, href] of home.matchAll(/href="(\/[^"#?]*)"/g)) {
   const target = href.endsWith('/') ? path.join(href, 'index.html') : href;
   if (!read(target)) errors.push(`homepage links to ${href}, which was not built`);
 }
+// Hero sample thali: recompute the badge totals from the approved records named on the page.
+const thaliAttr = home.match(/data-thali="([^"]+)"/)?.[1];
+const totalsAttr = home.match(/data-thali-totals="([^"]+)"/)?.[1];
+if (!thaliAttr || !totalsAttr) errors.push('homepage sample thali is missing its data-thali breakdown');
+else {
+  const unq = (v: string) => JSON.parse(v.replace(/&quot;/g, '"').replace(/&#34;/g, '"'));
+  const items: Array<[string, number]> = unq(thaliAttr);
+  const shown: number[] = unq(totalsAttr);
+  const t = [0, 0, 0, 0];
+  for (const [slug, g] of items) {
+    const f = path.join('src/data/approved', `${slug}.json`);
+    if (!fs.existsSync(f)) { errors.push(`sample thali uses ${slug}, which is not an approved record`); continue; }
+    const n = JSON.parse(fs.readFileSync(f, 'utf-8')).nutritionPer100g;
+    [n.energyKcal, n.proteinG, n.carbohydrateG, n.totalFatG].forEach((v: number, i: number) => (t[i] += (v * g) / 100));
+  }
+  const want = t.map(Math.round);
+  if (want.join() !== shown.join()) errors.push(`sample thali totals ${shown.join('/')} do not match the records (${want.join('/')})`);
+  const badge = (re: RegExp) => Number(home.match(re)?.[1]?.replace(/,/g, ''));
+  const onPage = [badge(/badge-kcal"[^>]*><strong[^>]*>([\d,]+)</), badge(/badge-protein"[^>]*><strong[^>]*>(\d+) g/), badge(/badge-carbs"[^>]*><strong[^>]*>(\d+) g/), badge(/badge-fat"[^>]*><strong[^>]*>(\d+) g/)];
+  if (onPage.join() !== want.join()) errors.push(`sample thali badges ${onPage.join('/')} differ from computed ${want.join('/')}`);
+}
 if (!read('data/search-index.json')) errors.push('dist/data/search-index.json (site search) is missing');
 if (mainSitemapPaths.includes('/search/')) errors.push('/search/ (noindex) leaked into the sitemap');
 
