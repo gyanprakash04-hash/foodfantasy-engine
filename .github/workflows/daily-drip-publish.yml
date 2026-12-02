@@ -1,6 +1,6 @@
 name: Daily directory drip publish
 
-# Promotes up to 30 of the best-scoring draft outlets per day and commits the new
+# Promotes up to 60 of the best-scoring draft outlets per day and commits the new
 # src/data/directory/approved/*.json. Cloudflare Pages then rebuilds from that commit.
 # The runner has no SQLite DB, so state is rebuilt from the committed exports (what is
 # already live) plus the committed verified batches in pipeline/raw/directory/.
@@ -18,7 +18,7 @@ on:
       publish_limit:
         description: 'Max drafts to publish in this run'
         required: false
-        default: '30'
+        default: '60'
 
 permissions:
   contents: write
@@ -48,8 +48,8 @@ jobs:
 
       - name: Rebuild state, publish drip, export
         env:
-          # push: validate + refresh only (0 new); schedule: 30; manual: the input.
-          LIMIT: ${{ github.event_name == 'push' && '0' || github.event.inputs.publish_limit || '30' }}
+          # push: validate + refresh only (0 new); schedule: 60 (inside the 50-75/day band); manual: the input.
+          LIMIT: ${{ github.event_name == 'push' && '0' || github.event.inputs.publish_limit || '60' }}
           STRICT: ${{ github.event_name == 'push' && '--strict' || '' }}
         run: |
           python3 scripts/pseo_food_pipeline.py \

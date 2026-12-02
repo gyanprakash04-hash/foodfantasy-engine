@@ -4,6 +4,7 @@
     python3 scripts/fetch_osm_outlets.py                       # query Overpass, write the CSV
     python3 scripts/fetch_osm_outlets.py --snapshot-out pipeline/sources/osm/osm-metro-batch1.snapshot.json
     python3 scripts/fetch_osm_outlets.py --from-snapshot pipeline/sources/osm/osm-metro-batch1.snapshot.json
+    python3 scripts/fetch_osm_outlets.py --batch metro-batch2 --from-snapshot pipeline/sources/osm/osm-metro-batch2.snapshot.json
 
 Then: python3 scripts/pseo_food_pipeline.py --ingest pipeline/raw/directory/osm-metro-batch1.csv --publish-limit 30 --export
 
@@ -44,7 +45,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pseo_food_pipeline import normalize_phone  # noqa: E402  (same rule the ingest applies)
 
 CUISINES_FILE = ROOT / "src" / "data" / "directory" / "cuisines.json"
-DEFAULT_OUT = ROOT / "pipeline" / "raw" / "directory" / "osm-metro-batch1.csv"
+RAW_DIR = ROOT / "pipeline" / "raw" / "directory"
 TEMPLATE = ROOT / "pipeline" / "raw" / "directory" / "_template-outlets.csv"
 OVERPASS = "https://overpass-api.de/api/interpreter"
 USER_AGENT = "FoodFantasyDirectory/1.0 (+https://foodfantasy.in)"
@@ -67,6 +68,59 @@ LOCALITIES: list[dict[str, Any]] = [
      "osm": "way/300718053", "boundary": "way/300718053", "lat": 19.0583358, "lon": 72.8302669, "radius_km": 1.2, "match": ["bandra"],
      "bbox": (19.0405971, 72.8182339, 19.0816220, 72.8413455)},
 ]
+
+# Batch 2 (2026-12-02): 18 metro localities. Centres are the locality's OSM place / boundary element
+# (or, where OSM has no place for a commercial hub, the named landmark element noted below).
+LOCALITIES_BATCH2: list[dict[str, Any]] = [
+    # Delhi-NCR
+    {"key": "hauz-khas", "locality": "Hauz Khas", "city": "New Delhi", "state": "Delhi",
+     "osm": "node/332002754", "lat": 28.5536023, "lon": 77.1948144, "radius_km": 1.0, "match": ["hauz khas"]},
+    {"key": "saket", "locality": "Saket", "city": "New Delhi", "state": "Delhi",
+     "osm": "relation/3662630", "lat": 28.5244107, "lon": 77.2137253, "radius_km": 1.0, "match": ["saket"]},
+    {"key": "rajouri-garden", "locality": "Rajouri Garden", "city": "New Delhi", "state": "Delhi",
+     "osm": "relation/3546537", "lat": 28.6451121, "lon": 77.1239332, "radius_km": 1.0, "match": ["rajouri"]},
+    {"key": "sector-18-noida", "locality": "Sector 18", "city": "Noida", "state": "Uttar Pradesh",
+     "osm": "relation/19397973", "lat": 28.5705399, "lon": 77.3228931, "radius_km": 0.6, "match": ["sector 18", "sector-18", "atta"]},
+    # DLF Cyber Hub is a retail complex, not an OSM place: centre = its landuse=retail way.
+    {"key": "cyber-hub", "locality": "Cyber Hub", "city": "Gurugram", "state": "Haryana",
+     "osm": "way/1449268449", "lat": 28.4951011, "lon": 77.0885127, "radius_km": 0.5, "match": ["cyber", "sector 24", "sector 25", "dlf phase 2", "dlf phase ii"]},
+    {"key": "sector-29-gurugram", "locality": "Sector 29", "city": "Gurugram", "state": "Haryana",
+     "osm": "relation/3585181", "lat": 28.4669197, "lon": 77.0671306, "radius_km": 0.8, "match": ["sector 29", "sector-29"],
+     "bbox": (28.4580915, 77.0574099, 28.4780640, 77.0741115)},
+    # Bengaluru
+    {"key": "hsr-layout", "locality": "HSR Layout", "city": "Bengaluru", "state": "Karnataka",
+     "osm": "relation/17168010", "lat": 12.9116225, "lon": 77.6388622, "radius_km": 1.5, "match": ["hsr"],
+     "bbox": (12.9011320, 77.6236224, 12.9262660, 77.6610760)},
+    {"key": "whitefield", "locality": "Whitefield", "city": "Bengaluru", "state": "Karnataka",
+     "osm": "relation/19883364", "lat": 12.9696365, "lon": 77.7497448, "radius_km": 1.5, "match": ["whitefield"]},
+    {"key": "jayanagar", "locality": "Jayanagar", "city": "Bengaluru", "state": "Karnataka",
+     "osm": "node/429853334", "lat": 12.9292731, "lon": 77.5824229, "radius_km": 1.5, "match": ["jayanagar", "jaya nagar"]},
+    # MG Road is a street, not an OSM place: centre = Mahatma Gandhi Road metro station.
+    {"key": "mg-road", "locality": "MG Road", "city": "Bengaluru", "state": "Karnataka",
+     "osm": "node/6400857554", "lat": 12.9755264, "lon": 77.6067902, "radius_km": 0.8,
+     "match": ["mg road", "m.g. road", "m g road", "mahatma gandhi", "brigade", "church street", "residency", "ashok nagar", "shanthala", "museum road", "st marks", "st. marks"]},
+    # Mumbai
+    {"key": "andheri-west", "locality": "Andheri West", "city": "Mumbai", "state": "Maharashtra",
+     "osm": "node/884364390", "lat": 19.1172495, "lon": 72.8339680, "radius_km": 1.2, "match": ["andheri"]},
+    {"key": "colaba", "locality": "Colaba", "city": "Mumbai", "state": "Maharashtra",
+     "osm": "node/1640184983", "lat": 18.9150910, "lon": 72.8259691, "radius_km": 1.0, "match": ["colaba"]},
+    {"key": "powai", "locality": "Powai", "city": "Mumbai", "state": "Maharashtra",
+     "osm": "node/4759418251", "lat": 19.1187195, "lon": 72.9073476, "radius_km": 1.5, "match": ["powai", "hiranandani"]},
+    {"key": "lower-parel", "locality": "Lower Parel", "city": "Mumbai", "state": "Maharashtra",
+     "osm": "node/674751026", "lat": 19.0029881, "lon": 72.8303219, "radius_km": 1.0, "match": ["parel", "kamala"]},
+    # Hyderabad
+    {"key": "jubilee-hills", "locality": "Jubilee Hills", "city": "Hyderabad", "state": "Telangana",
+     "osm": "node/2926946740", "lat": 17.4308362, "lon": 78.4102882, "radius_km": 1.2, "match": ["jubilee"]},
+    {"key": "madhapur", "locality": "Madhapur", "city": "Hyderabad", "state": "Telangana",
+     "osm": "node/349267516", "lat": 17.4408924, "lon": 78.3916304, "radius_km": 1.2, "match": ["madhapur", "hitech", "hi-tech", "hitec"]},
+    # Pune
+    {"key": "koregaon-park", "locality": "Koregaon Park", "city": "Pune", "state": "Maharashtra",
+     "osm": "node/9121850286", "lat": 18.5377173, "lon": 73.8929915, "radius_km": 1.0, "match": ["koregaon"]},
+    {"key": "viman-nagar", "locality": "Viman Nagar", "city": "Pune", "state": "Maharashtra",
+     "osm": "node/12866376980", "lat": 18.5703877, "lon": 73.9133336, "radius_km": 1.0, "match": ["viman"]},
+]
+
+BATCHES: dict[str, list[dict[str, Any]]] = {"metro-batch1": LOCALITIES, "metro-batch2": LOCALITIES_BATCH2}
 
 AMENITY_TYPE = {"restaurant": "restaurant", "cafe": "cafe", "fast_food": "fast_food"}
 CLOSED_KEYS = ("disused", "abandoned", "was:amenity", "disused:amenity", "demolished", "razed", "end_date")
@@ -257,9 +311,9 @@ def load_snapshot(path: Path) -> tuple[list[dict[str, Any]], str]:
     return els, snap["retrieved_at"]
 
 
-def build_rows(elements: list[dict[str, Any]], retrieved: str) -> list[dict[str, Any]]:
+def build_rows(elements: list[dict[str, Any]], retrieved: str, locs: list[dict[str, Any]] | None = None) -> list[dict[str, Any]]:
     cmap = cuisine_map()
-    by_key = {l["key"]: l for l in LOCALITIES}
+    by_key = {l["key"]: l for l in (locs or LOCALITIES)}
     rows, seen = [], set()
     for el in sorted(elements, key=lambda e: (e["loc"], e["type"], e["id"])):
         if (el["type"], el["id"]) in seen or el["loc"] not in by_key:
@@ -287,14 +341,16 @@ def write_csv(rows: list[dict[str, Any]], out: Path) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    p.add_argument("--out", default=str(DEFAULT_OUT), help="CSV to write (default: pipeline/raw/directory/osm-metro-batch1.csv)")
+    p.add_argument("--batch", default="metro-batch1", choices=sorted(BATCHES), help="Locality batch (default: metro-batch1)")
+    p.add_argument("--out", help="CSV to write (default: pipeline/raw/directory/osm-<batch>.csv)")
     p.add_argument("--endpoint", default=OVERPASS, help="Overpass API interpreter URL")
     p.add_argument("--from-snapshot", metavar="JSON", help="Build from a saved snapshot instead of querying Overpass")
     p.add_argument("--snapshot-out", metavar="JSON", help="Also save the raw elements fetched from Overpass")
     p.add_argument("--only", action="append", metavar="KEY", help="Limit to these locality keys (repeatable)")
     args = p.parse_args(argv)
 
-    locs = [l for l in LOCALITIES if not args.only or l["key"] in args.only]
+    out = Path(args.out) if args.out else RAW_DIR / f"osm-{args.batch}.csv"
+    locs = [l for l in BATCHES[args.batch] if not args.only or l["key"] in args.only]
     if args.from_snapshot:
         elements, retrieved = load_snapshot(Path(args.from_snapshot))
         elements = [e for e in elements if e["loc"] in {l["key"] for l in locs}]
@@ -312,12 +368,12 @@ def main(argv: list[str] | None = None) -> int:
             Path(args.snapshot_out).parent.mkdir(parents=True, exist_ok=True)
             Path(args.snapshot_out).write_text(json.dumps(snap, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
-    rows = build_rows(elements, retrieved)
-    write_csv(rows, Path(args.out))
+    rows = build_rows(elements, retrieved, locs)
+    write_csv(rows, out)
     counts: dict[str, int] = {}
     for r in rows:
         counts[r["locality"]] = counts.get(r["locality"], 0) + 1
-    print(f"[osm] {len(rows)} outlet rows written to {args.out}: " + ", ".join(f"{k} {v}" for k, v in counts.items()))
+    print(f"[osm] {len(rows)} outlet rows written to {out}: " + ", ".join(f"{k} {v}" for k, v in counts.items()))
     return 0
 
 

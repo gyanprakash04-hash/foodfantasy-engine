@@ -111,3 +111,25 @@ class FetchMappingTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OsmBatchConfigTests(unittest.TestCase):
+    def test_batches_have_unique_keys_and_needed_fields(self):
+        keys = []
+        for batch, locs in fo.BATCHES.items():
+            for loc in locs:
+                for field in ("key", "locality", "city", "state", "osm", "lat", "lon", "radius_km", "match"):
+                    self.assertIn(field, loc, f"{batch}/{loc.get('key')} lacks {field}")
+                self.assertRegex(loc["osm"], r"^(node|way|relation)/\d+$")
+                self.assertTrue(0 < loc["radius_km"] <= 1.5)
+                keys.append(loc["key"])
+        self.assertEqual(len(keys), len(set(keys)), "a locality key is used twice")
+        self.assertEqual(len(fo.BATCHES["metro-batch2"]), 18)
+
+    def test_build_rows_uses_the_batch_it_is_given(self):
+        loc = dict(LOC, key="test-batch2-nagar")
+        el = {"loc": "test-batch2-nagar", "type": "node", "id": 42, "version": 1, "timestamp": "2025-06-01T00:00:00Z",
+              "lat": 28.5, "lon": 77.2, "tags": {"amenity": "cafe", "name": "Test Batch Cafe", "cuisine": "pizza"}}
+        self.assertEqual(fo.build_rows([el], "2026-12-02"), [])  # unknown to batch 1
+        rows = fo.build_rows([el], "2026-12-02", [loc])
+        self.assertEqual([r["name"] for r in rows], ["Test Batch Cafe"])
