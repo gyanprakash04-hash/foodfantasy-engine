@@ -81,6 +81,9 @@ export const CATEGORY_LABEL: Record<ProductCategory, string> = {
   'cooked-meals': 'Ready Meals',
   'health-supplements': 'Health Supplements',
   'staple-ingredients': 'Staple Foods & Ingredients',
+  'breakfast-cereals': 'Breakfast Cereals',
+  'instant-foods': 'Instant Noodles & Pasta',
+  'sauces-spreads': 'Sauces & Spreads',
 };
 
 export const sectionFor = (category: ProductCategory): Section =>

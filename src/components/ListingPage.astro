@@ -20,6 +20,7 @@ const withSlash = (u?: string) => (u ? (u.endsWith('/') ? u : `${u}/`) : undefin
 >
   <h1>{label}: verified nutrition facts{suffix}</h1>
   <p class="prose">{intro}</p>
+  {page.currentPage === 1 && <slot />}
   {page.total === 0 ? (
     <p class="panel">No verified items have been published in this section yet. Every entry must pass source verification before it appears here.</p>
   ) : (

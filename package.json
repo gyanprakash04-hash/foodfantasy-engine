@@ -17,9 +17,11 @@
     "source:mcdonalds-india": "tsx pipeline/sources/mcdonalds-india-2024/build.ts",
     "ship": "tsx scripts/ship.ts",
     "source:usda": "tsx pipeline/sources/usda-fdc/build.ts",
+    "source:kfc-india": "tsx pipeline/sources/kfc-india/build.ts",
+    "source:packaged-batch1": "tsx pipeline/sources/packaged-foods-batch1/build.ts",
     "test:py": "python3 -m unittest discover -s scripts/tests -p \"test_*.py\"",
     "directory:ingest": "python3 scripts/pseo_food_pipeline.py --ingest pipeline/raw/directory/",
-    "directory:publish": "python3 scripts/pseo_food_pipeline.py --publish-limit 60 --export"
+    "directory:publish": "python3 scripts/pseo_food_pipeline.py --publish-limit 50 --export"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",

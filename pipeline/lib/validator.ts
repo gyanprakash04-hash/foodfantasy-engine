@@ -14,6 +14,10 @@ const CATEGORY_ATWATER_TOLERANCE: Record<ProductCategory, number> = {
   'biscuits-bakery': 0.20,
   // IFCT reports available carbohydrate (fibre excluded) and its own energy factors.
   'staple-ingredients': 0.15,
+  'breakfast-cereals': 0.15,
+  'instant-foods': 0.15,
+  // Sauces and spreads: low-energy sauces have small absolute kcal, so the ratio is noisier.
+  'sauces-spreads': 0.20,
 };
 
 export function runQualityGate(record: ProductRecord): ValidationOutcome {

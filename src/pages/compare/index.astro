@@ -5,7 +5,10 @@ import { CATEGORY_LABEL } from '../../lib/approved-data';
 const pairs = getComparePairs();
 const groups = new Map<string, typeof pairs>();
 for (const x of pairs) {
-  const k = `${x.a.brand}: ${CATEGORY_LABEL[x.a.category]}`;
+  const k =
+    x.a.brand === x.b.brand
+      ? `${x.a.brand}: ${CATEGORY_LABEL[x.a.category]}`
+      : `${[x.a.brand, x.b.brand].sort((m, n) => m.localeCompare(n)).join(' vs ')}`;
   groups.set(k, [...(groups.get(k) ?? []), x]);
 }
 ---
@@ -15,7 +18,7 @@ for (const x of pairs) {
   breadcrumbs={[{ name: 'Compare', href: '/compare/' }]}
 >
   <h1>Compare foods side by side</h1>
-  <p class="prose">Each comparison pairs two items of the same type from the same brand (burger vs burger, McFlurry vs McFlurry) that are closest in calories, and shows every declared nutrient per serving and per 100 g.</p>
+  <p class="prose">Most comparisons pair two items of the same type from the same brand (burger vs burger, McFlurry vs McFlurry) that are closest in calories. A smaller, hand-picked set compares like-for-like items across brands, such as a McDonald's India burger against its nearest KFC India equivalent. Every page shows each declared nutrient per serving and per 100 g, with both sources linked.</p>
   {[...groups.entries()].map(([g, list]) => (
     <section><h2>{g}</h2><ul>{list.map((x) => <li><a href={`/compare/${x.slug}/`}>{pairTitle(x)}</a></li>)}</ul></section>
   ))}

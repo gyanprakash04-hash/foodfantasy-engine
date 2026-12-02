@@ -1,0 +1,84 @@
+page	section	name	grams	energyKcal	proteinG	carbohydrateG	totalFatG	saturatedFatG	transFatG	sugarsG	sodiumMg	isVegetarian
+4	Hot & Crispy	1 Pc HC	110	320	19	16	20	8	0	0	265	False
+4	Hot & Crispy	2 Pc HC	220	640	39	31	40	16	0	0	530	False
+5	Hot & Crispy Leg Piece	1 Pc HC Leg	100	288	18	17	17	7	0	0	216	False
+5	Hot & Crispy Leg Piece	2 Pc HC Leg	200	576	36	34	34	13	0	0	432	False
+5	Hot & Crispy Leg Piece	3 Pc HC Leg	300	864	54	51	51	20	0	0	648	False
+5	Hot & Crispy Leg Piece	1 Pc Piripiri HC Leg	100	299	18	19	17	7	0	1	595	False
+5	Hot & Crispy Leg Piece	2 Pc Piripiri HC Leg	200	598	36	38	34	14	0	1	1190	False
+5	Hot & Crispy Leg Piece	3 Pc Piripiri HC Leg	300	897	54	56	51	21	0	2	1785	False
+6	Hot & Crispy Wings & Strips	1 Pc Hot Wings	35	125	6	8	8	3	0	0	123	False
+6	Hot & Crispy Wings & Strips	2 Pc Hot Wings	70	249	11	16	16	6	0	0	245	False
+6	Hot & Crispy Wings & Strips	3 Pc Hot Wings	105	374	17	24	24	9	0	0	368	False
+6	Boneless Strips	1 Pc Boneless strips	45	117	9	7	6	3	0	0	209	False
+6	Boneless Strips	2 Pc Boneless strips	90	234	18	14	14	6	1	1	419	False
+6	Boneless Strips	3 Pc Boneless strips	135	351	27	23	22	11	3	3	628	False
+7	Piripiri boneless Strip	1 Pc Piripiri Strip	45	135	8	9	8	3	0	0	268	False
+7	Piripiri boneless Strip	2 Pc Piripiri Strip	90	269	17	18	16	6	1	2	536	False
+7	Piripiri boneless Strip	3 Pc Piripiri Strip	135	404	27	28	26	9	3	4	803	False
+7	Piripiri boneless Strip	4 Pc Piripiri Strips	180	538	38	40	36	13	5	7	1071	False
+7	Zinger Fillet	1 Pc Zinger Fillet	135	359	18	34	18	7	0	0	728	False
+8	Popcorn & Bonless Wings	Popcorn Regular	90	306	17	21	18	8	0	0	617	False
+8	Popcorn & Bonless Wings	Popcorn Medium	140	476	27	32	28	13	0	0	959	False
+8	Popcorn & Bonless Wings	Popcorn Large	190	646	36	44	38	17	0	0	1302	False
+8	Popcorn & Bonless Wings	3 Pc Bonless Wing	75	332	11	17	14	6	0	16	492	False
+8	Popcorn & Bonless Wings	5 Pc Bonless Wing	125	554	18	28	23	10	0	26	820	False
+9	Burgers	Classic Zinger Burger	225	612	27	63	29	9	0	14	752	False
+9	Burgers	Tandoori Zinger Burger	230	902	25	62	30	8	0	0	863	False
+9	Burgers	Spicy Zinger Burger	215	439	28	47	16	8	0	7	1075	False
+9	Burgers	Pro Zinger Burger	225	529	29	41	29	14	0	13	956	False
+9	Burgers	Classic Chicken Krisper	150	405	17	47	17	5	0	0	720	False
+9	Burgers	Spicy Chicken Krisper	145	342	17	49	8	3	0	3	751	False
+9	Burgers	Veg Zinger Burger	230	619	14	83	25	9	0	14	978	True
+9	Burgers	Classic Veg Krisper	145	496	9	54	28	9	0	6	625	True
+9	Burgers	Spicy Veg Krisper	145	436	9	58	19	7	0	8	725	True
+9	Burgers	Paneer Zinger	215	643	24	56	37	15	0	17	1946	True
+9	Burgers	Egg Burger	130	281	13	31	12	5	0	4	685	False
+9	Burgers	Loaded Egg Buger	230	497	32	46	23	10	0	8	1212	False
+9	Burgers	Dunked Burger	210	462	27	38	27	13	0	12	1197	False
+9	Burgers	Chatpta Channa Burger	130	366	9	51	14	5	0	5	691	True
+9	Longer Burger	Chicken Longer	120	356	12	37	18	5	0	8	894	False
+9	Longer Burger	Veg Longer	110	259	8	39	0	3	0	11	571	True
+10	Rolls	Chicken Roll Single	150	461	14	57	20	8	0	8	825	False
+10	Rolls	Chicken Roll Double	190	526	23	51	27	11	0	10	950	False
+10	Rolls	Korean Chiken Roll	150	228	15	41	18	7	0	8	195	False
+10	Rolls	Thai Chicken Roll	150	225	15	41	18	8	0	8	315	False
+10	Rolls	Tandoori Chicken Roll	150	255	18	41	20	6	0	8	386	False
+10	Rolls	Veg Roll	145	447	8	55	22	9	0	9	838	True
+10	Rolls	Single Veg Patty	55	133	4	17	6	3	0	1	330	True
+10	Rolls	Double Veg Patty	110	266	7	34	11	6	0	2	660	True
+10	Rice Bowl	Plain Ricebowl	250	418	10	65	13	8	0	0	880	True
+10	Rice Bowl	Veg Ricebowl	305	418	9	76	9	4	0	8	1488	True
+10	Rice Bowl	Classic HC chicken Rice Bowl	360	547	36	61	18	8	0	5	1710	False
+10	Rice Bowl	Popcorn Chicken Rice Bowl	340	615	24	88	19	9	0	6	1812	False
+10	Rice Bowl	Smoky Chicken Rice Bowl	340	418	24	65	8	4	0	7	1397	False
+10	Rice Bowl	Andra Rice	230	334	5	56	11	4	0	5	1976	True
+11	Smoky & Grilled Leg	1 Pc Smoky	90	171	21	8	6	2	0	0	235	False
+11	Smoky & Grilled Leg	2 Pc Smoky	180	342	42	16	13	4	0	0	470	False
+11	Smoky & Grilled Leg	3 Pc Smoky	270	513	63	23	19	5	0	0	705	False
+11	Smoky & Grilled Leg	1 Pc Grilled leg	170	338	34	15	17	5	0	0	1125	False
+11	Smoky & Grilled Leg	2 Pc Grilled leg	340	677	68	31	34	10	0	0	2251	False
+12	LTO	Double Down	225	590	38	34	34	12	0	3	900	False
+12	LTO	Chizza	225	473	36	29	23	11	0	5	1215	False
+12	LTO	Shawarma	165	452	17	51	25	7	0	7	1143	False
+12	LTO	DDX	250	720	33	63	40	18	0	10	1325	False
+12	Dunked Range	Dunked Wings	135	402	19	28	24	11	0	0	1106	False
+12	Dunked Range	Dunked Boneless Wings	135	339	18	27	18	8	0	0	700	False
+12	Dunked Range	Dunked Strips	135	325	22	24	16	8	0	0	840	False
+12	Dunked Range	Dunked Burger	210	559	29	53	27	11	0	0	1132	False
+12	Dunked Range	Dunked Drums	200	550	34	40	28	12	0	0	1034	False
+13	French Fries	Fries Regular	75	224	5	28	11	5	0	0	150	True
+13	French Fries	Fries Medium	100	299	7	37	14	7	0	0	200	True
+13	French Fries	Fries Large	135	404	9	50	19	9	0	0	270	True
+15	Dips/Sauces and Seasonings	Dynamite Spicy Mayo	20	77	0	3	7	1	0	2	100	True
+15	Dips/Sauces and Seasonings	Creamy Veg Mayo	20	74	0	2	7	1	0	1	180	True
+15	Dips/Sauces and Seasonings	Tandoori Masala Mayo	20	74	0	3	7	1	0	1	180	True
+15	Dips/Sauces and Seasonings	Zesty thousand Island Dip	20	72	0	4	6	1	0	3	160	True
+15	Dips/Sauces and Seasonings	Nashvillle Dip	20	30	0	7	0	1	0	1	200	True
+15	Dips/Sauces and Seasonings	Nashville Sauce Bottle -225 g	189	127	1	66	2	9	0	13	1890	True
+15	Dips/Sauces and Seasonings	Dynamite Spicy Mayo bottle -200 g	200	774	2	34	70	12	0	16	1000	True
+15	Dips/Sauces and Seasonings	Spicy Mix Seasoning	2	5	0	1	0	0	0	0	26	True
+15	Sides & Desserts	Choco Lava Cake	60	343	6	34	21	4	0	18	180	True
+15	Sides & Desserts	Choco Mud Pie	93	241	3	37	9	0	0	31	65	True
+15	Sides & Desserts	Mousse cake ( Coffee Flavoured)	70	135	2	17	7	7	0	10	43	True
+15	Sides & Desserts	Mini Dessert Bucket	85	250	4	34	11	0	0	28	94	True

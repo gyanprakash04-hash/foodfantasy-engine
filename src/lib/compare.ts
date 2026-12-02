@@ -59,9 +59,48 @@ export const EXTRA_PAIRS: Array<[string, string]> = [
   ['kiwi-green-raw-usda', 'guava-raw-usda'],
   ['pear-nashpati-raw-usda', 'apple-with-skin-raw-usda'],
   ['cottage-cheese-creamed-usda', 'greek-yogurt-plain-whole-milk-usda'],
+  // Packaged foods batch 1 (official brand labels)
+  ['amul-butter', 'amul-pure-milk-cheese-slice'],
+  ['amul-butter', 'butter-salted-usda'],
+  ['amul-dark-chocolate', 'amul-milk-chocolate'],
+  ['amul-pure-milk-cheese-slice', 'amul-pizza-cheese-mozzarella'],
+  ['amul-malai-paneer-fresh', 'amul-pure-milk-cheese-block'],
+  ['amul-malai-paneer-fresh', 'tofu-firm-raw-usda'],
+  ['amul-peanut-spread-creamy', 'peanuts-raw-usda'],
+  ['kelloggs-corn-flakes-original', 'kelloggs-oats'],
+  ['kelloggs-corn-flakes-original', 'rolled-oats-dry-usda'],
+  ['kelloggs-corn-flakes-original', 'kelloggs-multigrain-corn-flakes'],
+  ['kelloggs-corn-flakes-original', 'kelloggs-multigrain-chocos'],
+  ['kelloggs-multigrain-chocos', 'kelloggs-protein-chocos'],
+  ['kelloggs-muesli-with-0-added-sugar', 'kelloggs-muesli-fruit-nut-and-seeds'],
+  ['kelloggs-high-protein-muesli-dark-choco-crunch', 'kelloggs-chocolate-muesli'],
+  ['kelloggs-oats', 'kelloggs-muesli-with-0-added-sugar'],
+  ['maggi-2-minute-noodles-masala', 'maggi-nutri-licious-oats-masala-noodles'],
+  ['maggi-2-minute-noodles-masala', 'maggi-nutri-licious-atta-masala-noodles'],
+  ['maggi-2-minute-noodles-masala', 'maggi-masala-cuppa-noodles'],
+  ['maggi-2-minute-noodles-masala', 'maggi-special-masala-noodles'],
+  ['maggi-2-minute-noodles-masala', 'kelloggs-oats'],
+  ['maggi-rich-tomato-ketchup', 'maggi-hot-and-sweet-tomato-chilli-sauce'],
+  // McDonald's India vs KFC India: closest like-for-like menu items
+  ['mcdonalds-india-mcspicy-chicken-burger', 'kfc-india-classic-zinger-burger'],
+  ['mcdonalds-india-mcchicken-burger', 'kfc-india-classic-chicken-krisper'],
+  ['mcdonalds-india-mcveggie-burger', 'kfc-india-veg-zinger-burger'],
+  ['mcdonalds-india-mcaloo-tikki-burger', 'kfc-india-classic-veg-krisper'],
+  ['mcdonalds-india-mcspicy-paneer-burger', 'kfc-india-paneer-zinger'],
+  ['mcdonalds-india-mcegg-burger', 'kfc-india-egg-burger'],
+  ['mcdonalds-india-chicken-mcnuggets', 'kfc-india-popcorn-chicken'],
+  ['mcdonalds-india-crispy-fried-chicken', 'kfc-india-hot-and-crispy-chicken'],
+  ['mcdonalds-india-mcspicy-fried-chicken', 'kfc-india-hot-and-crispy-chicken'],
+  ['mcdonalds-india-piri-piri-chicken-wings', 'kfc-india-hot-wings-3-pc'],
+  ['mcdonalds-india-french-fries', 'kfc-india-french-fries-medium'],
+  ['mcdonalds-india-spicy-chicken-wrap', 'kfc-india-chicken-roll'],
+  ['mcdonalds-india-spicy-paneer-wrap', 'kfc-india-veg-roll'],
+  ['mcdonalds-india-chocolate-express-cake', 'kfc-india-choco-lava-cake'],
 ];
 
-const TYPES = ['hot cake', 'burger', 'wrap', 'fries', 'nuggets', 'wings', 'fried chicken', 'mcflurry', 'sundae', 'soft serve', 'shake', 'cake', 'sauce', 'dip', 'biscuit', 'chips', 'namkeen', 'milk', 'chocolate'];
+const TYPES = ['hot cake', 'burger', 'wrap', 'fries', 'nuggets', 'wings', 'fried chicken', 'mcflurry', 'sundae', 'soft serve', 'shake', 'cake', 'sauce', 'dip', 'biscuit', 'chips', 'namkeen', 'milk chocolate', 'milk cheese', 'milk', 'chocolate',
+  // Batch 6 (packaged foods + KFC India). Appended so earlier items keep their type.
+  'noodles', 'muesli', 'corn flakes', 'chocos', 'granola', 'pazzta', 'cheese', 'rice bowl', 'roll', 'mayo', 'strips', 'krisper'];
 const itemType = (p: Product) => {
   const name = p.productName.toLowerCase();
   return TYPES.find((t) => name.includes(t)) ?? null;

@@ -28,6 +28,9 @@ export const ProductCategorySchema = z.enum([
   'cooked-meals',
   'health-supplements',
   'staple-ingredients',
+  'breakfast-cereals',
+  'instant-foods',
+  'sauces-spreads',
 ]);
 
 export type ProductCategory = z.infer<typeof ProductCategorySchema>;

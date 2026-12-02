@@ -1,0 +1,41 @@
+---
+/**
+ * Top-of-hub navigation for a section: the brands it covers and its head-to-head comparisons.
+ * Everything is derived from the approved data, so it never lists a brand or pair that has no page.
+ */
+import { brandPath, productsByBrand, sectionFor, type Section } from '../lib/approved-data';
+import { getComparePairs, pairTitle } from '../lib/compare';
+
+interface Props { section: Section; maxPairs?: number }
+const { section, maxPairs = 24 } = Astro.props;
+
+const brands = [...productsByBrand().values()]
+  .map((b) => ({ name: b.name, count: b.products.filter((p) => sectionFor(p.category) === section).length }))
+  .filter((b) => b.count > 0)
+  .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+
+const inSection = (x: { a: { category: any }; b: { category: any } }) =>
+  sectionFor(x.a.category) === section && sectionFor(x.b.category) === section;
+const pairs = getComparePairs().filter(inSection);
+// Cross-brand pairs first (they answer "X vs Y" searches), then the rest, alphabetically.
+const ordered = [...pairs.filter((x) => x.a.brand !== x.b.brand), ...pairs.filter((x) => x.a.brand === x.b.brand)].slice(0, maxPairs);
+---
+{brands.length > 0 && (
+  <section>
+    <h2>Brands in this section</h2>
+    <ul class="grid">
+      {brands.map((b) => (
+        <li><a class="card" href={brandPath(b.name)}><strong>{b.name}</strong><small>{b.count} verified items</small></a></li>
+      ))}
+    </ul>
+  </section>
+)}
+{ordered.length > 0 && (
+  <section>
+    <h2>Head-to-head comparisons</h2>
+    <ul>
+      {ordered.map((x) => <li><a href={`/compare/${x.slug}/`}>{pairTitle(x)}</a></li>)}
+    </ul>
+    {pairs.length > ordered.length && <p><a href="/compare/">All {pairs.length} comparisons in this section →</a></p>}
+  </section>
+)}

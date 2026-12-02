@@ -1,6 +1,9 @@
 ---
 import ListingPage from '../../components/ListingPage.astro';
+import HubExtras from '../../components/HubExtras.astro';
 import { paginateSection } from '../../lib/approved-data';
 const page = paginateSection('packaged-foods', 1);
 ---
-<ListingPage section="packaged-foods" page={page} intro="Calories, protein, carbs, fat, sugar and sodium for Indian packaged snacks, biscuits, dairy, beverages and ready meals, each taken from the official label or a published database and dated." />
+<ListingPage section="packaged-foods" page={page} intro="Calories, protein, carbs, fat, sugar and sodium for Indian packaged foods, from breakfast cereals and instant noodles to butter, cheese, chocolate and sauces. Every number is copied from the brand's own nutrition panel on its official website, with the page linked and the date we checked it.">
+  <HubExtras section="packaged-foods" />
+</ListingPage>
