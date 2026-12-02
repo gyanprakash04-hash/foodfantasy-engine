@@ -4,6 +4,8 @@ import { getCollections } from '../lib/collections';
 import { OSM_DATASET_PATH, hubPath } from '../lib/directory';
 import { getHubs, getOutlets } from '../lib/directory-data';
 import { SITE, absoluteUrl, publisherName } from '../lib/site';
+import { TOOLS, toolPath } from '../lib/tools';
+import { GUIDES, guidePath } from '../lib/guides';
 
 // /llms.txt (https://llmstxt.org): a plain-Markdown map of the site for AI search engines.
 export const GET: APIRoute = () => {
@@ -24,7 +26,14 @@ export const GET: APIRoute = () => {
     const n = productsInSection(section).length;
     if (n) L.push(`- [${SECTION_LABEL[section]}](${absoluteUrl(`/${section}/`)}): ${n} items`);
   }
-  L.push(`- [Indian Thali Calculator](${absoluteUrl('/tools/indian-thali-calculator/')}): add up calories and macros for a plate`);
+  L.push('');
+  L.push('## Tools', '');
+  for (const t of TOOLS) L.push(`- [${t.name}](${absoluteUrl(toolPath(t))}): ${t.blurb}`);
+  L.push('');
+  L.push('## Guides', '');
+  for (const g of GUIDES) L.push(`- [${g.title}](${absoluteUrl(guidePath(g))}): ${g.description}`);
+  L.push('');
+  L.push('## Brands and collections', '');
   const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.length - a[1].products.length || a[0].localeCompare(b[0])).slice(0, 10);
   for (const [slug, b] of brands) L.push(`- [${b.name} nutrition](${absoluteUrl(`/brands/${slug}/`)}): ${b.products.length} items`);
   for (const c of getCollections().slice(0, 10)) L.push(`- [${c.title}](${absoluteUrl(`/collections/${c.slug}/`)})`);

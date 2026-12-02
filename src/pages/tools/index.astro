@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { TOOLS, toolPath } from '../../lib/tools';
+---
+<BaseLayout
+  title="Free Indian Nutrition Calculators: Protein, Roti vs Rice, Meal Planner"
+  description="Free calculators built on verified nutrition data: daily protein target from ICMR-NIN reference values, roti vs rice calories by weight, a full-day Indian meal planner and a thali calculator."
+  breadcrumbs={[{ name: 'Tools', href: '/tools/' }]}
+>
+  <h1>Nutrition tools</h1>
+  <p class="prose">
+    Every tool here runs in your browser and only uses values from our verified catalogue or from a named reference
+    body, so each answer can be traced back to its source. None of them gives medical advice.
+  </p>
+  <ul class="grid">
+    {TOOLS.map((t) => <li><a class="card" href={toolPath(t)}><strong>{t.name}</strong><small>{t.blurb}</small></a></li>)}
+  </ul>
+</BaseLayout>

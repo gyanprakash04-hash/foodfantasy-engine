@@ -1,0 +1,288 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getApprovedProducts } from '../../lib/approved-data';
+import { SITE, absoluteUrl } from '../../lib/site';
+import { toolPath } from '../../lib/tools';
+
+const count = getApprovedProducts().length;
+const path = '/tools/indian-meal-calorie-calculator/';
+const SLOTS = [
+  { key: 'breakfast', label: 'Breakfast', hint: 'e.g. oats, egg, milk, curd' },
+  { key: 'lunch', label: 'Lunch', hint: 'e.g. chapati, rice, rajma, dal' },
+  { key: 'snack', label: 'Evening snack', hint: 'e.g. peanuts, fruit, fries' },
+  { key: 'dinner', label: 'Dinner', hint: 'e.g. paratha, paneer, chicken' },
+];
+---
+<BaseLayout
+  title="Indian Meal Calorie Calculator: Breakfast, Lunch & Dinner Planner"
+  description="Plan a full Indian day of eating from verified foods and restaurant items. See calories, protein, carbs and fat for each meal and the whole day, and compare against your own targets."
+  breadcrumbs={[{ name: 'Tools', href: '/tools/' }, { name: 'Indian Meal Calorie Calculator', href: path }]}
+  jsonLd={[{
+    '@type': 'WebApplication',
+    name: 'Indian Meal Calorie Calculator',
+    url: absoluteUrl(path),
+    applicationCategory: 'HealthApplication',
+    operatingSystem: 'Any',
+    isAccessibleForFree: true,
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  }]}
+>
+  <h1>Indian meal calorie calculator</h1>
+  <p class="prose">
+    Build your day meal by meal. Search our verified catalogue ({count} foods and restaurant items) for each meal,
+    choose the serving, and the planner totals every meal and the whole day. If you have a calorie or protein target
+    from your dietitian or from our <a href={toolPath('daily-protein-calculator')}>protein calculator</a>, type it in
+    and the planner shows how far the day is from it. Your plan stays in this browser only.
+  </p>
+
+  <div class="panel targets">
+    <label>My daily calorie target (kcal) <input data-target="kcal" type="number" min="0" max="6000" step="10" placeholder="optional" /></label>
+    <label>My daily protein target (g) <input data-target="protein" type="number" min="0" max="400" step="1" placeholder="optional" /></label>
+    <p data-status class="muted" aria-live="polite">Loading catalogue…</p>
+  </div>
+
+  {SLOTS.map((s) => (
+    <section class="slot" data-slot={s.key}>
+      <h2>{s.label} <small class="muted" data-slot-total></small></h2>
+      <div class="search">
+        <input type="search" autocomplete="off" placeholder={`Add to ${s.label.toLowerCase()}: ${s.hint}`} aria-label={`Search foods for ${s.label}`} disabled />
+        <ul class="results" role="listbox" aria-label={`Matching items for ${s.label}`}></ul>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Item</th><th>Serving</th><th class="num">Qty</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Carbs</th><th class="num">Fat</th><th></th></tr></thead>
+          <tbody data-rows></tbody>
+        </table>
+      </div>
+    </section>
+  ))}
+
+  <section class="panel day" aria-live="polite">
+    <h2 style="margin-top:0">Whole day</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Meal</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Carbs</th><th class="num">Fat</th><th class="num">Share of kcal</th></tr></thead>
+        <tbody data-day></tbody>
+      </table>
+    </div>
+    <p data-vs class="big"></p>
+    <p data-missing class="muted" style="font-size:.9rem"></p>
+    <button type="button" data-clear>Clear the day</button>
+  </section>
+
+  <section class="prose">
+    <h2>How the totals are worked out</h2>
+    <p>
+      Each item is stored per 100 g exactly as its source states it: the restaurant's own nutrition chart for menu
+      items, and USDA FoodData Central for staples. For the serving you pick, the planner multiplies the per-100 g
+      values by grams ÷ 100 and by the quantity, then adds rows into meal totals and meal totals into the day. Numbers
+      are rounded only for display.
+    </p>
+    <p>
+      The planner never suggests a calorie target. Energy needs depend on age, sex, height, weight and activity, and a
+      number pulled from a formula on a web page is a poor substitute for one from someone who knows your history. The
+      target boxes are there for a figure you already have.
+    </p>
+    <h2>Tips for accurate totals</h2>
+    <ul>
+      <li>Weigh staples once: one of your rotis, one katori of your rice or dal. Then pick "100 g" and set the quantity, for example 0.4 for a 40 g roti.</li>
+      <li>Raw pulses and grains (dal, rajma, oats) are listed by dry weight. A katori of cooked dal holds much less dry dal than it weighs, so either weigh the dry amount or use a boiled entry where one exists.</li>
+      <li>Cooking fat counts. A teaspoon of ghee or oil is about 5 g; add it as its own row from the <a href="/foods/">staple foods</a> list.</li>
+    </ul>
+    <h2>Related</h2>
+    <ul>
+      <li><a href={toolPath('indian-thali-calculator')}>Thali calculator</a> for a single plate</li>
+      <li><a href={toolPath('roti-rice-calorie-converter')}>Roti vs rice calorie converter</a></li>
+      <li><a href="/guides/">Nutrition guides</a></li>
+    </ul>
+    <p>This is a nutrition arithmetic aid, not medical advice. Read our <a href="/disclaimer/">disclaimer</a>.</p>
+  </section>
+</BaseLayout>
+
+<style>
+  .targets { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: flex-end; }
+  .targets label { display: flex; flex-direction: column; gap: 4px; }
+  .targets input { width: 9em; }
+  .targets p { flex-basis: 100%; margin: 0; }
+  .slot h2 small { font-weight: 400; font-size: .95rem; }
+  .search input { width: 100%; }
+  .results { list-style: none; padding: 0; margin: 6px 0 0; max-height: 240px; overflow-y: auto; }
+  .results li button { width: 100%; text-align: left; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; }
+  .results li button:hover, .results li button:focus { background: var(--panel); }
+  td input { width: 4.5em; }
+  .day { margin-top: 32px; }
+  .big { font-size: 1.1rem; font-weight: 600; }
+</style>
+
+<script>
+  type Item = { n: string; u: string; s: [string, number][]; f: (number | null)[] };
+  type Row = { u: string; grams: number; qty: number };
+  type Plan = Record<string, Row[]>;
+  const SLOT_LABEL: Record<string, string> = { breakfast: 'Breakfast', lunch: 'Lunch', snack: 'Evening snack', dinner: 'Dinner' };
+  const KEY = 'ff-meal-plan-v1';
+
+  const status = document.querySelector<HTMLElement>('[data-status]')!;
+  const dayBody = document.querySelector<HTMLElement>('[data-day]')!;
+  const vs = document.querySelector<HTMLElement>('[data-vs]')!;
+  const missingNote = document.querySelector<HTMLElement>('[data-missing]')!;
+  const targets = {
+    kcal: document.querySelector<HTMLInputElement>('[data-target="kcal"]')!,
+    protein: document.querySelector<HTMLInputElement>('[data-target="protein"]')!,
+  };
+  let items = new Map<string, Item>();
+  let catalogue: Item[] = [];
+  let plan: Plan = { breakfast: [], lunch: [], snack: [], dinner: [] };
+
+  const r1 = (v: number) => Math.round(v * 10) / 10;
+  const el = <K extends keyof HTMLElementTagNameMap>(tag: K, text?: string) => {
+    const e = document.createElement(tag);
+    if (text !== undefined) e.textContent = text;
+    return e;
+  };
+  const save = () => {
+    try { localStorage.setItem(KEY, JSON.stringify({ plan, kcal: targets.kcal.value, protein: targets.protein.value })); } catch { /* private mode */ }
+  };
+  const load = () => {
+    try {
+      const raw = localStorage.getItem(KEY);
+      if (!raw) return;
+      const saved = JSON.parse(raw);
+      for (const k of Object.keys(plan)) plan[k] = (saved.plan?.[k] ?? []).filter((r: Row) => items.has(r.u));
+      targets.kcal.value = saved.kcal ?? '';
+      targets.protein.value = saved.protein ?? '';
+    } catch { /* ignore a broken saved plan */ }
+  };
+
+  function totals(rows: Row[]) {
+    const t = [0, 0, 0, 0];
+    for (const r of rows) {
+      const it = items.get(r.u)!;
+      const f = (r.grams / 100) * r.qty;
+      for (let i = 0; i < 4; i++) t[i] += (it.f[i] ?? 0) * f;
+    }
+    return t;
+  }
+
+  function renderSlot(key: string) {
+    const sec = document.querySelector<HTMLElement>(`[data-slot="${key}"]`)!;
+    const tbody = sec.querySelector<HTMLElement>('[data-rows]')!;
+    tbody.replaceChildren();
+    plan[key].forEach((row, idx) => {
+      const it = items.get(row.u)!;
+      const tr = el('tr');
+      const name = el('td');
+      const a = el('a', it.n);
+      a.href = it.u;
+      name.append(a);
+      const servTd = el('td');
+      const sel = el('select');
+      sel.setAttribute('aria-label', `Serving of ${it.n}`);
+      it.s.forEach(([label, grams]) => {
+        const o = el('option', label);
+        o.value = String(grams);
+        if (grams === row.grams) o.selected = true;
+        sel.append(o);
+      });
+      sel.addEventListener('change', () => { row.grams = Number(sel.value); update(); });
+      servTd.append(sel);
+      const qtyTd = el('td'); qtyTd.className = 'num';
+      const qty = el('input');
+      qty.type = 'number'; qty.min = '0'; qty.step = '0.1'; qty.value = String(row.qty);
+      qty.setAttribute('aria-label', `Quantity of ${it.n}`);
+      qty.addEventListener('change', () => { row.qty = Math.max(0, Number(qty.value) || 0); update(); });
+      qtyTd.append(qty);
+      const f = (row.grams / 100) * row.qty;
+      const cells = [Math.round((it.f[0] ?? 0) * f) + '', ...[1, 2, 3].map((i) => `${r1((it.f[i] ?? 0) * f)} g`)].map((t) => {
+        const td = el('td', t); td.className = 'num'; return td;
+      });
+      const rmTd = el('td');
+      const rm = el('button', '✕');
+      rm.type = 'button';
+      rm.setAttribute('aria-label', `Remove ${it.n}`);
+      rm.addEventListener('click', () => { plan[key].splice(idx, 1); update(); });
+      rmTd.append(rm);
+      tr.append(name, servTd, qtyTd, ...cells, rmTd);
+      tbody.append(tr);
+    });
+    const t = totals(plan[key]);
+    sec.querySelector<HTMLElement>('[data-slot-total]')!.textContent = plan[key].length ? `${Math.round(t[0])} kcal · ${r1(t[1])} g protein` : '';
+  }
+
+  function renderDay() {
+    dayBody.replaceChildren();
+    const day = [0, 0, 0, 0];
+    const per = Object.keys(plan).map((k) => [k, totals(plan[k])] as const);
+    for (const [, t] of per) t.forEach((v, i) => (day[i] += v));
+    for (const [k, t] of [...per, ['day', day] as const]) {
+      const tr = el('tr');
+      tr.append(el(k === 'day' ? 'th' : 'td', k === 'day' ? 'Total' : SLOT_LABEL[k]));
+      const share = day[0] > 0 ? `${Math.round((t[0] / day[0]) * 100)}%` : '–';
+      [`${Math.round(t[0])}`, `${r1(t[1])} g`, `${r1(t[2])} g`, `${r1(t[3])} g`, share].forEach((txt) => {
+        const td = el('td', txt); td.className = 'num'; tr.append(td);
+      });
+      dayBody.append(tr);
+    }
+    const parts: string[] = [];
+    const kt = Number(targets.kcal.value), pt = Number(targets.protein.value);
+    if (kt > 0) parts.push(day[0] <= kt ? `${Math.round(kt - day[0])} kcal left of your ${kt} kcal target` : `${Math.round(day[0] - kt)} kcal over your ${kt} kcal target`);
+    if (pt > 0) parts.push(day[1] >= pt ? `protein target of ${pt} g reached` : `${r1(pt - day[1])} g protein still to go`);
+    vs.textContent = parts.length ? parts.join(' · ') : '';
+    const missing = new Set<string>();
+    for (const k of Object.keys(plan)) for (const r of plan[k]) if (items.get(r.u)!.f.slice(0, 4).some((v) => v === null)) missing.add(items.get(r.u)!.n);
+    missingNote.textContent = missing.size ? `Some values are not declared by the source for: ${[...missing].join(', ')}. Totals count them as 0.` : '';
+  }
+
+  function update() {
+    for (const k of Object.keys(plan)) renderSlot(k);
+    renderDay();
+    save();
+  }
+
+  function wireSearch(key: string) {
+    const sec = document.querySelector<HTMLElement>(`[data-slot="${key}"]`)!;
+    const input = sec.querySelector<HTMLInputElement>('input[type="search"]')!;
+    const results = sec.querySelector<HTMLUListElement>('.results')!;
+    input.disabled = false;
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      results.replaceChildren();
+      if (q.length < 2) return;
+      const terms = q.split(/\s+/);
+      const hits = catalogue.filter((it) => terms.every((t) => it.n.toLowerCase().includes(t))).slice(0, 15);
+      for (const it of hits) {
+        const li = el('li');
+        const b = el('button', it.n);
+        b.type = 'button';
+        b.addEventListener('click', () => {
+          plan[key].push({ u: it.u, grams: it.s[0][1], qty: 1 });
+          input.value = '';
+          results.replaceChildren();
+          update();
+          input.focus();
+        });
+        li.append(b);
+        results.append(li);
+      }
+      if (hits.length === 0) results.append(el('li', 'No verified item matches yet.'));
+    });
+  }
+
+  targets.kcal.addEventListener('input', () => { renderDay(); save(); });
+  targets.protein.addEventListener('input', () => { renderDay(); save(); });
+  document.querySelector('[data-clear]')!.addEventListener('click', () => {
+    plan = { breakfast: [], lunch: [], snack: [], dinner: [] };
+    update();
+  });
+
+  fetch('/data/thali-index.json')
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    .then((data: { items: Item[] }) => {
+      catalogue = data.items;
+      items = new Map(catalogue.map((it) => [it.u, it]));
+      status.textContent = `${catalogue.length} verified items available. Start typing in any meal.`;
+      load();
+      for (const k of Object.keys(plan)) wireSearch(k);
+      update();
+    })
+    .catch(() => { status.textContent = 'Could not load the catalogue. Please refresh the page.'; });
+</script>

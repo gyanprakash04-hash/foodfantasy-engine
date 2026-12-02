@@ -12,6 +12,7 @@ import { formatDate } from '../lib/format';
 import { collectionsFor } from '../lib/collections';
 import { pairsFor, pairTitle } from '../lib/compare';
 import { SITE, absoluteUrl } from '../lib/site';
+import { toolPath, toolsFor } from '../lib/tools';
 
 interface Props { product: Product }
 const { product: p } = Astro.props;
@@ -26,6 +27,7 @@ const related = relatedFromBrand(p);
 const indexable = isIndexable(p);
 const inCollections = collectionsFor(p);
 const comparisons = pairsFor(p);
+const tools = toolsFor(p);
 
 const sourceLabel = {
   'official-label': 'the official product label',
@@ -224,7 +226,11 @@ const jsonLd = [
       </>
     )}
 
-    <p><a href="/tools/indian-thali-calculator/">Add {name} to the thali calculator →</a></p>
+    <h2>Use this in a calculator</h2>
+    <ul>
+      {tools.map((t) => <li><a href={toolPath(t)}>{t.name}</a>: {t.blurb}</li>)}
+      <li><a href="/tools/indian-thali-calculator/">Add {name} to the thali calculator</a></li>
+    </ul>
   </article>
 </BaseLayout>
 

@@ -1,0 +1,187 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { getApprovedProducts, productPath, type Product } from '../../lib/approved-data';
+import { g1, k } from '../../lib/guides';
+import { bySlug, toolPath } from '../../lib/tools';
+import { formatDate } from '../../lib/format';
+
+const items = getApprovedProducts().filter((p) => p.brand === "McDonald's India");
+const s = (p: Product) => p.nutritionPerServing!;
+const byKcal = (a: Product, b: Product) => s(a).energyKcal - s(b).energyKcal || a.slug.localeCompare(b.slug);
+const kind = (p: Product) => {
+  const n = p.productName.toLowerCase();
+  if (/sauce|dip|mix|slice|syrup/.test(n)) return 'extras';
+  if (/soft serve|mcflurry|sundae|mcswirl|cake|shake|cone/.test(n)) return 'desserts';
+  if (/burger|wrap|maharaja/.test(n)) return 'mains';
+  return 'sides';
+};
+const groups = [
+  { key: 'mains', title: 'Burgers and wraps' },
+  { key: 'sides', title: 'Fried chicken, nuggets, fries and sides' },
+  { key: 'desserts', title: 'Desserts and shakes' },
+  { key: 'extras', title: 'Sauces, dips and add-ons' },
+].map((gr) => ({ ...gr, items: items.filter((p) => kind(p) === gr.key).sort(byKcal) }));
+
+const mains = groups[0].items;
+const lowestMain = mains[0];
+const highestMain = mains[mains.length - 1];
+const it = (slug: string) => bySlug(slug);
+const aloo = it('mcdonalds-india-mcaloo-tikki-burger');
+const alooD = it('mcdonalds-india-mcaloo-tikki-double-patty-burger');
+const mcchicken = it('mcdonalds-india-mcchicken-burger');
+const mcspicy = it('mcdonalds-india-mcspicy-chicken-burger');
+const vegMaha = it('mcdonalds-india-veg-maharaja-mac');
+const chMaha = it('mcdonalds-india-chicken-maharaja-mac');
+const fries = it('mcdonalds-india-french-fries');
+const cheeseFries = it('mcdonalds-india-classic-cheese-fries');
+const nuggets = it('mcdonalds-india-chicken-mcnuggets');
+const vegNuggets = it('mcdonalds-india-veg-nuggets');
+const corn = it('mcdonalds-india-sweet-corn');
+const cone = it('mcdonalds-india-soft-serve-cone');
+const shake = it('mcdonalds-india-gems-chocolate-shake');
+const mustard = it('mcdonalds-india-mustard-dipping-sauce');
+const cheese = it('mcdonalds-india-cheese-slice');
+const fishB = it('mcdonalds-india-filet-o-fish-burger');
+const egg = it('mcdonalds-india-mcegg-burger');
+
+// Highest sodium per serving, and best protein per 100 kcal among mains.
+const sodiumTop = [...items].filter((p) => s(p).sodiumMg !== undefined).sort((a, b) => s(b).sodiumMg! - s(a).sodiumMg!).slice(0, 5);
+const protPerKcal = (p: Product) => (s(p).proteinG / s(p).energyKcal) * 100;
+const protTop = [...mains].sort((a, b) => protPerKcal(b) - protPerKcal(a)).slice(0, 5);
+const meal = [mcspicy, fries, shake];
+const mealKcal = meal.reduce((t, p) => t + s(p).energyKcal, 0);
+const mealNa = meal.reduce((t, p) => t + (s(p).sodiumMg ?? 0), 0);
+const source = items[0];
+const mediumDesserts = groups[2].items.filter((p) => /medium/i.test(p.productName)).map((p) => s(p).energyKcal);
+const saltyDips = groups[3].items.filter((p) => /dip|sauce/i.test(p.productName) && (s(p).sodiumMg ?? 0) >= 300);
+---
+<GuideLayout
+  slug="mcdonalds-india-menu-calories"
+  sources={[
+    { label: "McDonald's India (Westlife Foodworld), Nutrition Information, West & South India, 2024 (PDF).", url: source.sourceUrl },
+    { label: 'Food Safety and Standards (Labelling and Display) Regulations, 2020, regulation 5(3): daily reference of 2,000 kcal and 2,000 mg sodium used for %RDA on labels.', url: 'https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Labelling_Display_04_01_2022.pdf' },
+  ]}
+>
+  <p>
+    McDonald's India publishes a nutrition chart for its West and South India restaurants, and it is more detailed
+    than most people realise: every burger, side, dessert and sauce has its serving weight, calories, protein, fat,
+    sugar and sodium. We copied all {items.length} items from that chart (checked {formatDate(source.verifiedAt)}) and
+    ranked them here from lowest to highest calories per serving. Restaurants in North and East India are run by a
+    different franchisee and may differ.
+  </p>
+  <div class="callout">
+    <p>
+      <strong>Quick answers.</strong> The lowest-calorie burger on the chart is the {lowestMain.productName} at
+      {' '}{k(s(lowestMain).energyKcal)} kcal. The highest-calorie burger is the {highestMain.productName} at
+      {' '}{k(s(highestMain).energyKcal)} kcal. Regular French Fries ({fries.servingSizeG} g) are {k(s(fries).energyKcal)} kcal.
+      The saltiest single item has {k(s(sodiumTop[0]).sodiumMg!)} mg of sodium.
+    </p>
+  </div>
+
+  <h2>Burgers and wraps, ranked</h2>
+  <p>
+    The spread is wide: the biggest burger has roughly {g1(s(highestMain).energyKcal / s(lowestMain).energyKcal)} times
+    the calories of the smallest. Weight explains most of it. The {lowestMain.productName} weighs
+    {' '}{lowestMain.servingSizeG} g; the {highestMain.productName} weighs {highestMain.servingSizeG} g.
+  </p>
+  {groups.map((gr) => (
+    <>
+      {gr.key !== 'mains' && <h2>{gr.title}, ranked</h2>}
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Item</th><th class="num">Serving</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fat</th><th class="num">Sugars</th><th class="num">Sodium</th></tr></thead>
+          <tbody>
+            {gr.items.map((p) => (
+              <tr><td><a href={productPath(p)}>{p.productName}</a></td><td class="num">{p.servingSizeG} g</td><td class="num">{k(s(p).energyKcal)}</td><td class="num">{g1(s(p).proteinG)} g</td><td class="num">{g1(s(p).totalFatG)} g</td><td class="num">{g1(s(p).sugarsG)} g</td><td class="num">{s(p).sodiumMg === undefined ? '–' : `${k(s(p).sodiumMg!)} mg`}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {gr.key === 'mains' && (
+        <>
+          <p>
+            Three things stand out in the burger table. First, the McAloo Tikki is not the lightest burger. At
+            {' '}{k(s(aloo).energyKcal)} kcal it is in the lower half, but the {lowestMain.productName} comes in under it at
+            {' '}{k(s(lowestMain).energyKcal)} kcal, with more protein ({g1(s(lowestMain).proteinG)} g against {g1(s(aloo).proteinG)} g).
+          </p>
+          <p>
+            Second, "veg" is not a calorie category. The {vegMaha.productName} ({k(s(vegMaha).energyKcal)} kcal) is
+            higher than the {chMaha.productName} ({k(s(chMaha).energyKcal)} kcal), and the paneer burgers sit near the
+            top of the table, largely because of fat: the McSpicy Paneer has {g1(s(it('mcdonalds-india-mcspicy-paneer-burger')).totalFatG)} g
+            of fat against {g1(s(mcspicy).totalFatG)} g in the McSpicy Chicken.
+          </p>
+          <p>
+            Third, "double patty" adds less than double. The McAloo Tikki Double Patty is {k(s(alooD).energyKcal)} kcal
+            against {k(s(aloo).energyKcal)} for the single, because the bun and sauce do not double.
+          </p>
+        </>
+      )}
+      {gr.key === 'sides' && (
+        <p>
+          The {corn.productName.toLowerCase()} cup is the lightest side at {k(s(corn).energyKcal)} kcal. Regular fries are
+          {' '}{k(s(fries).energyKcal)} kcal, and the cheese-topped versions are a different order of food: Classic Cheese
+          Fries reach {k(s(cheeseFries).energyKcal)} kcal, more than most burgers. Four Chicken McNuggets are
+          {' '}{k(s(nuggets).energyKcal)} kcal with {g1(s(nuggets).proteinG)} g of protein; four Veg Nuggets are
+          {' '}{k(s(vegNuggets).energyKcal)} kcal with {g1(s(vegNuggets).proteinG)} g.
+        </p>
+      )}
+      {gr.key === 'desserts' && (
+        <p>
+          The plain Soft Serve Cone is {k(s(cone).energyKcal)} kcal. Toppings and size do the damage: the medium-size
+          desserts run from {k(Math.min(...mediumDesserts))} to {k(Math.max(...mediumDesserts))} kcal, and the Gems Chocolate Shake is {k(s(shake).energyKcal)} kcal with
+          {' '}{g1(s(shake).sugarsG)} g of sugars in a {shake.servingSizeG} g serving. Note that the chart lists sugars as
+          total sugars; it does not split out added sugar.
+        </p>
+      )}
+      {gr.key === 'extras' && (
+        <p>
+          Dips look harmless at 25 g, and most are under 60 kcal. The exception is the {mustard.productName}, at
+          {' '}{k(s(mustard).energyKcal)} kcal, more than a cheese slice ({k(s(cheese).energyKcal)} kcal) added to a burger.
+          {saltyDips.length > 0 && <>The {saltyDips.map((p) => p.productName).join(' and ')} each carry {k(s(saltyDips[0]).sodiumMg!)} mg of sodium or so per tub, which adds up if you take two or three with nuggets.</>}
+        </p>
+      )}
+    </>
+  ))}
+
+  <h2>Most protein for the calories</h2>
+  <p>
+    If you want a burger that does the most work for its calories, look at protein per 100 kcal rather than total
+    protein. On that measure the top burgers and wraps on the chart are:
+  </p>
+  <ol>
+    {protTop.map((p) => <li><a href={productPath(p)}>{p.productName}</a>: {g1(protPerKcal(p))} g protein per 100 kcal ({g1(s(p).proteinG)} g in {k(s(p).energyKcal)} kcal)</li>)}
+  </ol>
+  <p>
+    For comparison, the {mcchicken.productName} gives {g1(protPerKcal(mcchicken))} g per 100 kcal and the
+    {' '}{aloo.productName} {g1(protPerKcal(aloo))} g. The {fishB.productName} sits in between at
+    {' '}{g1(protPerKcal(fishB))} g.
+  </p>
+
+  <h2>Sodium: the number most people never check</h2>
+  <p>
+    Indian food labels show %RDA against a reference of 2,000 mg of sodium a day (that is the figure FSSAI's labelling
+    rules use). Restaurant menus do not carry that percentage, so here it is for the five saltiest items:
+  </p>
+  <ul>
+    {sodiumTop.map((p) => <li><a href={productPath(p)}>{p.productName}</a>: {k(s(p).sodiumMg!)} mg, about {k((s(p).sodiumMg! / 2000) * 100)}% of 2,000 mg</li>)}
+  </ul>
+  <p>
+    A common order of a {mcspicy.productName}, regular fries and a Gems Chocolate Shake adds up to {k(mealKcal)} kcal and
+    {' '}{k(mealNa)} mg of sodium, before any dip.
+  </p>
+
+  <h2>How to use this list</h2>
+  <ul>
+    <li>Pick the burger first; it decides most of the meal. Sides and drinks can then double it.</li>
+    <li>Swap fries for the sweet corn cup, or share the fries, if you want to keep a combo under control.</li>
+    <li>Treat shakes and medium desserts as a second meal, not a drink.</li>
+    <li>Add the whole order to the <a href={toolPath('indian-meal-calorie-calculator')}>meal calorie calculator</a> to see it against your day, or browse the full <a href="/brands/mcdonalds-india/">McDonald's India nutrition hub</a>.</li>
+  </ul>
+
+  <h2>About the data</h2>
+  <p>
+    Every value comes from McDonald's India's own published PDF. We did not adjust, estimate or round anything beyond
+    display rounding. Recipes change and limited-time items come and go, so the item pages show the date we last
+    checked the chart. If you spot a difference with the current chart, write to us and we will re-check it.
+  </p>
+</GuideLayout>

@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { GUIDES, guidePath } from '../../lib/guides';
+import { formatDate } from '../../lib/format';
+---
+<BaseLayout
+  title="Indian Nutrition Guides Built on Verified Data"
+  description="In-depth guides on Indian foods: vegetarian protein, roti vs rice, McDonald's India calories, breakfast protein, food labels, cooking fats, nuts and seeds, and snacks under 200 kcal."
+  breadcrumbs={[{ name: 'Guides', href: '/guides/' }]}
+>
+  <h1>Nutrition guides</h1>
+  <p class="prose">
+    Longer reads that put our verified data to work. Each guide quotes only values from an official label, an official
+    restaurant nutrition chart or a published food-composition database, links every food to its source page, and
+    says plainly where the data stops.
+  </p>
+  <ul class="grid">
+    {GUIDES.map((g) => (
+      <li><a class="card" href={guidePath(g)}><strong>{g.title}</strong><small>{g.description}</small><small>Updated {formatDate(g.updated)}</small></a></li>
+    ))}
+  </ul>
+</BaseLayout>

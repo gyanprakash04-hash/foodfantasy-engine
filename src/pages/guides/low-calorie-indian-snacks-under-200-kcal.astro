@@ -1,0 +1,190 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k } from '../../lib/guides';
+import { getApprovedProducts, productPath, type Product } from '../../lib/approved-data';
+import { toolPath } from '../../lib/tools';
+
+const LIMIT = 200;
+// Home-style snack portions. Weights are examples shown on the page; every value is computed from the per-100 g data.
+const home = [
+  { slug: 'moong-sprouts-raw-usda', g: 150, label: 'Moong sprouts chaat base, 150 g' },
+  { slug: 'chickpeas-kabuli-chana-boiled-usda', g: 100, label: 'Boiled kabuli chana, 100 g (chana chaat base)' },
+  { slug: 'peanuts-dry-roasted-unsalted-usda', g: 25, label: 'Roasted peanuts, 25 g' },
+  { slug: 'almonds-badam-raw-usda', g: 25, label: 'Almonds, 25 g' },
+  { slug: 'plain-yogurt-curd-whole-milk-usda', g: 200, label: 'Curd (whole milk), 200 g' },
+  { slug: 'greek-yogurt-plain-nonfat-usda', g: 170, label: 'Greek-style yogurt (non-fat), 170 g' },
+  { slug: 'whole-milk-3-25-percent-fat-usda', g: 200, label: 'Whole milk, 200 g' },
+  { slug: 'coconut-water-usda', g: 250, label: 'Coconut water, 250 g' },
+  { slug: 'banana-raw-usda', g: 120, label: 'Banana, 120 g peeled' },
+  { slug: 'apple-with-skin-raw-usda', g: 180, label: 'Apple, 180 g' },
+  { slug: 'guava-raw-usda', g: 200, label: 'Guava, 200 g' },
+  { slug: 'papaya-raw-usda', g: 250, label: 'Papaya, 250 g' },
+  { slug: 'watermelon-raw-usda', g: 300, label: 'Watermelon, 300 g' },
+  { slug: 'pomegranate-anar-raw-usda', g: 150, label: 'Pomegranate seeds, 150 g' },
+  { slug: 'sweet-corn-yellow-raw-usda', g: 150, label: 'Sweet corn kernels, 150 g' },
+  { slug: 'cucumber-kheera-with-peel-raw-usda', g: 200, label: 'Cucumber, 200 g' },
+  { slug: 'dates-medjool-usda', g: 48, label: 'Medjool dates, 48 g' },
+  { slug: 'whole-egg-raw-usda', g: 100, label: 'Two eggs, about 100 g without shell' },
+].map((r) => ({ ...r, f: food(r.slug) })).map((r) => ({ ...r, v: r.f.at(r.g) }))
+  .sort((a, b) => a.v.kcal - b.v.kcal);
+if (home.some((r) => r.v.kcal >= LIMIT)) throw new Error('A home snack portion on the under-200 guide is no longer under 200 kcal');
+
+const R = (slug: string) => home.find((r) => r.slug === slug)!;
+const sprouts = R('moong-sprouts-raw-usda'), chana = R('chickpeas-kabuli-chana-boiled-usda'), peanut = R('peanuts-dry-roasted-unsalted-usda');
+const almond = R('almonds-badam-raw-usda'), curd = R('plain-yogurt-curd-whole-milk-usda'), greek = R('greek-yogurt-plain-nonfat-usda');
+const dates = R('dates-medjool-usda'), banana = R('banana-raw-usda'), guava = R('guava-raw-usda'), corn = R('sweet-corn-yellow-raw-usda');
+const egg = R('whole-egg-raw-usda'), watermelon = R('watermelon-raw-usda');
+// How much of an energy-dense snack fits under 200 kcal.
+const fitsIn = (slug: string) => food(slug).gramsFor(LIMIT);
+
+const qsr = getApprovedProducts()
+  .filter((p) => p.brand === "McDonald's India" && p.nutritionPerServing!.energyKcal < LIMIT && !/sauce|dip|mix|slice|syrup/i.test(p.productName))
+  .sort((a, b) => a.nutritionPerServing!.energyKcal - b.nutritionPerServing!.energyKcal);
+const sv = (p: Product) => p.nutritionPerServing!;
+const milkF = food('whole-milk-3-25-percent-fat-usda'), sugarF = food('sugar-granulated-usda');
+const chai = (sugarG: number) => milkF.at(100).kcal + sugarF.at(sugarG).kcal;
+const appleF = food('apple-with-skin-raw-usda'), peanutF = food('peanuts-dry-roasted-unsalted-usda');
+const curdF = food('plain-yogurt-curd-whole-milk-usda'), pomF = food('pomegranate-anar-raw-usda'), bananaF = food('banana-raw-usda'), almondF = food('almonds-badam-raw-usda');
+const pairs = [
+  { name: 'Apple (150 g) with 10 g roasted peanuts', kcal: appleF.at(150).kcal + peanutF.at(10).kcal, protein: appleF.at(150).protein + peanutF.at(10).protein },
+  { name: 'Curd (150 g) with pomegranate seeds (50 g)', kcal: curdF.at(150).kcal + pomF.at(50).kcal, protein: curdF.at(150).protein + pomF.at(50).protein },
+  { name: 'Small banana (80 g) with 10 g almonds', kcal: bananaF.at(80).kcal + almondF.at(10).kcal, protein: bananaF.at(80).protein + almondF.at(10).protein },
+];
+const fries = getApprovedProducts().find((p) => p.slug === 'mcdonalds-india-french-fries')!;
+---
+<GuideLayout
+  slug="low-calorie-indian-snacks-under-200-kcal"
+  sources={[
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy (public domain).', url: 'https://fdc.nal.usda.gov/' },
+    { label: "McDonald's India, Nutrition Information, West & South India, 2024.", url: fries.sourceUrl },
+  ]}
+>
+  <p>
+    The 4 pm snack is where a lot of Indian calorie budgets quietly go sideways: a samosa with chai, a plate of
+    pakoras, a packet of bhujia from the office drawer. This guide is the other list. Every snack below comes in under
+    {' '}{LIMIT} kcal at a portion size we state in grams, and every number is calculated from verified data rather than
+    copied from a listicle.
+  </p>
+  <p>
+    Two honest caveats before the list. First, samosa, kachori, pakora, dhokla, bhel and the rest of the chaat counter
+    are not on it, because no database we use has reliable values for them, and we do not estimate. Second, the
+    portions are our examples. A "bowl of sprouts" in your house may be twice ours, so check the grams.
+  </p>
+
+  <h2>Home snacks under {LIMIT} kcal</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Snack and portion</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fibre</th><th class="num">Fat</th></tr></thead>
+      <tbody>
+        {home.map((r) => <tr><td><a href={r.f.url}>{r.label}</a></td><td class="num">{k(r.v.kcal)}</td><td class="num">{g1(r.v.protein)} g</td><td class="num">{g1(r.v.fibre)} g</td><td class="num">{g1(r.v.fat)} g</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Sorted from lowest to highest calories. Values are for the plain food; masala, salt and lemon add little energy, but oil, sev or chutney with sugar do.</p>
+
+  <h2>The snacks that do the most for you</h2>
+  <p>
+    Low calories alone make cucumber and watermelon the "winners", but a snack also has to keep you going until
+    dinner. Protein and fibre help with that. On those two counts a few stand out:
+  </p>
+  <ul>
+    <li>
+      <strong>Chana chaat.</strong> {chana.g} g of boiled kabuli chana is {k(chana.v.kcal)} kcal with {g1(chana.v.protein)} g of
+      protein and {g1(chana.v.fibre)} g of fibre. Add onion, tomato, cucumber and lemon and the calories barely move.
+    </li>
+    <li>
+      <strong>Sprouts.</strong> {sprouts.g} g of moong sprouts is only {k(sprouts.v.kcal)} kcal for {g1(sprouts.v.protein)} g of
+      protein. Top it with {peanut.g} g of roasted peanuts ({k(peanut.v.kcal)} kcal) and you have a filling plate at about
+      {' '}{k(sprouts.v.kcal + peanut.v.kcal)} kcal and {g1(sprouts.v.protein + peanut.v.protein)} g of protein.
+    </li>
+    <li>
+      <strong>Greek-style yogurt.</strong> {greek.g} g has {g1(greek.v.protein)} g of protein for {k(greek.v.kcal)} kcal. Plain
+      curd is lighter on protein ({g1(curd.v.protein)} g in {curd.g} g) but still a good bowl at {k(curd.v.kcal)} kcal.
+    </li>
+    <li>
+      <strong>Boiled eggs.</strong> Two eggs, about {egg.g} g, are {k(egg.v.kcal)} kcal with {g1(egg.v.protein)} g of protein.
+    </li>
+    <li>
+      <strong>Guava.</strong> Among fruits, {guava.g} g of guava stands out with {g1(guava.v.fibre)} g of fibre for
+      {' '}{k(guava.v.kcal)} kcal.
+    </li>
+  </ul>
+
+  <h2>Energy-dense snacks: how much actually fits</h2>
+  <p>
+    Nuts, seeds and dried fruit are on many "healthy snack" lists, but they are dense, so the portion under {LIMIT}
+    kcal is small. Here is the most you can eat while staying under {LIMIT} kcal:
+  </p>
+  <ul>
+    <li>Almonds: {k(fitsIn('almonds-badam-raw-usda'))} g</li>
+    <li>Roasted peanuts: {k(fitsIn('peanuts-dry-roasted-unsalted-usda'))} g</li>
+    <li>Cashews: {k(fitsIn('cashew-nuts-kaju-raw-usda'))} g</li>
+    <li>Raisins: {k(fitsIn('raisins-kishmish-dark-seedless-usda'))} g</li>
+    <li>Medjool dates: {k(fitsIn('dates-medjool-usda'))} g</li>
+  </ul>
+  <p>
+    That is not a reason to avoid them. Almonds and peanuts bring protein and fat that keep you full; {almond.g} g of
+    almonds at {k(almond.v.kcal)} kcal is a perfectly sensible snack. It is a reason to put them in a bowl rather than
+    eat from the packet. Dates are different again: {dates.g} g gives {k(dates.v.kcal)} kcal, nearly all of it sugar,
+    so they work as a sweet, not as a filler.
+  </p>
+
+  <h2>Fruit: the easiest under-{LIMIT} snack</h2>
+  <p>
+    Almost any single fruit portion lands well under {LIMIT} kcal. A {banana.g} g banana is {k(banana.v.kcal)} kcal, and
+    {' '}{watermelon.g} g of watermelon only {k(watermelon.v.kcal)}. Fruit is mostly water and natural sugar, with little
+    protein, so pairing it with a few nuts or a small bowl of curd makes it last longer. Sweet corn is a halfway house:
+    {' '}{corn.g} g of kernels is {k(corn.v.kcal)} kcal with {g1(corn.v.protein)} g of protein, before butter.
+  </p>
+
+  <h2>Two-part snacks that stay under {LIMIT}</h2>
+  <p>
+    Pairing a fruit with a little protein or fat is the easiest way to make a small snack feel like a proper one.
+    These combinations are worked out from the same data:
+  </p>
+  <ul>
+    {pairs.map((x) => <li>{x.name}: {k(x.kcal)} kcal, {g1(x.protein)} g protein</li>)}
+  </ul>
+
+  <h2>Do not forget the chai</h2>
+  <p>
+    The snack is rarely eaten alone. A cup of chai made with 100 g of whole milk has about {k(milkF.at(100).kcal)} kcal
+    from the milk. Each 5 g of sugar, roughly a level teaspoon, adds {k(sugarF.at(5).kcal)} kcal, so a cup with two
+    spoons comes to about {k(chai(10))} kcal before anything is dunked in it. Two such cups a day are close to
+    {' '}{k(chai(10) * 2)} kcal, which is the size of a whole snack on its own. Cutting one spoon of sugar per cup is often
+    the easiest saving in the entire day.
+  </p>
+
+  <h2>Eating out: McDonald's India items under {LIMIT} kcal</h2>
+  <p>
+    From McDonald's India's published chart, these items (excluding dips and add-ons) come in under {LIMIT} kcal per
+    serving:
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Item</th><th class="num">Serving</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Sugars</th></tr></thead>
+      <tbody>
+        {qsr.map((p) => <tr><td><a href={productPath(p)}>{p.productName}</a></td><td class="num">{p.servingSizeG} g</td><td class="num">{k(sv(p).energyKcal)}</td><td class="num">{g1(sv(p).proteinG)} g</td><td class="num">{g1(sv(p).sugarsG)} g</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Most of the list is small desserts, which are low in calories mainly because they are small, and high in sugar for
+    their size. The savoury options under {LIMIT} kcal are the sweet corn cup, the hash brown and four Chicken
+    McNuggets. Regular fries, at {k(sv(fries).energyKcal)} kcal, just miss. See every item ranked in our
+    {' '}<a href="/guides/mcdonalds-india-menu-calories/">McDonald's India calories guide</a>.
+  </p>
+
+  <h2>Making it stick</h2>
+  <ul>
+    <li>Decide the snack before you are hungry. Boiled chana or sprouts in the fridge beat the vending machine.</li>
+    <li>Weigh a portion once, then use the same katori or box every time.</li>
+    <li>Watch the add-ons: a spoon of sweet chutney, a fistful of sev or a drizzle of oil can double a chaat.</li>
+    <li>Log the snack with the rest of your day in the <a href={toolPath('indian-meal-calorie-calculator')}>Indian meal calorie calculator</a>.</li>
+  </ul>
+  <p>
+    For more ideas by protein, see the <a href="/guides/protein-in-indian-breakfast-foods/">breakfast protein guide</a>, and
+    for every staple food under {LIMIT} kcal per serving, browse the
+    {' '}<a href="/collections/foods-under-200-kcal-per-serving/">under-200 kcal collection</a>.
+  </p>
+</GuideLayout>

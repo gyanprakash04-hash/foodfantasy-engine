@@ -1,0 +1,178 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k } from '../../lib/guides';
+
+// Worked example uses a real verified food so every number is checkable.
+const oats = food('rolled-oats-dry-usda');
+const serve = 40;
+const at = oats.at(serve);
+const REF = { kcal: 2000, fat: 67, sat: 22, sodium: 2000 }; // FSS (Labelling & Display) Regs 2020, reg. 5(3)
+const pctOf = (v: number, ref: number) => Math.round((v / ref) * 100);
+const LABELS = 'https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Labelling_Display_04_01_2022.pdf';
+const FAQ = 'https://mail.fssai.gov.in/upload/uploadfiles/files/FAQ_Labelling_Display_01_11_2023.pdf';
+const CLAIMS = 'https://fssai.gov.in/upload/uploadfiles/files/Compendium_Advertising_Claims_Regulations_16_11_2021.pdf';
+---
+<GuideLayout
+  slug="how-to-read-indian-nutrition-labels-fssai"
+  sources={[
+    { label: 'FSSAI. Compendium of Food Safety and Standards (Labelling and Display) Regulations, 2020, Version II (29.12.2021).', url: LABELS },
+    { label: 'FSSAI. Frequently Asked Questions on FSS (Labelling & Display) Regulations, 2020 (01.11.2023).', url: FAQ },
+    { label: 'FSSAI. Compendium of Food Safety and Standards (Advertising and Claims) Regulations, 2018, Version II (16.11.2021), Schedule I.', url: CLAIMS },
+    { label: 'U.S. Department of Agriculture. FoodData Central, SR Legacy: rolled oats, used for the worked example.', url: oats.p.sourceUrl },
+  ]}
+>
+  <p>
+    Every packet of biscuits, namkeen or breakfast cereal sold in India carries the same basic set of information,
+    because the Food Safety and Standards Authority of India (FSSAI) says it must. Once you know where each item sits
+    and what it is measured against, a label takes about fifteen seconds to read. This guide walks through it in the
+    order your eye should move, quoting the rules from FSSAI's own published texts and nothing else.
+  </p>
+  <p class="callout">
+    A note on what this is: a reader's guide to the Food Safety and Standards (Labelling and Display) Regulations,
+    2020 and the (Advertising and Claims) Regulations, 2018, as consolidated by FSSAI in the compendiums and FAQ listed
+    under Sources. Regulations get amended. If you are a manufacturer making a compliance decision, read the current
+    Gazette text, not a summary.
+  </p>
+
+  <h2>1. The veg or non-veg symbol</h2>
+  <p>
+    Start with the small square on the front panel. A <strong>green filled circle inside a square with a green
+    outline</strong> marks vegetarian food. A <strong>brown filled triangle inside a square with a brown outline</strong>
+    marks non-vegetarian food. The rules say the symbol must be on the principal display panel, close to the product or
+    brand name, against a contrasting background, and FSSAI's FAQ is clear that it cannot be left off. Its minimum size
+    grows with the size of the pack. If a product is non-vegetarian only because it contains egg, the maker may add a
+    line saying so next to the brown symbol.
+  </p>
+
+  <h2>2. The nutrition information table</h2>
+  <p>
+    This is the panel most people skip, and it is the most useful. Under regulation 5(3), a pre-packaged food must
+    declare, per 100 g or 100 ml (or per single-serve pack):
+  </p>
+  <ul>
+    <li>Energy, in kcal</li>
+    <li>Protein, in g</li>
+    <li>Carbohydrate, in g, with total sugars and added sugars shown separately</li>
+    <li>Total fat, in g, with saturated fat and trans fat (other than naturally occurring trans fat)</li>
+    <li>Cholesterol, in mg, for products containing fat of animal origin</li>
+    <li>Sodium, in mg</li>
+  </ul>
+  <p>
+    Saturated fat, trans fat and cholesterol only have to appear when total fat is above 0.5 per cent. Single-ingredient,
+    unprocessed foods and salt are among the exemptions. The declared values are
+    allowed a tolerance: FSSAI's text sets it as a maximum of minus 10 per cent of the declared value.
+  </p>
+
+  <h3>Per 100 g versus per serve</h3>
+  <p>
+    The per-100 g column is for comparing products. Two brands of masala oats with different pack and serve sizes
+    become directly comparable when you look at the same 100 g. The per-serve column tells you what one portion, as
+    the maker defines it, gives you. The label must state how big that serve is and how many serves the pack holds.
+    Check that serve size against what you actually eat: a "serve" of 30 g chips is a small handful, not a packet.
+  </p>
+
+  <h3>The %RDA column</h3>
+  <p>
+    Labels also show how much one serve contributes to a day, as a percentage of a reference. FSSAI fixes that
+    reference at <strong>2,000 kcal of energy, 67 g total fat, 22 g saturated fat, 2 g trans fat, 50 g added sugar and
+    2,000 mg sodium (5 g salt)</strong>. FSSAI's FAQ notes the column must be called RDA, not "daily value". Treat these
+    as yardsticks for comparison: your own needs may be higher or lower than 2,000 kcal.
+  </p>
+
+  <h3>A worked example</h3>
+  <p>
+    Plain rolled oats are exempt from the nutrition table as a single-ingredient food, but they make a clean example
+    because every value is on our <a href={oats.url}>rolled oats page</a>. Per 100 g, USDA lists {k(oats.kcal)} kcal,
+    {' '}{g1(oats.protein)} g protein, {g1(oats.fat)} g fat, {g1(oats.satFat)} g saturated fat and {k(oats.sodium!)} mg sodium.
+    For a {serve} g serve you multiply each figure by {serve} ÷ 100:
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Nutrient</th><th class="num">Per 100 g</th><th class="num">Per {serve} g serve</th><th class="num">% of FSSAI reference</th></tr></thead>
+      <tbody>
+        <tr><td>Energy</td><td class="num">{k(oats.kcal)} kcal</td><td class="num">{k(at.kcal)} kcal</td><td class="num">{pctOf(at.kcal, REF.kcal)}% of 2,000 kcal</td></tr>
+        <tr><td>Total fat</td><td class="num">{g1(oats.fat)} g</td><td class="num">{g1(at.fat)} g</td><td class="num">{pctOf(at.fat, REF.fat)}% of 67 g</td></tr>
+        <tr><td>Saturated fat</td><td class="num">{g1(oats.satFat)} g</td><td class="num">{g1(at.satFat)} g</td><td class="num">{pctOf(at.satFat!, REF.sat)}% of 22 g</td></tr>
+        <tr><td>Sodium</td><td class="num">{k(oats.sodium!)} mg</td><td class="num">{k(at.sodium!)} mg</td><td class="num">{pctOf(at.sodium!, REF.sodium)}% of 2,000 mg</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Do the same sum on a packet of flavoured "masala" oats and you will usually see the sodium column jump, because the
+    seasoning sachet adds salt. That is the kind of difference the per-100 g column exists to expose.
+  </p>
+
+  <h2>3. The ingredients list</h2>
+  <p>
+    Ingredients must be listed in <strong>descending order of weight (or volume) at the time of manufacture</strong>.
+    Whatever comes first is what the product contains most of. If sugar, maida or palm oil is in the first two or three
+    places, you know what you are mostly buying. Added water must be declared too, except where it is part of an
+    ingredient such as a brine or syrup, or is driven off during manufacture.
+  </p>
+
+  <h2>4. Allergens</h2>
+  <p>
+    The 2020 rules require a "Contains…" declaration for these allergens: cereals containing gluten (wheat, rye,
+    barley, oats, spelt, named individually), crustaceans, milk, eggs, fish, peanuts and tree nuts, soybeans, and
+    sulphite at 10 mg/kg or more. A "May contain…" line can be used for possible cross-contamination in the factory.
+    If you or your child has an allergy, read both lines every time you buy, even for a brand you know: recipes change.
+  </p>
+
+  <h2>5. Dates</h2>
+  <p>
+    The label must show the date of manufacture or packing, and an <strong>"Expiry" or "Use by"</strong> date. The
+    regulations define "Use by" as the date after which the food must not be sold. "Best before" is optional extra
+    information and means the date after which quality, not safety, may start to fall. For products with a shelf life
+    of up to three months the date is shown as day, month and year; for longer shelf lives the month and year are
+    enough.
+  </p>
+
+  <h2>6. Claims on the front of the pack</h2>
+  <p>
+    Words like "low fat" or "high in protein" are not marketing free-for-alls. The Advertising and Claims Regulations,
+    2018 set a threshold for each one in Schedule I. These are the common ones:
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Claim</th><th>Condition (solids)</th><th>Condition (liquids)</th></tr></thead>
+      <tbody>
+        <tr><td>Source of protein</td><td>10% of RDA per 100 g, or 5% of RDA per 100 kcal</td><td>5% of RDA per 100 ml</td></tr>
+        <tr><td>High in / rich in protein</td><td>20% of RDA per 100 g, or 10% of RDA per 100 kcal</td><td>10% of RDA per 100 ml</td></tr>
+        <tr><td>Low sugar</td><td>Not more than 5 g sugars per 100 g</td><td>Not more than 2.5 g per 100 ml</td></tr>
+        <tr><td>Sugar free</td><td>Not more than 0.5 g sugars per 100 g</td><td>Not more than 0.5 g per 100 ml</td></tr>
+        <tr><td>Low fat</td><td>Not more than 3 g fat per 100 g</td><td>Not more than 1.5 g per 100 ml</td></tr>
+        <tr><td>Fat free</td><td>Not more than 0.5 g fat per 100 g</td><td>Not more than 0.5 g per 100 ml</td></tr>
+        <tr><td>Low sodium</td><td>Not more than 120 mg sodium per 100 g</td><td>Not more than 120 mg per 100 ml</td></tr>
+        <tr><td>Very low sodium</td><td>Not more than 40 mg per 100 g</td><td>Not more than 40 mg per 100 ml</td></tr>
+        <tr><td>Sodium free</td><td>Not more than 5 mg per 100 g</td><td>Not more than 5 mg per 100 ml</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Schedule I states the sodium limits in grams (0.12 g, 0.04 g, 0.005 g); converted to mg here.</p>
+  <p>
+    Two things to keep in mind. "Sugar free" is about sugars, not calories: a sugar-free biscuit can still be high in
+    fat and energy. And "low fat" on a sweet product often means the sugar column went up, so read both. This is also
+    why FoodFantasy never labels a food "high protein" or "low sugar" ourselves. Our collections state the plain
+    threshold instead, for example <a href="/collections/foods-protein-10g-plus-per-100g/">foods with 10 g+ protein per 100 g</a>.
+  </p>
+
+  <h2>A fifteen-second routine</h2>
+  <ol>
+    <li>Check the green or brown symbol.</li>
+    <li>Read the first three ingredients.</li>
+    <li>In the nutrition table, look at sugars (total and added), saturated fat and sodium per 100 g.</li>
+    <li>Compare the serve size with what you will really eat, and rescale.</li>
+    <li>Glance at the allergen line and the use-by date.</li>
+  </ol>
+  <p>
+    Every packaged product on FoodFantasy is entered from its label exactly as printed, with the date we checked it.
+    When a label and our page disagree, the label in your hand wins; please write to us so we can re-check.
+  </p>
+
+  <h2>What we did not cover</h2>
+  <p>
+    The FSSAI documents we checked, dated up to November 2023, do not include a mandatory front-of-pack nutrition rating.
+    If FSSAI notifies one later, this guide will be updated. Rules for infant food, health supplements and
+    nutraceuticals sit in separate regulations and are not covered here.
+  </p>
+</GuideLayout>

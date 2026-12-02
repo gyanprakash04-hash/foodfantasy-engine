@@ -4,6 +4,8 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { EXTRA_PAIRS, getComparePairs } from '../src/lib/compare';
+import { GUIDES, GUIDE_MIN_WORDS, guidePath } from '../src/lib/guides';
+import { TOOLS, toolPath } from '../src/lib/tools';
 
 const APPROVED = path.resolve('src/data/approved');
 const REPORT = path.resolve('src/data/quarantine/quarantine-report.json');
@@ -87,6 +89,55 @@ const builtPairs = new Set(getComparePairs().map((x) => [x.a.slug, x.b.slug].sor
 for (const [a, b] of EXTRA_PAIRS) {
   if (!builtPairs.has([a, b].sort().join('|'))) errors.push(`EXTRA_PAIRS entry ${a} vs ${b} did not produce a comparison page`);
 }
+
+// ---- Tools and guides: built, in the sitemap, and guides pass the anti-thin / anti-duplicate gate. ----
+for (const t of TOOLS) {
+  const html = pageHtml(toolPath(t));
+  if (!html) errors.push(`tool ${toolPath(t)} was not built`);
+  else if (!mainSitemapPaths.includes(toolPath(t))) errors.push(`tool ${toolPath(t)} is missing from the sitemap`);
+}
+const guideText = (html: string) => {
+  const body = html.match(/data-guide-body[^>]*>([\s\S]*?)<\/article>/)?.[1] ?? '';
+  // Prose only: tables, the sources list and the closing note do not count toward the minimum.
+  return body
+    .replace(/<table[\s\S]*?<\/table>/g, ' ')
+    .replace(/<h2[^>]*>Sources<\/h2>[\s\S]*$/, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&[a-z#0-9]+;/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+};
+const shingles = (t: string) => {
+  const w = t.toLowerCase().split(' ');
+  const set = new Set<string>();
+  for (let i = 0; i + 5 <= w.length; i++) set.add(w.slice(i, i + 5).join(' '));
+  return set;
+};
+const guideStats: Array<{ path: string; words: number; sh: Set<string> }> = [];
+const titles = new Set<string>();
+for (const g of GUIDES) {
+  const html = pageHtml(guidePath(g));
+  if (!html) { errors.push(`guide ${guidePath(g)} was not built`); continue; }
+  if (titles.has(g.title)) errors.push(`duplicate guide title: ${g.title}`);
+  titles.add(g.title);
+  if (!mainSitemapPaths.includes(guidePath(g))) errors.push(`guide ${guidePath(g)} is missing from the sitemap`);
+  if (!html.includes('"Article"')) errors.push(`guide ${guidePath(g)} has no Article schema`);
+  const text = guideText(html);
+  const words = text.split(' ').length;
+  if (words < GUIDE_MIN_WORDS) errors.push(`guide ${guidePath(g)} has ${words} words of prose; the minimum is ${GUIDE_MIN_WORDS} (thin content)`);
+  guideStats.push({ path: guidePath(g), words, sh: shingles(text) });
+}
+for (let i = 0; i < guideStats.length; i++) {
+  for (let j = i + 1; j < guideStats.length; j++) {
+    const a = guideStats[i].sh, b = guideStats[j].sh;
+    let inter = 0;
+    for (const x of a) if (b.has(x)) inter++;
+    const jac = inter / (a.size + b.size - inter || 1);
+    if (jac > 0.1) errors.push(`guides ${guideStats[i].path} and ${guideStats[j].path} share ${Math.round(jac * 100)}% of their 5-word phrases (near-duplicate)`);
+  }
+}
+if (!(llms ?? '').includes('## Guides') || !(llms ?? '').includes('## Tools')) errors.push('llms.txt is missing the Tools or Guides section');
+
 for (const e of errors) console.error(`FAIL  ${e}`);
 if (errors.length) {
   console.error(`\n✖ ship stopped: ${errors.length} directory check(s) failed. Nothing was deployed.`);
@@ -118,6 +169,7 @@ console.log(`Collections / comparisons ${sub('collections')} / ${sub('compare')}
 console.log(`HTML pages built         ${countFiles('dist', '.html')}`);
 console.log(`Sitemap URLs             ${sitemapUrls}`);
 console.log(`Directory outlets / hubs ${sub('place')} / ${sub('best')}  (sitemap-pseo.xml URLs: ${pseoPaths.length})`);
+console.log(`Tools / guides           ${TOOLS.length} / ${guideStats.length}  (guide prose words: ${guideStats.map((x) => x.words).join(', ')})`);
 console.log(`Quarantined records      ${quarantine.length}`);
 for (const q of quarantine.slice(0, 25)) console.log(`  - ${q.raw.slug ?? q.raw.id ?? q.raw.productName ?? '?'}: ${q.errors.join(' | ')}`);
 if (quarantine.length > 25) console.log(`  … ${quarantine.length - 25} more in ${path.relative(process.cwd(), REPORT)}`);

@@ -1,0 +1,152 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { displayName, productPath } from '../../lib/approved-data';
+import { SITE, absoluteUrl } from '../../lib/site';
+import { bySlug, toolPath } from '../../lib/tools';
+
+const path = '/tools/roti-rice-calorie-converter/';
+// Breads and cooked rice from USDA FoodData Central. Values are per 100 g as served (rice cooked, breads ready to eat).
+const BREADS = ['chapati-roti-plain-commercial-usda', 'chapati-roti-whole-wheat-frozen-usda', 'paratha-whole-wheat-frozen-usda', 'naan-whole-wheat-refrigerated-usda'];
+const RICES = ['white-rice-long-grain-cooked-usda', 'brown-rice-long-grain-cooked-usda', 'parboiled-rice-long-grain-cooked-usda'];
+const pack = (slug: string) => {
+  const p = bySlug(slug);
+  const n = p.nutritionPer100g;
+  return {
+    id: slug,
+    n: displayName(p).replace(/ \(USDA reference\)$/, ''),
+    u: productPath(p),
+    f: [n.energyKcal, n.proteinG, n.carbohydrateG, n.totalFatG, n.fiberG ?? null],
+  };
+};
+const breads = BREADS.map(pack);
+const rices = RICES.map(pack);
+const data = JSON.stringify({ breads, rices }).replace(/</g, '\\u003c');
+const fmt = (v: number) => Math.round(v * 10) / 10;
+---
+<BaseLayout
+  title="Roti vs Rice Calorie Converter: Chapati to Cooked Rice by Weight"
+  description="Weigh your chapati or cooked rice and see how many grams of the other give the same calories, with protein, carbs, fat and fibre compared. Uses USDA FoodData Central values."
+  breadcrumbs={[{ name: 'Tools', href: '/tools/' }, { name: 'Roti vs Rice Converter', href: path }]}
+  jsonLd={[{
+    '@type': 'WebApplication',
+    name: 'Roti vs Rice Calorie Converter',
+    url: absoluteUrl(path),
+    applicationCategory: 'HealthApplication',
+    operatingSystem: 'Any',
+    isAccessibleForFree: true,
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  }]}
+>
+  <h1>Roti vs rice calorie converter</h1>
+  <p class="prose">
+    "Two rotis or one katori of rice?" only has an answer once you weigh both. Put your portion on a kitchen scale,
+    enter the grams, and the converter shows the same calories in the other food, plus how the protein, carbohydrate,
+    fat and fibre change when you swap.
+  </p>
+
+  <form class="panel calc" data-rr onsubmit="return false">
+    <div class="row">
+      <label>I am eating
+        <select name="from">
+          <optgroup label="Breads">{breads.map((b) => <option value={b.id}>{b.n}</option>)}</optgroup>
+          <optgroup label="Cooked rice">{rices.map((r) => <option value={r.id}>{r.n}</option>)}</optgroup>
+        </select>
+      </label>
+      <label>Weight on the scale (g)
+        <input name="grams" type="number" inputmode="decimal" min="1" max="2000" step="1" value="80" />
+      </label>
+    </div>
+    <p class="big" data-head aria-live="polite"></p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Same calories as</th><th class="num">Grams</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Carbs</th><th class="num">Fat</th><th class="num">Fibre</th></tr></thead>
+        <tbody data-rows></tbody>
+      </table>
+    </div>
+    <p class="muted" style="font-size:.9rem">First row is your portion. Each other row is the weight of that food with the same calories.</p>
+  </form>
+
+  <section class="prose">
+    <h2>The reference values (per 100 g)</h2>
+  </section>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Food</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Carbs</th><th class="num">Fat</th><th class="num">Fibre</th></tr></thead>
+      <tbody>
+        {[...breads, ...rices].map((x) => (
+          <tr><td><a href={x.u}>{x.n}</a></td><td class="num">{Math.round(x.f[0]!)}</td>{x.f.slice(1).map((v) => <td class="num">{v === null ? '–' : `${fmt(v)} g`}</td>)}</tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <section class="prose">
+    <h2>Read this before you compare</h2>
+    <p>
+      All seven foods come from USDA FoodData Central, the US government's food-composition database. The chapati
+      entries describe commercially prepared chapatis (one plain, one whole-wheat and frozen) sampled in the US, and
+      the rice entries are plain cooked long-grain rice (USDA notes the white rice was cooked without salt). A home roti made with ghee, or rice cooked with oil, will have more fat and calories
+      than these figures. That is the reason this tool asks for grams: it cannot know what your roti weighs, and a
+      phulka and a tava roti can differ by double.
+    </p>
+    <p>
+      Weight matters more than the food. Cooked rice is mostly water, so per gram it carries well under half the
+      calories of a chapati. That does not make rice "lighter": people usually serve rice in larger portions. The
+      converter turns that into numbers you can check against your own plate.
+    </p>
+    <p>
+      For a longer walk-through with worked portions, read the guide
+      <a href="/guides/roti-vs-rice-calories/">Roti vs rice: exact calorie and macro breakdown</a>. To total a full
+      meal, use the <a href={toolPath('indian-meal-calorie-calculator')}>Indian meal calorie calculator</a>.
+    </p>
+  </section>
+</BaseLayout>
+
+<script type="application/json" id="rr-data" set:html={data}></script>
+
+<style>
+  .calc { display: grid; gap: 12px; }
+  .calc .row { display: flex; flex-wrap: wrap; gap: 12px; }
+  .calc label { display: flex; flex-direction: column; gap: 4px; }
+  .calc input[type='number'] { width: 8em; }
+  .big { font-size: 1.2rem; font-weight: 700; margin: 4px 0; color: var(--brand); }
+  tr.you td { font-weight: 600; }
+</style>
+
+<script>
+  type Food = { id: string; n: string; u: string; f: (number | null)[] };
+  const { breads, rices }: { breads: Food[]; rices: Food[] } = JSON.parse(document.getElementById('rr-data')!.textContent || '{}');
+  const all = [...breads, ...rices];
+  const form = document.querySelector<HTMLFormElement>('[data-rr]')!;
+  const head = form.querySelector<HTMLElement>('[data-head]')!;
+  const tbody = form.querySelector<HTMLElement>('[data-rows]')!;
+  const r1 = (v: number) => Math.round(v * 10) / 10;
+
+  function row(f: Food, grams: number, you: boolean) {
+    const tr = document.createElement('tr');
+    if (you) tr.className = 'you';
+    const td = document.createElement('td');
+    const a = document.createElement('a');
+    a.href = f.u; a.textContent = f.n + (you ? ' (your portion)' : '');
+    td.append(a);
+    const vals = f.f.map((v) => (v === null ? null : (v * grams) / 100));
+    const cells = [`${Math.round(grams)} g`, `${Math.round(vals[0]!)}`, ...vals.slice(1).map((v) => (v === null ? '–' : `${r1(v)} g`))];
+    tr.append(td, ...cells.map((t) => { const c = document.createElement('td'); c.className = 'num'; c.textContent = t; return c; }));
+    return tr;
+  }
+
+  function render() {
+    const fd = new FormData(form);
+    const src = all.find((x) => x.id === fd.get('from'))!;
+    const grams = Number(fd.get('grams'));
+    tbody.replaceChildren();
+    if (!(grams > 0 && grams <= 2000)) { head.textContent = 'Enter a weight between 1 and 2000 g.'; return; }
+    const kcal = (src.f[0]! * grams) / 100;
+    head.textContent = `${Math.round(grams)} g of ${src.n} = ${Math.round(kcal)} kcal`;
+    tbody.append(row(src, grams, true));
+    const others = breads.includes(src) ? [...rices, ...breads] : [...breads, ...rices];
+    for (const f of others) if (f !== src) tbody.append(row(f, (kcal / f.f[0]!) * 100, false));
+  }
+  form.addEventListener('input', render);
+  render();
+</script>

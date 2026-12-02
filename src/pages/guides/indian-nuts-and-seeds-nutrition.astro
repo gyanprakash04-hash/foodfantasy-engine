@@ -1,0 +1,158 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k } from '../../lib/guides';
+import { toolPath } from '../../lib/tools';
+
+const slugs = [
+  'almonds-badam-raw-usda', 'cashew-nuts-kaju-raw-usda', 'pistachios-pista-raw-usda', 'walnuts-akhrot-english-usda',
+  'peanuts-raw-usda', 'peanuts-dry-roasted-unsalted-usda', 'peanut-butter-smooth-unsalted-usda',
+  'flaxseed-alsi-usda', 'chia-seeds-dried-usda', 'pumpkin-seeds-dried-usda', 'sunflower-seeds-dried-usda',
+  'sesame-seeds-til-whole-dried-usda', 'poppy-seeds-khus-khus-usda', 'desiccated-coconut-unsweetened-usda',
+];
+const all = slugs.map(food);
+const H = 30; // grams: our worked "handful"
+const by = (key: 'kcal' | 'protein' | 'fibre' | 'fat') => [...all].sort((a, b) => (b[key] ?? 0) - (a[key] ?? 0));
+const topProtein = by('protein').slice(0, 3);
+const topFibre = by('fibre').slice(0, 3);
+const lowKcal = [...all].sort((a, b) => a.kcal - b.kcal);
+const f = (slug: string) => all.find((x) => x.p.slug === slug)!;
+const almond = f('almonds-badam-raw-usda'), cashew = f('cashew-nuts-kaju-raw-usda'), pista = f('pistachios-pista-raw-usda');
+const walnut = f('walnuts-akhrot-english-usda'), peanut = f('peanuts-raw-usda'), roasted = f('peanuts-dry-roasted-unsalted-usda');
+const pb = f('peanut-butter-smooth-unsalted-usda'), flax = f('flaxseed-alsi-usda'), chia = f('chia-seeds-dried-usda');
+const pumpkin = f('pumpkin-seeds-dried-usda'), sesame = f('sesame-seeds-til-whole-dried-usda'), coconut = f('desiccated-coconut-unsweetened-usda');
+const raisins = food('raisins-kishmish-dark-seedless-usda'), dates = food('dates-medjool-usda'), figs = food('figs-anjeer-dried-usda');
+const dried = [raisins, dates, figs];
+const per100 = (x: typeof almond) => (x.protein / x.kcal) * 100;
+---
+<GuideLayout
+  slug="indian-nuts-and-seeds-nutrition"
+  sources={[
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy (public domain). FDC IDs on each linked page.', url: 'https://fdc.nal.usda.gov/' },
+  ]}
+>
+  <p>
+    Dry fruit and seeds have a reputation problem in both directions. In many Indian homes a fistful of badam is
+    treated as health food you cannot overdo. In diet circles, nuts are treated as calorie bombs to be rationed by the
+    piece. The numbers sit in between: nuts and seeds are dense in energy, and also dense in protein, fibre and fat
+    that most snacks lack. The useful question is not "good or bad" but "how much, of which one".
+  </p>
+  <p>
+    All figures below are from USDA FoodData Central, raw or plainly dried unless the name says roasted. We show them
+    per 100 g for comparison and per {H} g, which is a reasonable handful, so you can picture the portion. Weigh your
+    own handful once: it is often bigger than you expect.
+  </p>
+
+  <h2>The comparison table</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Nut or seed</th><th class="num">kcal / 100 g</th><th class="num">Protein / 100 g</th><th class="num">Fat / 100 g</th><th class="num">Fibre / 100 g</th><th class="num">kcal / {H} g</th><th class="num">Protein / {H} g</th></tr></thead>
+      <tbody>
+        {all.map((x) => (
+          <tr><td><a href={x.url}>{x.name}</a></td><td class="num">{k(x.kcal)}</td><td class="num">{g1(x.protein)} g</td><td class="num">{g1(x.fat)} g</td><td class="num">{g1(x.fibre)} g</td><td class="num">{k(x.at(H).kcal)}</td><td class="num">{g1(x.at(H).protein)} g</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Five things the table makes obvious</h2>
+  <h3>1. A {H} g handful is {k(lowKcal[0].at(H).kcal)} to {k(lowKcal[lowKcal.length - 1].at(H).kcal)} kcal, whichever you pick</h3>
+  <p>
+    The lowest is {lowKcal[0].name} and the highest {lowKcal[lowKcal.length - 1].name}. The spread between "light" and "heavy" nuts is small next to the
+    difference between one handful and three. If you snack on nuts while working, put a portion in a katori instead
+    of eating from the jar.
+  </p>
+  <h3>2. Seeds and peanuts beat the expensive nuts on protein</h3>
+  <p>
+    The three highest in protein per 100 g are {topProtein.map((x) => `${x.name} (${g1(x.protein)} g)`).join(', ')}.
+    Humble peanuts, at {g1(peanut.protein)} g raw, out-score almonds ({g1(almond.protein)} g), pistachios
+    ({g1(pista.protein)} g) and cashews ({g1(cashew.protein)} g). Walnuts sit lower at {g1(walnut.protein)} g, because
+    more of their weight is fat. Per 100 kcal, pumpkin seeds give {g1(per100(pumpkin))} g of protein and peanuts
+    {' '}{g1(per100(peanut))} g, against {g1(per100(walnut))} g for walnuts.
+  </p>
+  <h3>3. For fibre, look at seeds</h3>
+  <p>
+    The fibre leaders are {topFibre.map((x) => `${x.name} (${g1(x.fibre)} g)`).join(', ')} per 100 g. A tablespoon or two of
+    chia or ground flax in curd, raita or a smoothie adds several grams of fibre for very little effort. Almonds are the best
+    of the true nuts on fibre at {g1(almond.fibre)} g; cashews are among the lowest at {g1(cashew.fibre)} g.
+  </p>
+  <h3>4. Walnuts are the fattiest; cashews the least fatty nut</h3>
+  <p>
+    Walnuts have {g1(walnut.fat)} g of fat per 100 g, the most on this list, which is also why they have the most
+    calories. Cashews have {g1(cashew.fat)} g, the lowest of the tree nuts here, with more of their weight as
+    carbohydrate ({g1(cashew.carbs)} g). Desiccated coconut is in a class of its own on saturated fat:
+    {' '}{g1(coconut.satFat)} g per 100 g, against {g1(almond.satFat)} g in almonds.
+  </p>
+  <h3>5. Roasting barely changes the numbers</h3>
+  <p>
+    Dry-roasted unsalted peanuts have {k(roasted.kcal)} kcal and {g1(roasted.protein)} g of protein per 100 g, against
+    {' '}{k(peanut.kcal)} kcal and {g1(peanut.protein)} g raw. Roasting drives off a little water, so values per gram rise
+    slightly. What changes a lot is anything added: oil, salt, masala coating or sugar. Plain peanut butter, at
+    {' '}{k(pb.kcal)} kcal per 100 g, is close to the peanuts it is made from; sweetened spreads are a different product,
+    so check the label.
+  </p>
+
+  <h2>Dry fruit is not the same as nuts</h2>
+  <p>
+    In Indian usage, "dry fruit" covers both nuts and dried fruit, and the two behave very differently. Dried fruit is
+    mostly sugar, with almost no fat or protein:
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Dried fruit</th><th class="num">kcal / 100 g</th><th class="num">Sugars / 100 g</th><th class="num">Protein / 100 g</th><th class="num">Fibre / 100 g</th></tr></thead>
+      <tbody>
+        {dried.map((x) => <tr><td><a href={x.url}>{x.name}</a></td><td class="num">{k(x.kcal)}</td><td class="num">{g1(x.sugars)} g</td><td class="num">{g1(x.protein)} g</td><td class="num">{g1(x.fibre)} g</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    A mixed "dry fruit" bowl of kaju, badam, kishmish and khajur is therefore two snacks in one: fat and protein from
+    the nuts, sugar from the fruit. Both are fine in their place, but if you are watching sugar, the fruit half is
+    where it comes from.
+  </p>
+
+  <h2>Seeds in the Indian kitchen</h2>
+  <p>
+    Til, khus khus and flax are usually eaten in small amounts: a sprinkle on naan, a spoon in a gravy or in til
+    laddoos. At those quantities their calories are modest. Five grams of sesame seeds is about {k(sesame.at(5).kcal)} kcal.
+    The same is true of chia and flax in a glass of nimbu pani or a bowl of curd. Where seeds add up is in sweets,
+    where they are bound with jaggery or sugar and ghee.
+  </p>
+
+  <h2>Nuts you do not see: gravies, chutneys and sweets</h2>
+  <p>
+    A lot of the nuts Indians eat are hidden in cooking. Restaurant-style korma and shahi gravies are often thickened
+    with cashew paste; South Indian chutneys are built on fresh or desiccated coconut; badam milk and halwa use
+    ground almonds. The numbers are easy to work out once you know the weight:
+  </p>
+  <ul>
+    <li>{k(30)} g of cashews ground into a gravy for four adds {k(cashew.at(30).kcal)} kcal to the pot, about {k(cashew.at(30).kcal / 4)} kcal per person.</li>
+    <li>{k(25)} g of desiccated coconut in a chutney adds {k(coconut.at(25).kcal)} kcal and {g1(coconut.at(25).satFat)} g of saturated fat to the bowl.</li>
+    <li>{k(20)} g of almonds ground into a glass of badam milk adds {k(almond.at(20).kcal)} kcal on top of the milk and sugar.</li>
+  </ul>
+  <p>
+    None of this is a reason to give up a good korma. It explains why a restaurant curry can carry far more energy
+    than the home version, even before the cream and butter.
+  </p>
+
+  <h2>Practical portions</h2>
+  <ul>
+    <li>{H} g of almonds is about {k(almond.at(H).kcal)} kcal and {g1(almond.at(H).protein)} g of protein.</li>
+    <li>{H} g of roasted peanuts is about {k(roasted.at(H).kcal)} kcal and {g1(roasted.at(H).protein)} g of protein, often at a fraction of the price.</li>
+    <li>15 g of pumpkin seeds on a salad or poha adds {g1(pumpkin.at(15).protein)} g of protein.</li>
+    <li>10 g of chia seeds soaked in curd adds {g1(chia.at(10).fibre)} g of fibre; 10 g of flax adds {g1(flax.at(10).fibre)} g.</li>
+  </ul>
+  <p>
+    To see how a handful fits into your day, add it in the
+    {' '}<a href={toolPath('indian-meal-calorie-calculator')}>Indian meal calorie calculator</a>. For a protein-first view of
+    the same foods alongside dals and dairy, see the
+    {' '}<a href="/guides/indian-vegetarian-protein-chart/">Indian vegetarian protein chart</a>, and for snack-size portions
+    see <a href="/guides/low-calorie-indian-snacks-under-200-kcal/">snacks under 200 kcal</a>.
+  </p>
+
+  <h2>Limits of this data</h2>
+  <p>
+    These are USDA values for US-sampled products. Indian varieties (for example Mamra almonds or Kerala cashews) may
+    differ somewhat, and we have not substituted estimates for them. Salted, masala and honey-roasted versions are
+    covered only when we have the brand's label.
+  </p>
+</GuideLayout>

@@ -1,0 +1,197 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k } from '../../lib/guides';
+import { PROTEIN_COLLECTION, toolPath } from '../../lib/tools';
+
+const groups: Array<{ title: string; slugs: string[] }> = [
+  { title: 'Dals, beans and pulses (dry, uncooked)', slugs: ['urad-black-gram-whole-raw-usda', 'lentils-raw-usda', 'whole-moong-mung-beans-raw-usda', 'red-lentils-masoor-raw-usda', 'black-eyed-peas-lobia-raw-usda', 'moth-beans-matki-raw-usda', 'red-kidney-beans-rajma-raw-usda', 'whole-toor-pigeon-peas-raw-usda', 'chickpeas-kabuli-chana-raw-usda', 'chickpea-flour-besan-usda'] },
+  { title: 'Soy', slugs: ['soy-flour-defatted-usda', 'soybeans-raw-usda', 'tofu-firm-raw-usda', 'soy-milk-unfortified-usda'] },
+  { title: 'Milk and milk products', slugs: ['whey-protein-isolate-powder-usda', 'cottage-cheese-creamed-usda', 'greek-yogurt-plain-nonfat-usda', 'greek-yogurt-plain-whole-milk-usda', 'plain-yogurt-curd-low-fat-usda', 'plain-yogurt-curd-whole-milk-usda', 'whole-milk-3-25-percent-fat-usda'] },
+  { title: 'Nuts and seeds', slugs: ['pumpkin-seeds-dried-usda', 'peanuts-raw-usda', 'peanut-butter-smooth-unsalted-usda', 'almonds-badam-raw-usda', 'sunflower-seeds-dried-usda', 'pistachios-pista-raw-usda', 'flaxseed-alsi-usda', 'cashew-nuts-kaju-raw-usda', 'sesame-seeds-til-whole-dried-usda', 'chia-seeds-dried-usda', 'walnuts-akhrot-english-usda'] },
+  { title: 'Grains, millets and flours (dry)', slugs: ['quinoa-uncooked-usda', 'amaranth-rajgira-grain-uncooked-usda', 'rolled-oats-dry-usda', 'semolina-sooji-rava-unenriched-usda', 'millet-raw-usda', 'sorghum-jowar-grain-usda', 'whole-wheat-flour-soft-wheat-usda', 'white-rice-long-grain-raw-usda'] },
+];
+const table = groups.map((gr) => ({ ...gr, foods: gr.slugs.map(food).sort((a, b) => b.protein - a.protein) }));
+const per100kcal = (f: ReturnType<typeof food>) => (f.protein / f.kcal) * 100;
+
+const pairs = [
+  ['lentils-raw-usda', 'lentils-boiled-usda'],
+  ['whole-moong-mung-beans-raw-usda', 'whole-moong-mung-beans-boiled-usda'],
+  ['red-kidney-beans-rajma-raw-usda', 'red-kidney-beans-rajma-boiled-usda'],
+  ['chickpeas-kabuli-chana-raw-usda', 'chickpeas-kabuli-chana-boiled-usda'],
+  ['urad-black-gram-whole-raw-usda', 'urad-black-gram-whole-boiled-usda'],
+  ['whole-toor-pigeon-peas-raw-usda', 'whole-toor-pigeon-peas-boiled-usda'],
+].map(([a, b]) => [food(a), food(b)] as const);
+
+const lentil = food('lentils-raw-usda');
+const lentilB = food('lentils-boiled-usda');
+const soyF = food('soy-flour-defatted-usda');
+const tofu = food('tofu-firm-raw-usda');
+const almond = food('almonds-badam-raw-usda');
+const peanut = food('peanuts-raw-usda');
+const curd = food('plain-yogurt-curd-whole-milk-usda');
+const greek = food('greek-yogurt-plain-nonfat-usda');
+const milk = food('whole-milk-3-25-percent-fat-usda');
+const cottage = food('cottage-cheese-creamed-usda');
+const oats = food('rolled-oats-dry-usda');
+const rice = food('white-rice-long-grain-raw-usda');
+const wheat = food('whole-wheat-flour-soft-wheat-usda');
+const pumpkin = food('pumpkin-seeds-dried-usda');
+
+// A sample vegetarian day built only from the foods above, to show how the grams add up.
+const day = [
+  { f: oats, g: 40, label: '40 g rolled oats (dry)' },
+  { f: milk, g: 200, label: '200 g whole milk' },
+  { f: wheat, g: 90, label: '90 g whole-wheat flour (about three rotis’ worth of atta)' },
+  { f: lentil, g: 40, label: '40 g dry lentils, cooked into dal' },
+  { f: curd, g: 150, label: '150 g curd' },
+  { f: rice, g: 60, label: '60 g raw rice, cooked' },
+  { f: peanut, g: 25, label: '25 g peanuts' },
+];
+const dayProtein = day.reduce((s, x) => s + x.f.at(x.g).protein, 0);
+const dayKcal = day.reduce((s, x) => s + x.f.at(x.g).kcal, 0);
+---
+<GuideLayout
+  slug="indian-vegetarian-protein-chart"
+  sources={[
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy (public domain). Each food links to its FDC record on its FoodFantasy page.', url: 'https://fdc.nal.usda.gov/' },
+    { label: 'ICMR-National Institute of Nutrition. Nutrient Requirements for Indians: Recommended Dietary Allowances and Estimated Average Requirements, 2020.' },
+    { label: 'WHO/FAO/UNU. Protein and amino acid requirements in human nutrition. WHO Technical Report Series 935, 2007.' },
+  ]}
+>
+  <p>
+    Most protein charts for Indian vegetarians mix up two things: the protein in a food as it sits in the jar, and the
+    protein in the same food once it is on your plate. A bag of moong dal and a bowl of cooked moong are not the same
+    food from a nutrition point of view, because cooking adds water and nothing else. This chart keeps the two apart,
+    uses one database for every number, and adds a column most charts skip: protein per 100 kcal, which tells you how
+    much protein you get for the calories you spend.
+  </p>
+  <p>
+    All values below come from USDA FoodData Central's SR Legacy tables. They were analysed on American samples, and
+    Indian varieties can differ a little, but using one source keeps the comparisons fair. Indian staples that USDA
+    does not cover, such as paneer, soya chunks, poha and idli batter, are left out rather than guessed. They will be
+    added when we have the pack labels.
+  </p>
+
+  <h2>The chart</h2>
+  <p>
+    Sorted by protein per 100 g inside each group. Click a food for its full nutrition panel, serving sizes and the
+    original USDA record.
+  </p>
+  {table.map((gr) => (
+    <>
+      <h3>{gr.title}</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Food</th><th class="num">Protein / 100 g</th><th class="num">kcal / 100 g</th><th class="num">Protein per 100 kcal</th></tr></thead>
+          <tbody>
+            {gr.foods.map((f) => (
+              <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{g1(f.protein)} g</td><td class="num">{k(f.kcal)}</td><td class="num">{g1(per100kcal(f))} g</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  ))}
+
+  <h2>Dry weight vs cooked weight: the number that trips everyone up</h2>
+  <p>
+    Dry lentils carry {g1(lentil.protein)} g of protein per 100 g. Boiled lentils carry {g1(lentilB.protein)} g. Nothing
+    was lost in the pot. The cooked lentils simply weigh more because they soaked up water, so each 100 g of cooked dal
+    holds less lentil. The same pattern runs through every pulse USDA lists in both forms:
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Pulse</th><th class="num">Dry: protein / 100 g</th><th class="num">Boiled: protein / 100 g</th><th class="num">Boiled kcal / 100 g</th></tr></thead>
+      <tbody>
+        {pairs.map(([dry, wet]) => (
+          <tr><td><a href={dry.url}>{dry.name.replace(/, (Raw|Mature Seeds, Raw)$/i, '')}</a> / <a href={wet.url}>boiled</a></td><td class="num">{g1(dry.protein)} g</td><td class="num">{g1(wet.protein)} g</td><td class="num">{k(wet.kcal)}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Boiled values are for pulses cooked in water without salt, as described in each USDA record.</p>
+  <p>
+    The practical rule: if you weigh before cooking, use the dry row; if you weigh the cooked bowl, use the boiled row.
+    Never mix them. A katori of thick home dal also contains whatever water and tadka you added, so for day-to-day
+    tracking it is easier to weigh the dry dal once, divide by the number of people eating, and stop there.
+  </p>
+
+  <h2>What the per-100 kcal column tells you</h2>
+  <p>
+    Protein per 100 g rewards foods that are dense and dry. Nuts and seeds look excellent on that measure: pumpkin seeds
+    have {g1(pumpkin.protein)} g and almonds {g1(almond.protein)} g. But almonds also have {k(almond.kcal)} kcal per
+    100 g, so each 100 kcal of almonds brings only {g1(per100kcal(almond))} g of protein. Compare that with
+    {' '}{g1(per100kcal(greek))} g for non-fat Greek-style yogurt, {g1(per100kcal(cottage))} g for cottage cheese and
+    {' '}{g1(per100kcal(tofu))} g for firm tofu.
+  </p>
+  <p>
+    Neither column is "right". If you are trying to eat more protein without eating much more food, look at protein
+    per 100 kcal: dairy, soy and dal score well. If you need compact, calorie-dense food for a long day or for
+    gaining weight, nuts and seeds do the job. Most people want a bit of both, which is how a normal Indian vegetarian
+    day already works.
+  </p>
+
+  <h2>Soy: the outlier</h2>
+  <p>
+    Defatted soy flour, the material soya chunks and granules are usually made from, has {g1(soyF.protein)} g of protein per
+    100 g at {k(soyF.kcal)} kcal. That is the highest figure on this chart outside the whey protein isolate in the
+    dairy table. We have not listed soya chunks themselves because USDA has no entry for them, and brands differ;
+    check the label on your pack, which in India must state protein per 100 g. Tofu is the other soy option on the
+    list, at {g1(tofu.protein)} g per 100 g as sold.
+  </p>
+
+  <h2>Cereals count more than you think</h2>
+  <p>
+    Wheat and rice are not "protein foods", yet in an Indian vegetarian diet they supply a large share of the day's
+    protein simply because we eat so much of them. Whole-wheat flour has {g1(wheat.protein)} g per 100 g and raw
+    white rice {g1(rice.protein)} g. Rolled oats sit higher at {g1(oats.protein)} g. Cereal protein is lower in the
+    amino acid lysine and pulses are richer in it, which is why the old pairing of dal with roti or rice works well:
+    each fills the other's gap.
+  </p>
+
+  <h2>A worked example: one ordinary vegetarian day</h2>
+  <p>
+    Here is a plain day built only from foods in the chart. It is not a diet plan, just arithmetic to show how
+    everyday portions add up.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Portion</th><th class="num">Protein</th><th class="num">kcal</th></tr></thead>
+      <tbody>
+        {day.map((x) => <tr><td><a href={x.f.url}>{x.label}</a></td><td class="num">{g1(x.f.at(x.g).protein)} g</td><td class="num">{k(x.f.at(x.g).kcal)}</td></tr>)}
+        <tr><th>Total</th><th class="num">{g1(dayProtein)} g</th><th class="num">{k(dayKcal)}</th></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    That comes to about {k(dayProtein)} g of protein, before counting any vegetables, cooking fat or a second cup of
+    tea with milk. For comparison, ICMR-NIN's adult RDA is 0.83 g per kg of body weight a day, the same figure as the
+    WHO/FAO/UNU safe level. For a 60 kg adult that is {k(60 * 0.83)} g; for 75 kg it is {k(75 * 0.83)} g. Use the
+    {' '}<a href={toolPath('daily-protein-calculator')}>daily protein calculator</a> to get your own number, or plan a full
+    day with the <a href={toolPath('indian-meal-calorie-calculator')}>meal calorie calculator</a>.
+  </p>
+
+  <h2>Common questions</h2>
+  <h3>Is curd a good protein source?</h3>
+  <p>
+    Regular whole-milk curd has {g1(curd.protein)} g of protein per 100 g, much the same as milk at
+    {' '}{g1(milk.protein)} g. Strained, Greek-style yogurt is a different product: with the whey drained off it reaches
+    {' '}{g1(greek.protein)} g (non-fat). Home hung curd is closer to the strained figure, but how close depends on how long
+    it hangs.
+  </p>
+  <h3>Why is paneer missing?</h3>
+  <p>
+    USDA has no paneer entry. Its "cottage cheese" ({g1(cottage.protein)} g protein per 100 g) is a wet, salted American
+    curd cheese and is not a substitute figure for paneer, which is firmer and much higher in fat. We will add paneer
+    from Indian pack labels instead of borrowing a number that does not describe it.
+  </p>
+  <h3>Do I need to combine proteins at every meal?</h3>
+  <p>
+    Nutrition bodies have moved away from that idea. What matters is the mix of foods across the day. Eating dal,
+    milk or curd alongside your cereals during the day covers it.
+  </p>
+  <p>
+    Want the full list of foods that clear 10 g of protein per 100 g, including non-vegetarian items? See the
+    {' '}<a href={PROTEIN_COLLECTION}>10 g+ protein staple foods collection</a>.
+  </p>
+</GuideLayout>

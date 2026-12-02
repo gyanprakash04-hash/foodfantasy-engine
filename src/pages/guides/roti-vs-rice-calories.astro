@@ -1,0 +1,146 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k } from '../../lib/guides';
+import { toolPath } from '../../lib/tools';
+
+const roti = food('chapati-roti-plain-commercial-usda');
+const rotiWW = food('chapati-roti-whole-wheat-frozen-usda');
+const paratha = food('paratha-whole-wheat-frozen-usda');
+const naan = food('naan-whole-wheat-refrigerated-usda');
+const white = food('white-rice-long-grain-cooked-usda');
+const brown = food('brown-rice-long-grain-cooked-usda');
+const parb = food('parboiled-rice-long-grain-cooked-usda');
+const rawRice = food('white-rice-long-grain-raw-usda');
+const atta = food('whole-wheat-flour-soft-wheat-usda');
+const ghee = food('ghee-clarified-butter-usda');
+const all = [roti, rotiWW, paratha, naan, white, brown, parb];
+
+// Worked portions. The weights are examples the reader replaces with their own scale reading.
+const rotiG = 80; // e.g. two thin rotis of ~40 g
+const riceG = 150;
+const same = white.gramsFor(roti.at(rotiG).kcal);
+const gheeG = 5;
+const ratio = roti.kcal / white.kcal;
+const yieldWhite = rawRice.kcal / white.kcal; // how much heavier rice gets on cooking, by energy
+---
+<GuideLayout
+  slug="roti-vs-rice-calories"
+  sources={[
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy (public domain). FDC IDs are listed on each linked food page.', url: 'https://fdc.nal.usda.gov/' },
+  ]}
+>
+  <p>
+    Ask ten people whether roti or rice is better for weight loss and you will get ten confident answers. Most of them
+    skip the one fact that settles the calorie side of the argument: per gram, cooked rice and a chapati are very
+    different foods, because one is mostly water and the other is mostly dried dough. Once you compare them by weight,
+    and then by the portion you actually eat, the debate gets much simpler.
+  </p>
+  <p>
+    Every number in this guide comes from USDA FoodData Central, which has entries for chapati, paratha, naan and
+    several kinds of cooked rice. The bread entries are for commercially prepared products sampled in the US, so treat
+    them as a careful reference point, not as a description of your mother's rotis.
+  </p>
+
+  <h2>Per 100 g, side by side</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Food (as eaten)</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Carbs</th><th class="num">Fat</th><th class="num">Fibre</th><th class="num">Sodium</th></tr></thead>
+      <tbody>
+        {all.map((f) => (
+          <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{k(f.kcal)}</td><td class="num">{g1(f.protein)} g</td><td class="num">{g1(f.carbs)} g</td><td class="num">{g1(f.fat)} g</td><td class="num">{g1(f.fibre)} g</td><td class="num">{f.sodium === undefined ? '–' : `${k(f.sodium)} mg`}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Rice values are for cooked rice. Bread values are for the ready-to-eat bread.</p>
+  <p>
+    The plain chapati has {k(roti.kcal)} kcal per 100 g; cooked white rice has {k(white.kcal)}. Gram for gram the roti
+    carries about {g1(ratio)} times the energy. That is the whole story behind the "rice is lighter" feeling: a bowl of
+    rice is heavy and filling in the hand, but much of that weight is water.
+  </p>
+
+  <h2>What a normal plate looks like</h2>
+  <p>
+    Nobody eats 100 g of each, so here is a worked example. Say your two rotis weigh {rotiG} g together (weigh yours; it
+    takes ten seconds), and your rice portion is a {riceG} g bowl.
+  </p>
+  <ul>
+    <li>{rotiG} g of chapati: {k(roti.at(rotiG).kcal)} kcal, {g1(roti.at(rotiG).protein)} g protein, {g1(roti.at(rotiG).carbs)} g carbs, {g1(roti.at(rotiG).fibre)} g fibre.</li>
+    <li>{riceG} g of cooked white rice: {k(white.at(riceG).kcal)} kcal, {g1(white.at(riceG).protein)} g protein, {g1(white.at(riceG).carbs)} g carbs, {g1(white.at(riceG).fibre)} g fibre.</li>
+  </ul>
+  <p>
+    To match the calories of those two rotis you would need about {k(same)} g of cooked white rice. Most people serve
+    themselves more than that, which is why rice meals often end up higher in calories even though rice itself is
+    less dense. The food is not the problem; the portion is.
+  </p>
+
+  <h2>Protein and fibre: where roti pulls ahead</h2>
+  <p>
+    Calories are only one part of it. Per 100 g the chapati entry has {g1(roti.protein)} g of protein and
+    {' '}{g1(roti.fibre)} g of fibre, against {g1(white.protein)} g and {g1(white.fibre)} g for white rice. Even on an
+    equal-calorie basis, the roti portion brings more of both. The frozen whole-wheat chapati in USDA's list has even
+    more fibre ({g1(rotiWW.fibre)} g per 100 g), which fits what you would expect from whole-wheat atta: the flour itself
+    lists {g1(atta.fibre)} g of fibre per 100 g dry.
+  </p>
+  <p>
+    Fibre and protein both slow down a meal and keep you full for longer, so for many people the roti plate is easier
+    to stop at. That is a general observation, not a promise; how full you feel depends on the whole plate, including
+    the dal and sabzi.
+  </p>
+
+  <h2>Brown and parboiled rice</h2>
+  <p>
+    Switching to brown rice changes less than people expect on calories: {k(brown.kcal)} kcal per 100 g cooked, against
+    {' '}{k(white.kcal)} for white. The difference is in fibre, {g1(brown.fibre)} g against {g1(white.fibre)} g, and a little
+    more fat from the bran layer. Parboiled (sela) rice, common in South and East India, comes out at {k(parb.kcal)} kcal
+    and {g1(parb.fibre)} g fibre per 100 g cooked. If you like brown rice, eat it. If you do not, a smaller portion of
+    white rice with more dal gets you most of the same result.
+  </p>
+
+  <h2>Paratha and naan</h2>
+  <p>
+    The USDA paratha has {k(paratha.kcal)} kcal and {g1(paratha.fat)} g of fat per 100 g, against {g1(roti.fat)} g of
+    fat in the plain chapati. That gap is the layered fat folded into the dough. Naan sits close to chapati in calories
+    at {k(naan.kcal)} kcal, but it is the saltiest of the four breads at {k(naan.sodium!)} mg of sodium per
+    100 g. Restaurant naans are usually much bigger than a home roti, so weigh or estimate the whole piece.
+  </p>
+
+  <h2>The ghee question</h2>
+  <p>
+    A home roti with ghee is a different food from the USDA chapati. Ghee is pure fat at {k(ghee.kcal)} kcal per 100 g,
+    so every {gheeG} g you brush on adds about {k(ghee.at(gheeG).kcal)} kcal. In the plate above, the two rotis came to
+    {' '}{k(roti.at(rotiG).kcal - white.at(riceG).kcal)} kcal more than the rice; a {gheeG} g smear on each roti adds
+    {' '}{k(ghee.at(gheeG * 2).kcal)} kcal on top. If you track calories, count the ghee as its own line.
+  </p>
+
+  <h2>Raw rice vs cooked rice: a common logging mistake</h2>
+  <p>
+    Raw white rice has {k(rawRice.kcal)} kcal per 100 g; cooked, it has {k(white.kcal)}. The rice did not lose
+    calories in the pot. It gained water: going by the two energy values, 100 g of dry rice ends up as roughly {k(yieldWhite * 100)} g cooked. If you
+    log 100 g of rice from the packet as "cooked rice", you under-count by a lot; if you log a cooked bowl using the raw
+    figure, you over-count. Pick one method and stick to it.
+  </p>
+
+  <h2>So, which is better for weight loss?</h2>
+  <p>
+    Neither food causes or prevents weight loss on its own. What the numbers show is this:
+  </p>
+  <ul>
+    <li>Gram for gram, roti has about {g1(ratio)} times the calories of cooked white rice, but rice is usually served in bigger portions.</li>
+    <li>For the same calories, the roti portion gives you more protein and fibre.</li>
+    <li>Fat added in the kitchen or at the table (ghee on roti, oil in pulao or fried rice) can change the total as much as the choice of grain.</li>
+  </ul>
+  <p>
+    The most useful thing you can do is weigh your usual portion of each once. Put those numbers into the
+    {' '}<a href={toolPath('roti-rice-calorie-converter')}>roti vs rice calorie converter</a> and you will know exactly what
+    your swap is worth. To see the whole meal, add dal, sabzi and curd in the
+    {' '}<a href={toolPath('indian-meal-calorie-calculator')}>Indian meal calorie calculator</a>.
+  </p>
+
+  <h2>What this guide cannot tell you</h2>
+  <p>
+    USDA does not list home-style phulka, tandoori roti, bajra or jowar roti, or basmati rice separately. We have not
+    filled those gaps with estimates. The <a href="/compare/">comparison pages</a> pair several of these foods directly,
+    and we add new staples only when a database or a label gives us real values.
+  </p>
+</GuideLayout>

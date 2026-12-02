@@ -1,0 +1,68 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import { GUIDES, guideBySlug, guidePath } from '../lib/guides';
+import { formatDate } from '../lib/format';
+import { SITE, absoluteUrl } from '../lib/site';
+
+interface Source { label: string; url?: string }
+interface Props { slug: string; sources: Source[] }
+const { slug, sources } = Astro.props;
+const g = guideBySlug(slug);
+const path = guidePath(g);
+const others = GUIDES.filter((x) => x.slug !== slug).slice(0, 4);
+---
+<BaseLayout
+  title={g.title}
+  description={g.description}
+  ogType="article"
+  breadcrumbs={[{ name: 'Guides', href: '/guides/' }, { name: g.title, href: path }]}
+  jsonLd={[{
+    '@type': 'Article',
+    headline: g.title,
+    description: g.description,
+    url: absoluteUrl(path),
+    datePublished: g.published,
+    dateModified: g.updated,
+    author: { '@type': 'Organization', name: `${SITE.name} Editorial`, url: absoluteUrl('/editorial-policy/') },
+    publisher: { '@id': `${SITE.url}/#org` },
+    mainEntityOfPage: absoluteUrl(path),
+    inLanguage: SITE.lang,
+  }]}
+>
+  <article class="guide" data-guide-body>
+    <h1>{g.title}</h1>
+    <p class="muted byline">
+      By {SITE.name} Editorial · Published <time datetime={g.published}>{formatDate(g.published)}</time>
+      {g.updated !== g.published && <> · Updated <time datetime={g.updated}>{formatDate(g.updated)}</time></>}
+      · <a href="/editorial-policy/">How we check facts</a>
+    </p>
+    <slot />
+    <h2>Sources</h2>
+    <ol class="sources">
+      {sources.map((s) => <li>{s.url ? <a href={s.url} rel="nofollow noopener">{s.label}</a> : s.label}</li>)}
+    </ol>
+    <p class="muted note">
+      Every figure in the tables is read from the linked nutrition page when this site is built, so the guide and the
+      data pages always match. This guide is general information, not medical or dietary advice; see our
+      <a href="/disclaimer/">disclaimer</a>.
+    </p>
+  </article>
+  <aside>
+    <h2>More guides</h2>
+    <ul class="grid">
+      {others.map((o) => <li><a class="card" href={guidePath(o)}><strong>{o.title}</strong><small>{o.description}</small></a></li>)}
+    </ul>
+  </aside>
+</BaseLayout>
+
+<style>
+  .guide { max-width: 72ch; }
+  .guide :global(p), .guide :global(li) { font-size: 1.04rem; }
+  .guide :global(table) { font-size: .95rem; margin: 12px 0 4px; }
+  .guide :global(.table-scroll) { margin-bottom: 8px; }
+  .guide :global(.caption) { font-size: .88rem; color: var(--muted); margin-top: 0; }
+  .guide :global(.callout) { background: var(--panel); border-left: 4px solid var(--brand); padding: 10px 14px; border-radius: 6px; }
+  .byline { font-size: .92rem; }
+  .sources { font-size: .92rem; }
+  .note { font-size: .9rem; }
+</style>

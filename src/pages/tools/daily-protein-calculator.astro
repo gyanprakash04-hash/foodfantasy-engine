@@ -1,0 +1,185 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE, absoluteUrl } from '../../lib/site';
+import { PROTEIN_COLLECTION, proteinFoods, toolPath } from '../../lib/tools';
+
+const path = '/tools/daily-protein-calculator/';
+const foods = proteinFoods();
+const vegCount = foods.filter((f) => f.v).length;
+// Serialised into the page: ~4 KB, so no extra request is needed.
+const data = JSON.stringify(foods).replace(/</g, '\\u003c');
+---
+<BaseLayout
+  title="Daily Protein Calculator (India): ICMR RDA, Weight Loss & Muscle Gain"
+  description="Work out how much protein you need a day from your body weight, using the ICMR-NIN 2020 and WHO reference of 0.83 g per kg, and see how many grams of verified Indian foods give 20 g of protein."
+  breadcrumbs={[{ name: 'Tools', href: '/tools/' }, { name: 'Daily Protein Calculator', href: path }]}
+  jsonLd={[{
+    '@type': 'WebApplication',
+    name: 'Daily Protein Calculator',
+    url: absoluteUrl(path),
+    applicationCategory: 'HealthApplication',
+    operatingSystem: 'Any',
+    isAccessibleForFree: true,
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  }]}
+>
+  <h1>Daily protein calculator</h1>
+  <p class="prose">
+    Enter your weight and what you are aiming for. The calculator multiplies your weight by a published reference
+    value, splits the result across your meals, and then shows how much of each verified food it takes to get 20 g of
+    protein. No formula here is ours: each number comes from a reference body named under the result.
+  </p>
+
+  <form class="panel calc" data-protein onsubmit="return false">
+    <div class="row">
+      <label>Body weight (kg)
+        <input name="kg" type="number" inputmode="decimal" min="30" max="200" step="0.5" value="65" required />
+      </label>
+      <label>Meals a day
+        <select name="meals"><option>2</option><option selected>3</option><option>4</option><option>5</option></select>
+      </label>
+    </div>
+    <fieldset>
+      <legend>Your goal</legend>
+      <label><input type="radio" name="goal" value="rda" checked /> Everyday health (adult RDA)</label>
+      <label><input type="radio" name="goal" value="loss" /> Losing weight</label>
+      <label><input type="radio" name="goal" value="gain" /> Building muscle / regular strength training</label>
+    </fieldset>
+    <fieldset>
+      <legend>Food list</legend>
+      <label><input type="radio" name="diet" value="veg" checked /> Vegetarian only ({vegCount} items)</label>
+      <label><input type="radio" name="diet" value="all" /> Everything, including egg, chicken and restaurant items</label>
+    </fieldset>
+
+    <div class="result" aria-live="polite">
+      <p class="big" data-total></p>
+      <p data-per-meal></p>
+      <p class="muted" data-basis></p>
+    </div>
+  </form>
+
+  <section>
+    <h2>How much food gives 20 g of protein</h2>
+    <p class="prose">
+      Every item below has at least 10 g of protein per 100 g in our verified catalogue (the same rule as our
+      <a href={PROTEIN_COLLECTION}>10 g+ protein foods collection</a>). Grams are calculated from the source's per-100 g
+      value. Items marked <em>raw/dry weight</em> are weighed before cooking or soaking: 100 g of dry dal or chana
+      weighs far more once cooked, so weigh it dry.
+    </p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Food</th><th class="num">Protein / 100 g</th><th class="num">Grams for 20 g protein</th><th class="num">kcal in that amount</th></tr></thead>
+        <tbody data-foods></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="prose">
+    <h2>Where the numbers come from</h2>
+    <p>
+      <strong>0.83 g per kg of body weight per day</strong> is the adult protein RDA in ICMR-NIN's
+      <em>Nutrient Requirements for Indians</em> (2020). It matches the "safe level" in the WHO/FAO/UNU expert report on
+      protein and amino acid requirements (WHO Technical Report Series 935, 2007). The RDA is set to cover the needs of
+      nearly all healthy adults, so it is a floor to reach every day rather than an ideal. For ICMR's reference adult
+      man of 65 kg it works out to about 54 g a day, and for the reference woman of 55 kg about 46 g.
+    </p>
+    <p>
+      <strong>1.4 to 2.0 g per kg</strong> is the range the International Society of Sports Nutrition gives for most
+      people who exercise regularly (ISSN position stand on protein and exercise, 2017). We use it for the muscle-gain
+      setting and show it as the upper option in the weight-loss setting, because the same position stand notes that
+      people who strength-train while eating less may need intakes at the top of, or above, that range to keep muscle.
+    </p>
+    <p>
+      There is no separate RDA for vegetarians. The vegetarian switch only changes the food list. Indian vegetarian
+      meals usually reach the target by combining cereals with dal, milk, curd or paneer through the day, which is why
+      the table shows grams per food rather than a single "best" item.
+    </p>
+    <h2>Who should not use this</h2>
+    <p>
+      Children and teenagers, pregnant or breastfeeding women, older adults with muscle loss and anyone with kidney or
+      liver disease have different requirements. Please ask a doctor or registered dietitian. This page is arithmetic on
+      published reference values, not medical advice; see our <a href="/disclaimer/">disclaimer</a>.
+    </p>
+    <h2>Related tools</h2>
+    <ul>
+      <li><a href={toolPath('indian-meal-calorie-calculator')}>Indian meal calorie calculator</a>: plan breakfast, lunch and dinner and check the protein total for the day.</li>
+      <li><a href={toolPath('roti-rice-calorie-converter')}>Roti vs rice calorie converter</a></li>
+      <li><a href="/guides/indian-vegetarian-protein-chart/">Indian vegetarian protein chart</a> (guide)</li>
+    </ul>
+  </section>
+</BaseLayout>
+
+<script type="application/json" id="protein-foods" set:html={data}></script>
+
+<style>
+  .calc { display: grid; gap: 12px; max-width: 640px; }
+  .calc .row { display: flex; flex-wrap: wrap; gap: 12px; }
+  .calc label { display: flex; flex-direction: column; gap: 4px; }
+  .calc fieldset { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; display: grid; gap: 6px; }
+  .calc fieldset label { flex-direction: row; align-items: center; gap: 8px; }
+  .calc input[type='number'] { width: 8em; }
+  .result .big { font-size: 1.6rem; font-weight: 700; margin: 4px 0; color: var(--brand); }
+  .result p { margin: 4px 0; }
+  .tag { font-size: .8rem; color: var(--muted); white-space: nowrap; }
+</style>
+
+<script>
+  type Food = { n: string; u: string; p: number; k: number; v: boolean; r: boolean };
+  const foods: Food[] = JSON.parse(document.getElementById('protein-foods')!.textContent || '[]');
+  const form = document.querySelector<HTMLFormElement>('[data-protein]')!;
+  const out = {
+    total: form.querySelector<HTMLElement>('[data-total]')!,
+    perMeal: form.querySelector<HTMLElement>('[data-per-meal]')!,
+    basis: form.querySelector<HTMLElement>('[data-basis]')!,
+  };
+  const tbody = document.querySelector<HTMLElement>('[data-foods]')!;
+
+  const RDA = 0.83; // g/kg/day: ICMR-NIN 2020, WHO/FAO/UNU 2007
+  const SPORT = [1.4, 2.0]; // g/kg/day: ISSN position stand 2017
+  const round = (v: number) => Math.round(v);
+
+  function render() {
+    const fd = new FormData(form);
+    const kg = Number(fd.get('kg'));
+    const meals = Number(fd.get('meals')) || 3;
+    const goal = String(fd.get('goal'));
+    if (!(kg >= 30 && kg <= 200)) {
+      out.total.textContent = 'Enter a body weight between 30 and 200 kg.';
+      out.perMeal.textContent = out.basis.textContent = '';
+    } else if (goal === 'rda') {
+      const g = kg * RDA;
+      out.total.textContent = `${round(g)} g protein a day`;
+      out.perMeal.textContent = `About ${round(g / meals)} g at each of ${meals} meals.`;
+      out.basis.textContent = `${kg} kg × 0.83 g/kg (ICMR-NIN 2020 adult RDA; WHO/FAO/UNU 2007 safe level).`;
+    } else if (goal === 'loss') {
+      const lo = kg * RDA, hi1 = kg * SPORT[0], hi2 = kg * SPORT[1];
+      out.total.textContent = `At least ${round(lo)} g a day`;
+      out.perMeal.textContent = `If you also strength-train: ${round(hi1)}–${round(hi2)} g a day, about ${round(hi1 / meals)}–${round(hi2 / meals)} g per meal.`;
+      out.basis.textContent = `Floor: ${kg} kg × 0.83 g/kg (ICMR-NIN RDA). Training range: ${kg} kg × 1.4–2.0 g/kg (ISSN 2017). Eating less food does not lower the RDA.`;
+    } else {
+      const a = kg * SPORT[0], b = kg * SPORT[1];
+      out.total.textContent = `${round(a)}–${round(b)} g protein a day`;
+      out.perMeal.textContent = `About ${round(a / meals)}–${round(b / meals)} g at each of ${meals} meals.`;
+      out.basis.textContent = `${kg} kg × 1.4–2.0 g/kg (ISSN position stand, 2017, for people who exercise regularly).`;
+    }
+
+    const veg = fd.get('diet') === 'veg';
+    tbody.replaceChildren();
+    for (const f of foods.filter((x) => !veg || x.v)) {
+      const grams = (20 / f.p) * 100;
+      const tr = document.createElement('tr');
+      const name = document.createElement('td');
+      const a = document.createElement('a');
+      a.href = f.u; a.textContent = f.n;
+      name.append(a);
+      if (f.r) { const t = document.createElement('span'); t.className = 'tag'; t.textContent = ' · raw/dry weight'; name.append(t); }
+      const cells = [`${Math.round(f.p * 10) / 10} g`, `${round(grams)} g`, `${round((f.k * grams) / 100)}`].map((t) => {
+        const td = document.createElement('td'); td.className = 'num'; td.textContent = t; return td;
+      });
+      tr.append(name, ...cells);
+      tbody.append(tr);
+    }
+  }
+  form.addEventListener('input', render);
+  render();
+</script>

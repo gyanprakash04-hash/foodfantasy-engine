@@ -1,0 +1,192 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k } from '../../lib/guides';
+import { bySlug, toolPath } from '../../lib/tools';
+import { productPath } from '../../lib/approved-data';
+
+// Example portions. The grams are stated on the page so readers can rescale to their own.
+const rows = [
+  { slug: 'rolled-oats-dry-usda', g: 40, label: 'Rolled oats, 40 g dry (one bowl of oats porridge)' },
+  { slug: 'whole-egg-raw-usda', g: 50, label: 'Whole egg, 50 g (about one large egg without shell)' },
+  { slug: 'egg-white-raw-usda', g: 66, label: 'Egg whites, 66 g (roughly two whites)' },
+  { slug: 'chickpea-flour-besan-usda', g: 40, label: 'Besan, 40 g (one besan chilla’s worth of batter)' },
+  { slug: 'semolina-sooji-rava-unenriched-usda', g: 40, label: 'Sooji, 40 g dry (a plate of upma)' },
+  { slug: 'moong-sprouts-raw-usda', g: 100, label: 'Moong sprouts, 100 g' },
+  { slug: 'whole-milk-3-25-percent-fat-usda', g: 200, label: 'Whole milk, 200 g (about a glass)' },
+  { slug: 'soy-milk-unfortified-usda', g: 200, label: 'Soy milk, unfortified, 200 g' },
+  { slug: 'plain-yogurt-curd-whole-milk-usda', g: 150, label: 'Curd (whole milk), 150 g' },
+  { slug: 'greek-yogurt-plain-nonfat-usda', g: 150, label: 'Greek-style yogurt (non-fat), 150 g' },
+  { slug: 'cottage-cheese-creamed-usda', g: 100, label: 'Cottage cheese (US-style), 100 g' },
+  { slug: 'tofu-firm-raw-usda', g: 100, label: 'Firm tofu, 100 g (tofu bhurji)' },
+  { slug: 'peanuts-dry-roasted-unsalted-usda', g: 20, label: 'Roasted peanuts, 20 g (a small handful)' },
+  { slug: 'peanut-butter-smooth-unsalted-usda', g: 16, label: 'Peanut butter, 16 g' },
+  { slug: 'paratha-whole-wheat-frozen-usda', g: 80, label: 'Whole-wheat paratha, 80 g' },
+  { slug: 'chapati-roti-plain-commercial-usda', g: 40, label: 'Chapati, 40 g (one roti)' },
+  { slug: 'banana-raw-usda', g: 120, label: 'Banana, 120 g peeled' },
+].map((r) => ({ ...r, f: food(r.slug) }))
+  .map((r) => ({ ...r, v: r.f.at(r.g) }))
+  .sort((a, b) => b.v.protein - a.v.protein);
+
+const per100 = (p: number, kc: number) => (p / kc) * 100;
+const R = (slug: string) => rows.find((r) => r.slug === slug)!;
+const oats = R('rolled-oats-dry-usda'), egg = R('whole-egg-raw-usda'), besan = R('chickpea-flour-besan-usda');
+const sooji = R('semolina-sooji-rava-unenriched-usda'), milk = R('whole-milk-3-25-percent-fat-usda');
+const curd = R('plain-yogurt-curd-whole-milk-usda'), greek = R('greek-yogurt-plain-nonfat-usda');
+const sprouts = R('moong-sprouts-raw-usda'), peanut = R('peanuts-dry-roasted-unsalted-usda'), tofu = R('tofu-firm-raw-usda');
+const paratha = R('paratha-whole-wheat-frozen-usda'), soy = R('soy-milk-unfortified-usda'), white = R('egg-white-raw-usda');
+
+const combos = [
+  { name: 'Oats cooked in milk, with a few peanuts', parts: [oats, milk, peanut] },
+  { name: 'Two-egg omelette with one roti', parts: [egg, egg, R('chapati-roti-plain-commercial-usda')] },
+  { name: 'Besan chilla with a bowl of curd', parts: [besan, curd] },
+  { name: 'Upma with a glass of milk', parts: [sooji, milk] },
+  { name: 'Plain paratha with curd', parts: [paratha, curd] },
+  { name: 'Sprouts chaat with roasted peanuts', parts: [sprouts, peanut] },
+].map((c) => ({ ...c, protein: c.parts.reduce((s, p) => s + p.v.protein, 0), kcal: c.parts.reduce((s, p) => s + p.v.kcal, 0) }))
+  .sort((a, b) => b.protein - a.protein);
+
+const mcegg = bySlug('mcdonalds-india-mcegg-burger');
+const hotcake = bySlug('mcdonalds-india-hot-cake-with-maple-syrup');
+const hash = bySlug('mcdonalds-india-hash-brown');
+const sv = (p: typeof mcegg) => p.nutritionPerServing!;
+---
+<GuideLayout
+  slug="protein-in-indian-breakfast-foods"
+  sources={[
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy (public domain).', url: 'https://fdc.nal.usda.gov/' },
+    { label: "McDonald's India, Nutrition Information, West & South India, 2024.", url: mcegg.sourceUrl },
+    { label: 'ICMR-National Institute of Nutrition. Nutrient Requirements for Indians, 2020 (adult protein RDA 0.83 g/kg/day).' },
+  ]}
+>
+  <p>
+    For a lot of us, breakfast is the meal that runs lightest on protein. Lunch and dinner usually have dal,
+    rajma, chicken, paneer or curd somewhere on the plate. Breakfast is more likely to be tea with biscuits, poha, a
+    paratha or toast. None of those is wrong, but if you are trying to reach a daily protein figure, the first meal is
+    the easiest place to add 10 or 15 g without changing anything else.
+  </p>
+  <p>
+    This guide puts common breakfast foods side by side at realistic portion sizes. The per-100 g values come from
+    USDA FoodData Central; the portion weights are our examples and are printed next to each food so you can scale
+    them to your own bowl. A few classics are missing on purpose. USDA has no entry for poha, idli, dosa or paneer,
+    and we do not borrow numbers from other foods to fill the gap.
+  </p>
+
+  <h2>Protein per breakfast portion</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Portion</th><th class="num">Protein</th><th class="num">kcal</th><th class="num">Protein per 100 kcal</th></tr></thead>
+      <tbody>
+        {rows.map((r) => <tr><td><a href={r.f.url}>{r.label}</a></td><td class="num">{g1(r.v.protein)} g</td><td class="num">{k(r.v.kcal)}</td><td class="num">{g1(per100(r.v.protein, r.v.kcal))} g</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Sorted by protein per portion. Dry foods (oats, besan, sooji) are weighed before cooking.</p>
+
+  <h2>What the table shows</h2>
+  <p>
+    <strong>Strained yogurt and tofu lead on both counts.</strong> A {greek.g} g bowl of non-fat Greek-style yogurt gives
+    {' '}{g1(greek.v.protein)} g of protein for {k(greek.v.kcal)} kcal, and {tofu.g} g of firm tofu gives
+    {' '}{g1(tofu.v.protein)} g. Regular curd is a lot lower ({g1(curd.v.protein)} g in {curd.g} g) because it still
+    holds its whey; hanging it in a muslin cloth moves it toward the strained figure.
+  </p>
+  <p>
+    <strong>Eggs are compact.</strong> One whole egg of about {egg.g} g has {g1(egg.v.protein)} g of protein and
+    {' '}{k(egg.v.kcal)} kcal. Two egg whites ({white.g} g) have {g1(white.v.protein)} g for only {k(white.v.kcal)} kcal,
+    since the fat sits in the yolk.
+  </p>
+  <p>
+    <strong>Besan beats sooji.</strong> The same 40 g of dry flour gives {g1(besan.v.protein)} g of protein as besan and
+    {' '}{g1(sooji.v.protein)} g as sooji. That makes a besan chilla one of the easiest protein swaps in a North Indian
+    kitchen: same effort as upma, about {g1(besan.v.protein / sooji.v.protein)} times the protein.
+  </p>
+  <p>
+    <strong>Oats are middling on their own.</strong> A {oats.g} g bowl of dry oats has {g1(oats.v.protein)} g. Cook it in
+    a glass of milk instead of water and you add {g1(milk.v.protein)} g more. Soy milk, unfortified, gives
+    {' '}{g1(soy.v.protein)} g in the same 200 g, close to dairy milk.
+  </p>
+  <p>
+    <strong>Sprouts look bigger than they are.</strong> Raw moong sprouts are mostly water: {sprouts.g} g gives
+    {' '}{g1(sprouts.v.protein)} g of protein for only {k(sprouts.v.kcal)} kcal. They are excellent per calorie, but
+    you need a large bowl, or a handful of peanuts on top, to make them a main protein source.
+  </p>
+  <p>
+    <strong>Paratha is mostly energy.</strong> An {paratha.g} g whole-wheat paratha (USDA's commercial frozen one) has
+    {' '}{g1(paratha.v.protein)} g of protein against {k(paratha.v.kcal)} kcal. It is the curd or the egg next to it that
+    lifts the plate.
+  </p>
+
+  <h2>Six everyday combinations, worked out</h2>
+  <p>
+    Here are ordinary breakfasts built from the portions above. Again, these are sums, not prescriptions.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Breakfast</th><th class="num">Protein</th><th class="num">kcal</th></tr></thead>
+      <tbody>
+        {combos.map((c) => <tr><td>{c.name}</td><td class="num">{g1(c.protein)} g</td><td class="num">{k(c.kcal)}</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    These range from {k(combos[combos.length - 1].protein)} to {k(combos[0].protein)} g of protein. For scale, the ICMR-NIN
+    adult RDA for a 60 kg person is {k(60 * 0.83)} g a day (0.83 g per kg). The pattern is consistent: a cereal on its own gives you
+    single digits, and adding a dairy, egg or legume component is what moves the number.
+  </p>
+
+  <h2>Why breakfast is the meal to fix</h2>
+  <p>
+    A daily target is easier to reach when it is spread out. The International Society of Sports Nutrition's 2017
+    position stand on protein suggests about 0.25 g per kg of body weight per meal (in absolute terms, roughly 20 to
+    40 g) spread every three to four hours, for people who exercise. For a 60 kg person that is about {k(60 * 0.25)} g
+    per meal. Indian lunches and dinners with dal, curd, paneer, eggs or chicken usually get there without trying. A
+    breakfast of tea and two biscuits does not come close, so the day ends up loaded toward the evening.
+  </p>
+  <p>
+    You do not have to follow a sports formula to use the idea. If your breakfast today is one of the lighter rows in
+    the table, moving it to one of the combinations above is the single change that adds the most protein to your day
+    with the least effort, because the rest of your meals stay exactly as they are.
+  </p>
+
+  <h2>Breakfasts we cannot score yet</h2>
+  <p>
+    Poha, idli, dosa, uttapam, upma made with vegetables, and paneer bhurji are missing from the tables because USDA has
+    no records for them and we only publish measured values. Their main ingredients tell you roughly where they sit:
+    poha is flattened rice, so on its own it behaves like the cereal rows; idli and dosa batters include urad dal
+    alongside rice, which lifts them a little; and paneer is a concentrated milk product. When we add these from Indian pack labels and
+    restaurant charts, this guide will be updated with real figures.
+  </p>
+
+  <h2>Eating breakfast out</h2>
+  <p>
+    If breakfast is from a fast-food counter, the published charts let you do the same sums. At McDonald's India the
+    {' '}<a href={productPath(mcegg)}>McEgg Burger</a> has {g1(sv(mcegg).proteinG)} g of protein in {k(sv(mcegg).energyKcal)} kcal.
+    The <a href={productPath(hotcake)}>Hot Cake with Maple Syrup</a> has {g1(sv(hotcake).proteinG)} g in
+    {' '}{k(sv(hotcake).energyKcal)} kcal, and a <a href={productPath(hash)}>Hash Brown</a> has {g1(sv(hash).proteinG)} g in
+    {' '}{k(sv(hash).energyKcal)} kcal. The full chart is ranked in our
+    {' '}<a href="/guides/mcdonalds-india-menu-calories/">McDonald's India calories guide</a>.
+  </p>
+
+  <h2>Practical swaps that cost nothing</h2>
+  <ul>
+    <li>Make oats or dalia with milk instead of water.</li>
+    <li>Add a bowl of curd to a paratha or poha breakfast.</li>
+    <li>Use besan for chilla or cheela instead of sooji for upma two or three days a week.</li>
+    <li>Throw a small handful of roasted peanuts into poha, upma or sprouts chaat: {peanut.g} g adds {g1(peanut.v.protein)} g of protein.</li>
+    <li>If eggs are part of your diet, one boiled egg alongside whatever you already eat adds about {k(egg.v.protein)} g.</li>
+  </ul>
+
+  <h2>A note on the word "high-protein"</h2>
+  <p>
+    You will not see us call a food "high protein". On packaged food in India that phrase is a regulated claim: under
+    FSSAI's Advertising and Claims rules, a product can say "high in protein" only if it clears a set share of the
+    daily reference value per 100 g, per 100 ml or per 100 kcal. Our labelling guide,
+    {' '}<a href="/guides/how-to-read-indian-nutrition-labels-fssai/">how to read Indian nutrition labels</a>, explains the
+    thresholds. Here we just show the grams.
+  </p>
+  <p>
+    To set your own daily target, use the <a href={toolPath('daily-protein-calculator')}>daily protein calculator</a>, then
+    plan the rest of the day in the <a href={toolPath('indian-meal-calorie-calculator')}>meal calorie calculator</a>.
+    For the full list of vegetarian sources, see the
+    {' '}<a href="/guides/indian-vegetarian-protein-chart/">Indian vegetarian protein chart</a>.
+  </p>
+</GuideLayout>

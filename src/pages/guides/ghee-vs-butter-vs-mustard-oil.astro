@@ -1,0 +1,129 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k } from '../../lib/guides';
+import { toolPath } from '../../lib/tools';
+
+const ghee = food('ghee-clarified-butter-usda');
+const butterOil = food('anhydrous-butter-oil-ghee-type-usda');
+const butter = food('butter-salted-usda');
+const butterU = food('butter-unsalted-usda');
+const mustard = food('mustard-oil-usda');
+const coconut = food('coconut-oil-usda');
+const sesame = food('sesame-oil-til-tel-usda');
+const ricebran = food('rice-bran-oil-usda');
+const fats = [ghee, butterOil, butter, butterU, mustard, coconut, sesame, ricebran];
+const satShare = (f: typeof ghee) => (f.satFat! / f.fat) * 100;
+const SAT_REF = 22; // g: FSSAI labelling reference for saturated fat
+const tsp = 5;
+const daily = 25; // example: grams of cooking fat used per person per day
+---
+<GuideLayout
+  slug="ghee-vs-butter-vs-mustard-oil"
+  sources={[
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy (public domain). FDC IDs on each linked page.', url: 'https://fdc.nal.usda.gov/' },
+    { label: 'FSSAI. Food Safety and Standards (Labelling and Display) Regulations, 2020, reg. 5(3): 22 g saturated fat reference for %RDA.', url: 'https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Labelling_Display_04_01_2022.pdf' },
+  ]}
+>
+  <p>
+    In most Indian kitchens the fat in the pan is decided by region and habit long before nutrition comes into it:
+    mustard oil in Bengal and Punjab, coconut oil in Kerala, til oil in parts of the South, ghee for dal and festive
+    food almost everywhere, and butter for parathas and pav bhaji. This guide does not try to rank them. It puts the
+    verified numbers side by side so you can see what actually differs, and it is honest about the one number many
+    "best cooking oil" articles print without a source: the smoke point.
+  </p>
+
+  <h2>Calories: closer than you think</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Fat</th><th class="num">kcal / 100 g</th><th class="num">kcal / {tsp} g</th><th class="num">Total fat / 100 g</th><th class="num">Saturated / 100 g</th><th class="num">Saturated as % of fat</th></tr></thead>
+      <tbody>
+        {fats.map((f) => (
+          <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{k(f.kcal)}</td><td class="num">{k(f.at(tsp).kcal)}</td><td class="num">{g1(f.fat)} g</td><td class="num">{g1(f.satFat)} g</td><td class="num">{k(satShare(f))}%</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">{tsp} g is a convenient small measure, close to a level teaspoon of oil. Weigh your own spoon once if you want exact figures.</p>
+  <p>
+    Every oil and ghee on the list is essentially pure fat, so they all land between {k(Math.min(ghee.kcal, mustard.kcal, coconut.kcal, sesame.kcal, ricebran.kcal))}
+    {' '}and {k(Math.max(ghee.kcal, mustard.kcal, coconut.kcal, sesame.kcal, ricebran.kcal))} kcal per 100 g. Mustard oil at
+    {' '}{k(mustard.kcal)} kcal is not meaningfully "lighter" than ghee at {k(ghee.kcal)}. Per {tsp} g, the difference is
+    {' '}{k(ghee.at(tsp).kcal - mustard.at(tsp).kcal)} kcal or less.
+  </p>
+  <p>
+    Butter is the odd one out, and for a simple reason: it is about {k(butter.fat)}% fat, and most of the rest is water.
+    That is why it has {k(butter.kcal)} kcal per 100 g against {k(ghee.kcal)} for ghee. Making ghee mainly drives off that
+    water, which concentrates the fat. Gram for gram, then, butter is lower in calories than ghee, though a thick layer of
+    butter on toast or a paratha easily weighs more than a spoon of ghee.
+  </p>
+
+  <h2>Saturated fat: where they really differ</h2>
+  <p>
+    If calories are almost a tie, saturated fat is not. Per 100 g, USDA lists {g1(ghee.satFat)} g of saturated fat in
+    ghee, {g1(butter.satFat)} g in salted butter and {g1(coconut.satFat)} g in coconut oil, against {g1(mustard.satFat)} g in
+    mustard oil, {g1(sesame.satFat)} g in sesame oil and {g1(ricebran.satFat)} g in rice bran oil. Looked at as a share
+    of the fat, about {k(satShare(ghee))}% of ghee's fat is saturated, compared with roughly {k(satShare(mustard))}% for
+    mustard oil.
+  </p>
+  <p>
+    For scale, Indian food labels use 22 g of saturated fat a day as the reference when they print %RDA. Suppose a
+    household uses about {daily} g of fat per person per day across all cooking (an example figure; measure your own by
+    noting how long a bottle or tin lasts). That amount would contain:
+  </p>
+  <ul>
+    {[ghee, butter, coconut, mustard, sesame, ricebran].map((f) => (
+      <li><a href={f.url}>{f.name}</a>: {g1(f.at(daily).satFat)} g saturated fat, about {k((f.at(daily).satFat! / SAT_REF) * 100)}% of 22 g</li>
+    ))}
+  </ul>
+  <p>
+    This is why many families split the job: a liquid vegetable oil for everyday sabzi and tadka, and ghee in smaller
+    amounts where its flavour matters most. Our dataset carries total and saturated fat only, so we do not compare
+    the oils on omega-3, omega-6 or individual fatty acids here.
+  </p>
+
+  <h2>Salted vs unsalted butter</h2>
+  <p>
+    The only real difference is sodium. Salted butter has {k(butter.sodium!)} mg of sodium per 100 g; unsalted has
+    {' '}{k(butterU.sodium!)} mg. A {tsp * 2} g pat of salted butter on a paratha adds about {k(butter.at(tsp * 2).sodium!)} mg
+    of sodium, before any salt in the dough or the sabzi.
+  </p>
+
+  <h2>Ghee vs "butter oil"</h2>
+  <p>
+    USDA has two entries that both describe clarified butter: one labelled ghee ({k(ghee.kcal)} kcal, {g1(ghee.fat)} g fat
+    per 100 g) and one for anhydrous butter oil ({k(butterOil.kcal)} kcal, {g1(butterOil.fat)} g fat). They are the same
+    kind of product analysed in different ways, and the small gap is a good reminder that database values are
+    measurements of particular samples, not constants. Your brand's label is the final word for your tin.
+  </p>
+
+  <h2>Why we do not print smoke points</h2>
+  <p>
+    You will find tables online giving each oil a single smoke point, often to the exact degree. We have chosen not to
+    publish one. Smoke point depends on how refined the oil is, its free fatty acid content, how old it is and how it
+    was tested, so the same oil can be quoted with widely different figures in different sources. None of the
+    databases we use publishes smoke points, and FSSAI's labelling rules do not require them on the pack. Printing a
+    number we cannot trace to a measurement would break our own editorial rule.
+  </p>
+  <p>
+    What you can rely on is what you see in the kadhai. If oil or ghee starts smoking steadily before the food goes
+    in, the pan is too hot; turn the flame down. As a general rule, refined oils tolerate high-heat deep frying better
+    than unrefined (cold-pressed or kachi ghani) ones, which are better suited to tadka and moderate heat.
+  </p>
+
+  <h2>So which one should you use?</h2>
+  <p>
+    The data supports a few plain points:
+  </p>
+  <ul>
+    <li>On calories, ghee and the common oils are effectively equal. Using less of any of them matters more than which one you use.</li>
+    <li>On saturated fat, ghee, butter and coconut oil are high; mustard, sesame and rice bran oil are much lower.</li>
+    <li>Butter has fewer calories per gram than ghee only because it contains water, and salted butter adds sodium.</li>
+  </ul>
+  <p>
+    The easiest way to see what cooking fat does to a meal is to add it as its own line. In the
+    {' '}<a href={toolPath('indian-meal-calorie-calculator')}>Indian meal calorie calculator</a>, search "ghee" or "mustard oil",
+    pick 100 g and set the quantity to 0.05 for {tsp} g. For the effect on breads specifically, see
+    {' '}<a href="/guides/roti-vs-rice-calories/">roti vs rice</a>, and for side-by-side numbers on two oils at a time, browse the
+    {' '}<a href="/compare/">comparison pages</a>.
+  </p>
+</GuideLayout>
