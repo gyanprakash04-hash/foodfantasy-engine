@@ -1,0 +1,192 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k, guidePath } from '../../lib/guides';
+
+const barfi = food('barfi-usda');
+const ladoo = food('ladoo-usda');
+const firni = food('firni-rice-pudding-usda');
+const chai = food('tea-with-milk-and-sugar-usda');
+const sugar = food('sugar-granulated-usda');
+const ghee = food('ghee-clarified-butter-usda');
+const besan = food('chickpea-flour-besan-usda');
+const milk = food('whole-milk-3-25-percent-fat-usda');
+const milkChoc = food('amul-milk-chocolate');
+const darkChoc = food('amul-dark-chocolate');
+const dates = food('dates-medjool-usda');
+const figs = food('figs-anjeer-dried-usda');
+const raisins = food('raisins-kishmish-dark-seedless-usda');
+const cashew = food('cashew-nuts-kaju-raw-usda');
+
+const TSP = 4; // grams of sugar in a level teaspoon
+const per = [
+  { f: barfi, g: barfi.servingG, label: '1 piece barfi' },
+  { f: ladoo, g: ladoo.servingG, label: '1 besan ladoo' },
+  { f: firni, g: firni.servingG, label: 'Firni, ½ cup' },
+].map((x) => ({ ...x, v: x.f.at(x.g) }));
+
+const per100 = [barfi, ladoo, firni, milkChoc, darkChoc, dates, figs, raisins].map((f) => ({ f, sugarShare: f.sugars !== undefined ? (f.sugars * 4 * 100) / f.kcal : undefined }))
+  .sort((a, b) => b.f.kcal - a.f.kcal);
+
+const box = [
+  { f: barfi, n: 2 },
+  { f: ladoo, n: 2 },
+];
+const boxKcal = box.reduce((a, b) => a + b.f.at(b.f.servingG * b.n).kcal, 0);
+const boxSugar = box.reduce((a, b) => a + (b.f.at(b.f.servingG * b.n).sugars ?? 0), 0);
+const chaiCup = chai.at(150);
+const festiveDay = boxKcal + chaiCup.kcal * 3;
+
+const halfLadoo = ladoo.at(ladoo.servingG / 2);
+const smallBarfi = barfi.at(25);
+const date1 = dates.at(24);
+---
+<GuideLayout
+  slug="indian-sweets-mithai-calories"
+  sources={[
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, FNDDS 2021-2023 (public domain): barfi, ladoo (chickpea flour), firni and tea with milk and sugar. Each food page links its exact FDC record.', url: barfi.p.sourceUrl },
+    { label: 'FoodData Central, SR Legacy: sugar, ghee, besan, whole milk, dates, dried figs, raisins and cashews.', url: 'https://fdc.nal.usda.gov/' },
+    { label: 'Amul (GCMMF): milk and dark chocolate nutrition panels.', url: milkChoc.p.sourceUrl },
+  ]}
+>
+  <p>
+    Mithai is not a food you can simply cut out in India. It arrives with every festival, every promotion at work, every
+    wedding card and every relative who visits on a Sunday. So the useful question is not whether to eat it but how much
+    a piece actually costs, and which sweets are heavier than they look.
+  </p>
+  <p>
+    This guide answers that for the sweets we can back with verified data: milk barfi, besan ladoo and firni, all of
+    which have standard recipe entries in USDA FoodData Central. We also put them next to chocolate, dried fruit and the
+    cup of chai that usually comes with them.
+  </p>
+  <p>
+    We want to be upfront about what is missing. Gulab jamun, jalebi, rasgulla, kaju katli, soan papdi, peda and halwa
+    have no entry in FoodData Central and no official brand panel we can verify, so they are not in this guide. Numbers
+    for them circulate widely online, but we could not trace any of them to a primary source, and we will not repeat a
+    figure we cannot check.
+  </p>
+
+  <h2>What one piece costs</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Sweet</th><th class="num">Grams</th><th class="num">kcal</th><th class="num">Total sugars</th><th class="num">Fat</th><th class="num">Sat fat</th><th class="num">Protein</th></tr></thead>
+      <tbody>
+        {per.map((s) => (
+          <tr><td><a href={s.f.url}>{s.label}</a></td><td class="num">{k(s.g)}</td><td class="num">{k(s.v.kcal)}</td><td class="num">{g1(s.v.sugars)} g</td><td class="num">{g1(s.v.fat)} g</td><td class="num">{g1(s.v.satFat)} g</td><td class="num">{g1(s.v.protein)} g</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Portion sizes are the ones FoodData Central uses for each dish. Total sugars include the natural milk sugar as well as added sugar.</p>
+  <p>
+    The ladoo is the heavy one. A single {k(ladoo.servingG)} g besan ladoo carries {k(per[1].v.kcal)} kcal, which is more
+    than a plate of three idlis without sambar. The reason is in its ingredients: besan is {k(besan.kcal)} kcal per 100 g,
+    sugar is {k(sugar.kcal)} and ghee is {k(ghee.kcal)}. There is almost no water in a ladoo to dilute any of that, so per
+    100 g it comes to {k(ladoo.kcal)} kcal.
+  </p>
+  <p>
+    Barfi is lighter per piece, {k(per[0].v.kcal)} kcal for {k(barfi.servingG)} g, because milk solids hold more moisture
+    than roasted besan and the recipe uses less fat. But barfi has the highest sugar share of the three:
+    {' '}{g1(barfi.sugars)} g of sugars in every 100 g. Firni, a set rice and milk pudding, is mostly milk and water, so
+    even half a cup is only {k(per[2].v.kcal)} kcal.
+  </p>
+
+  <h2>Sugar in teaspoons</h2>
+  <p>
+    Grams of sugar are hard to picture, so convert them into teaspoons. A level teaspoon of sugar weighs about
+    {' '}{TSP} g. On that basis, one piece of barfi holds about {g1((per[0].v.sugars ?? 0) / TSP)} teaspoons of sugars,
+    one besan ladoo about {g1((per[1].v.sugars ?? 0) / TSP)} and half a cup of firni about
+    {' '}{g1((per[2].v.sugars ?? 0) / TSP)}. Some of the firni's sugar is lactose from the milk; the barfi and ladoo
+    figures are mostly added sugar.
+  </p>
+  <p>
+    Then add the tea. FoodData Central's tea with milk and sugar works out to {g1(chaiCup.sugars)} g of sugars in a
+    150 ml cup, about {g1((chaiCup.sugars ?? 0) / TSP)} teaspoons. A visiting relative, a plate of two sweets and two cups
+    of chai can add up to more sugar than most people would ever spoon out on purpose.
+  </p>
+
+  <h2>Per 100 g: mithai against chocolate and dried fruit</h2>
+  <p>
+    Comparing by weight shows how dense each option is. This table also gives the share of energy that comes from
+    sugars, which is a better guide to how sweet-heavy a food is than the sugar grams alone.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Food</th><th class="num">kcal / 100 g</th><th class="num">Sugars / 100 g</th><th class="num">Fat / 100 g</th><th class="num">Energy from sugars</th></tr></thead>
+      <tbody>
+        {per100.map(({ f, sugarShare }) => (
+          <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{k(f.kcal)}</td><td class="num">{g1(f.sugars)} g</td><td class="num">{g1(f.fat)} g</td><td class="num">{sugarShare === undefined ? '–' : `${Math.round(sugarShare)}%`}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Gram for gram, Amul milk chocolate at {k(milkChoc.kcal)} kcal per 100 g is denser than any of the three mithai, and a
+    besan ladoo at {k(ladoo.kcal)} kcal is not far behind. The difference is portion: a chocolate square is 10 g, while a
+    ladoo is {k(ladoo.servingG)} g, so the ladoo you eat in one go usually costs more.
+  </p>
+  <p>
+    Dried fruit is often offered as the lighter alternative in festive boxes. Medjool dates are {k(dates.kcal)} kcal per
+    100 g, dried figs {k(figs.kcal)} and raisins {k(raisins.kcal)}. They are lower in fat than mithai but very high in
+    natural sugars, so they are not a free pass. One large date of about 24 g is {k(date1.kcal)} kcal.
+  </p>
+
+  <h2>A festive day, added up</h2>
+  <p>
+    Take a fairly ordinary Diwali or Eid afternoon: two pieces of barfi, two besan ladoos and three small cups of chai
+    over a few hours of visiting. Using the values above, the sweets alone come to {k(boxKcal)} kcal and
+    {' '}{g1(boxSugar)} g of sugars. With the tea, the total reaches about {k(festiveDay)} kcal, before lunch, dinner or
+    any savoury snacks. Most of that is eaten standing up, a piece at a time, which is exactly why nobody counts it.
+  </p>
+  <p>
+    Many festive boxes also add cashew-heavy sweets. We cannot give you a verified kaju katli figure, but raw cashews
+    alone are {k(cashew.kcal)} kcal per 100 g and {g1(cashew.fat)} g of fat, and kaju katli adds sugar to that.
+    Expect any cashew-based sweet to be at the dense end of the scale.
+  </p>
+
+  <h2>How to enjoy mithai without losing track</h2>
+  <ul>
+    <li>Cut sweets in half before you serve them. Half a besan ladoo is {k(halfLadoo.kcal)} kcal, and most people find half is enough with tea.</li>
+    <li>Pick smaller pieces. A 25 g piece of barfi is {k(smallBarfi.kcal)} kcal, against {k(per[0].v.kcal)} kcal for a full {k(barfi.servingG)} g piece.</li>
+    <li>Take the chai with less sugar on days you know sweets are coming. The tea is often the bigger sugar source over a whole day.</li>
+    <li>Choose milk-based sweets like firni or kheer-style puddings when you want a bowl rather than a bite. They are lighter per spoon because they hold more water.</li>
+    <li>Put sweets on a plate rather than eating from the box. It sounds trivial; it is the habit that stops the fourth piece.</li>
+  </ul>
+
+  <h2>Making mithai at home</h2>
+  <p>
+    If you make sweets yourself, you control the two ingredients that matter most. Ghee is {k(ghee.kcal)} kcal per
+    100 g, about {k(ghee.at(5).kcal)} kcal per teaspoon, and sugar is {k(sugar.kcal)} kcal per 100 g. Cutting the sugar in a
+    ladoo recipe by a quarter changes the taste less than most people expect, especially when the besan is roasted well.
+    For milk sweets, whole milk is {k(milk.kcal)} kcal per 100 g; reducing it for barfi concentrates both its sugar and
+    fat, so the longer you cook it down, the denser each piece becomes.
+  </p>
+  <p>
+    Weigh one finished piece. Home sweets vary enormously in size, and a single weighing tells you more than any table.
+  </p>
+
+  <h2>Reading the label on a packed sweet box</h2>
+  <p>
+    Sweets bought loose from a counter rarely come with any nutrition information, but packed mithai sold in sealed
+    boxes is a packaged food, and packaged foods in India have to carry a nutrition panel. When one is there, look at
+    three lines: energy, total sugars and saturated fat, and check whether they are per 100 g or per piece. A box that
+    gives values per 100 g needs a quick calculation, and the easiest way is to weigh one piece on a kitchen scale.
+  </p>
+  <p>
+    Be careful with "sugar-free" boxes. Removing sugar does not remove the ghee, khoya or nuts, so the fat and much of
+    the energy stay. Read the energy line rather than the front of the box.
+  </p>
+
+  <h2>Gaps in this guide</h2>
+  <p>
+    The sweets most people search for, gulab jamun, jalebi, rasgulla and kaju katli, are exactly the ones we cannot cover
+    yet. Sweet shops in India rarely publish nutrition panels, and the packaged versions we checked did not have an
+    official panel we could verify online. When a brand publishes one, or FoodData Central adds an entry, we will add it
+    here with its source. Until then, the per-100 g comparison above gives you a reasonable sense of where fried and
+    syrup-soaked sweets are likely to fall: closer to the ladoo than to the firni.
+  </p>
+  <p>
+    If you are managing diabetes or another condition, your doctor or dietitian's advice comes first. For a wider look at
+    reading sugar on packaged foods, see our guide to
+    {' '}<a href={guidePath('sodium-and-sugar-in-indian-packaged-foods')}>sodium and sugar in Indian packaged foods</a>.
+  </p>
+</GuideLayout>

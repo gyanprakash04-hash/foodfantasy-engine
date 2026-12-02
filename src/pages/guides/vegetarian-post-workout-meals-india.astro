@@ -1,0 +1,197 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k, guidePath, type Food } from '../../lib/guides';
+import { toolPath } from '../../lib/tools';
+
+const curd = food('plain-yogurt-curd-whole-milk-usda');
+const greek = food('greek-yogurt-plain-nonfat-usda');
+const milk = food('milk-reduced-fat-2-percent-usda');
+const banana = food('banana-raw-usda');
+const oats = food('rolled-oats-dry-usda');
+const paneer = food('amul-malai-paneer-fresh');
+const roti = food('chapati-roti-plain-commercial-usda');
+const rice = food('white-rice-long-grain-cooked-usda');
+const lentils = food('lentils-boiled-usda');
+const chana = food('chickpeas-kabuli-chana-boiled-usda');
+const onion = food('onion-raw-usda');
+const tomato = food('tomato-red-ripe-raw-usda');
+const tofu = food('tofu-firm-raw-usda');
+const whey = food('whey-protein-isolate-powder-usda');
+const besan = food('chickpea-flour-besan-usda');
+const pb = food('peanut-butter-smooth-unsalted-usda');
+const sprouts = food('moong-sprouts-raw-usda');
+const dates = food('dates-medjool-usda');
+const soy = food('soy-flour-defatted-usda');
+const idli = food('idli-usda');
+const sambar = food('sambar-vegetable-stew-usda');
+const ghee = food('ghee-clarified-butter-usda');
+
+type Part = [Food, number, string];
+type Meal = { title: string; how: string; parts: Part[] };
+const meals: Meal[] = [
+  { title: 'Curd, banana and oats bowl', how: 'Stir oats into curd the night before; slice the banana in after training.', parts: [[curd, 200, 'Curd 200 g'], [oats, 40, 'Rolled oats 40 g'], [banana, 120, 'Banana 120 g']] },
+  { title: 'Paneer bhurji with two rotis', how: 'Scramble crumbled paneer with onion and tomato in a non-stick pan.', parts: [[paneer, 80, 'Amul Malai Paneer 80 g'], [roti, 80, 'Chapati, 2 (80 g)'], [onion, 40, 'Onion 40 g'], [tomato, 50, 'Tomato 50 g']] },
+  { title: 'Dal-chawal with curd', how: 'A full katori of dal over rice, curd on the side.', parts: [[lentils, 180, 'Masoor dal, boiled 180 g'], [rice, 150, 'Cooked rice 150 g'], [curd, 100, 'Curd 100 g']] },
+  { title: 'Chana chaat', how: 'Boiled chana tossed with onion, tomato, lemon and chaat masala. Easy to carry in a box.', parts: [[chana, 180, 'Kabuli chana, boiled 180 g'], [onion, 40, 'Onion 40 g'], [tomato, 60, 'Tomato 60 g']] },
+  { title: 'Greek yogurt with peanut butter and dates', how: 'A no-cook option for people who train late.', parts: [[greek, 200, 'Plain non-fat Greek yogurt 200 g'], [pb, 16, 'Peanut butter, 1 tbsp (16 g)'], [dates, 24, 'Medjool date, 1 (24 g)']] },
+  { title: 'Besan chilla with curd', how: 'Two thin chillas from 60 g of besan, cooked with very little oil.', parts: [[besan, 60, 'Besan 60 g'], [curd, 150, 'Curd 150 g'], [onion, 30, 'Onion 30 g']] },
+  { title: 'Tofu and rice stir-fry', how: 'Firm tofu cubes with vegetables over a bowl of rice.', parts: [[tofu, 150, 'Firm tofu 150 g'], [rice, 150, 'Cooked rice 150 g'], [tomato, 50, 'Tomato 50 g']] },
+  { title: 'Idli, sambar and sprouts', how: 'Three idlis with a katori of sambar, sprouts on the side.', parts: [[idli, 114, 'Idli, 3 (114 g)'], [sambar, 200, 'Sambar 200 g'], [sprouts, 100, 'Moong sprouts 100 g']] },
+  { title: 'Whey isolate in milk with a banana', how: 'For people who already use a protein powder: one scoop, one glass, one banana.', parts: [[whey, 30, 'Whey protein isolate 30 g'], [milk, 250, 'Toned (2%) milk 250 g'], [banana, 120, 'Banana 120 g']] },
+];
+const totals = (m: Meal) => m.parts.reduce((a, [f, g]) => {
+  const v = f.at(g);
+  return { kcal: a.kcal + v.kcal, protein: a.protein + v.protein, carbs: a.carbs + v.carbs, fat: a.fat + v.fat };
+}, { kcal: 0, protein: 0, carbs: 0, fat: 0 });
+const rows = meals.map((m) => ({ ...m, t: totals(m) })).map((m) => ({ ...m, ratio: m.t.carbs / m.t.protein }));
+const byProtein = [...rows].sort((a, b) => b.t.protein - a.t.protein);
+const wholeFood = rows.filter((r) => !r.title.startsWith('Whey'));
+const topWhole = [...wholeFood].sort((a, b) => b.t.protein - a.t.protein)[0];
+const lowest = [...rows].sort((a, b) => a.t.protein - b.t.protein)[0];
+const paneer100 = paneer.at(100);
+const tofu100 = tofu.at(100);
+const greek100 = greek.at(100);
+const curd100 = curd.at(100);
+const soy30 = soy.at(30);
+const gheeTsp = ghee.at(5);
+---
+<GuideLayout
+  slug="vegetarian-post-workout-meals-india"
+  sources={[
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy and FNDDS (public domain): curd, Greek yogurt, milk, fruit, oats, pulses, rice, chapati, tofu, besan, peanut butter, whey protein isolate, idli and sambar.', url: 'https://fdc.nal.usda.gov/' },
+    { label: 'Amul (GCMMF): Malai Paneer nutrition panel.', url: paneer.p.sourceUrl },
+  ]}
+>
+  <p>
+    The first meal after a workout is where many vegetarians in India get stuck. Gym advice online is written around
+    chicken breast and eggs, and the vegetarian alternatives offered are often a protein shake and nothing else. Yet
+    most Indian kitchens already have what it takes to put together a solid post-training meal: curd, paneer, dal,
+    chana, besan, rice and roti.
+  </p>
+  <p>
+    This guide works out nine vegetarian meals you can make at home or carry to the gym, and gives the protein,
+    carbohydrate, fat and calories of each from verified data. We are not going to tell you how much protein you need;
+    that depends on your body weight, how hard and how often you train, and your goals. A sports dietitian is the right
+    person to set that number. What we can give you is an honest breakdown of what each plate carries.
+  </p>
+
+  <h2>Nine meals, measured</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Meal</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Carbs</th><th class="num">Fat</th><th class="num">Carbs : protein</th></tr></thead>
+      <tbody>
+        {byProtein.map((m) => (
+          <tr>
+            <td><strong>{m.title}</strong><br /><small>{m.parts.map(([f, , label], n) => <>{n > 0 && ' · '}<a href={f.url}>{label}</a></>)}</small></td>
+            <td class="num">{k(m.t.kcal)}</td><td class="num">{g1(m.t.protein)} g</td><td class="num">{g1(m.t.carbs)} g</td><td class="num">{g1(m.t.fat)} g</td><td class="num">{g1(m.ratio)} : 1</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Sorted by protein. Totals exclude cooking oil, salt and spices. Pulses are boiled weight; oats and besan are dry weight.</p>
+  <p>
+    Among the meals made only from whole foods, “{topWhole.title}” carries the most protein at
+    {' '}{g1(topWhole.t.protein)} g. The lowest on the list is “{lowest.title}” at {g1(lowest.t.protein)} g, which is still a
+    reasonable plate but leans on carbohydrate. The carbs-to-protein column helps you choose by the kind of session you
+    did: a long run or a football match uses more carbohydrate than a short weights session, so a higher ratio may suit
+    those days better.
+  </p>
+  <ul>
+    {rows.map((m) => <li><strong>{m.title}.</strong> {m.how}</li>)}
+  </ul>
+
+  <h2>The vegetarian protein sources, side by side</h2>
+  <p>
+    It helps to know what 100 g of each main protein food gives, because that is how you scale a meal up or down.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Food, 100 g</th><th class="num">Protein</th><th class="num">kcal</th><th class="num">Fat</th></tr></thead>
+      <tbody>
+        {[paneer, tofu, greek, curd, chana, lentils, besan, soy].map((f) => {
+          const v = f.at(100);
+          return <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{g1(v.protein)} g</td><td class="num">{k(v.kcal)}</td><td class="num">{g1(v.fat)} g</td></tr>;
+        })}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Paneer and tofu are close on protein, {g1(paneer100.protein)} g and {g1(tofu100.protein)} g per 100 g, but paneer
+    carries much more fat: {g1(paneer100.fat)} g against {g1(tofu100.fat)} g, so it costs {k(paneer100.kcal)} kcal versus
+    {' '}{k(tofu100.kcal)}. Plain non-fat Greek yogurt gives {g1(greek100.protein)} g of protein for {k(greek100.kcal)} kcal,
+    roughly three times the protein of regular home curd at {g1(curd100.protein)} g. If you like curd, straining it
+    through a muslin cloth for a few hours gets you closer to a Greek-style texture, though we have no verified figure for
+    home hung curd.
+  </p>
+  <p>
+    Defatted soy flour is the densest plant protein in our data: 30 g, a couple of spoons mixed into atta or a chilla
+    batter, adds {g1(soy30.protein)} g of protein for {k(soy30.kcal)} kcal. It is one of the cheapest ways to raise the
+    protein in a dish you already make.
+  </p>
+
+  <h2>Why carbohydrate belongs on the plate too</h2>
+  <p>
+    Post-workout advice sometimes treats protein as the only thing that matters. Most training, especially anything
+    longer or more intense, also draws on stored carbohydrate, and the rice, roti, banana and oats in these meals are what
+    replace it. Dal-chawal is a good example of a traditional meal that already balances both: the dal supplies protein
+    and the rice supplies carbohydrate, with curd adding a little more of each.
+  </p>
+  <p>
+    If your goal is weight loss, keep the carbohydrate portion modest rather than cutting it out, and let the protein
+    food take up more of the plate. If you are training for endurance or trying to gain weight, increase the rice or roti
+    rather than adding more paneer.
+  </p>
+
+  <h2>Fat: the part you add while cooking</h2>
+  <p>
+    The totals above leave out cooking fat because every kitchen uses a different amount. A teaspoon of ghee is
+    {' '}{k(gheeTsp.kcal)} kcal, and oil is about the same. Paneer bhurji made with two teaspoons of ghee carries roughly
+    {' '}{k(gheeTsp.kcal * 2)} kcal more than the table shows. That is not a reason to avoid it, but it is a reason to
+    measure, especially if you are tracking calories closely.
+  </p>
+
+  <h2>Timing and practical tips</h2>
+  <ul>
+    <li>Eat within a comfortable window after training. If you train early, breakfast is your post-workout meal; there is no need for a separate snack.</li>
+    <li>Carry something that survives a bag: chana chaat, a curd and oats jar, or roasted chana travel better than a hot curry.</li>
+    <li>Spread protein across the day rather than loading it all into one meal. The other meals matter as much as this one.</li>
+    <li>Check labels on flavoured yogurts and protein drinks. Many add sugar, which shows up in the total sugars line.</li>
+    <li>If you use a protein powder, it is a supplement to meals like these, not a replacement for them.</li>
+  </ul>
+
+  <h2>Meals for different kinds of days</h2>
+  <p>
+    The same nine plates can be arranged around how you train. On a heavy leg day or after a long run, dal-chawal with
+    curd or the idli plate gives a good amount of carbohydrate alongside protein. After a shorter weights session in the
+    evening, when dinner follows soon after, a lighter option such as Greek yogurt with peanut butter, or chana chaat, may
+    be enough on its own. On rest days you do not need a post-workout meal at all; your normal meals simply carry on.
+  </p>
+  <p>
+    If you train before office, pack the curd and oats jar the night before and eat it at your desk. If you train after
+    work, the paneer bhurji and tofu rice plates double as dinner, so you are not adding an extra meal to the day.
+  </p>
+
+  <h2>About protein powders</h2>
+  <p>
+    We include a whey isolate meal because many gym-goers use one. The USDA entry for whey protein isolate lists
+    {' '}{g1(whey.protein)} g of protein per 100 g; real products vary a lot by brand, scoop size and added ingredients,
+    so read your own tub's panel. Whey is dairy and suits lacto-vegetarians; vegans would need a plant powder, which we
+    do not cover here. Supplement labelling and quality are uneven in India, so buy from a brand that shows a full
+    nutrition panel and an FSSAI licence number.
+  </p>
+
+  <h2>Going further</h2>
+  <p>
+    For a full day built around protein, see our
+    {' '}<a href={guidePath('vegetarian-indian-diet-plan-100g-protein')}>vegetarian plan for 100 g of protein a day</a>.
+    To compare protein across dals, dairy and nuts per 100 g, the
+    {' '}<a href={guidePath('indian-vegetarian-protein-chart')}>vegetarian protein chart</a> has the full list. And if
+    you want to enter your own portions, the <a href={toolPath('indian-meal-calorie-calculator')}>meal calorie calculator</a>
+    {' '}adds them up for you.
+  </p>
+  <p>
+    A last note on accuracy: these figures come from USDA laboratory data and Amul's label. Indian curd and home-made
+    paneer can vary from them depending on the milk used, so treat the totals as close estimates for your own kitchen.
+  </p>
+</GuideLayout>

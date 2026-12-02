@@ -1,0 +1,227 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k, guidePath, type Food } from '../../lib/guides';
+import { toolPath } from '../../lib/tools';
+
+const idli = food('idli-usda');
+const dosa = food('dosa-plain-usda');
+const masala = food('masala-dosa-dosa-with-filling-usda');
+const upma = food('upma-usda');
+const vada = food('vada-lentil-fritter-usda');
+const sambar = food('sambar-vegetable-stew-usda');
+const pongal = food('mtr-ready-to-eat-pongal');
+const bisibele = food('mtr-ready-to-eat-bisibele-bhath');
+const coconut = food('coconut-meat-raw-usda');
+const curd = food('plain-yogurt-curd-whole-milk-usda');
+const chai = food('tea-with-milk-and-sugar-usda');
+const sooji = food('semolina-sooji-rava-unenriched-usda');
+const uradRaw = food('urad-black-gram-whole-raw-usda');
+const riceRaw = food('white-rice-long-grain-raw-usda');
+
+const SAMBAR_KATORI = 150;
+const singles = [
+  { f: idli, g: idli.servingG, label: '1 idli' },
+  { f: vada, g: vada.servingG, label: '1 medu vada' },
+  { f: dosa, g: dosa.servingG, label: '1 plain dosa' },
+  { f: masala, g: masala.servingG, label: '1 masala dosa' },
+  { f: upma, g: upma.servingG, label: '1 cup upma' },
+  { f: sambar, g: SAMBAR_KATORI, label: `Sambar, 1 katori (${SAMBAR_KATORI} g)` },
+  { f: pongal, g: pongal.servingG, label: 'MTR Pongal, 1 declared serve' },
+].map((x) => ({ ...x, v: x.f.at(x.g) }));
+
+type Part = { f: Food; g: number };
+const plate = (title: string, parts: Part[]) => {
+  const t = parts.reduce((a, p) => {
+    const v = p.f.at(p.g);
+    return { kcal: a.kcal + v.kcal, protein: a.protein + v.protein, carbs: a.carbs + v.carbs, fat: a.fat + v.fat, fibre: a.fibre + (v.fibre ?? 0) };
+  }, { kcal: 0, protein: 0, carbs: 0, fat: 0, fibre: 0 });
+  return { title, t };
+};
+const plates = [
+  plate('3 idlis with a katori of sambar', [{ f: idli, g: idli.servingG * 3 }, { f: sambar, g: SAMBAR_KATORI }]),
+  plate('2 idlis, 1 vada and sambar', [{ f: idli, g: idli.servingG * 2 }, { f: vada, g: vada.servingG }, { f: sambar, g: SAMBAR_KATORI }]),
+  plate('2 plain dosas with sambar', [{ f: dosa, g: dosa.servingG * 2 }, { f: sambar, g: SAMBAR_KATORI }]),
+  plate('1 masala dosa with sambar', [{ f: masala, g: masala.servingG }, { f: sambar, g: SAMBAR_KATORI }]),
+  plate('1 cup upma with a katori of curd', [{ f: upma, g: upma.servingG }, { f: curd, g: 100 }]),
+  plate('2 medu vadas with sambar', [{ f: vada, g: vada.servingG * 2 }, { f: sambar, g: SAMBAR_KATORI }]),
+].map((p) => ({ ...p, perHundredKcal: (p.t.protein / p.t.kcal) * 100 }));
+const byKcal = [...plates].sort((a, b) => a.t.kcal - b.t.kcal);
+const byDensity = [...plates].sort((a, b) => b.perHundredKcal - a.perHundredKcal);
+
+const idli3 = idli.at(idli.servingG * 3);
+const vada2 = vada.at(vada.servingG * 2);
+const dosa2 = dosa.at(dosa.servingG * 2);
+const masalaV = masala.at(masala.servingG);
+const sambarK = sambar.at(SAMBAR_KATORI);
+const chutney30 = coconut.at(30);
+const chaiCup = chai.at(150);
+---
+<GuideLayout
+  slug="south-indian-breakfast-calories-protein"
+  sources={[
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, Food and Nutrient Database for Dietary Studies (FNDDS) 2021-2023, public domain: idli, plain dosa, masala dosa, upma, vada, sambar and tea with milk and sugar. Each food page links its exact FDC record.', url: idli.p.sourceUrl },
+    { label: 'FoodData Central, SR Legacy: raw coconut, curd, semolina, whole urad and raw rice.', url: 'https://fdc.nal.usda.gov/' },
+    { label: 'MTR Foods (Orkla India): back-of-pack panels for ready-to-eat Pongal and Bisibele Bhath.', url: pongal.p.sourceUrl },
+  ]}
+>
+  <p>
+    Ask anyone from Chennai, Bengaluru or Hyderabad what a proper breakfast is and the answer usually involves a steamer,
+    a tawa or a kadai of rava. Idli, dosa, vada, upma and pongal are eaten across the country now, from Udupi
+    restaurants in Delhi to office canteens in Pune. They are also some of the most-searched foods when people start
+    counting calories, mostly because nobody is quite sure whether a plate of idlis is light or heavy.
+  </p>
+  <p>
+    The honest answer is that it depends far more on what sits next to the idli than on the idli itself. This guide puts
+    the common South Indian breakfasts side by side using recipe-level data from USDA FoodData Central, which has
+    standard entries for idli, plain dosa, masala dosa, upma, medu vada and sambar. Where a packaged version exists we
+    add it from the brand's own label. Poha is not covered: FoodData Central has no entry for it, and we do not fill a
+    missing dish with a look-alike.
+  </p>
+
+  <h2>One piece, one cup: the single items</h2>
+  <p>
+    Start with the items one at a time, at the portion size FoodData Central itself uses. An idli is listed at
+    {' '}{k(idli.servingG)} g, a plain dosa at {k(dosa.servingG)} g, a masala dosa with its potato filling at
+    {' '}{k(masala.servingG)} g and a medu vada at {k(vada.servingG)} g. Sambar is shown here per {SAMBAR_KATORI} g, which
+    is roughly one small steel katori.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Item</th><th class="num">Grams</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Carbs</th><th class="num">Fat</th><th class="num">Fibre</th></tr></thead>
+      <tbody>
+        {singles.map((s) => (
+          <tr><td><a href={s.f.url}>{s.label}</a></td><td class="num">{k(s.g)}</td><td class="num">{k(s.v.kcal)}</td><td class="num">{g1(s.v.protein)} g</td><td class="num">{g1(s.v.carbs)} g</td><td class="num">{g1(s.v.fat)} g</td><td class="num">{g1(s.v.fibre)} g</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">USDA FNDDS recipe values, except MTR Pongal, which is the brand's own per-serve panel. A dash means the source does not declare that nutrient.</p>
+  <p>
+    A single idli is small: {k(idli.at(idli.servingG).kcal)} kcal and almost no fat, because it is steamed. A vada weighs
+    less than an idli yet carries more than double the energy, {k(vada.at(vada.servingG).kcal)} kcal, and most of the
+    difference is the oil it absorbs while frying. Per 100 g, idli is {k(idli.kcal)} kcal and vada is {k(vada.kcal)} kcal.
+    That ratio is the single most useful fact in this whole guide.
+  </p>
+  <p>
+    Plain dosa sits in between. At {k(dosa.kcal)} kcal per 100 g it is denser than idli because the batter is spread thin
+    and cooked with a little oil on the tawa, which also drives off water. The masala dosa looks like a much bigger meal,
+    and by weight it is, but its filling is mostly potato and onion. Per 100 g it comes out at {k(masala.kcal)} kcal, a
+    bit lower than the plain dosa on its own.
+  </p>
+
+  <h2>Real plates, not single pieces</h2>
+  <p>
+    Nobody eats one idli. Here are six plates as they are usually served at home or at a darshini counter, totalled
+    from the same data. Chutney and podi are left out of the totals on purpose; the next section deals with them.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Plate</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fat</th><th class="num">Fibre</th><th class="num">Protein per 100 kcal</th></tr></thead>
+      <tbody>
+        {byKcal.map((p) => (
+          <tr><td>{p.title}</td><td class="num">{k(p.t.kcal)}</td><td class="num">{g1(p.t.protein)} g</td><td class="num">{g1(p.t.fat)} g</td><td class="num">{g1(p.t.fibre)} g</td><td class="num">{g1(p.perHundredKcal)} g</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    The lightest plate here is “{byKcal[0].title}” at {k(byKcal[0].t.kcal)} kcal, and the heaviest is
+    “{byKcal[byKcal.length - 1].title}” at {k(byKcal[byKcal.length - 1].t.kcal)} kcal. Three idlis with sambar come to
+    {' '}{k(idli3.kcal + sambarK.kcal)} kcal, which surprises people who assumed idli was diet food and people who
+    assumed it was a carb bomb in about equal numbers. It is neither. It is a moderate breakfast that fills you up because
+    of the volume of steamed batter and the bowl of sambar.
+  </p>
+  <p>
+    Look at the last column too. Protein per 100 kcal tells you how much protein you get for the energy you spend, and it
+    separates the plates more clearly than calories do. “{byDensity[0].title}” gives
+    {' '}{g1(byDensity[0].perHundredKcal)} g per 100 kcal, while “{byDensity[byDensity.length - 1].title}” gives
+    {' '}{g1(byDensity[byDensity.length - 1].perHundredKcal)} g. Two vadas with sambar deliver {k(vada2.kcal + sambarK.kcal)}
+    kcal; you could have three idlis and sambar for about the same and walk away with a fuller stomach.
+  </p>
+
+  <h2>Sambar is doing more work than you think</h2>
+  <p>
+    Sambar is the quiet hero of this table. A {SAMBAR_KATORI} g katori adds only {k(sambarK.kcal)} kcal but brings
+    {' '}{g1(sambarK.protein)} g of protein and {g1(sambarK.fibre)} g of fibre from the toor dal and vegetables. If you
+    take a second helping of sambar instead of a third idli, the plate gets more protein and more fibre for fewer calories.
+    That is the easiest swap in South Indian eating, and it costs nothing in taste.
+  </p>
+  <p>
+    The USDA sambar entry is a home-style recipe. Restaurant sambar is often thinner and sweeter in some regions, with
+    jaggery in Karnataka-style versions, so treat these figures as a guide to a typical home pot rather than a number for
+    every hotel in the country.
+  </p>
+
+  <h2>Chutney, podi and the coffee on the side</h2>
+  <p>
+    Coconut chutney is where a light plate quietly becomes a heavy one. We do not have a verified recipe entry for
+    chutney, so we will not print a number for it. What we can show is the main ingredient: raw coconut is
+    {' '}{k(coconut.kcal)} kcal per 100 g, so 30 g of grated coconut, about what goes into one generous serving of chutney,
+    carries {k(chutney30.kcal)} kcal and {g1(chutney30.fat)} g of fat before any tempering oil. Two big spoonfuls of a
+    rich chutney can add as much as another idli or two. Tomato or coriander chutneys use far less coconut and land lower.
+  </p>
+  <p>
+    Gunpowder podi mixed with ghee or gingelly oil works the same way: the podi itself is mostly dal and chilli, and
+    the fat you pour on top is what moves the total. A teaspoon of oil is about 45 kcal, whichever oil it is.
+  </p>
+  <p>
+    Then there is the cup on the side. FoodData Central has no separate entry for South Indian filter coffee, so we
+    cannot give you its figure. Its entry for tea made with milk and sugar works out to {k(chaiCup.kcal)} kcal for a
+    150 ml cup, most of it from the sugar. For filter coffee, the milk and sugar you add are what to watch; we will add
+    a figure for it once a verified source lists one.
+  </p>
+
+  <h2>Why idli and dosa batter behave the way they do</h2>
+  <p>
+    Idli and dosa start from the same two raw ingredients: rice and urad dal, ground and fermented overnight. Raw rice
+    is {k(riceRaw.kcal)} kcal and {g1(riceRaw.protein)} g of protein per 100 g; whole urad is {k(uradRaw.kcal)} kcal and
+    {' '}{g1(uradRaw.protein)} g of protein. The more urad in the ratio, the more protein the batter carries. Most homes
+    use somewhere between three and four parts rice to one part urad, which is why neither idli nor dosa is a large
+    protein source on its own.
+  </p>
+  <p>
+    Fermentation does not remove calories, but steaming adds water, and water has none. That is the main reason idli is
+    the lightest item per gram. A dosa made from the same batter loses water on the hot tawa and picks up a little oil,
+    so it ends up denser. Nothing about the batter itself changed; the cooking method did.
+  </p>
+
+  <h2>Upma and pongal: the rava and rice side</h2>
+  <p>
+    Upma is made from roasted semolina, which is {k(sooji.kcal)} kcal per 100 g dry. Once cooked with water and
+    vegetables it drops to {k(upma.kcal)} kcal per 100 g in the USDA recipe, so a full cup of {k(upma.servingG)} g is
+    {' '}{k(upma.at(upma.servingG).kcal)} kcal. It is a low-protein breakfast, {g1(upma.at(upma.servingG).protein)} g a
+    cup, which is why a katori of curd or a handful of roasted peanuts on the side makes sense. Homes that add more ghee,
+    cashews or a heavy tadka will land higher than the USDA figure.
+  </p>
+  <p>
+    Pongal comes from the packet here, because FoodData Central does not list it. MTR's ready-to-eat Pongal declares
+    {' '}{k(pongal.at(pongal.servingG).kcal)} kcal for a {k(pongal.servingG)} g serve, with
+    {' '}{g1(pongal.at(pongal.servingG).fat)} g of fat. Bisibele bhath from the same range declares
+    {' '}{k(bisibele.at(bisibele.servingG).kcal)} kcal per {k(bisibele.servingG)} g serve. A home pongal with a generous
+    spoon of ghee will be richer than the pouch, so read these as a floor rather than a ceiling.
+  </p>
+
+  <h2>Putting together a South Indian breakfast that keeps you full</h2>
+  <ul>
+    <li>Let sambar take up space on the plate. It is the cheapest way, in calories, to add protein and fibre.</li>
+    <li>Count vadas separately. One vada with idlis is a treat; two vadas as the main event is a very different meal.</li>
+    <li>Two plain dosas weigh {k(dosa.servingG * 2)} g and come to {k(dosa2.kcal)} kcal, close to a masala dosa at {k(masalaV.kcal)} kcal. Choose by what you feel like eating, not by the idea that one is much lighter.</li>
+    <li>Ask for chutney on the side and use a spoon, not a ladle.</li>
+    <li>If breakfast is upma, add curd or sprouts so it carries more protein.</li>
+  </ul>
+  <p>
+    If you want to work out your own plate with your own portions, the
+    {' '}<a href={toolPath('indian-meal-calorie-calculator')}>Indian meal calorie calculator</a> takes grams for each
+    item. For a wider look at breakfast protein across North and South India, see our guide to
+    {' '}<a href={guidePath('protein-in-indian-breakfast-foods')}>protein in Indian breakfast foods</a>.
+  </p>
+
+  <h2>What these numbers can and cannot tell you</h2>
+  <p>
+    FoodData Central's entries are standard recipes from dietary surveys, not measurements from a particular restaurant.
+    A darshini in Malleswaram and a hotel in Mylapore will make dosas of different sizes with different amounts of
+    oil, so a plate you eat out can easily be 20 or 30 percent off either way. Weighing your own idli once at home is the
+    quickest way to know where your kitchen sits. Rava idli, ragi dosa, pesarattu, appam, puttu and uttapam are not
+    included because no verified source we use lists them yet. We would rather leave a dish out than guess at it.
+  </p>
+</GuideLayout>

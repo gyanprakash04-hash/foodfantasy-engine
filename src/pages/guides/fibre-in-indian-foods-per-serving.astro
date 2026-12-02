@@ -1,0 +1,219 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k, guidePath, type Food } from '../../lib/guides';
+
+type Row = { f: Food; g: number; label: string; group: string };
+const r = (slug: string, g: number, label: string, group: string): Row => ({ f: food(slug), g, label, group });
+const rows: Row[] = [
+  r('red-kidney-beans-rajma-boiled-usda', 150, 'Rajma, boiled, 1 katori (150 g)', 'Pulses'),
+  r('lentils-boiled-usda', 150, 'Masoor / lentils, boiled, 1 katori (150 g)', 'Pulses'),
+  r('chickpeas-kabuli-chana-boiled-usda', 150, 'Kabuli chana, boiled, 1 katori (150 g)', 'Pulses'),
+  r('whole-moong-mung-beans-boiled-usda', 150, 'Whole moong, boiled, 1 katori (150 g)', 'Pulses'),
+  r('urad-black-gram-whole-boiled-usda', 150, 'Whole urad, boiled, 1 katori (150 g)', 'Pulses'),
+  r('whole-toor-pigeon-peas-boiled-usda', 150, 'Whole toor, boiled, 1 katori (150 g)', 'Pulses'),
+  r('sambar-vegetable-stew-usda', 150, 'Sambar, 1 katori (150 g)', 'Pulses'),
+  r('moong-sprouts-raw-usda', 100, 'Moong sprouts, raw (100 g)', 'Pulses'),
+  r('rolled-oats-dry-usda', 40, 'Rolled oats, dry (40 g)', 'Grains'),
+  r('barley-jau-pearled-raw-usda', 40, 'Pearled barley, dry (40 g)', 'Grains'),
+  r('chapati-roti-whole-wheat-frozen-usda', 80, 'Whole-wheat chapati, 2 (80 g)', 'Grains'),
+  r('chapati-roti-plain-commercial-usda', 80, 'Plain chapati, 2 (80 g)', 'Grains'),
+  r('brown-rice-long-grain-cooked-usda', 150, 'Brown rice, cooked (150 g)', 'Grains'),
+  r('white-rice-long-grain-cooked-usda', 150, 'White rice, cooked (150 g)', 'Grains'),
+  r('idli-usda', 76, 'Idli, 2 pieces (76 g)', 'Grains'),
+  r('guava-raw-usda', 150, 'Guava, 1 medium (150 g)', 'Fruit'),
+  r('pear-nashpati-raw-usda', 150, 'Pear (150 g)', 'Fruit'),
+  r('pomegranate-anar-raw-usda', 100, 'Pomegranate arils (100 g)', 'Fruit'),
+  r('apple-with-skin-raw-usda', 150, 'Apple with skin (150 g)', 'Fruit'),
+  r('banana-raw-usda', 120, 'Banana (120 g)', 'Fruit'),
+  r('orange-raw-usda', 130, 'Orange (130 g)', 'Fruit'),
+  r('green-peas-matar-raw-usda', 75, 'Green peas (75 g)', 'Vegetables'),
+  r('okra-bhindi-raw-usda', 100, 'Bhindi (100 g)', 'Vegetables'),
+  r('eggplant-baingan-raw-usda', 100, 'Baingan (100 g)', 'Vegetables'),
+  r('carrot-raw-usda', 100, 'Carrot (100 g)', 'Vegetables'),
+  r('cauliflower-gobi-raw-usda', 100, 'Gobi (100 g)', 'Vegetables'),
+  r('spinach-palak-raw-usda', 100, 'Palak, raw (100 g)', 'Vegetables'),
+  r('flaxseed-alsi-usda', 10, 'Flaxseed, 1 tbsp (10 g)', 'Seeds'),
+  r('chia-seeds-dried-usda', 10, 'Chia seeds, 1 tbsp (10 g)', 'Seeds'),
+  r('almonds-badam-raw-usda', 20, 'Almonds, ~15 (20 g)', 'Seeds'),
+];
+const ranked = rows.map((x) => ({ ...x, v: x.f.at(x.g) })).sort((a, b) => (b.v.fibre ?? 0) - (a.v.fibre ?? 0));
+const groups = ['Pulses', 'Grains', 'Fruit', 'Vegetables', 'Seeds'].map((name) => ({ name, items: ranked.filter((x) => x.group === name) }));
+const get = (slug: string) => ranked.find((x) => x.f.p.slug === slug)!;
+
+const rajma = get('red-kidney-beans-rajma-boiled-usda');
+const chana = get('chickpeas-kabuli-chana-boiled-usda');
+const brown = get('brown-rice-long-grain-cooked-usda');
+const white = get('white-rice-long-grain-cooked-usda');
+const wwRoti = get('chapati-roti-whole-wheat-frozen-usda');
+const plainRoti = get('chapati-roti-plain-commercial-usda');
+const guava = get('guava-raw-usda');
+const banana = get('banana-raw-usda');
+const flax = get('flaxseed-alsi-usda');
+const oats = get('rolled-oats-dry-usda');
+const sprouts = get('moong-sprouts-raw-usda');
+const atta = food('aashirvaad-shudh-chakki-atta');
+const maida = food('wheat-flour-white-all-purpose-maida-type-usda');
+
+const day = [
+  { label: 'Breakfast: oats (40 g) with half a guava', parts: [[oats.f, 40], [guava.f, 75]] as [Food, number][] },
+  { label: 'Lunch: 2 whole-wheat chapatis, 1 katori rajma, 100 g bhindi', parts: [[wwRoti.f, 80], [rajma.f, 150], [food('okra-bhindi-raw-usda'), 100]] as [Food, number][] },
+  { label: 'Snack: 100 g moong sprouts with carrot', parts: [[sprouts.f, 100], [food('carrot-raw-usda'), 50]] as [Food, number][] },
+  { label: 'Dinner: 150 g brown rice, 1 katori boiled masoor, 100 g gobi', parts: [[brown.f, 150], [food('lentils-boiled-usda'), 150], [food('cauliflower-gobi-raw-usda'), 100]] as [Food, number][] },
+].map((m) => ({ ...m, fibre: m.parts.reduce((a, [f, g]) => a + (f.at(g).fibre ?? 0), 0), kcal: m.parts.reduce((a, [f, g]) => a + f.at(g).kcal, 0) }));
+const dayFibre = day.reduce((a, m) => a + m.fibre, 0);
+const dayKcal = day.reduce((a, m) => a + m.kcal, 0);
+---
+<GuideLayout
+  slug="fibre-in-indian-foods-per-serving"
+  sources={[
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy and FNDDS (public domain): every pulse, grain, fruit, vegetable and seed in the tables. Each food page links its exact FDC record.', url: 'https://fdc.nal.usda.gov/' },
+    { label: 'Aashirvaad (ITC): Shudh Chakki Atta nutrition panel.', url: atta.p.sourceUrl },
+  ]}
+>
+  <p>
+    Most Indian diets are built on plants, so it is easy to assume fibre takes care of itself. In practice, a day of
+    white rice, refined-flour snacks, peeled vegetables and fruit juice can be surprisingly low in it, while a day with a
+    katori of rajma and a guava can be high without any special effort. The difference is in which plants, and how much
+    of each.
+  </p>
+  <p>
+    This guide ranks everyday Indian foods by dietary fibre in a realistic serving, using USDA FoodData Central values.
+    The portions are the ones you actually put on a plate: a katori of cooked dal, two chapatis, one fruit. We report
+    total dietary fibre as the source lists it. We do not make claims about what fibre does for digestion or blood
+    sugar; those depend on the person, and a doctor or dietitian is the right person to advise on them.
+  </p>
+
+  <h2>Fibre per serving, by food group</h2>
+  {groups.map((gr) => (
+    <>
+      <h3>{gr.name}</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Food and portion</th><th class="num">Fibre</th><th class="num">kcal</th><th class="num">Protein</th></tr></thead>
+          <tbody>
+            {gr.items.map((x) => (
+              <tr><td><a href={x.f.url}>{x.label}</a></td><td class="num">{g1(x.v.fibre)} g</td><td class="num">{k(x.v.kcal)}</td><td class="num">{g1(x.v.protein)} g</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  ))}
+  <p class="caption">USDA values for plain, unsalted foods. Pulses are boiled weight, oats and barley dry weight, fruit and vegetables raw edible weight.</p>
+
+  <h2>Pulses lead by a long way</h2>
+  <p>
+    Every katori of boiled whole pulses on the list gives more fibre than any grain portion. A 150 g katori of boiled rajma has
+    {' '}{g1(rajma.v.fibre)} g and the same amount of kabuli chana has {g1(chana.v.fibre)} g. Both also bring a useful amount
+    of protein, around {g1(rajma.v.protein)} g and {g1(chana.v.protein)} g, which is why rajma chawal and chole are
+    filling in a way a plate of plain rice is not.
+  </p>
+  <p>
+    Note the word whole. Whole moong, whole urad and whole masoor keep their seed coat, and the seed coat is where much of
+    the fibre sits. Split, husked dal is still a good source, but a dal made from whole pulses carries more. Sprouting does
+    not add fibre; raw moong sprouts have {g1(sprouts.v.fibre)} g in 100 g because sprouts hold a lot of water, so they are
+    lighter per gram than boiled whole moong.
+  </p>
+
+  <h2>Grains: the whole-versus-refined gap</h2>
+  <p>
+    Grain is where most Indian meals get their bulk, so small differences here add up. A 150 g bowl of cooked brown rice
+    has {g1(brown.v.fibre)} g of fibre; the same bowl of white rice has {g1(white.v.fibre)} g. Two whole-wheat chapatis
+    from USDA's frozen whole-wheat entry carry {g1(wwRoti.v.fibre)} g, against {g1(plainRoti.v.fibre)} g for the plain
+    commercial chapati entry, which is made with a mix of flours.
+  </p>
+  <p>
+    The flour itself tells the same story. Aashirvaad's Shudh Chakki Atta declares {g1(atta.fibre)} g of dietary fibre per
+    100 g on its panel, while maida, refined white flour, is {g1(maida.fibre)} g per 100 g in FoodData Central. Rotis made
+    from chakki atta are one of the simplest fibre sources in a North Indian kitchen. Our
+    {' '}<a href={guidePath('whole-wheat-atta-vs-multigrain-atta-vs-maida')}>atta comparison</a> covers multigrain and
+    millet flours too.
+  </p>
+  <p>
+    Oats are a useful breakfast swap: 40 g of dry rolled oats has {g1(oats.v.fibre)} g. Fermented South Indian breakfasts
+    land in a middle position, with two idlis giving {g1(get('idli-usda').v.fibre)} g in the USDA recipe entry.
+  </p>
+
+  <h2>Fruit: eat it, don't drink it</h2>
+  <p>
+    Guava stands out among Indian fruit. One medium guava of about 150 g has {g1(guava.v.fibre)} g of fibre, more than a
+    katori of white rice, two rotis or a banana. A banana has {g1(banana.v.fibre)} g. Pears and apples eaten with their
+    skin come next. Juicing removes most of this, which is why a glass of juice and a whole fruit are very different things
+    even though they start from the same tree.
+  </p>
+  <p>
+    Pomegranate arils are a good topping for curd, chaat and salads, and 100 g carry {g1(get('pomegranate-anar-raw-usda').v.fibre)} g.
+  </p>
+
+  <h2>Vegetables add steadily</h2>
+  <p>
+    No single sabzi portion matches a katori of rajma, but vegetables add fibre at very few calories. Green peas are the
+    densest on our list. Bhindi, baingan, carrot and gobi each give roughly two to three grams per 100 g raw. Two
+    vegetable dishes a day, plus a salad, add up to a meaningful amount. Palak is lower than its reputation suggests,
+    {' '}{g1(get('spinach-palak-raw-usda').v.fibre)} g per 100 g raw, but it shrinks a lot when cooked, so a cooked katori
+    holds several times that raw weight.
+  </p>
+
+  <h2>Seeds: small spoon, big number</h2>
+  <p>
+    Flaxseed and chia are dense in fibre, {g1(flax.v.fibre)} g and {g1(get('chia-seeds-dried-usda').v.fibre)} g in a 10 g
+    tablespoon. They are also dense in calories because of their oil, so a spoon is a sensible amount. Almonds add some
+    fibre too, but you would need a large handful to match a katori of dal, and that handful would cost far more energy.
+  </p>
+
+  <h2>What a higher-fibre day looks like</h2>
+  <p>
+    Here is one ordinary vegetarian day built from the foods above, with no supplements or special products.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Meal</th><th class="num">Fibre</th><th class="num">kcal</th></tr></thead>
+      <tbody>
+        {day.map((m) => <tr><td>{m.label}</td><td class="num">{g1(m.fibre)} g</td><td class="num">{k(m.kcal)}</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    The four meals come to about {g1(dayFibre)} g of fibre for {k(dayKcal)} kcal, before cooking oil, curd or milk. Most of
+    it comes from the two katoris of pulses, the whole-wheat rotis and the brown rice. Swap those for white rice and
+    maida-based bread and the total drops sharply, even though the plate looks almost the same.
+  </p>
+
+  <h2>Simple swaps in an Indian kitchen</h2>
+  <p>
+    You do not need new foods to raise fibre, just different versions of the ones you already cook. The biggest gains
+    come from a handful of swaps that change the base of a meal rather than adding a topping.
+  </p>
+  <ul>
+    <li><strong>Rice to rice-plus-dal.</strong> A katori of boiled whole pulses next to the rice adds roughly ten grams on its own. This is the single largest change on the list.</li>
+    <li><strong>Maida bread to atta roti.</strong> Two whole-wheat rotis carry several times the fibre of white bread made from refined flour.</li>
+    <li><strong>Juice to whole fruit.</strong> A guava or a pear with the skin on beats any glass of juice for fibre.</li>
+    <li><strong>Peeled to unpeeled.</strong> Cucumber, apple, pear and carrot can be eaten with the peel after a good wash.</li>
+    <li><strong>Plain curd to curd with fruit or seeds.</strong> Curd itself has no fibre; a spoon of flaxseed or a few slices of fruit change that.</li>
+    <li><strong>Split dal to whole dal, sometimes.</strong> Whole moong or masoor once or twice a week instead of the husked kind.</li>
+  </ul>
+  <p>
+    None of these swaps need a special shop, and most cost less than the refined version they replace. The table above
+    lets you check the size of each change before you make it.
+  </p>
+
+  <h2>Adding fibre without discomfort</h2>
+  <ul>
+    <li>Increase slowly over a couple of weeks. A sudden jump from a low-fibre diet often leads to bloating.</li>
+    <li>Drink water through the day. Fibre holds water in the gut.</li>
+    <li>Soak and pressure-cook rajma, chana and whole urad properly. Undercooked pulses are harder to digest.</li>
+    <li>Mix grains rather than switching overnight: half brown rice and half white, or atta with some millet flour.</li>
+    <li>Keep fruit whole and keep the peel on where it is edible.</li>
+  </ul>
+
+  <h2>Limits of these numbers</h2>
+  <p>
+    Fibre values come from USDA laboratory analyses of foods grown and sold in the United States. Indian varieties of
+    rajma, rice and fruit can differ somewhat, and cooking time changes how much water a pulse absorbs, which changes the
+    fibre per katori. Pack labels in India declare fibre only sometimes; where a brand panel lists it, our food pages show
+    it. Read the numbers here as reliable for ranking foods against each other, and approximate for any single bowl.
+  </p>
+  <p>
+    For protein alongside fibre, see our <a href={guidePath('indian-dals-pulses-nutrition-chart')}>dals and pulses chart</a>.
+  </p>
+</GuideLayout>

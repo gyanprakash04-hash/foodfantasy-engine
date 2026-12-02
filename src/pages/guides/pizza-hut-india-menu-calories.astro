@@ -1,0 +1,200 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { getApprovedProducts, productPath, type Product } from '../../lib/approved-data';
+import { g1, k, guidePath } from '../../lib/guides';
+
+const all = getApprovedProducts().filter((p) => p.brand === 'Pizza Hut India');
+const n100 = (p: Product) => p.nutritionPer100g;
+const at = (p: Product, g: number) => {
+  const n = n100(p);
+  return { kcal: (n.energyKcal * g) / 100, protein: (n.proteinG * g) / 100, carbs: (n.carbohydrateG * g) / 100, fat: (n.totalFatG * g) / 100, sat: ((n.saturatedFatG ?? 0) * g) / 100, sodium: ((n.sodiumMg ?? 0) * g) / 100 };
+};
+const baseName = (p: Product) => p.productName.replace(/ \((Personal|Medium|Large)\)$/, '');
+type Serve = { label: string; grams: number };
+const serves = (p: Product): Serve[] => [{ label: p.servingLabel ?? '', grams: p.servingSizeG }, ...(p.additionalServings ?? []).map((s) => ({ label: s.label, grams: s.grams }))];
+const sizeOf = (label: string) => (/^Personal/.test(label) ? 'Personal' : /^Medium/.test(label) ? 'Medium' : /^Large/.test(label) ? 'Large' : '');
+
+type PizzaRow = { name: string; url: string; veg: boolean; size: string; grams: number; slices: number; v: ReturnType<typeof at> };
+const pizzaRows: PizzaRow[] = [];
+for (const p of all) {
+  for (const s of serves(p)) {
+    const size = sizeOf(s.label);
+    if (!size) continue;
+    const slices = Number(s.label.match(/(\d+) slices/)?.[1] ?? 0);
+    pizzaRows.push({ name: baseName(p), url: productPath(p), veg: p.isVegetarian === true, size, grams: s.grams, slices, v: at(p, s.grams) });
+  }
+}
+const personal = pizzaRows.filter((r) => r.size === 'Personal').sort((a, b) => a.v.kcal - b.v.kcal);
+const vegP = personal.filter((r) => r.veg);
+const nonVegP = personal.filter((r) => !r.veg);
+const findRow = (name: string, size: string) => pizzaRows.find((r) => r.name === name && r.size === size)!;
+const margP = findRow('Margherita Pizza', 'Personal');
+const margM = findRow('Margherita Pizza', 'Medium');
+const margL = findRow('Margherita Pizza', 'Large');
+const lightest = personal[0];
+const heaviest = personal[personal.length - 1];
+const avgSlice = (rows: PizzaRow[]) => rows.reduce((a, r) => a + r.v.kcal / r.slices, 0) / rows.length;
+const mediums = pizzaRows.filter((r) => r.size === 'Medium');
+const larges = pizzaRows.filter((r) => r.size === 'Large');
+const saltiest = [...personal].sort((a, b) => b.v.sodium - a.v.sodium)[0];
+
+const sides = all.filter((p) => !sizeOf(p.servingLabel ?? '')).map((p) => ({ p, v: at(p, p.servingSizeG) })).sort((a, b) => a.v.kcal - b.v.kcal);
+const side = (slug: string) => sides.find((s) => s.p.slug === slug)!;
+const fries = side('pizza-hut-india-sprinkled-fries');
+const gb = side('pizza-hut-india-kadhai-garlic-bread');
+const pasta = side('pizza-hut-india-classic-white-sauce-pasta');
+const sourceUrl = all[0].sourceUrl;
+const twoSlicesMedMarg = (margM.v.kcal / margM.slices) * 2;
+---
+<GuideLayout
+  slug="pizza-hut-india-menu-calories"
+  sources={[
+    { label: 'Pizza Hut India, Menu card nutrition & allergen information booklet (PDF), linked from pizzahut.co.in/nutrition. Values are per item as served, with the net weight Pizza Hut declares for each item.', url: sourceUrl },
+  ]}
+>
+  <p>
+    Pizza Hut India publishes a nutrition and allergen booklet for its menu, and unlike many chains it lists the net
+    weight of every item next to its calories, protein, carbohydrate, fat and sodium. That makes it possible to compare
+    pizzas properly, by size and by slice, rather than guessing from a photo on the app.
+  </p>
+  <p>
+    This guide covers the pan pizza range in all three sizes and the main sides, garlic breads, fries, pastas and baked
+    wings, exactly as the booklet prints them. We left out the thin-crust, stuffed-crust and promotional pages because
+    those pages repeat the same pizza names without saying which crust each row refers to, and one pizza whose energy
+    figure did not match its own macros. Everything else here is the chain's own number.
+  </p>
+
+  <h2>Personal pan pizzas, lightest to heaviest</h2>
+  <p>
+    The personal pan pizza is the size most people order for themselves, so it is the fairest place to compare toppings.
+    Each one is cut into four slices.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Pizza</th><th>Type</th><th class="num">Weight</th><th class="num">kcal</th><th class="num">Per slice</th><th class="num">Protein</th><th class="num">Fat</th><th class="num">Sodium</th></tr></thead>
+      <tbody>
+        {personal.map((r) => (
+          <tr><td><a href={r.url}>{r.name}</a></td><td>{r.veg ? 'Veg' : 'Non-veg'}</td><td class="num">{k(r.grams)} g</td><td class="num">{k(r.v.kcal)}</td><td class="num">{k(r.v.kcal / r.slices)}</td><td class="num">{g1(r.v.protein)} g</td><td class="num">{g1(r.v.fat)} g</td><td class="num">{k(r.v.sodium)} mg</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Pan crust, personal size, as listed in Pizza Hut India's booklet. Per slice = whole pizza divided by four.</p>
+  <p>
+    The lightest personal pizza on the list is the {lightest.name} at {k(lightest.v.kcal)} kcal; the heaviest is the
+    {' '}{heaviest.name} at {k(heaviest.v.kcal)} kcal. Even the lightest one is a full meal for most adults. A single
+    slice of a personal pan pizza averages about {k(avgSlice(personal))} kcal across the range.
+  </p>
+  <p>
+    Vegetarian does not mean lighter here. There are {vegP.length} veg and {nonVegP.length} non-veg personal pizzas, and
+    the heaviest on the whole menu are vegetarian: paneer pizzas such as the Southern Fiery, Kadhai and Tandoori Paneer
+    sit above every chicken pizza, the heaviest of which is the {nonVegP[nonVegP.length - 1].name} at
+    {' '}{k(nonVegP[nonVegP.length - 1].v.kcal)} kcal. Topping style matters more than whether the pizza has meat.
+  </p>
+
+  <h2>Size changes everything</h2>
+  <p>
+    Pizza Hut's sizes are not small steps. The Margherita alone goes from {k(margP.v.kcal)} kcal as a personal pizza
+    ({k(margP.grams)} g) to {k(margM.v.kcal)} kcal as a medium ({k(margM.grams)} g, {margM.slices} slices) and
+    {' '}{k(margL.v.kcal)} kcal as a large ({k(margL.grams)} g, {margL.slices} slices). Across the menu, a medium pan pizza
+    averages {k(mediums.reduce((a, r) => a + r.v.kcal, 0) / mediums.length)} kcal and a large
+    {' '}{k(larges.reduce((a, r) => a + r.v.kcal, 0) / larges.length)} kcal.
+  </p>
+  <p>
+    The practical way to think about a shared pizza is by slice. Two slices of a medium Margherita are about
+    {' '}{k(twoSlicesMedMarg)} kcal, close to half of a personal pizza. If you are sharing a large with friends, count your
+    slices and the size of the pizza; the per-slice figure is what you actually eat.
+  </p>
+  <p>
+    For the medium and large sizes, each food page shows the booklet's figures for that exact size. Where one
+    pizza's three sizes had the same make-up per 100 g, our page scales them from one record, which matches the booklet
+    to within a few percent; where they differed, each size has its own page.
+  </p>
+
+  <h2>Sodium is the number to watch</h2>
+  <p>
+    Pizza is salty food: dough, cheese, sauce, processed toppings and seasoning all add sodium. The personal pizza with
+    the most sodium in this list is the {saltiest.name}, at {k(saltiest.v.sodium)} mg. For context, Pizza Hut's own
+    booklet uses 2,000 mg as the daily reference for sodium in its %RDA column, so a single personal pizza can approach or
+    exceed that by itself. Makhni, tandoori, keema and Schezwan-style pizzas fill the top of the sodium list. Adding a side of garlic
+    bread or a dip pushes it higher.
+  </p>
+
+  <h2>Sides: garlic bread, fries, pasta and wings</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Side</th><th>Serving</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fat</th><th class="num">Sodium</th></tr></thead>
+      <tbody>
+        {sides.map(({ p, v }) => (
+          <tr><td><a href={productPath(p)}>{p.productName}</a></td><td>{p.servingLabel}</td><td class="num">{k(v.kcal)}</td><td class="num">{g1(v.protein)} g</td><td class="num">{g1(v.fat)} g</td><td class="num">{k(v.sodium)} mg</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Garlic breads are the side that surprises people. The Kadhai Garlic Bread is {k(gb.v.kcal)} kcal for
+    {' '}{k(gb.p.servingSizeG)} g, which is about the same as a personal pan pizza, because it is bread brushed with a
+    buttery spread and often topped with cheese. Fries are much lighter at {k(fries.v.kcal)} kcal for a
+    {' '}{k(fries.p.servingSizeG)} g serving. The pastas are full meals in their own right: the Classic White Sauce Pasta
+    is {k(pasta.v.kcal)} kcal.
+  </p>
+
+  <h2>Protein and fat across the menu</h2>
+  <p>
+    Pizza is not usually ordered for its protein, but the booklet shows a wide spread. Most of the chicken-topped
+    personal pizzas and some paneer ones carry the most, since both toppings add protein along with fat. Chicken
+    Pepperoni is the exception, close to the bottom of the protein list despite being a meat pizza. The plainer veg pizzas,
+    Margherita, Corn n Cheese and the veggie-only ones, get most of their protein from the cheese and the dough. Per
+    pizza, protein rises with size in step with everything else, so a large is not a better protein buy than a personal
+    one; it is simply more of the same food.
+  </p>
+  <p>
+    Fat follows the toppings and the sauce. Creamy makhni and malai styles, sausage and pepperoni, and extra cheese all
+    push it up, while vegetable toppings on a tomato base keep it lower. Saturated fat, which the booklet also lists, is
+    shown on each food page; much of it comes from cheese, so the cheesier pizzas tend to sit higher in
+    that column.
+  </p>
+
+  <h2>A meal for one, worked out</h2>
+  <p>
+    Here is how a typical solo order adds up using the booklet's own figures. A personal {margP.name} is
+    {' '}{k(margP.v.kcal)} kcal. Add a portion of Sprinkled Fries and the total becomes {k(margP.v.kcal + fries.v.kcal)} kcal.
+    Swap the fries for a Kadhai Garlic Bread and it becomes {k(margP.v.kcal + gb.v.kcal)} kcal, before any drink or dip.
+    The pizza you pick moves the total by a few hundred calories at most; the side you add can move it by more than
+    seven hundred. If you are counting, decide on the side first.
+  </p>
+  <p>
+    Splitting is the other lever. Two people sharing a medium pizza, three slices each, eat half of
+    {' '}{k(margM.v.kcal)} kcal in the Margherita's case, which is less per person than two separate personal pizzas.
+  </p>
+
+  <h2>Ordering with the numbers in mind</h2>
+  <ul>
+    <li>Order a personal pizza for one rather than a medium "to share" that one person ends up finishing.</li>
+    <li>Pick vegetable-heavy toppings over extra cheese and creamy sauces; the booklet shows the paneer pizzas at the top of the veg list.</li>
+    <li>Skip the garlic bread if you are already having a pizza. It adds almost a second pizza's worth of energy.</li>
+    <li>If you want a side, fries are the lightest in this list, but watch the dips, which the booklet lists separately.</li>
+    <li>Drink water or a zero-sugar drink rather than a regular soft drink.</li>
+  </ul>
+
+  <h2>How Pizza Hut compares with other chains</h2>
+  <p>
+    We have verified booklets for McDonald's India and KFC India as well. Our
+    {' '}<a href={guidePath('mcdonalds-india-menu-calories')}>McDonald's India menu guide</a> ranks that menu the same way,
+    and the <a href={guidePath('low-calorie-fast-food-orders-india')}>lower-calorie fast-food orders guide</a> builds full
+    meals from both chains. Domino's India publishes calories but not gram weights, so we cannot compare it per 100 g.
+  </p>
+
+  <h2>About this data</h2>
+  <p>
+    Pizza Hut says its values were analysed at FSSAI-approved, NABL-accredited laboratories and are based on standard
+    portions served in its restaurants. It also notes that substituting ingredients changes the values. Real pizzas vary
+    with how generously toppings and cheese go on in a particular outlet, so treat these as the chain's standard rather
+    than a guarantee for every box. The booklet marks total sugar as "ND" (not determined) for most pizzas, so we have
+    left sugar out of this guide rather than show a zero.
+  </p>
+  <p>
+    If the booklet is updated with new pizzas or corrected values, we will update this guide with the new version and
+    its date.
+  </p>
+</GuideLayout>

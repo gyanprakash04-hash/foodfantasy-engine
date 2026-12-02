@@ -1,0 +1,179 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k, guidePath } from '../../lib/guides';
+import { toolPath } from '../../lib/tools';
+
+const vegB = food('vegetable-biryani-usda');
+const chB = food('chicken-biryani-usda');
+const meatB = food('meat-biryani-usda');
+const pulao = food('mtr-ready-to-eat-vegetable-pulao');
+const jeera = food('mtr-ready-to-eat-jeera-rice');
+const rice = food('white-rice-long-grain-cooked-usda');
+const chCurryRice = food('chicken-curry-with-rice-usda');
+const vegCurryRice = food('vegetable-curry-with-rice-usda');
+const curd = food('plain-yogurt-curd-whole-milk-usda');
+const cucumber = food('cucumber-kheera-with-peel-raw-usda');
+const onion = food('onion-raw-usda');
+const ghee = food('ghee-clarified-butter-usda');
+const riceRaw = food('white-rice-long-grain-raw-usda');
+
+const rices = [vegB, chB, meatB, pulao, jeera, rice, chCurryRice, vegCurryRice].sort((a, b) => a.kcal - b.kcal);
+const portions = [150, 250, 350, 500];
+const raita = { kcal: curd.at(100).kcal + cucumber.at(50).kcal + onion.at(20).kcal, protein: curd.at(100).protein + cucumber.at(50).protein + onion.at(20).protein };
+const ch350 = chB.at(350);
+const veg350 = vegB.at(350);
+const meat350 = meatB.at(350);
+const pulao250 = pulao.at(250);
+const gheeTbsp = ghee.at(15);
+const servedPulao = pulao.at(pulao.servingG);
+const plainRice = rice.at(250);
+const chickenPlate = ch350.kcal + raita.kcal;
+---
+<GuideLayout
+  slug="biryani-vs-pulao-calories"
+  sources={[
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, FNDDS 2021-2023 (public domain): vegetable, chicken and meat biryani, and curry with rice. Each food page links its exact FDC record.', url: chB.p.sourceUrl },
+    { label: 'FoodData Central, SR Legacy: cooked and raw white rice, curd, cucumber, onion and ghee.', url: 'https://fdc.nal.usda.gov/' },
+    { label: 'MTR Foods (Orkla India): back-of-pack panels for ready-to-eat Vegetable Pulao and Jeera Rice.', url: pulao.p.sourceUrl },
+  ]}
+>
+  <p>
+    Biryani is consistently among the most-ordered dishes on Indian food delivery apps, and pulao is what many homes
+    make when they want something a little special without the effort of a dum. People often treat the two as
+    interchangeable rice dishes. On calories they are not, and the gap has less to do with the rice than with the meat,
+    the fat and, above all, the size of the portion.
+  </p>
+  <p>
+    This guide compares biryani and pulao using the data we can verify: USDA FoodData Central's recipe entries for
+    vegetable, chicken and meat biryani, and MTR's ready-to-eat vegetable pulao and jeera rice from the brand's own
+    pack panel. We do not have verified figures for any particular restaurant's biryani, so we show what different
+    portion sizes would cost rather than pretend to know what your local handi holds.
+  </p>
+
+  <h2>Per 100 g: how the rice dishes line up</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Dish</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Carbs</th><th class="num">Fat</th><th class="num">Sat fat</th></tr></thead>
+      <tbody>
+        {rices.map((f) => (
+          <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{k(f.kcal)}</td><td class="num">{g1(f.protein)} g</td><td class="num">{g1(f.carbs)} g</td><td class="num">{g1(f.fat)} g</td><td class="num">{g1(f.satFat)} g</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">USDA entries are standard recipes from dietary surveys. MTR values are from the pack panel, scaled to 100 g.</p>
+  <p>
+    Per 100 g, the dishes sit closer together than most people expect. MTR's vegetable pulao is {k(pulao.kcal)} kcal,
+    vegetable biryani {k(vegB.kcal)} and chicken biryani {k(chB.kcal)}. Plain cooked white rice is {k(rice.kcal)} kcal,
+    higher than the pulao and the vegetable and chicken biryanis, because those dishes mix in vegetables, meat and
+    moisture that dilute the rice.
+    Meat biryani, made with mutton or beef in the USDA recipe, is the outlier at {k(meatB.kcal)} kcal per 100 g, with
+    {' '}{g1(meatB.fat)} g of fat, roughly three times the fat in the chicken version.
+  </p>
+  <p>
+    Protein is where the meat earns its place. Chicken biryani carries {g1(chB.protein)} g of protein per 100 g against
+    {' '}{g1(vegB.protein)} g for vegetable biryani and {g1(pulao.protein)} g for the pulao.
+  </p>
+
+  <h2>The portion is the real difference</h2>
+  <p>
+    If the per-100 g numbers are close, why does biryani have a reputation as a heavy meal? Because nobody eats 100 g of
+    it. A home katori of pulao might be 150 to 200 g. A restaurant or delivery biryani is often far more, and a full
+    handi meant for one can be several times that. We have not weighed restaurant portions, so the table below simply
+    shows what each dish costs at different weights. Weigh your usual order once on a kitchen scale and use the matching
+    row.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Dish</th>{portions.map((g) => <th class="num">{g} g</th>)}</tr></thead>
+      <tbody>
+        {[pulao, vegB, chB, meatB, rice].map((f) => (
+          <tr><td><a href={f.url}>{f.name}</a></td>{portions.map((g) => <td class="num">{k(f.at(g).kcal)} kcal</td>)}</tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    At 350 g, chicken biryani comes to {k(ch350.kcal)} kcal, vegetable biryani to {k(veg350.kcal)} and meat biryani to
+    {' '}{k(meat350.kcal)}. A 250 g bowl of the MTR pulao, by contrast, is {k(pulao250.kcal)} kcal. The same family of dish
+    can be a light lunch or a very heavy meal depending entirely on how much is on the plate.
+  </p>
+
+  <h2>Where the extra fat comes from</h2>
+  <p>
+    Biryani is usually made with more fat than pulao: the onions are fried crisp in oil or ghee, the meat is marinated
+    and often browned, and many cooks drizzle ghee over the layers before the dum. A tablespoon of ghee, about 15 g, is
+    {' '}{k(gheeTbsp.kcal)} kcal. A recipe that uses four tablespoons for a pot that serves four adds about
+    {' '}{k(gheeTbsp.kcal)} kcal to every portion. The USDA recipe values already include a standard amount of fat, so a
+    rich restaurant or wedding biryani can easily sit above them.
+  </p>
+  <p>
+    Pulao recipes tend to use a tablespoon or two for the whole pot, with whole spices fried briefly before the rice goes
+    in. That is the main reason pulao is the lighter choice in practice, even before the meat question.
+  </p>
+
+  <h2>Rice weight: dry versus cooked</h2>
+  <p>
+    If you cook at home, it helps to know how dry rice translates to the plate. Raw white rice is {k(riceRaw.kcal)} kcal per
+    100 g; cooked, it is {k(rice.kcal)}, because cooked rice weighs roughly two and a half to three times as much as the
+    dry grain, and the extra weight is water. A pot made from
+    one cup of raw basmati, about 185 g, yields enough for three or four katoris. Divide the pot by the number of people
+    before anyone serves themselves and you know your portion without weighing every time.
+  </p>
+
+  <h2>Pulao from a pouch</h2>
+  <p>
+    MTR's ready-to-eat range declares a {k(pulao.servingG)} g serve. One serve of the vegetable pulao is
+    {' '}{k(servedPulao.kcal)} kcal with {g1(servedPulao.protein)} g of protein, and the jeera rice is
+    {' '}{k(jeera.at(jeera.servingG).kcal)} kcal per serve. Those serves are small, smaller than a typical home katori, so
+    many people will eat the full pouch. Check the "servings per pack" line on your pouch to know what the whole pack
+    holds.
+  </p>
+
+  <h2>Raita and salan: the sides that change the total</h2>
+  <p>
+    A raita of 100 g curd with cucumber and onion adds about {k(raita.kcal)} kcal and {g1(raita.protein)} g of protein,
+    which makes it one of the more useful things you can add to a rice plate. A 350 g chicken biryani with that raita is
+    about {k(chickenPlate)} kcal. Mirchi ka salan and the brown gravy served with Hyderabadi biryani are made with oil,
+    peanuts and sesame; we have no verified figure for them, but a couple of ladles will add noticeably.
+  </p>
+
+  <h2>Biryani against a curry-and-rice plate</h2>
+  <p>
+    If you are choosing between a biryani and a curry with rice, the USDA entries show them close per 100 g: chicken
+    curry with rice is {k(chCurryRice.kcal)} kcal and vegetable curry with rice {k(vegCurryRice.kcal)}, against
+    {' '}{k(chB.kcal)} for chicken biryani. The choice matters less than the amount. Plain rice with a separate curry does
+    have one advantage: you can see how much rice you are taking. With biryani, the rice and meat come mixed, which makes
+    portion control harder.
+  </p>
+
+  <h2>Weighing a delivery order once</h2>
+  <p>
+    The simplest way to get an honest number for your own favourite biryani is to weigh it once. Put an empty plate on a
+    kitchen scale, set it to zero, tip the whole container onto it and note the weight. Then pick the closest row in the
+    portion table above, for the style closest to what you ordered. It takes a minute and replaces every guess you would
+    otherwise make about that order. Do it again if you switch restaurants, because container sizes vary widely.
+  </p>
+
+  <h2>Lighter ways to eat biryani and pulao</h2>
+  <ul>
+    <li>Share the order. A single delivery biryani is frequently enough for two people with a raita and a salad.</li>
+    <li>Ask for extra pieces rather than extra rice. More of the plate is then protein, and the rice portion shrinks.</li>
+    <li>At home, fry the birista onions in less oil, or bake them, and skip the final ghee drizzle.</li>
+    <li>Add vegetables to pulao generously. Peas, carrots and beans add bulk at little cost.</li>
+    <li>Use a smaller plate. A 250 g serving of plain rice is {k(plainRice.kcal)} kcal on its own; on a large plate it looks like very little.</li>
+  </ul>
+  <p>
+    Our <a href={guidePath('roti-vs-rice-calories')}>roti versus rice guide</a> covers the grains on their own, and the
+    {' '}<a href={toolPath('roti-rice-calorie-converter')}>roti and rice converter</a> turns katoris into rotis if you
+    are balancing a meal.
+  </p>
+
+  <h2>What we could not check</h2>
+  <p>
+    Hyderabadi, Lucknowi, Kolkata and Malabar biryanis differ a lot in fat, potato, egg and rice-to-meat ratio, and no
+    verified nutrition data exists for any named style or restaurant. The USDA recipes are a fair middle point for a home
+    biryani, not a figure for a particular dish. When restaurants or chains publish nutrition with gram weights, we will
+    add them here with their source.
+  </p>
+</GuideLayout>
