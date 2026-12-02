@@ -1,54 +1,313 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ProductCard from '../components/ProductCard.astro';
-import { getApprovedProducts, productsByBrand, productsInSection } from '../lib/approved-data';
+import SiteSearch from '../components/SiteSearch.astro';
+import ThaliIllustration from '../components/home/ThaliIllustration.astro';
+import CategoryArt from '../components/home/CategoryArt.astro';
+import { brandPath, displayName, getApprovedProducts, productPath, productsByBrand, productsInSection } from '../lib/approved-data';
+import { getComparePairs, pairTitle } from '../lib/compare';
+import { GUIDES, guidePath } from '../lib/guides';
+import { TOOLS, bySlug, toolPath } from '../lib/tools';
+import { getHubs, getOutlets } from '../lib/directory-data';
 import { SITE } from '../lib/site';
-import { getCollections } from '../lib/collections';
-const collections = getCollections().slice(0, 8);
 
 const all = getApprovedProducts();
-const latest = [...all].sort((a, b) => b.verifiedAt.localeCompare(a.verifiedAt) || a.slug.localeCompare(b.slug)).slice(0, 12);
+const staples = productsInSection('foods');
+const restaurant = productsInSection('restaurant');
+const packaged = productsInSection('packaged-foods');
+const pairs = getComparePairs();
+const hubs = getHubs();
+const outlets = getOutlets();
+const chains = new Set(restaurant.map((p) => p.brand));
+const cities = new Set(outlets.map((o) => o.city));
+const localities = new Set(outlets.map((o) => `${o.city_slug}/${o.locality_slug}`));
+const n = (v: number) => v.toLocaleString('en-IN');
+
+// ---- Sample thali: every number below is computed from approved USDA FoodData Central records. ----
+// The build fails (bySlug throws) if any of these records disappears.
+const THALI = [
+  { label: 'Roti', slug: 'chapati-roti-whole-wheat-frozen-usda', grams: 80 },
+  { label: 'Cooked rice', slug: 'white-rice-long-grain-cooked-usda', grams: 150 },
+  { label: 'Dal (boiled lentils)', slug: 'lentils-boiled-usda', grams: 150 },
+  { label: 'Curd', slug: 'plain-yogurt-curd-whole-milk-usda', grams: 100 },
+].map((x) => ({ ...x, p: bySlug(x.slug) }));
+const sum = (k: 'energyKcal' | 'proteinG' | 'carbohydrateG' | 'totalFatG' | 'fiberG') =>
+  THALI.reduce((acc, x) => acc + ((x.p.nutritionPer100g[k] ?? 0) * x.grams) / 100, 0);
+const thali = {
+  kcal: Math.round(sum('energyKcal')),
+  protein: Math.round(sum('proteinG')),
+  carbs: Math.round(sum('carbohydrateG')),
+  fat: Math.round(sum('totalFatG')),
+  fibre: Math.round(sum('fiberG')),
+};
+
+// ---- Popular pills: each must resolve to a page in this build, or the build fails. ----
+const mustExist = (href: string, what: string) => {
+  const ok =
+    all.some((p) => productPath(p) === href) ||
+    [...productsByBrand().keys()].some((b) => `/brands/${b}/` === href) ||
+    GUIDES.some((g) => guidePath(g) === href) ||
+    TOOLS.some((t) => toolPath(t) === href) ||
+    pairs.some((x) => `/compare/${x.slug}/` === href);
+  if (!ok) throw new Error(`Homepage link "${what}" points to ${href}, which this build does not produce.`);
+  return href;
+};
+const PILLS = [
+  { label: 'Paratha', href: mustExist(productPath(bySlug('paratha-whole-wheat-frozen-usda')), 'Paratha') },
+  { label: 'Paneer', href: mustExist(productPath(bySlug('amul-malai-paneer-fresh')), 'Paneer') },
+  { label: "McDonald's India", href: mustExist(brandPath("McDonald's India"), "McDonald's India") },
+  { label: 'Roti vs Rice', href: mustExist(guidePath('roti-vs-rice-calories'), 'Roti vs Rice') },
+  { label: 'Thali Calculator', href: mustExist(toolPath('indian-thali-calculator'), 'Thali Calculator') },
+];
+
+// ---- Featured comparisons: shown only if the pair exists in this build. ----
+const FEATURED = [
+  ['amul-butter', 'ghee-clarified-butter-usda'],
+  ['brown-rice-long-grain-cooked-usda', 'white-rice-long-grain-cooked-usda'],
+  ['maggi-2-minute-noodles-masala', 'maggi-nutri-licious-oats-masala-noodles'],
+  ['chapati-roti-whole-wheat-frozen-usda', 'paratha-whole-wheat-frozen-usda'],
+  ['mcdonalds-india-mcspicy-paneer-burger', 'kfc-india-paneer-zinger'],
+  ['amul-malai-paneer-fresh', 'tofu-firm-raw-usda'],
+]
+  .map(([a, b]) => pairs.find((x) => (x.a.slug === a && x.b.slug === b) || (x.a.slug === b && x.b.slug === a)))
+  .filter((x) => x !== undefined);
+
+const TRUST = [
+  { title: 'Verified Sources', text: 'Official pack labels, brand menu charts and USDA FoodData Central. Every page links its source and check date.' },
+  { title: 'Detailed Nutrition', text: 'Calories, protein, carbs, fat, sugar, fibre and sodium per 100 g and per serving, where the source gives them.' },
+  { title: 'Smart Comparisons', text: `${n(pairs.length)} head-to-head pages, matched like-for-like so the numbers mean something.` },
+  { title: 'Interactive Tools', text: `${TOOLS.length} free calculators for thalis, daily meals, protein targets and roti vs rice.` },
+];
+
+type ArtKind = 'staples' | 'qsr' | 'compare' | 'guides' | 'directory' | 'thali';
+const CATEGORIES: Array<{ art: ArtKind; title: string; href: string | null; sub: string }> = [
+  { art: 'staples', title: 'Indian Staples', href: '/foods/', sub: `${n(staples.length)} staple foods and ingredients, USDA reference values` },
+  { art: 'qsr', title: 'QSR & Menus', href: '/restaurant/', sub: `${n(restaurant.length)} menu items from ${chains.size} chains' official nutrition charts` },
+  { art: 'compare', title: 'Comparisons', href: '/compare/', sub: `${n(pairs.length)} side-by-side comparisons` },
+  { art: 'guides', title: 'Nutrition Guides', href: '/guides/', sub: `${GUIDES.length} guides, every figure computed from our verified data` },
+  hubs.length
+    ? { art: 'directory', title: 'Local Directory', href: '/best/', sub: `${n(outlets.length)} eateries in ${localities.size} localities across ${cities.size} ${cities.size === 1 ? 'city' : 'cities'}, from OpenStreetMap` }
+    : { art: 'directory', title: 'Local Directory', href: null, sub: 'Opens once verified outlet lists are published' },
+  { art: 'thali', title: 'Thali Calculator', href: toolPath('indian-thali-calculator'), sub: `Build a plate from ${n(all.length)} verified foods and menu items` },
+];
+
+// Card titles: USDA names are long, so drop "(USDA reference)" and qualifier brackets; the comparison page keeps the full name.
+const shortName = (p: Parameters<typeof displayName>[0] & { brand: string }) => {
+  const d = displayName(p);
+  return p.brand === 'USDA FoodData Central' ? d.replace(/\s*\([^)]*\)/g, '').trim() : d;
+};
+
+const latest = [...all].sort((a, b) => b.verifiedAt.localeCompare(a.verifiedAt) || a.slug.localeCompare(b.slug)).slice(0, 8);
 const brands = [...productsByBrand().entries()].sort((a, b) => b[1].products.length - a[1].products.length).slice(0, 24);
 ---
 <BaseLayout
-  title={`${SITE.name}: Verified Nutrition Facts for Indian Foods`}
-  description="Calories, protein, carbs, fat, sugar and sodium for Indian packaged foods and restaurant menus, taken from official labels and menu charts, with the source and verification date on every page."
+  title={`${SITE.name}: Indian Food Nutrition, Made Simple`}
+  description={`Calories, protein, carbs and fat for ${n(all.length)} Indian staples, packaged foods and restaurant menu items, from official labels, brand menu charts and USDA FoodData Central, with the source on every page.`}
   jsonLd={[
-    { '@type': 'WebSite', '@id': `${SITE.url}/#website`, name: SITE.name, url: `${SITE.url}/`, inLanguage: SITE.lang },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE.url}/#website`,
+      name: SITE.name,
+      url: `${SITE.url}/`,
+      inLanguage: SITE.lang,
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: { '@type': 'EntryPoint', urlTemplate: `${SITE.url}/search/?q={search_term_string}` },
+        'query-input': 'required name=search_term_string',
+      },
+    },
   ]}
 >
-  <h1>Verified nutrition facts for Indian foods</h1>
-  <p class="prose">
-    Every number on {SITE.name} comes from an official product label, a brand's published menu nutrition chart, or a
-    published food-composition database, and every page shows its source and the date we checked it. No estimates
-    dressed up as facts.
-  </p>
-  <ul class="grid">
-    <li><a class="card" href="/packaged-foods/"><strong>Packaged foods</strong><small>{productsInSection('packaged-foods').length} verified items</small></a></li>
-    <li><a class="card" href="/restaurant/"><strong>Restaurant &amp; QSR menus</strong><small>{productsInSection('restaurant').length} verified items</small></a></li>
-    <li><a class="card" href="/foods/"><strong>Staple foods</strong><small>{productsInSection('foods').length} verified items</small></a></li>
-    <li><a class="card" href="/tools/indian-thali-calculator/"><strong>Thali calculator</strong><small>Add up a whole meal</small></a></li>
-    <li><a class="card" href="/editorial-policy/"><strong>How we verify</strong><small>Our sourcing rules</small></a></li>
-  </ul>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Verified nutrition for Indian food</p>
+      <h1 class="hero-title">Indian Food Nutrition, <em>Made Simple.</em></h1>
+      <p class="hero-lede">
+        Calories and macros for {n(all.length)} staples, packaged foods and restaurant dishes, each one taken from an
+        official label, a brand's published menu chart or USDA FoodData Central, never estimated.
+      </p>
+      <SiteSearch size="lg" />
+      <div class="pills" aria-label="Popular searches">
+        <span class="pills-label">Popular:</span>
+        {PILLS.map((p) => <a class="pill-link" href={p.href}>{p.label}</a>)}
+      </div>
+    </div>
+
+    <figure class="hero-visual">
+      <a href={toolPath('indian-thali-calculator')} class="thali-wrap" aria-label="Open the thali calculator">
+        <ThaliIllustration />
+        <span class="badge badge-kcal"><strong>{n(thali.kcal)}</strong> kcal</span>
+        <span class="badge badge-protein"><strong>{thali.protein} g</strong> protein</span>
+        <span class="badge badge-carbs"><strong>{thali.carbs} g</strong> carbs</span>
+        <span class="badge badge-fat"><strong>{thali.fat} g</strong> fat</span>
+      </a>
+      <figcaption>
+        <span class="cap-title">Sample Thali • USDA FDC Reference</span>
+        <span class="cap-items">
+          {THALI.map((x, i) => <>{i > 0 && ' · '}<a href={productPath(x.p)}>{x.label} {x.grams} g</a></>)}
+        </span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="trust" aria-label="Why FoodFantasy">
+    {TRUST.map((t, i) => (
+      <div class="trust-item">
+        <span class="trust-icon" aria-hidden="true">
+          {i === 0 && <svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>}
+          {i === 1 && <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>}
+          {i === 2 && <svg viewBox="0 0 24 24"><path d="M12 4v16M5 8h14M5 8l-3 6h6zM19 8l-3 6h6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>}
+          {i === 3 && <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 7h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="12" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/><circle cx="15" cy="12" r="1" fill="currentColor"/><circle cx="9" cy="16" r="1" fill="currentColor"/><circle cx="12" cy="16" r="1" fill="currentColor"/><circle cx="15" cy="16" r="1" fill="currentColor"/></svg>}
+        </span>
+        <div><strong>{t.title}</strong><p>{t.text}</p></div>
+      </div>
+    ))}
+  </section>
+
+  <section class="explore">
+    <div class="section-head">
+      <h2>Explore by Category</h2>
+      <a href="/search/">Search everything →</a>
+    </div>
+    <ul class="cat-grid">
+      {CATEGORIES.map((c) => (
+        <li>
+          {c.href ? (
+            <a class="cat-card" href={c.href}>
+              <CategoryArt kind={c.art} />
+              <span class="cat-body"><strong>{c.title}</strong><small>{c.sub}</small></span>
+              <span class="cat-arrow" aria-hidden="true">→</span>
+            </a>
+          ) : (
+            <div class="cat-card is-disabled">
+              <CategoryArt kind={c.art} />
+              <span class="cat-body"><strong>{c.title}</strong><small>{c.sub}</small></span>
+            </div>
+          )}
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  {FEATURED.length > 0 && (
+    <section>
+      <div class="section-head">
+        <h2>Popular comparisons</h2>
+        <a href="/compare/">All {n(pairs.length)} comparisons →</a>
+      </div>
+      <ul class="vs-grid">
+        {FEATURED.map((x) => (
+          <li>
+            <a class="vs-card" href={`/compare/${x.slug}/`}>
+              <strong title={pairTitle(x)}>{shortName(x.a)} <span class="vs-word">vs</span> {shortName(x.b)}</strong>
+              <span class="vs-nums">
+                <span>{Math.round(x.a.nutritionPer100g.energyKcal)} <small>kcal</small></span>
+                <span class="vs">vs</span>
+                <span>{Math.round(x.b.nutritionPer100g.energyKcal)} <small>kcal</small></span>
+                <small class="per">per 100 g</small>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
 
   {latest.length > 0 && (
-    <>
-      <h2>Recently verified</h2>
+    <section>
+      <div class="section-head">
+        <h2>Recently verified</h2>
+        <a href="/packaged-foods/">Packaged foods ({n(packaged.length)}) →</a>
+      </div>
       <ul class="grid">{latest.map((p) => <li><ProductCard product={p} /></li>)}</ul>
-    </>
+    </section>
   )}
-  {collections.length > 0 && (
-    <>
-      <h2>Collections</h2>
-      <ul class="grid">{collections.map((c) => <li><a class="card" href={`/collections/${c.slug}/`}><strong>{c.title}</strong><small>{c.items.length} items</small></a></li>)}</ul>
-      <p><a href="/collections/">All collections →</a></p>
-    </>
-  )}
+
   {brands.length > 0 && (
-    <>
-      <h2>Popular brands</h2>
-      <p>{brands.map(([slug, b], i) => <>{i > 0 && ' · '}<a href={`/brands/${slug}/`}>{b.name}</a></>)}</p>
-      <p><a href="/brands/">All brands →</a></p>
-    </>
+    <section>
+      <div class="section-head">
+        <h2>Brands</h2>
+        <a href="/brands/">All brands →</a>
+      </div>
+      <p class="brand-list">{brands.map(([slug, b]) => <a href={`/brands/${slug}/`}>{b.name} <small>{b.products.length}</small></a>)}</p>
+    </section>
   )}
 </BaseLayout>
+
+<style>
+  .hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 40px; align-items: center; padding-block: 24px 16px; }
+  .eyebrow { margin: 0 0 12px; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+  .hero-title { font-size: clamp(2.3rem, 5.4vw, 3.6rem); line-height: 1.04; margin: 0 0 18px; font-weight: 600; }
+  .hero-title em { font-style: italic; color: var(--brand); }
+  .hero-lede { font-size: 1.1rem; color: var(--muted); max-width: 52ch; margin: 0 0 24px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 16px; }
+  .pills-label { font-size: .85rem; color: var(--muted); margin-right: 2px; }
+  .pill-link { display: inline-block; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); text-decoration: none; font-size: .9rem; }
+  .pill-link:hover { border-color: var(--brand); color: var(--brand); }
+
+  .hero-visual { margin: 0; }
+  .thali-wrap { position: relative; display: block; max-width: 440px; margin-inline: auto; color: inherit; text-decoration: none; }
+  .badge { position: absolute; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; font-size: .85rem; box-shadow: 0 10px 24px -14px rgba(60, 40, 10, .45); white-space: nowrap; color: var(--muted); }
+  .badge strong { color: var(--fg); font-size: 1rem; margin-right: 2px; }
+  .badge-kcal { top: 4%; left: -2%; }
+  .badge-protein { top: 14%; right: -4%; }
+  .badge-carbs { bottom: 16%; left: -6%; }
+  .badge-fat { bottom: 4%; right: 2%; }
+  .badge-kcal strong { color: var(--accent); }
+  .badge-protein strong { color: var(--brand); }
+  figcaption { text-align: center; margin-top: 14px; font-size: .85rem; color: var(--muted); }
+  .cap-title { display: block; font-weight: 600; color: var(--fg); letter-spacing: .02em; }
+  figcaption a { color: var(--muted); }
+
+  .trust { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 40px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
+  .trust-item { display: flex; gap: 12px; padding: 20px; }
+  .trust-item + .trust-item { border-left: 1px solid var(--line); }
+  .trust-icon { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--panel); color: var(--brand); }
+  .trust-icon svg { width: 22px; height: 22px; }
+  .trust-item strong { font-family: var(--serif); font-size: 1.05rem; }
+  .trust-item p { margin: 4px 0 0; font-size: .87rem; color: var(--muted); line-height: 1.45; }
+
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 48px; }
+  .section-head h2 { margin: 0; font-size: 1.75rem; }
+  .section-head a { font-size: .95rem; text-decoration: none; }
+
+  .cat-grid { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 16px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cat-card { position: relative; display: flex; flex-direction: column; height: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; color: var(--fg); text-decoration: none; transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
+  a.cat-card:hover { transform: translateY(-2px); border-color: var(--brand); box-shadow: 0 16px 32px -20px rgba(60, 40, 10, .45); }
+  .cat-card.is-disabled { opacity: .7; }
+  .cat-body { padding: 14px 18px 18px; }
+  .cat-body strong { display: block; font-family: var(--serif); font-size: 1.25rem; }
+  .cat-body small { display: block; margin-top: 4px; color: var(--muted); font-size: .9rem; line-height: 1.4; }
+  .cat-arrow { position: absolute; right: 16px; bottom: 16px; color: var(--brand); }
+
+  .vs-grid { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .vs-card { display: flex; flex-direction: column; gap: 10px; height: 100%; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; color: var(--fg); text-decoration: none; }
+  .vs-card:hover { border-color: var(--brand); }
+  .vs-card > strong { font-weight: 600; line-height: 1.35; }
+  .vs-nums { display: flex; align-items: baseline; gap: 10px; font-family: var(--serif); font-size: 1.3rem; margin-top: auto; flex-wrap: wrap; }
+  .vs-nums small { font-family: system-ui, sans-serif; font-size: .75rem; color: var(--muted); }
+  .vs-word { color: var(--accent); font-style: italic; font-weight: 400; }
+  .vs-nums .vs { font-size: .85rem; color: var(--accent); font-style: italic; }
+  .vs-nums .per { margin-left: auto; }
+
+  .brand-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .brand-list a { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); text-decoration: none; color: var(--fg); font-size: .9rem; }
+  .brand-list small { color: var(--muted); margin-left: 4px; }
+
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; gap: 28px; }
+    .trust { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .trust-item:nth-child(3) { border-left: 0; }
+    .trust-item:nth-child(n + 3) { border-top: 1px solid var(--line); }
+    .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 560px) {
+    .trust { grid-template-columns: 1fr; }
+    .trust-item + .trust-item { border-left: 0; border-top: 1px solid var(--line); }
+    .cat-grid { grid-template-columns: 1fr; }
+    .thali-wrap { max-width: 320px; }
+    .badge { font-size: .78rem; padding: 5px 10px; }
+    .badge strong { font-size: .9rem; }
+    .badge-kcal { left: 0; } .badge-carbs { left: 0; } .badge-protein { right: 0; } .badge-fat { right: 0; }
+  }
+</style>

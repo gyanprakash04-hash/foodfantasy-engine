@@ -6,6 +6,7 @@ import { SITE } from './src/lib/site';
 // Pages that render with `noindex` must not be advertised in the sitemap.
 const noindexPaths = new Set<string>([
   '/404/',
+  '/search/',
   ...getApprovedProducts().filter((p) => !isIndexable(p)).map((p) => productPath(p)),
   ...[...productsByBrand().entries()]
     .filter(([, b]) => b.products.filter(isIndexable).length < 2)

@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteSearch from '../components/SiteSearch.astro';
+---
+<BaseLayout title="Search" description="Search every verified food, restaurant item, comparison, guide and tool on FoodFantasy." noindex>
+  <h1>Search FoodFantasy</h1>
+  <p class="muted">Every result is a page built from a cited source: an official label, a brand's menu chart or USDA FoodData Central.</p>
+  <SiteSearch results size="lg" />
+</BaseLayout>

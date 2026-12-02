@@ -62,6 +62,7 @@ export const EXTRA_PAIRS: Array<[string, string]> = [
   // Packaged foods batch 1 (official brand labels)
   ['amul-butter', 'amul-pure-milk-cheese-slice'],
   ['amul-butter', 'butter-salted-usda'],
+  ['amul-butter', 'ghee-clarified-butter-usda'],
   ['amul-dark-chocolate', 'amul-milk-chocolate'],
   ['amul-pure-milk-cheese-slice', 'amul-pizza-cheese-mozzarella'],
   ['amul-malai-paneer-fresh', 'amul-pure-milk-cheese-block'],

@@ -138,6 +138,15 @@ for (let i = 0; i < guideStats.length; i++) {
 }
 if (!(llms ?? '').includes('## Guides') || !(llms ?? '').includes('## Tools')) errors.push('llms.txt is missing the Tools or Guides section');
 
+// Homepage: every internal link (nav, pills, category cards, comparisons) must resolve to a built file.
+const home = read('index.html') ?? '';
+for (const [, href] of home.matchAll(/href="(\/[^"#?]*)"/g)) {
+  const target = href.endsWith('/') ? path.join(href, 'index.html') : href;
+  if (!read(target)) errors.push(`homepage links to ${href}, which was not built`);
+}
+if (!read('data/search-index.json')) errors.push('dist/data/search-index.json (site search) is missing');
+if (mainSitemapPaths.includes('/search/')) errors.push('/search/ (noindex) leaked into the sitemap');
+
 for (const e of errors) console.error(`FAIL  ${e}`);
 if (errors.length) {
   console.error(`\n✖ ship stopped: ${errors.length} directory check(s) failed. Nothing was deployed.`);

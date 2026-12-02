@@ -1,0 +1,88 @@
+---
+// Unbranded flat food illustrations for the homepage category cards. No logos, no packaging.
+interface Props { kind: 'staples' | 'qsr' | 'compare' | 'guides' | 'directory' | 'thali' }
+const { kind } = Astro.props;
+const BG: Record<Props['kind'], string> = {
+  staples: '#f3ead7', qsr: '#f7e2d3', compare: '#e4efe4', guides: '#efe6f2', directory: '#e2ecf3', thali: '#f6e7c8',
+};
+---
+<span class="cat-art" style={`--art-bg:${BG[kind]}`} aria-hidden="true">
+  <svg viewBox="0 0 240 120">
+    {kind === 'staples' && (
+      <g>
+        <ellipse cx="120" cy="92" rx="70" ry="10" fill="#000" opacity=".06" />
+        <path d="M60 60h120a60 34 0 0 1-120 0z" fill="#b86b2e" />
+        <ellipse cx="120" cy="60" rx="60" ry="12" fill="#d08a45" />
+        <ellipse cx="120" cy="57" rx="52" ry="9" fill="#f2d28c" />
+        <g fill="#e8be5e"><circle cx="98" cy="55" r="3" /><circle cx="112" cy="58" r="3" /><circle cx="128" cy="54" r="3" /><circle cx="142" cy="58" r="3" /><circle cx="120" cy="52" r="3" /><circle cx="106" cy="51" r="2.5" /><circle cx="136" cy="51" r="2.5" /></g>
+        <path d="M188 40c10 10 10 28 0 40" stroke="#6f8f3a" stroke-width="4" fill="none" stroke-linecap="round" />
+        <path d="M188 48c8-2 14-8 14-8M188 60c8-2 14-8 14-8M188 72c8-2 12-6 12-6" stroke="#6f8f3a" stroke-width="3" fill="none" stroke-linecap="round" />
+        <path d="M46 78c-6-16 2-32 14-36 2 14-4 28-14 36z" fill="#7aa04a" />
+      </g>
+    )}
+    {kind === 'qsr' && (
+      <g>
+        <ellipse cx="120" cy="96" rx="80" ry="8" fill="#000" opacity=".06" />
+        <path d="M78 58a32 22 0 0 1 64 0z" fill="#e0a14e" />
+        <g fill="#fff4dc"><ellipse cx="96" cy="46" rx="2.5" ry="1.4" /><ellipse cx="110" cy="42" rx="2.5" ry="1.4" /><ellipse cx="122" cy="47" rx="2.5" ry="1.4" /></g>
+        <path d="M76 60h68l-4 6H80z" fill="#6fa646" />
+        <rect x="78" y="66" width="64" height="9" rx="4" fill="#8a4b2a" />
+        <path d="M78 75h64v4a6 6 0 0 1-6 6H84a6 6 0 0 1-6-6z" fill="#d8954a" />
+        <path d="M162 46h36l-6 44h-24z" fill="#d6573c" />
+        <g fill="#f2c24f"><rect x="166" y="30" width="5" height="22" rx="2" /><rect x="173" y="26" width="5" height="26" rx="2" /><rect x="180" y="32" width="5" height="20" rx="2" /><rect x="187" y="28" width="5" height="24" rx="2" /></g>
+        <path d="M40 50h22l-3 40H43z" fill="#7cb2c9" /><rect x="38" y="44" width="26" height="6" rx="2" fill="#5a8ea6" /><path d="M54 44l6-18" stroke="#5a8ea6" stroke-width="3" stroke-linecap="round" />
+      </g>
+    )}
+    {kind === 'compare' && (
+      <g>
+        <path d="M120 24v66" stroke="#5c6b5a" stroke-width="4" stroke-linecap="round" />
+        <path d="M70 40h100" stroke="#5c6b5a" stroke-width="4" stroke-linecap="round" />
+        <path d="M100 96h40" stroke="#5c6b5a" stroke-width="5" stroke-linecap="round" />
+        <path d="M70 40l-20 32M70 40l20 32M170 40l-20 32M170 40l20 32" stroke="#8a978a" stroke-width="2" />
+        <path d="M46 72h48a24 12 0 0 1-48 0z" fill="#3f7d58" />
+        <path d="M146 72h48a24 12 0 0 1-48 0z" fill="#3f7d58" />
+        <circle cx="70" cy="66" r="9" fill="#f0c04a" /><circle cx="62" cy="68" r="5" fill="#e39a2f" />
+        <ellipse cx="170" cy="67" rx="14" ry="6" fill="#fbf7ee" /><ellipse cx="170" cy="64" rx="9" ry="4" fill="#fffdf7" />
+        <circle cx="120" cy="22" r="6" fill="#5c6b5a" />
+      </g>
+    )}
+    {kind === 'guides' && (
+      <g>
+        <ellipse cx="120" cy="98" rx="74" ry="7" fill="#000" opacity=".06" />
+        <path d="M120 34c-18-10-42-12-62-6v62c20-6 44-4 62 6z" fill="#fffdf8" stroke="#b9a7c7" stroke-width="2" />
+        <path d="M120 34c18-10 42-12 62-6v62c-20-6-44-4-62 6z" fill="#fffdf8" stroke="#b9a7c7" stroke-width="2" />
+        <path d="M120 34v62" stroke="#b9a7c7" stroke-width="2" />
+        <g stroke="#cdbfd8" stroke-width="3" stroke-linecap="round"><path d="M70 44h36M70 54h36M70 64h28M134 44h36M134 54h30M134 64h36M134 74h22" /></g>
+        <path d="M184 30c14-4 26 6 24 22-14 4-26-6-24-22z" fill="#7aa04a" /><path d="M186 32c8 6 14 12 20 18" stroke="#5c7d34" stroke-width="2" fill="none" />
+      </g>
+    )}
+    {kind === 'directory' && (
+      <g>
+        <path d="M40 34l50-12 60 14 50-12v70l-50 12-60-14-50 12z" fill="#fbfaf6" stroke="#a9bfd0" stroke-width="2" />
+        <path d="M90 22v70M150 36v70" stroke="#c9d8e3" stroke-width="2" />
+        <path d="M44 70c30-10 60 6 92-6s44-6 60-2" stroke="#9cc3a0" stroke-width="5" fill="none" stroke-linecap="round" />
+        <path d="M60 46c20 8 50 2 80 14" stroke="#e3d2a6" stroke-width="4" fill="none" stroke-linecap="round" />
+        <path d="M120 82c-14-16-22-26-22-36a22 22 0 0 1 44 0c0 10-8 20-22 36z" fill="#d6573c" />
+        <circle cx="120" cy="46" r="8" fill="#fff" />
+        <circle cx="70" cy="58" r="4" fill="#3f7d58" /><circle cx="170" cy="70" r="4" fill="#3f7d58" />
+      </g>
+    )}
+    {kind === 'thali' && (
+      <g>
+        <ellipse cx="120" cy="64" rx="74" ry="40" fill="#cf9b3c" />
+        <ellipse cx="120" cy="62" rx="66" ry="34" fill="#ebc57a" />
+        <ellipse cx="94" cy="52" rx="18" ry="10" fill="#e0a21d" /><ellipse cx="94" cy="52" rx="18" ry="10" fill="none" stroke="#c99332" stroke-width="3" />
+        <ellipse cx="140" cy="50" rx="16" ry="9" fill="#fbf8f1" /><ellipse cx="140" cy="50" rx="16" ry="9" fill="none" stroke="#c99332" stroke-width="3" />
+        <ellipse cx="146" cy="74" rx="20" ry="10" fill="#fffdf7" />
+        <ellipse cx="96" cy="76" rx="20" ry="10" fill="#dcaa6a" />
+        <circle cx="196" cy="34" r="16" fill="#3f7d58" /><path d="M196 26v16M188 34h16" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+      </g>
+    )}
+  </svg>
+</span>
+
+<style>
+  .cat-art { display: block; background: var(--art-bg); }
+  .cat-art svg { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; }
+  @media (prefers-color-scheme: dark) { .cat-art { filter: saturate(.9) brightness(.92); } }
+</style>

@@ -35,6 +35,16 @@ if (breadcrumbs.length > 0) {
 }
 // The directory link appears only once at least one ranked list is published.
 const hasDirectory = getHubs().length > 0;
+const NAV = [
+  { label: 'Staples', href: '/foods/' },
+  { label: 'Packaged', href: '/packaged-foods/' },
+  { label: 'Restaurants', href: '/restaurant/' },
+  { label: 'Comparisons', href: '/compare/' },
+  { label: 'Guides', href: '/guides/' },
+  ...(hasDirectory ? [{ label: 'Directory', href: '/best/' }] : []),
+  { label: 'Tools', href: '/tools/' },
+];
+const isCurrent = (href: string) => Astro.url.pathname.startsWith(href);
 const ldJson = graph.length
   ? JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')
   : null;
@@ -55,7 +65,7 @@ const ldJson = graph.length
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta name="twitter:card" content="summary" />
-    <meta name="theme-color" content="#0f5132" />
+    <meta name="theme-color" content="#FAF8F5" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     {ldJson && <script type="application/ld+json" set:html={ldJson} />}
@@ -75,16 +85,14 @@ const ldJson = graph.length
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-row">
-        <a class="logo" href="/">{SITE.name}</a>
-        <nav aria-label="Primary">
-          <a href="/packaged-foods/">Packaged Foods</a>
-          <a href="/restaurant/">Restaurants</a>
-          <a href="/foods/">Staple Foods</a>
-          <a href="/brands/">Brands</a>
-          <a href="/collections/">Collections</a>
-          <a href="/tools/">Tools</a>
-          <a href="/guides/">Guides</a>
-          {hasDirectory && <a href="/best/">Best Food Near You</a>}
+        <a class="logo" href="/"><span class="logo-mark" aria-hidden="true"></span>{SITE.name}</a>
+        <nav aria-label="Primary" class="primary-nav">
+          {NAV.map((n) => (
+            <a href={n.href} aria-current={isCurrent(n.href) ? 'page' : undefined}>{n.label}</a>
+          ))}
+          <a class="nav-search" href="/search/" aria-label="Search FoodFantasy" aria-current={isCurrent('/search/') ? 'page' : undefined}>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </a>
         </nav>
       </div>
     </header>
@@ -107,6 +115,8 @@ const ldJson = graph.length
         <nav aria-label="Tools and guides">
           {TOOLS.map((t) => <a href={toolPath(t)}>{t.name}</a>)}
           <a href="/guides/">Nutrition Guides</a>
+          <a href="/brands/">Brands</a>
+          <a href="/collections/">Collections</a>
         </nav>
         <nav aria-label="Site information">
           <a href="/about/">About</a>
@@ -123,27 +133,33 @@ const ldJson = graph.length
 
 <style is:global>
   :root {
-    --fg: #1b1f1d; --muted: #59625d; --bg: #ffffff; --panel: #f4f7f5; --line: #dde3df;
-    --brand: #0f5132; --accent: #b54708; --veg: #1a7f37; --nonveg: #8b3a1a;
+    --fg: #1f1c18; --muted: #6b645b; --bg: #FAF8F5; --surface: #ffffff; --panel: #f3efe8; --line: #e6dfd4;
+    --brand: #0f5132; --accent: #b54708; --veg: #1a7f37; --nonveg: #8b3a1a; --gold: #c8892b;
+    --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, 'Noto Serif', serif;
     font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
     color: var(--fg); background: var(--bg); line-height: 1.55;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --fg: #e7ece9; --muted: #a3ada7; --bg: #121513; --panel: #1b201d; --line: #2c332f; --brand: #6fcf97; --accent: #f5a35c; }
+    :root { --fg: #ece7df; --muted: #aaa196; --bg: #161411; --surface: #1e1b17; --panel: #24201b; --line: #36302a; --brand: #6fcf97; --accent: #f5a35c; --gold: #e0a64a; }
   }
   *, *::before, *::after { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); }
   a { color: var(--brand); }
   .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
   .skip { position: absolute; left: -999px; } .skip:focus { left: 8px; top: 8px; background: var(--bg); padding: 8px; }
-  .site-header { border-bottom: 1px solid var(--line); }
-  .header-row { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; padding-block: 12px; }
-  .logo { font-weight: 800; font-size: 1.25rem; text-decoration: none; }
-  .site-header nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
-  .site-header nav a { text-decoration: none; color: var(--fg); }
+  .site-header { border-bottom: 1px solid var(--line); background: var(--bg); }
+  .header-row { display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; justify-content: space-between; padding-block: 14px; }
+  .logo { display: inline-flex; align-items: center; gap: 8px; font-family: var(--serif); font-weight: 700; font-size: 1.35rem; letter-spacing: -.01em; text-decoration: none; color: var(--fg); }
+  .logo-mark { width: 12px; height: 12px; border-radius: 50%; background: var(--brand); box-shadow: 6px -4px 0 -2px var(--gold); }
+  .primary-nav { display: flex; gap: 4px 20px; align-items: center; overflow-x: auto; scrollbar-width: none; max-width: 100%; }
+  .primary-nav::-webkit-scrollbar { display: none; }
+  .primary-nav a { text-decoration: none; color: var(--fg); font-size: .95rem; white-space: nowrap; padding-block: 4px; border-bottom: 2px solid transparent; }
+  .primary-nav a:hover, .primary-nav a[aria-current='page'] { border-bottom-color: var(--brand); }
+  .nav-search { display: inline-flex; color: var(--muted) !important; }
   main { padding-block: 24px 48px; min-height: 60vh; }
-  h1 { font-size: clamp(1.5rem, 4vw, 2.1rem); line-height: 1.2; margin: 0 0 12px; }
-  h2 { font-size: 1.3rem; margin-top: 32px; }
+  h1, h2, h3 { font-family: var(--serif); letter-spacing: -.01em; }
+  h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.15; margin: 0 0 12px; }
+  h2 { font-size: 1.45rem; margin-top: 36px; }
   .muted { color: var(--muted); }
   .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 4px; padding: 0; margin: 0 0 16px; font-size: .9rem; }
   .crumbs li + li::before { content: '›'; margin-right: 4px; color: var(--muted); }
@@ -153,14 +169,15 @@ const ldJson = graph.length
   .table-scroll { overflow-x: auto; }
   .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
   .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); padding: 0; list-style: none; }
-  .card { display: block; padding: 14px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--fg); height: 100%; }
+  .card { display: block; padding: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; text-decoration: none; color: var(--fg); height: 100%; }
   .card:hover { border-color: var(--brand); }
   .card small { color: var(--muted); display: block; }
   .pill { display: inline-block; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--line); font-size: .85rem; }
   .site-footer { border-top: 1px solid var(--line); padding-block: 24px; font-size: .9rem; color: var(--muted); }
   .site-footer nav { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 8px; }
   .pager { display: flex; gap: 16px; justify-content: space-between; margin-top: 24px; }
-  input, select, button { font: inherit; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); }
+  input, select, button { font: inherit; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--fg); }
   button { cursor: pointer; }
   .prose { max-width: 70ch; }
+  .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>

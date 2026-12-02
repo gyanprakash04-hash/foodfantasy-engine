@@ -1,0 +1,119 @@
+---
+/**
+ * Instant site search. Works without JavaScript (the form submits to /search/?q=);
+ * with JavaScript it fetches /data/search-index.json once, on first focus, and shows
+ * matches as you type. `results` renders an inline result list instead of a dropdown
+ * (used by the /search/ page).
+ */
+interface Props { size?: 'lg' | 'md'; results?: boolean; placeholder?: string }
+const { size = 'md', results = false, placeholder = 'Search a food, dish, brand or comparison…' } = Astro.props;
+---
+<form class:list={['site-search', `site-search--${size}`, results && 'site-search--page']} action="/search/" method="get" role="search" data-site-search data-inline={results ? '1' : undefined}>
+  <label class="visually-hidden" for={`q-${size}`}>Search FoodFantasy</label>
+  <svg class="ss-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  <input id={`q-${size}`} name="q" type="search" autocomplete="off" spellcheck="false" placeholder={placeholder}
+    role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls={`qr-${size}`} />
+  <button type="submit">Search</button>
+  <ul id={`qr-${size}`} class="ss-results" role="listbox" hidden></ul>
+  {results && <p class="ss-status muted" aria-live="polite"></p>}
+</form>
+
+<script>
+  type Item = { t: string; u: string; k: string; c?: number };
+  let index: Promise<Item[]> | null = null;
+  const load = () => (index ??= fetch('/data/search-index.json').then((r) => r.json()).then((d) => d.items as Item[]).catch(() => { index = null; return []; }));
+
+  // Common Hindi words people type, mapped to the English words our records use.
+  const ALIAS: Record<string, string> = { aloo: 'potato', chawal: 'rice', dahi: 'curd', anda: 'egg', doodh: 'milk', makhan: 'butter', chana: 'chickpea', gehun: 'wheat', mungfali: 'peanut', moongphali: 'peanut', mcd: "mcdonald", mcdonalds: "mcdonald's" };
+  const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[’']/g, '').replace(/[^a-z0-9 ]+/g, ' ');
+  const KIND_RANK: Record<string, number> = { Tool: 0, Guide: 1, Brand: 2, Collection: 3 };
+
+  function search(items: Item[], q: string, limit: number): Item[] {
+    const terms = norm(q).split(/\s+/).filter(Boolean);
+    if (!terms.length) return [];
+    const scored: Array<[number, Item]> = [];
+    for (const it of items) {
+      const t = norm(it.t);
+      let score = 0;
+      let ok = true;
+      for (const term of terms) {
+        const alt = ALIAS[term] ? norm(ALIAS[term]) : null;
+        const hit = t.includes(term) ? term : alt && t.includes(alt) ? alt : null;
+        if (!hit) { ok = false; break; }
+        const at = t.indexOf(hit);
+        score += at === 0 ? 0 : t[at - 1] === ' ' ? 1 : 3;
+      }
+      if (!ok) continue;
+      score += (KIND_RANK[it.k] ?? 4) + (it.k === 'Comparison' ? 2 : 0) + t.length / 200;
+      scored.push([score, it]);
+    }
+    return scored.sort((a, b) => a[0] - b[0]).slice(0, limit).map((x) => x[1]);
+  }
+
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+
+  for (const form of document.querySelectorAll<HTMLFormElement>('[data-site-search]')) {
+    const input = form.querySelector('input')!;
+    const list = form.querySelector<HTMLUListElement>('.ss-results')!;
+    const status = form.querySelector<HTMLParagraphElement>('.ss-status');
+    const inline = form.dataset.inline === '1';
+    let active = -1;
+
+    const render = async () => {
+      const q = input.value.trim();
+      const items = await load();
+      const hits = q ? search(items, q, inline ? 60 : 8) : [];
+      active = -1;
+      list.innerHTML = hits.map((h, i) => `<li role="option" id="${list.id}-${i}"><a href="${h.u}"><span>${esc(h.t)}</span><small>${esc(h.k)}${h.c !== undefined ? ` · ${h.c} kcal/100 g` : ''}</small></a></li>`).join('');
+      list.hidden = !hits.length;
+      input.setAttribute('aria-expanded', String(!inline && hits.length > 0));
+      if (status) status.textContent = q ? (hits.length ? `${hits.length}${hits.length === 60 ? '+' : ''} result${hits.length === 1 ? '' : 's'} for “${q}”` : `No verified page matches “${q}” yet.`) : '';
+      if (!inline && q && !hits.length) { list.innerHTML = `<li class="ss-empty">No verified page matches “${esc(q)}” yet.</li>`; list.hidden = false; }
+    };
+
+    input.addEventListener('focus', load, { once: true });
+    input.addEventListener('input', render);
+    input.addEventListener('keydown', (e) => {
+      const links = [...list.querySelectorAll('a')];
+      if (!links.length || inline) return;
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        active = (active + (e.key === 'ArrowDown' ? 1 : -1) + links.length) % links.length;
+        links.forEach((a, i) => a.classList.toggle('is-active', i === active));
+        input.setAttribute('aria-activedescendant', `${list.id}-${active}`);
+      } else if (e.key === 'Enter' && active >= 0) {
+        e.preventDefault();
+        location.href = links[active].href;
+      } else if (e.key === 'Escape') {
+        list.hidden = true;
+        input.setAttribute('aria-expanded', 'false');
+      }
+    });
+    if (!inline) document.addEventListener('click', (e) => { if (!form.contains(e.target as Node)) list.hidden = true; });
+
+    if (inline) {
+      const q = new URLSearchParams(location.search).get('q');
+      if (q) { input.value = q; render(); }
+      form.addEventListener('submit', (e) => { e.preventDefault(); history.replaceState(null, '', `?q=${encodeURIComponent(input.value.trim())}`); render(); });
+    }
+  }
+</script>
+
+<style>
+  .site-search { position: relative; display: flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 6px 6px 16px; box-shadow: 0 6px 24px -12px rgba(60, 40, 10, .25); flex-wrap: wrap; }
+  .site-search:focus-within { border-color: var(--brand); }
+  .ss-icon { color: var(--muted); flex: none; }
+  .site-search input { flex: 1; min-width: 0; border: 0; background: transparent; padding: 10px 4px; outline: none; }
+  .site-search--lg input { font-size: 1.05rem; padding-block: 12px; }
+  .site-search button { flex: none; border: 0; border-radius: 999px; background: var(--brand); color: #fff; padding: 10px 20px; font-weight: 600; }
+  @media (prefers-color-scheme: dark) { .site-search button { color: #0b1a12; } }
+  .ss-results { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 6px); margin: 0; padding: 6px; list-style: none; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 16px 40px -16px rgba(0, 0, 0, .3); max-height: 60vh; overflow-y: auto; }
+  .site-search--page { border-radius: 18px; }
+  .site-search--page .ss-results { position: static; flex-basis: 100%; box-shadow: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; max-height: none; padding: 8px 0 0; }
+  .ss-status { flex-basis: 100%; margin: 4px 0 0; font-size: .9rem; }
+  .ss-results a { display: flex; justify-content: space-between; gap: 12px; padding: 9px 10px; border-radius: 8px; text-decoration: none; color: var(--fg); }
+  .ss-results a:hover, .ss-results a.is-active { background: var(--panel); }
+  .ss-results small { color: var(--muted); white-space: nowrap; }
+  .ss-empty { padding: 9px 10px; color: var(--muted); }
+  @media (max-width: 520px) { .ss-results a { flex-direction: column; gap: 0; } .site-search button { padding-inline: 14px; } }
+</style>
