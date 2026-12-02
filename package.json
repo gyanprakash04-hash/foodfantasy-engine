@@ -22,6 +22,7 @@
     "source:packaged-batch2": "tsx pipeline/sources/packaged-foods-batch2/build.ts",
     "source:usda-dishes": "tsx pipeline/sources/usda-fndds/build.ts",
     "source:pizzahut-india": "tsx pipeline/sources/pizzahut-india/build.ts",
+    "source:usda-everyday": "tsx pipeline/sources/usda-everyday/build.ts",
     "test:py": "python3 -m unittest discover -s scripts/tests -p \"test_*.py\"",
     "directory:ingest": "python3 scripts/pseo_food_pipeline.py --ingest pipeline/raw/directory/",
     "directory:publish": "python3 scripts/pseo_food_pipeline.py --publish-limit 50 --export"

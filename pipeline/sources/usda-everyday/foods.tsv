@@ -1,0 +1,52 @@
+fdcId	dataset	slug	productName	veg	servingG	servingLabel	energyKcal	proteinG	totalFatG	carbohydrateG	fiberG	sugarsG	saturatedFatG	sodiumMg	usdaDescription
+2710375	FNDDS	black-coffee-brewed	Black Coffee (Brewed, No Milk or Sugar)	true	150	1 cup (150 ml)	1	0.12	0.02	0	0	0	0.002	2	Coffee, brewed
+2710384	FNDDS	coffee-with-milk-and-sugar-cafe-con-leche	Coffee with Milk and Sugar (Café con Leche)	true	150	1 cup (150 ml)	40	1.67	1.13	5.63	0	4.83	0.649	26	Coffee, cafe con leche
+173227	SR Legacy	black-tea-brewed-no-milk	Black Tea (Brewed, No Milk or Sugar)	true	150	1 cup (150 ml)	1	0	0	0.3	0	0	0.002	3	Beverages, tea, black, brewed, prepared with tap water
+171917	SR Legacy	green-tea-brewed	Green Tea (Brewed)	true	150	1 cup (150 ml)	1	0.22	0	0	0	0	0	1	Beverages, tea, green, brewed, regular
+2259792	Foundation	buttermilk-low-fat-cultured	Buttermilk, Low Fat (Cultured)	true	200	1 glass (200 ml)	43	3.46	1.08	4.81			0.552	92	Buttermilk, low fat
+2705472	FNDDS	hot-chocolate-cocoa	Hot Chocolate / Cocoa (Made with Milk or Water)	true	248	1 cup (248 g)	72	1.82	1.04	13.9	0.2	12	0.612	66	Hot chocolate / cocoa, NFS
+2709186	FNDDS	orange-juice-100-percent	Orange Juice (100% Juice)	true	200	1 glass (200 ml)	47	0.77	0.34	10.17	0.3	8.18	0.014	2	Orange juice, 100%, NFS
+2709345	FNDDS	mango-nectar	Mango Nectar (Packaged Drink)	true	200	1 glass (200 ml)	51	0.11	0.06	13.12	0.3	12.45	0.014	5	Mango nectar
+2708219	FNDDS	popcorn-air-popped	Popcorn, Air-Popped (No Butter)	true	24	3 cups popped (24 g)	385	12.89	4.52	77.47	14.4	0.87	0.634	162	Popcorn, air-popped, no butter added
+169677	SR Legacy	potato-chips-plain-salted	Potato Chips, Plain Salted	true	28	1 oz (28 g)	532	6.39	34	53.8	3.1	0.33	3.4	527	Snacks, potato chips, plain, salted
+2710357	FNDDS	peanut-brittle	Peanut Brittle	true	30	1 serving (30 g)	486	7.57	18.98	71.24	2.5	51.33	4.144	445	Candy, peanut brittle
+169588	SR Legacy	sesame-crunch-candy	Sesame Crunch Candy	true	35	1 serving (35 g)	516	11.6	33.3	50.3	7.7	31.2	4.66	167	Candies, sesame crunch
+170149	SR Legacy	lotus-seeds-dried	Lotus Seeds, Dried	true	28	1 oz (28 g)	332	15.4	1.97	64.5			0.33	5	Seeds, lotus seeds, dried
+2779250	Foundation	puffed-rice-white	Puffed Rice, White	true	30	1 serving (30 g)	371	6.94	0.97	83.6	1.1		0.36	0	Rice, white, puffed
+2709200	FNDDS	banana-chips	Banana Chips	true	40	1 serving (40 g)	519	2.3	33.6	58.4	7.7	35.34	28.97	6	Banana chips
+2707513	FNDDS	peanuts-boiled	Peanuts, Boiled	true	50	1 serving (50 g)	318	13.5	22.01	21.26	8.8	2.47	3.055	751	Peanuts, boiled
+2708167	FNDDS	saltine-crackers	Saltine Crackers	true	15	5 crackers (15 g)	418	9.46	8.64	74.05	2.8	1.29	1.653	941	Crackers, saltine
+2707971	FNDDS	marie-biscuit	Marie Biscuit	true	7	1 biscuit (7 g)	406	7.05	10.58	70.54	3.5	21.16	5.291	370	Marie biscuit
+2709458	FNDDS	french-fries-from-fresh-fried	French Fries (From Fresh, Fried)	true	100	100 g serving	198	1.93	13.1	18.5	1.6	1.25	1.763	141	Potato, french fries, from fresh, fried
+2708453	FNDDS	corn-flakes-plain	Corn Flakes (Plain)	true	30	1 cup (30 g)	365	6.4	1.6	79.52	3.5	9.44	0.198	703	Cereal, corn flakes, plain
+2709205	FNDDS	dried-mango-sweetened	Dried Mango (Sweetened)	true	40	1 serving (40 g)	319	2.45	1.18	78.58	2.4	66.27	0.287	162	Mango, dried
+2707154	FNDDS	boiled-egg-whole	Boiled Egg (Whole)	false	50	1 egg (50 g)	143	12.4	9.96	0.96	0	0.2	3.2	129	Egg, whole, boiled or poached
+2707200	FNDDS	egg-omelette-made-with-oil	Egg Omelette (Made with Oil)	false	55	1-egg omelette (55 g)	192	11.56	15.81	0.9	0	0.19	3.854	228	Egg omelet or scrambled egg, made with oil
+173905	SR Legacy	oats-porridge-cooked-with-water	Oats Porridge (Cooked with Water, No Salt)	true	234	1 cup (234 g)	71	2.54	1.52	12	1.7	0.27	0.31	4	Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt
+174924	SR Legacy	white-bread-commercial	White Bread (Commercial)	true	29	1 slice (29 g)	266	8.85	3.33	49.4	2.7	5.67	0.698	490	Bread, white, commercially prepared (includes soft bread crumbs)
+172688	SR Legacy	whole-wheat-bread-commercial	Whole-Wheat Bread (Commercial)	true	32	1 slice (32 g)	252	12.4	3.5	42.7	6	4.34	0.722	455	Bread, whole-wheat, commercially prepared
+169717	SR Legacy	tapioca-pearls-sabudana-dry	Tapioca Pearls (Sabudana), Dry	true	50	50 g dry	358	0.19	0.02	88.7	0.9	3.35	0.005	1	Tapioca, pearl, dry
+2708362	FNDDS	buckwheat-groats-cooked	Buckwheat Groats, Cooked	true	170	1 cup cooked (170 g)	118	3.24	3.97	18.99	2.6	0.87	1.585	170	Buckwheat groats
+2708951	FNDDS	fried-rice-meatless	Fried Rice, Meatless (Restaurant-Style)	false	166	1 cup (166 g)	174	3.84	3.19	32.5	1.1	0.62	0.493	361	Rice, fried, meatless
+2708953	FNDDS	chicken-fried-rice	Chicken Fried Rice	false	198	1 cup (198 g)	173	7.28	3.66	27.62	0.9	0.53	0.656	359	Rice, fried, with chicken
+2710069	FNDDS	vegetable-chow-mein-with-noodles	Vegetable Chow Mein (with Noodles)	true	220	1 cup (220 g)	117	2.98	5.05	15.72	2.1	2.18	1.404	434	Chow mein or chop suey, meatless, with noodles
+2706687	FNDDS	chicken-chow-mein-with-noodles	Chicken Chow Mein (with Noodles)	false	220	1 cup (220 g)	131	9.91	5.43	11.15	1.5	1.54	1.455	408	Chicken or turkey chow mein or chop suey with noodles
+2708700	FNDDS	egg-roll-meatless-fried	Egg Roll, Meatless (Fried)	false	64	1 egg roll (64 g)	270	5.62	14.14	30.02	2.3	5.63	2.085	463	Egg roll, meatless
+2709132	FNDDS	vegetable-sandwich-white-bread	Vegetable Sandwich on White Bread	true	165	1 regular sandwich (165 g)	120	3.94	2.11	21.53	1.6	4	0.468	374	Vegetable sandwich on white
+2705804	FNDDS	grilled-cheese-sandwich-white-bread	Grilled Cheese Sandwich (Cheddar, White Bread)	true	116	1 sandwich (116 g)	368	13.38	23.26	26.38	1.2	2.92	11.299	541	Grilled cheese sandwich, cheddar cheese, on white bread
+2705682	FNDDS	custard-egg-and-milk	Custard (Egg and Milk)	false	130	½ cup (130 g)	97	5.08	3.64	10.97	0	10.89	1.647	84	Custard
+169999	SR Legacy	sweet-corn-boiled	Sweet Corn, Boiled (No Salt)	true	149	1 cup kernels (149 g)	96	3.41	1.5	21	2.4	4.54	0.197	1	Corn, sweet, yellow, cooked, boiled, drained, without salt
+2709385	FNDDS	potato-boiled	Potato, Boiled	true	170	1 medium potato (170 g)	126	1.87	4.25	20.45	1.4	1.62	1.113	166	Potato, boiled, NFS
+168463	SR Legacy	spinach-palak-boiled	Spinach (Palak), Boiled (No Salt)	true	180	1 cup (180 g)	23	2.97	0.26	3.75	2.4	0.43	0.043	70	Spinach, cooked, boiled, drained, without salt
+170420	SR Legacy	green-peas-matar-boiled	Green Peas (Matar), Boiled (No Salt)	true	160	1 cup (160 g)	84	5.36	0.22	15.6	5.5	5.93	0.039	3	Peas, green, cooked, boiled, drained, without salt
+2709699	FNDDS	sweet-potato-shakarkandi-baked	Sweet Potato (Shakarkandi), Baked	true	150	1 medium (150 g)	82	1.64	0.39	17.98	3.1	6.29	0.019	154	Sweet potato, baked, no added fat
+167759	SR Legacy	sapodilla-chikoo-raw	Sapodilla (Chikoo), Raw	true	170	1 fruit (170 g)	83	0.44	1.1	20	5.3		0.194	12	Sapodilla, raw
+168175	SR Legacy	sugar-apple-sitaphal-raw	Sugar-Apple (Sitaphal), Raw	true	155	1 fruit (155 g)	94	2.06	0.29	23.6	4.4		0.048	9	Sugar-apples, (sweetsop), raw
+168150	SR Legacy	java-plum-jamun-raw	Java Plum (Jamun), Raw	true	135	1 cup (135 g)	60	0.72	0.23	15.6				14	Java-plum, (jambolan), raw
+168151	SR Legacy	jujube-raw	Jujube, Raw	true	100	100 g	79	1.2	0.2	20.2				3	Jujube, raw
+171715	SR Legacy	carambola-starfruit-kamrakh-raw	Carambola (Starfruit, Kamrakh), Raw	true	91	1 medium fruit (91 g)	31	1.04	0.33	6.73	2.8	3.98	0.019	2	Carambola, (starfruit), raw
+173021	SR Legacy	figs-anjeer-fresh-raw	Figs (Anjeer), Fresh	true	50	1 medium fig (50 g)	74	0.75	0.3	19.2	2.9	16.3	0.06	1	Figs, raw
+169949	SR Legacy	plum-raw	Plum, Raw	true	66	1 fruit (66 g)	46	0.7	0.28	11.4	1.4	9.92	0.017	0	Plums, raw
+2709249	FNDDS	peach-raw	Peach, Raw	true	150	1 fruit (150 g)	46	0.91	0.27	10.1	1.5	8.39	0.019	13	Peach, raw
+2709231	FNDDS	cherries-sweet-raw	Cherries, Sweet, Raw	true	75	10 cherries (75 g)	71	1.04	0.19	16.16	2.1	13.87	0.038	0	Cherries, raw
+171725	SR Legacy	custard-apple-ramphal-raw	Custard-Apple (Bullock's Heart, Ramphal), Raw	true	100	100 g	101	1.7	0.6	25.2	2.4		0.231	4	Custard-apple, (bullock's-heart), raw

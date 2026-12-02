@@ -197,7 +197,48 @@ LOCALITIES_BATCH4: list[dict[str, Any]] = [
      "match": ["salt lake", "saltlake", "bidhannagar", "bidhan nagar", "sector i", "sector 1", "sector ii", "sector 2", "sector iii", "sector 3"]},
 ]
 
-BATCHES: dict[str, list[dict[str, Any]]] = {"metro-batch1": LOCALITIES, "metro-batch2": LOCALITIES_BATCH2, "metro-batch3": LOCALITIES_BATCH3, "metro-batch4": LOCALITIES_BATCH4}
+
+LOCALITIES_BATCH5: list[dict[str, Any]] = [
+    # Sector 17 Chandigarh, Hazratganj, Gomti Nagar, T. Nagar and Park Street are already in batch 3.
+    # Jaipur. Neither locality has an OSM place node: Malviya Nagar centre = Gaurav Tower I (shop=mall),
+    # C-Scheme centre = the Statue Circle road way.
+    {"key": "malviya-nagar-jaipur", "locality": "Malviya Nagar", "city": "Jaipur", "state": "Rajasthan",
+     "osm": "node/2394723956", "lat": 26.8556371, "lon": 75.8065846, "radius_km": 1.0,
+     "match": ["malviya", "malaviya", "jln", "jawahar lal nehru", "jagatpura", "gaurav tower", "world trade park"]},
+    {"key": "c-scheme-jaipur", "locality": "C-Scheme", "city": "Jaipur", "state": "Rajasthan",
+     "osm": "way/983520757", "lat": 26.9075617, "lon": 75.8055194, "radius_km": 1.0,
+     "match": ["c-scheme", "c scheme", "c- scheme", "statue circle", "ashok nagar", "panch batti", "sardar patel", "prithviraj", "adarsh nagar", "bhagwan das"]},
+    # Indore. Centre = the Vijay Nagar Square place=square node.
+    {"key": "vijay-nagar-indore", "locality": "Vijay Nagar", "city": "Indore", "state": "Madhya Pradesh",
+     "osm": "node/11692942377", "lat": 22.7511477, "lon": 75.8955492, "radius_km": 1.0,
+     "match": ["vijay nagar", "vijaynagar", "scheme no", "scheme 54", "scheme 74", "ab road", "a.b. road"]},
+    # Surat. Vesu has no OSM place node: centre = the ISKCON Vesu road way.
+    {"key": "vesu-surat", "locality": "Vesu", "city": "Surat", "state": "Gujarat",
+     "osm": "way/949321646", "lat": 21.1371079, "lon": 72.788677, "radius_km": 1.2,
+     "match": ["vesu", "vip road", "bhatar", "althan"]},
+    # Kochi. MG Road is a road, not an OSM place: centre = Ibis Kochi City Centre on MG Road.
+    {"key": "mg-road-kochi", "locality": "MG Road", "city": "Kochi", "state": "Kerala",
+     "osm": "way/768150145", "lat": 9.9811086, "lon": 76.2827595, "radius_km": 1.2,
+     "match": ["mg road", "m.g. road", "m g road", "mahatma gandhi", "ernakulam", "ravipuram", "shenoys", "pallimukku", "jos junction"]},
+    # Coimbatore. R.S. Puram has no place node: centre = the B-2 R.S. Puram police station node.
+    {"key": "rs-puram-coimbatore", "locality": "R.S. Puram", "city": "Coimbatore", "state": "Tamil Nadu",
+     "osm": "node/13001849060", "lat": 11.0053262, "lon": 76.9500311, "radius_km": 1.0,
+     "match": ["r.s. puram", "rs puram", "r s puram", "r.s puram", "rspuram", "dbt road", "dr. rajendra prasad", "cowley brown"]},
+    # Chennai. Anna Nagar centre = Anna Nagar Tower Park (the Anna Nagar place node is a different area in Tiruvottiyur).
+    {"key": "anna-nagar-chennai", "locality": "Anna Nagar", "city": "Chennai", "state": "Tamil Nadu",
+     "osm": "way/24240071", "lat": 13.0865345, "lon": 80.2142503, "radius_km": 1.2,
+     "match": ["anna nagar", "annanagar", "shanthi colony", "thirumangalam", "2nd avenue", "3rd avenue"]},
+    # Patna. Boring Road is a road: centre = the Boring Road way near the Boring Road crossing.
+    {"key": "boring-road-patna", "locality": "Boring Road", "city": "Patna", "state": "Bihar",
+     "osm": "way/746885310", "lat": 25.611005, "lon": 85.1208328, "radius_km": 1.0,
+     "match": ["boring", "patliputra", "sri krishna puri", "srikrishnapuri", "ss place"]},
+    # Bhubaneswar. Centre = the Saheed Nagar admin boundary way.
+    {"key": "saheed-nagar-bhubaneswar", "locality": "Saheed Nagar", "city": "Bhubaneswar", "state": "Odisha",
+     "osm": "way/466578732", "lat": 20.2886824, "lon": 85.8488154, "radius_km": 1.0,
+     "match": ["saheed nagar", "shaheed nagar", "sahid nagar", "satya nagar", "janpath"]},
+]
+
+BATCHES: dict[str, list[dict[str, Any]]] = {"metro-batch1": LOCALITIES, "metro-batch2": LOCALITIES_BATCH2, "metro-batch3": LOCALITIES_BATCH3, "metro-batch4": LOCALITIES_BATCH4, "metro-batch5": LOCALITIES_BATCH5}
 
 AMENITY_TYPE = {"restaurant": "restaurant", "cafe": "cafe", "fast_food": "fast_food"}
 CLOSED_KEYS = ("disused", "abandoned", "was:amenity", "disused:amenity", "demolished", "razed", "end_date")
