@@ -1,0 +1,106 @@
+page	section	product	size	sizeLabel	grams	energyKcal	proteinG	carbohydrateG	totalFatG	saturatedFatG	transFatG	sugarsG	fiberG	sodiumMg	isVegetarian
+4	Pan Pizza	Margherita Pizza	Personal	Personal pan pizza, 4 slices	248	725.1	31.9	101.6	21.2	7.7	0.2		8.2	1430.8	True
+4	Pan Pizza	Schezwan Margherita Pizza	Personal	Personal pan pizza, 4 slices	248	743.7	31.7	104.0	22.3	8.0	0.2	3.1	9.0	1646.1	True
+4	Pan Pizza	Corn n Cheese Pizza	Personal	Personal pan pizza, 4 slices	272	869.1	36.0	131.9	22.0	10.3	0.3		7.7	1003.9	True
+4	Pan Pizza	Veggie Feast Pizza	Personal	Personal pan pizza, 4 slices	306	822.8	35.8	122.1	21.2	8.3	0.3		8.5	1753.1	True
+4	Pan Pizza	Spiced Paneer Pizza	Personal	Personal pan pizza, 4 slices	296	815.5	43.3	95.0	29.1	16.0	0.7		13.8	1244.0	True
+4	Pan Pizza	Mexican Fiesta Pizza	Personal	Personal pan pizza, 4 slices	322	855.6	36.9	108.9	30.3	12.4	0.3		9.8	2658.3	True
+4	Pan Pizza	Tandoori Paneer Pizza	Personal	Personal pan pizza, 4 slices	318	1064.7	35.7	152.8	34.5	13.3	0.4		14.1	1922.8	True
+4	Pan Pizza	Country Feast Pizza	Personal	Personal pan pizza, 4 slices	334	815.2	33.5	134.2	16.1	6.5	0.2		14.4	1801.1	True
+4	Pan Pizza	Ultimate Tandoori Veggie	Personal	Personal pan pizza, 4 slices	340	1067.5	32.3	156.4	34.7	11.9	0.3		11.2	2753.9	True
+4	Pan Pizza	Veggie Supreme Pizza	Personal	Personal pan pizza, 4 slices	336	853.2	35.5	110.8	28.8	11.0	0.3		8.9	1182.2	True
+4	Pan Pizza	Mazedar Makhni Paneer	Personal	Personal pan pizza, 4 slices	306	879.9	40.1	100.7	35.2	15.7	0.5		8.5	2801.3	True
+4	Pan Pizza	Chicken Sausage Pizza	Personal	Personal pan pizza, 4 slices	288	891.5	36.2	98.5	39.2	16.2	0.5		9.4	1366.3	False
+4	Pan Pizza	Sausage & Sweet Corn	Personal	Personal pan pizza, 4 slices	300	829.8	37.5	105.7	28.5	12.1	0.3		19.5	2406.6	False
+4	Pan Pizza	Sizzling Schezwan Chicken	Personal	Personal pan pizza, 4 slices	276	763.2	40.0	99.8	22.7	9.7	0.3		13.5	2673.3	False
+4	Pan Pizza	Dhabe Da Keema	Personal	Personal pan pizza, 4 slices	320	864.7	40.0	99.5	34.1	12.1	0.3		13.7	2749.5	False
+4	Pan Pizza	Chicken Pepperoni Pizza	Personal	Personal pan pizza, 4 slices	292	877.6	29.7	100.7	39.5	15.6	0.4	7.2	9.5	1895.6	False
+4	Pan Pizza	Chicken Tikka Pizza	Personal	Personal pan pizza, 4 slices	288	792.5	35.3	97.2	29.2	12.4	0.4		13.7	1317.4	False
+4	Pan Pizza	Murg Malai Chicken	Personal	Personal pan pizza, 4 slices	316	850.9	43.2	108.0	27.3	12.1	0.4		7.8	2568.6	False
+4	Pan Pizza	Chicken Supreme Pizza	Personal	Personal pan pizza, 4 slices	326	890.7	47.8	94.8	35.6	13.3	0.4		10.4	2530.2	False
+4	Pan Pizza	Chicken Tikka Supreme Pizza	Personal	Personal pan pizza, 4 slices	326	870.7	45.1	99.1	32.7	12.3	0.3		8.6	2661.1	False
+4	Pan Pizza	Nawabi Murg Makhni	Personal	Personal pan pizza, 4 slices	346	870.4	44.1	103.5	31.1	12.3	0.3		13.2	3248.3	False
+4	Pan Pizza	Triple Chicken Feast	Personal	Personal pan pizza, 4 slices	368	963.9	48.3	90.8	45.3	18.7	0.5		10.9	2163.8	False
+4	Pan Pizza	Bold BBQ Veggies	Personal	Personal pan pizza, 4 slices	322	779.1	38.5	108.2	21.4	9.6	0.4	18.8	10.2	1283.1	True
+4	Pan Pizza	Royal Spice Paneer	Personal	Personal pan pizza, 4 slices	359	895.1	40.2	101.2	36.6	13.6	None		14.6	1568.9	True
+4	Pan Pizza	Kadhai Paneer	Personal	Personal pan pizza, 4 slices	355	1170.8	39.8	171.5	36.2	13.3	None	6.7	14.6	1682.3	True
+4	Pan Pizza	Southern Fiery Paneer	Personal	Personal pan pizza, 4 slices	363	1197.5	41.6	175.3	36.7	13.8	None		14.7	1946.4	True
+4	Pan Pizza	Royal Spice Chicken	Personal	Personal pan pizza, 4 slices	358	990.2	44.4	121.0	36.5	11.9	None		15.9	1363.2	False
+4	Pan Pizza	Kadhai Chicken	Personal	Personal pan pizza, 4 slices	350	955.2	42.4	116.9	35.4	11.6	None	5.6	15.1	1671.7	False
+4	Pan Pizza	Southern Fiery Chicken	Personal	Personal pan pizza, 4 slices	354	977.7	50.3	128.9	29.0	11.4	None		16.7	1552.6	False
+5	Pan Pizza	Margherita Pizza	Medium	Medium pan pizza, 6 slices	471	1377.1	60.7	193.0	40.3	14.7	0.4		15.5	2717.4	True
+5	Pan Pizza	Schezwan Margherita Pizza	Medium	Medium pan pizza, 6 slices	471	1412.4	60.3	197.5	42.4	15.2	0.4	6.0	17.0	3126.2	True
+5	Pan Pizza	Corn n Cheese Pizza	Medium	Medium pan pizza, 6 slices	525	1677.4	69.4	254.5	42.4	19.9	0.6		14.9	1937.7	True
+5	Pan Pizza	Veggie Feast Pizza	Medium	Medium pan pizza, 6 slices	597	1605.3	69.8	238.3	41.4	16.2	0.5		16.7	3420.2	True
+5	Pan Pizza	Spiced Paneer Pizza	Medium	Medium pan pizza, 6 slices	579	1595.2	84.8	185.9	56.9	31.4	1.3		27.1	2433.3	True
+5	Pan Pizza	Mexican Fiesta Pizza	Medium	Medium pan pizza, 6 slices	621	1650.2	71.2	210.1	58.4	23.8	0.7		18.8	5126.7	True
+5	Pan Pizza	Tandoori Paneer Pizza	Medium	Medium pan pizza, 6 slices	612	2049.1	68.6	294.1	66.5	25.7	0.8		27.2	3700.6	True
+5	Pan Pizza	Country Feast Pizza	Medium	Medium pan pizza, 6 slices	672	1640.2	67.3	270.0	32.3	13.0	0.4		28.9	3623.8	True
+5	Pan Pizza	Ultimate Tandoori Veggie	Medium	Medium pan pizza, 6 slices	657	2062.9	62.4	302.3	67.1	23.0	0.6		21.6	5321.5	True
+5	Pan Pizza	Veggie Supreme Pizza	Medium	Medium pan pizza, 6 slices	651	1653.1	68.8	214.7	55.9	21.4	0.6		17.2	2290.5	True
+5	Pan Pizza	Mazedar Makhni Paneer	Medium	Medium pan pizza, 6 slices	600	1725.4	78.6	197.4	69.1	30.8	1.0		16.7	5492.8	True
+5	Pan Pizza	Chicken Sausage Pizza	Medium	Medium pan pizza, 6 slices	549	1699.5	69.0	187.7	74.7	30.8	1.0		17.9	2604.5	False
+5	Pan Pizza	Sausage & Sweet Corn	Medium	Medium pan pizza, 6 slices	582	1609.7	72.7	205.1	55.4	23.5	0.6		37.9	4668.9	False
+5	Pan Pizza	Sizzling Schezwan Chicken	Medium	Medium pan pizza, 6 slices	528	1460.0	76.5	190.9	43.4	18.5	0.5		25.9	5114.1	False
+5	Pan Pizza	Dhabe Da Keema	Medium	Medium pan pizza, 6 slices	615	1661.8	76.8	191.2	65.5	23.2	0.5		26.4	5284.2	False
+5	Pan Pizza	Chicken Pepperoni Pizza	Medium	Medium pan pizza, 6 slices	561	1686.1	57.0	193.6	76.0	29.9	0.8	13.9	18.2	3641.9	False
+5	Pan Pizza	Chicken Tikka Pizza	Medium	Medium pan pizza, 6 slices	642	1766.5	78.6	216.8	65.0	27.7	0.8		30.6	2936.7	False
+5	Pan Pizza	Murg Malai Chicken	Medium	Medium pan pizza, 6 slices	612	1647.9	83.8	209.1	52.9	23.5	0.8		15.1	4974.7	False
+5	Pan Pizza	Chicken Supreme Pizza	Medium	Medium pan pizza, 6 slices	642	1754.1	94.1	186.6	70.1	26.2	0.7		20.4	4982.7	False
+5	Pan Pizza	Chicken Tikka Supreme Pizza	Medium	Medium pan pizza, 6 slices	633	1690.6	87.5	192.4	63.5	23.9	0.7		16.8	5167.1	False
+5	Pan Pizza	Nawabi Murg Makhni	Medium	Medium pan pizza, 6 slices	678	1705.5	86.4	202.7	61.0	24.0	0.6		25.9	6365.1	False
+5	Pan Pizza	Triple Chicken Feast	Medium	Medium pan pizza, 6 slices	717	1878.1	94.1	177.0	88.2	36.4	1.1		21.3	4215.8	False
+5	Pan Pizza	Bold BBQ Veggies	Medium	Medium pan pizza, 6 slices	612	1480.8	73.2	205.7	40.6	18.2	0.7	35.8	19.5	2438.7	True
+5	Pan Pizza	Royal Spice Paneer	Medium	Medium pan pizza, 6 slices	720	1795.1	80.6	202.9	73.4	27.3	None		29.4	3146.6	True
+5	Pan Pizza	Kadhai Paneer	Medium	Medium pan pizza, 6 slices	709	2338.3	79.4	342.4	72.3	26.5	None	13.5	29.2	3359.9	True
+5	Pan Pizza	Southern Fiery Paneer	Medium	Medium pan pizza, 6 slices	727	2398.4	83.2	351.1	73.4	27.6	None		29.4	3898.2	True
+5	Pan Pizza	Royal Spice Chicken	Medium	Medium pan pizza, 6 slices	702	1941.7	87.0	237.3	71.6	23.4	None		31.2	2673.0	False
+5	Pan Pizza	Kadhai Chicken	Medium	Medium pan pizza, 6 slices	684	1866.6	82.8	228.5	69.1	22.6	None	10.9	29.4	3267.1	False
+5	Pan Pizza	Southern Fiery Chicken	Medium	Medium pan pizza, 6 slices	695	1919.6	98.7	253.0	57.0	22.4	None		32.7	3048.2	False
+6	Pan Pizza	Margherita Pizza	Large	Large pan pizza, 8 slices	776	2268.8	99.9	317.9	66.4	24.2	0.7		25.6	4477.2	True
+6	Pan Pizza	Schezwan Margherita Pizza	Large	Large pan pizza, 8 slices	796	2386.9	101.9	333.8	71.6	25.6	0.8	10.1	28.7	5283.3	True
+6	Pan Pizza	Corn n Cheese Pizza	Large	Large pan pizza, 8 slices	852	2722.2	112.7	413.0	68.8	32.3	1.0		24.2	3144.6	True
+6	Pan Pizza	Veggie Feast Pizza	Large	Large pan pizza, 8 slices	972	2613.6	113.7	388.0	67.4	26.4	0.8		27.1	5568.6	True
+6	Pan Pizza	Spiced Paneer Pizza	Large	Large pan pizza, 8 slices	948	2611.8	138.8	304.3	93.2	51.4	2.2		44.3	3984.0	True
+6	Pan Pizza	Mexican Fiesta Pizza	Large	Large pan pizza, 8 slices	1004	2667.9	115.1	339.6	94.4	38.5	1.1		30.4	8288.5	True
+6	Pan Pizza	Tandoori Paneer Pizza	Large	Large pan pizza, 8 slices	1000	3348.1	112.2	480.6	108.6	42.0	1.4		44.5	6046.7	True
+6	Pan Pizza	Country Feast Pizza	Large	Large pan pizza, 8 slices	1088	2655.5	109.0	437.2	52.3	21.1	0.7		46.9	5867.1	True
+6	Pan Pizza	Ultimate Tandoori Veggie	Large	Large pan pizza, 8 slices	1068	3353.4	101.5	491.3	109.1	37.4	0.9		35.1	8650.5	True
+6	Pan Pizza	Veggie Supreme Pizza	Large	Large pan pizza, 8 slices	1056	2681.5	111.6	348.2	90.6	34.7	1.0		27.9	3715.5	True
+6	Pan Pizza	Mazedar Makhni Paneer	Large	Large pan pizza, 8 slices	984	2829.6	128.9	323.7	113.3	50.4	1.7		27.4	9008.1	True
+6	Pan Pizza	Farmer's Pick Pizza	Large	Large pan pizza, 8 slices	1056	2580.4	125.9	341.0	79.2	31.0	0.9		15.5	5959.6	True
+6	Pan Pizza	Veg Exotica Pizza	Large	Large pan pizza, 8 slices	1000	2255.3	85.0	341.4	61.1	24.5	0.7		30.2	4170.4	True
+6	Pan Pizza	Royal Spice Paneer	Large	Large pan pizza, 8 slices	1161	2951.4	116.8	352.6	130.1	62.8	None		48.8	8858.4	True
+6	Pan Pizza	Kadhai Paneer	Large	Large pan pizza, 8 slices	1146	2848.5	119.9	323.4	136.7	61.3	None		35.4	10957.5	True
+6	Pan Pizza	Southern Fiery Paneer	Large	Large pan pizza, 8 slices	1152	2742.0	112.6	337.1	115.0	53.2	None		45.6	9426.5	True
+6	Pan Pizza	Triple Chicken Feast	Large	Large pan pizza, 8 slices	1164	3048.9	152.8	287.3	143.2	59.2	1.7		34.6	6844.1	False
+6	Pan Pizza	Chicken Sausage Pizza	Large	Large pan pizza, 8 slices	904	2798.4	113.6	309.1	123.1	50.7	1.6		29.5	4288.7	False
+6	Pan Pizza	Sausage & Sweet Corn	Large	Large pan pizza, 8 slices	924	2555.6	115.4	325.7	87.9	37.2	0.9		60.1	7412.4	False
+6	Pan Pizza	Sizzling Schezwan Chicken	Large	Large pan pizza, 8 slices	820	2267.4	118.9	296.5	67.3	28.7	0.8		40.2	7942.4	False
+6	Pan Pizza	Dhabe Da Keema	Large	Large pan pizza, 8 slices	992	2680.6	124.0	308.4	105.7	37.4	0.8		42.5	8523.4	False
+6	Pan Pizza	Chicken Pepperoni Pizza	Large	Large pan pizza, 8 slices	924	2777.1	93.9	318.8	125.1	49.2	1.4	22.8	30.0	5998.5	False
+6	Pan Pizza	Chicken Tikka Pizza	Large	Large pan pizza, 8 slices	1016	2795.6	124.4	343.0	102.9	43.8	1.3		48.4	4647.5	False
+6	Pan Pizza	Murg Malai Chicken	Large	Large pan pizza, 8 slices	1016	2735.8	139.1	347.1	87.9	39.0	1.3		25.1	8258.6	False
+6	Pan Pizza	Chicken Supreme Pizza	Large	Large pan pizza, 8 slices	1056	2885.3	154.7	307.0	115.2	43.1	1.2		33.5	8195.9	False
+6	Pan Pizza	Nawabi Murg Makhni	Large	Large pan pizza, 8 slices	1132	2847.5	144.3	338.5	101.8	40.2	1.0		43.3	10627.3	False
+6	Pan Pizza	Royal Spice Chicken	Large	Large pan pizza, 8 slices	1116	2650.2	104.7	355.3	98.1	38.4	None		36.4	6362.1	False
+6	Pan Pizza	Kadhai Chicken	Large	Large pan pizza, 8 slices	1101	2967.1	209.2	275.5	117.7	45.8	None		37.4	7423.4	False
+6	Pan Pizza	Southern Fiery Chicken	Large	Large pan pizza, 8 slices	1107	2666.3	106.2	327.7	111.4	41.4	None		35.6	7138.2	False
+13	Sides	Kadhai Garlic Bread		1 serving	198	740.7	14.5	77.6	41.4	27.7	None	9.2	6.9	1325.2	True
+13	Sides	Southern Fiery Garlic Bread		1 serving	190	732.6	13.6	78.1	40.7	27.3	None	5.8	6.7	1361.2	True
+13	Sides	Kadhai Keema Garlic Bread		1 serving	230	1007.9	22.5	93.8	60.3	24.1	None	9.0	3.3	1541.2	False
+13	Sides	Southern Fiery Keema Garlic Bread		1 serving	222	969.1	21.8	90.1	57.9	25.3	None	5.8	3.1	1082.4	False
+13	Sides	Exotica Veggie Garlic Bread		1 serving	174	781.6	13.4	72.0	48.9	24.4	0.8		6.2	1533.3	True
+13	Sides	Masala Keema Garlic Bread		1 serving	184	813.6	17.8	70.6	51.1	24.5	0.8		2.7	1609.7	False
+13	Sides	Baked Royal Spice Chicken Wings	6 pc	6 pc	237	542.3	46.5	25.1	28.4	8.1	None	10.5	5.7	2384.5	False
+13	Sides	Baked Royal Spice Chicken Wings	4 pc	4 pc	157	359.2	30.8	16.6	18.8	5.4	None	7.0	3.8	1579.6	False
+13	Sides	Baked Southern Fiery Chicken Wings	6 pc	6 pc	231	520.9	44.4	24.0	27.5	7.8	None	9.5	5.8	2830.0	False
+13	Sides	Baked Southern Fiery Chicken Wings	4 pc	4 pc	153	345.0	29.4	15.9	18.2	5.2	None	6.3	3.9	1874.4	False
+14	Sides	Sprinkled Fries		1 serving	110	224.2	4.3	40.4	5.0	2.3	None		5.0	876.0	True
+14	Sides	Cheezy Sprinkled Fries		1 serving	110	233.9	4.4	40.0	6.3	3.1	None		4.3	293.4	True
+14	Sides	Jalapeno Poppers		1 serving	90	225.3	6.1	27.1	10.3	6.0	0.1	3.4		576.5	True
+14	Sides	Classic White Sauce Pasta		1 serving	343	601.6	17.5	73.5	28.6	18.4	None	17.8	10.2	1753.7	True
+14	Sides	Creamy Tomato Mix Sauce Pasta		1 serving	348	485.9	14.7	69.7	18.9	9.0	None	17.5	11.0	1957.8	True
+14	Sides	Non-Veg Classic White Sauce Pasta		1 serving	375	666.5	23.2	74.4	33.4	19.7	None	19.5	12.0	2059.1	False
+14	Sides	Non-Veg Creamy Tomato Mix Sauce Pasta		1 serving	373	544.6	19.0	75.1	21.7	10.9	None	18.2	12.7	1876.8	False
+14	Sides	Italian Red Sauce Pasta		1 serving	339	449.9	15.0	70.4	14.0	3.5	None	17.8	8.9	1758.5	True

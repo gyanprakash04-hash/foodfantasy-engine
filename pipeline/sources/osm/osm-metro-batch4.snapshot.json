@@ -1,0 +1,4349 @@
+{
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "copyright": "https://www.openstreetmap.org/copyright",
+ "source": "OpenStreetMap API 0.6 /map.json bounding-box reads in 2x2 tiles, filtered to amenity=restaurant|cafe|fast_food with name and cuisine inside a square around each locality's OSM element; way positions are the mean of their nodes; elements already in batches 1-3 removed",
+ "retrieved_at": "2026-12-02",
+ "elements": [
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 12091637026,
+   "v": 2,
+   "ts": "2025-03-04T15:29:59Z",
+   "lat": 28.4604289,
+   "lon": 77.0792068,
+   "t": {
+    "addr:floor": "0",
+    "addr:housenumber": "-",
+    "addr:street": "Sushant Shopping Arcade, Sushant Lok 1",
+    "addr:unit": "G-102",
+    "amenity": "fast_food",
+    "check_date": "2025-02-23",
+    "cuisine": "burger",
+    "drive_through": "no",
+    "level": "0",
+    "name": "Good Flippin’ Burgers",
+    "name:en": "Good Flippin’ Burgers",
+    "wheelchair": "limited"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 12091656884,
+   "v": 3,
+   "ts": "2024-08-04T11:13:47Z",
+   "lat": 28.460578,
+   "lon": 77.0791392,
+   "t": {
+    "addr:place": "Sushant Shopping Arcade",
+    "addr:unit": "G-26",
+    "amenity": "cafe",
+    "check_date": "2024-08-04",
+    "cuisine": "Snacks",
+    "level": "-1",
+    "name": "Ninis Snacks"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 12091658730,
+   "v": 1,
+   "ts": "2024-08-04T10:20:05Z",
+   "lat": 28.4606127,
+   "lon": 77.0794514,
+   "t": {
+    "addr:floor": "0",
+    "addr:housenumber": "-",
+    "addr:street": "Sushant Shopping Arcade, Sushant Lok 1",
+    "addr:unit": "G-112",
+    "amenity": "fast_food",
+    "check_date": "2024-08-04",
+    "cuisine": "pizza",
+    "level": "0",
+    "name": "La Pino’z Pizza",
+    "name:en": "La Pino’z Pizza"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 12091690473,
+   "v": 1,
+   "ts": "2024-08-04T10:49:17Z",
+   "lat": 28.4605003,
+   "lon": 77.0789801,
+   "t": {
+    "air_conditioning": "no",
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "level": "-1",
+    "name": "Bucks",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 12640705503,
+   "v": 1,
+   "ts": "2025-03-06T12:14:51Z",
+   "lat": 28.4599618,
+   "lon": 77.083366,
+   "t": {
+    "amenity": "restaurant",
+    "check_date": "2025-03-06",
+    "cuisine": "japanese",
+    "name": "Hasora",
+    "phone": "+91 93546 41211",
+    "website": "https://hasora.in/"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 13283972699,
+   "v": 2,
+   "ts": "2026-09-04T18:18:14Z",
+   "lat": 28.4603842,
+   "lon": 77.0798764,
+   "t": {
+    "amenity": "cafe",
+    "check_date": "2026-08-30",
+    "cuisine": "tea",
+    "indoor_seating": "yes",
+    "level": "0",
+    "name": "Pehle Chai",
+    "opening_hours": "06:00-02:00",
+    "outdoor_seating": "yes",
+    "strapline": "Phir Sab Kuch..."
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 13690350439,
+   "v": 1,
+   "ts": "2026-03-30T05:16:28Z",
+   "lat": 28.4590904,
+   "lon": 77.0746045,
+   "t": {
+    "air_conditioning": "no",
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "delivery": "no",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Huda Paratha",
+    "opening_hours": "Mo-Su 18:30-06:00",
+    "phone": "+919577777724;+919716160066",
+    "street_vendor": "yes",
+    "takeaway": "yes",
+    "toilets": "no"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 13690350440,
+   "v": 1,
+   "ts": "2026-03-30T05:16:28Z",
+   "lat": 28.4591235,
+   "lon": 77.074597,
+   "t": {
+    "air_conditioning": "no",
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "delivery": "no",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Khushboo Roll Bhandar",
+    "opening_hours": "Mo-Su 18:30-06:00",
+    "phone": "+919577777724;+919716160066",
+    "street_vendor": "yes",
+    "takeaway": "yes",
+    "toilets": "no"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 13690350441,
+   "v": 1,
+   "ts": "2026-03-30T05:16:28Z",
+   "lat": 28.4590588,
+   "lon": 77.0745937,
+   "t": {
+    "air_conditioning": "no",
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "delivery": "no",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Hudda Shake Conner",
+    "opening_hours": "Mo-Su 18:30-06:00",
+    "phone": "+919577777724;+919716160066",
+    "street_vendor": "yes",
+    "takeaway": "yes",
+    "toilets": "no"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 13176763099,
+   "v": 8,
+   "ts": "2025-10-07T00:17:47Z",
+   "lat": 28.4625125,
+   "lon": 77.0869904,
+   "t": {
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "changing_table": "no",
+    "cuisine": "indian;awadhi;kebab",
+    "diet:vegan": "on_demand",
+    "diet:vegetarian": "limited",
+    "image:menu": "49b9e999-edc4-4882-afb5-8059a5167fbd",
+    "image:menu:0": "607cef04-d51b-4477-aa13-19057ab4f617",
+    "level": "1",
+    "name": "Kitchen of Awadh",
+    "panoramax": "c2cb38ce-9f2b-4306-8b11-de6b100d470d",
+    "takeaway": "yes",
+    "toilets": "no",
+    "wheelchair": "no",
+    "wikimedia_commons": "Category:Kitchen_of_Awadh,_DLF_Phase_4,_Gurgaon"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 14334895536,
+   "v": 1,
+   "ts": "2026-10-30T22:22:00Z",
+   "lat": 28.4600232,
+   "lon": 77.0837655,
+   "t": {
+    "addr:street": "Vyapar Kendra, Sushant Lok-1",
+    "amenity": "cafe",
+    "check_date": "2026-10-28",
+    "cuisine": "coffee_shop",
+    "name": "ab.coffee",
+    "opening_hours": "10:00-23:00"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 14334895537,
+   "v": 1,
+   "ts": "2026-10-30T22:22:00Z",
+   "lat": 28.4600462,
+   "lon": 77.0840196,
+   "t": {
+    "addr:street": "Vyapar Kendra, Sushant Lok-1",
+    "amenity": "fast_food",
+    "check_date": "2026-10-31",
+    "cuisine": "chicken",
+    "name": "Mr. Krisper",
+    "phone": "+91 96544 02020"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 416361396,
+   "v": 4,
+   "ts": "2025-02-23T13:25:30Z",
+   "lat": 28.4649041,
+   "lon": 77.0789762,
+   "t": {
+    "amenity": "restaurant",
+    "check_date": "2025-02-23",
+    "cuisine": "South Indian",
+    "name": "Naveidyam"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 5517695021,
+   "v": 4,
+   "ts": "2026-04-01T12:58:53Z",
+   "lat": 28.4675055,
+   "lon": 77.0823515,
+   "t": {
+    "addr:city": "Gurugram",
+    "addr:district": "Gurugram",
+    "addr:housenumber": "R/1",
+    "addr:postcode": "122022",
+    "addr:street": "DLF Galleria",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "bar": "no",
+    "brand": "Blue Tokai Coffee Roasters",
+    "brand:wikidata": "Q137711807",
+    "check_date": "2025-02-23",
+    "cuisine": "coffee_shop",
+    "delivery": "yes",
+    "email": "getcoffee@bluetokaicoffee.com",
+    "internet_access": "wlan",
+    "level": "2",
+    "mobile": "+91917290097348;+917290097348",
+    "name": "Blue Tokai Coffee Roasters",
+    "name:en": "Blue Tokai Coffee Roasters",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "outdoor_seating": "yes",
+    "phone": "+91 98211 26015",
+    "takeaway": "yes",
+    "website": "https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-galleria-market-cafe-dlf-gurugram-436747/Home/",
+    "website:menu": "https://menu.bluetokaicoffee.com/tab/?cafeCode=CA-005"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 6952063402,
+   "v": 5,
+   "ts": "2026-04-01T12:58:53Z",
+   "lat": 28.4675754,
+   "lon": 77.0822151,
+   "t": {
+    "addr:city": "Gurugram",
+    "addr:district": "Gurugram",
+    "addr:housenumber": "SG-004",
+    "addr:postcode": "122009",
+    "addr:street": "DLF Galleria Road",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "bar": "no",
+    "brand": "Starbucks",
+    "brand:pa": "ਸਟਾਰਬਕਸ",
+    "brand:ur": "اسٹاربکس",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "en:Starbucks",
+    "check_date": "2025-02-23",
+    "cuisine": "coffee_shop",
+    "delivery": "yes",
+    "internet_access": "wlan",
+    "level": "0",
+    "mobile": "+919643205890",
+    "name": "Starbucks",
+    "name:pa": "ਸਟਾਰਬਕਸ",
+    "name:ur": "اسٹاربکس",
+    "official_name": "Starbucks Coffee",
+    "official_name:pa": "ਸਟਾਰਬਕਸ ਕੌਫੀ",
+    "official_name:ur": "اسٹاربکس کافی",
+    "opening_hours": "Mo-Su 08:00-01:00",
+    "outdoor_seating": "no",
+    "takeaway": "yes",
+    "website": "https://www.starbucks.in"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 13698456812,
+   "v": 1,
+   "ts": "2026-04-01T12:58:53Z",
+   "lat": 28.4675881,
+   "lon": 77.0814901,
+   "t": {
+    "addr:city": "Gurugram",
+    "addr:district": "Gurugram",
+    "addr:housenumber": "SG099A",
+    "addr:postcode": "122009",
+    "addr:street": "DLF Galleria",
+    "air_conditioning": "no",
+    "amenity": "fast_food",
+    "brand": "Wow! Momo",
+    "brand:wikidata": "Q8037446",
+    "cuisine": "momo",
+    "delivery": "yes",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "drive_through": "no",
+    "level": "0",
+    "mobile": "+919836198361;+919147116018",
+    "name": "Wow! Momo",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "outdoor_seating": "no",
+    "takeaway": "yes",
+    "website": "https://www.wowmomo.com/",
+    "website:menu": "https://restaurants.wowmomo.com/wow-momo-galleria-momo-restaurant-dlf-phase-4-gurugram-286767/Home?utm_source=locator&utm_medium=googleplaces"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 13698456813,
+   "v": 1,
+   "ts": "2026-04-01T12:58:53Z",
+   "lat": 28.4675733,
+   "lon": 77.0820987,
+   "t": {
+    "addr:city": "Gurugram",
+    "addr:district": "Gurugram",
+    "addr:postcode": "122009",
+    "addr:street": "DLF Galleria",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "bar": "no",
+    "brand": "Chaayos",
+    "brand:wikidata": "Q117235235",
+    "cuisine": "tea",
+    "delivery": "yes",
+    "email": "letstalk@chaayos.com",
+    "level": "0",
+    "name": "Chaayos",
+    "opening_hours": "24/7",
+    "outdoor_seating": "no",
+    "phone": "18001202424",
+    "takeaway": "yes",
+    "website": "https://chaayos.com"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 13698456817,
+   "v": 1,
+   "ts": "2026-04-01T12:58:53Z",
+   "lat": 28.4672518,
+   "lon": 77.0817998,
+   "t": {
+    "addr:city": "Gurugram",
+    "addr:district": "Gurugram",
+    "addr:housenumber": "SF-53-54",
+    "addr:postcode": "122009",
+    "addr:street": "DLF Galleria",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "bar": "no",
+    "branch": "Galleria Market",
+    "brand": "Third Wave Coffee Roasters",
+    "brand:wikidata": "Q137711794",
+    "cuisine": "coffee_shop",
+    "delivery": "yes",
+    "email": "galleriamrkt.gurugram@thirdwavecoffee.in",
+    "level": "1",
+    "mobile": "+917349757341",
+    "name": "Third Wave Coffee Roasters",
+    "opening_hours": "Mo-Su 08:00-00:00",
+    "takeaway": "yes",
+    "website": "https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-galleria-market-gurugram/"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 13843483199,
+   "v": 1,
+   "ts": "2026-05-18T07:15:16Z",
+   "lat": 28.4670721,
+   "lon": 77.0817489,
+   "t": {
+    "addr:city": "Gurugram",
+    "addr:district": "Gurugram",
+    "addr:full": "OMO, R-004, 2nd Floor, DLF, Galleria Market, DLF Phase IV, Sector 28, Gurugram, Haryana 122002, India",
+    "addr:housenumber": "R-004",
+    "addr:place": "Galleria Market",
+    "addr:postcode": "122002",
+    "addr:street": "Galleria Market",
+    "air_conditioning": "yes",
+    "alt_name": "OMO",
+    "amenity": "restaurant",
+    "bar": "no",
+    "cuisine": "european",
+    "delivery": "no",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "email": "community@brighthospitality.in;swati.sharma@brighthospitality.in",
+    "indoor_seating": "yes",
+    "level": "2",
+    "microbrewery": "no",
+    "mobile": "+918929093537;+918929093538",
+    "name": "OMO Soul Food Community",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "organic": "only",
+    "website": "https://omosoulfood.com",
+    "website:menu": "https://omosoulfood.com/pages/our-menu"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 14281518176,
+   "v": 1,
+   "ts": "2026-10-13T19:09:42Z",
+   "lat": 28.4675889,
+   "lon": 77.0817521,
+   "t": {
+    "addr:housenumber": "SG -045",
+    "addr:street": "DLF Galleria",
+    "amenity": "cafe",
+    "brand": "Barista",
+    "brand:wikidata": "Q644735",
+    "check_date": "2026-10-13",
+    "cuisine": "coffee_shop",
+    "name": "Barista",
+    "opening_hours": "24/7",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 14281518178,
+   "v": 1,
+   "ts": "2026-10-13T19:09:42Z",
+   "lat": 28.4675521,
+   "lon": 77.0813656,
+   "t": {
+    "addr:housenumber": "SG-103",
+    "addr:street": "DLF Galleria",
+    "amenity": "cafe",
+    "brand": "Costa",
+    "brand:wikidata": "Q608845",
+    "check_date": "2026-10-13",
+    "cuisine": "coffee_shop",
+    "name": "Costa",
+    "opening_hours": "24/7",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "n",
+   "id": 13238895997,
+   "v": 3,
+   "ts": "2026-01-20T06:36:36Z",
+   "lat": 28.4698378,
+   "lon": 77.0858667,
+   "t": {
+    "addr:city": "Gurgaon",
+    "addr:district": "Gurgaon",
+    "addr:housenumber": "17",
+    "addr:postcode": "122009",
+    "addr:street": "Inside Lotus Villas, DLF IV",
+    "amenity": "restaurant",
+    "cuisine": "mughlai;indian;north_indian",
+    "diet:chicken": "yes",
+    "diet:fish": "yes",
+    "diet:halal": "yes",
+    "diet:healthy": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Kashgar",
+    "opening_hours": "Mo-Su 11:00-22:30",
+    "phone": "+916230401233"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "w",
+   "id": 1433748812,
+   "v": 1,
+   "ts": "2025-09-28T13:15:19Z",
+   "lat": 28.4614764,
+   "lon": 77.0887215,
+   "t": {
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "contact:mobile": "+91-73997-99799",
+    "cuisine": "chinese;japanese;sushi",
+    "level": "0",
+    "name": "Oishii Wok",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "loc": "dlf-phase-4",
+   "ty": "w",
+   "id": 414381107,
+   "v": 9,
+   "ts": "2026-01-20T06:36:36Z",
+   "lat": 28.4698834,
+   "lon": 77.0858716,
+   "t": {
+    "addr:city": "Gurgaon",
+    "addr:district": "Gurgaon",
+    "addr:housenumber": "#17",
+    "addr:postcode": "122009",
+    "addr:street": "inside Lotus Villas",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "brand": "BraaiCraft",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/smokehousebybraaicraft",
+    "cuisine": "barbecue;south_african;german;argentinian;african;burger;sandwich;roasts;confit;asado",
+    "delivery": "yes",
+    "diet:chicken": "yes",
+    "diet:duck": "yes",
+    "diet:gluten_free": "yes",
+    "diet:healthy": "yes",
+    "diet:lactose_free": "yes",
+    "diet:lamb": "yes",
+    "diet:meat": "yes",
+    "diet:mediterranean": "yes",
+    "diet:non-vegetarian": "yes",
+    "diet:pork": "yes",
+    "email": "connect@smokehousebybraaicraft.com",
+    "name": "BraaiCraft Smokehouse",
+    "opening_hours": "Mo-Su 12:30-22:30",
+    "operator": "ELSH Ventures LLP",
+    "phone": "+919816461233",
+    "takeaway": "only",
+    "website": "https://www.smokehousebybraaicraft.com/",
+    "website:menu": "https://zomato.onelink.me/xqzv/8mc3g5p5"
+   }
+  },
+  {
+   "loc": "sohna-road",
+   "ty": "n",
+   "id": 6472488318,
+   "v": 1,
+   "ts": "2019-05-14T11:45:58Z",
+   "lat": 28.4063064,
+   "lon": 77.0448369,
+   "t": {
+    "addr:city": "Gurugram",
+    "addr:postcode": "122018",
+    "amenity": "restaurant",
+    "cuisine": "Multi_cuisine",
+    "name": "Nook",
+    "opening_hours": "Mo-Su 11:00-23:30",
+    "outdoor_seating": "yes"
+   }
+  },
+  {
+   "loc": "sohna-road",
+   "ty": "n",
+   "id": 6472488319,
+   "v": 4,
+   "ts": "2025-01-28T23:44:20Z",
+   "lat": 28.4061488,
+   "lon": 77.0451428,
+   "t": {
+    "addr:city": "Gurugram",
+    "addr:housenumber": "Vatika Business Park",
+    "addr:postcode": "122018",
+    "addr:street": "Sohna Road",
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:pa": "ਸਟਾਰਬਕਸ",
+    "brand:ur": "اسٹاربکس",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "en:Starbucks",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "name:pa": "ਸਟਾਰਬਕਸ",
+    "name:ur": "اسٹاربکس",
+    "official_name": "Starbucks Coffee",
+    "official_name:pa": "ਸਟਾਰਬਕਸ ਕੌਫੀ",
+    "official_name:ur": "اسٹاربکس کافی",
+    "outdoor_seating": "yes",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "sohna-road",
+   "ty": "n",
+   "id": 10593508500,
+   "v": 1,
+   "ts": "2023-01-30T07:58:15Z",
+   "lat": 28.4197953,
+   "lon": 77.0382615,
+   "t": {
+    "amenity": "cafe",
+    "brand": "Costa",
+    "brand:wikidata": "Q608845",
+    "cuisine": "coffee_shop",
+    "name": "Costa",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "sohna-road",
+   "ty": "n",
+   "id": 10593521398,
+   "v": 2,
+   "ts": "2025-01-28T23:44:20Z",
+   "lat": 28.4185669,
+   "lon": 77.0384745,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Domino's",
+    "brand:wikidata": "Q839466",
+    "cuisine": "pizza",
+    "name": "Domino's",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "sohna-road",
+   "ty": "n",
+   "id": 10594437383,
+   "v": 1,
+   "ts": "2023-01-30T16:23:56Z",
+   "lat": 28.4179932,
+   "lon": 77.0392764,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "McDonald's",
+    "brand:wikidata": "Q38076",
+    "cuisine": "burger",
+    "name": "McDonald's",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "sohna-road",
+   "ty": "n",
+   "id": 11834470061,
+   "v": 3,
+   "ts": "2026-07-25T03:36:56Z",
+   "lat": 28.4115593,
+   "lon": 77.0416411,
+   "t": {
+    "addr:city": "Gurugram",
+    "addr:district": "Gurugram",
+    "addr:postcode": "122001",
+    "addr:street": "Sohna Road, Sector 48",
+    "alt_name": "ShriRam Dhaba",
+    "amenity": "restaurant",
+    "check_date": "2026-07-25",
+    "cuisine": "indian",
+    "name": "Shri Ram Dhaba",
+    "opening_hours": "24/7",
+    "phone": "0124-4278885",
+    "website": "https://www.shriramdhaba.com"
+   }
+  },
+  {
+   "loc": "sohna-road",
+   "ty": "n",
+   "id": 9184257624,
+   "v": 2,
+   "ts": "2025-01-28T23:44:20Z",
+   "lat": 28.4204541,
+   "lon": 77.0502661,
+   "t": {
+    "alt_name": "Haldiram",
+    "amenity": "fast_food",
+    "brand": "Haldiram's",
+    "brand:wikidata": "Q17054442",
+    "cuisine": "indian",
+    "name": "Haldiram's",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "sohna-road",
+   "ty": "n",
+   "id": 14133355624,
+   "v": 1,
+   "ts": "2026-08-29T15:25:46Z",
+   "lat": 28.4198694,
+   "lon": 77.0518632,
+   "t": {
+    "addr:housenumber": "DG12",
+    "addr:street": "Rodeo Drive",
+    "amenity": "restaurant",
+    "check_date": "2026-08-28",
+    "cuisine": "Indian;mughlai",
+    "name": "Kulinary Kala",
+    "phone": "+91 98219 99982"
+   }
+  },
+  {
+   "loc": "sohna-road",
+   "ty": "n",
+   "id": 14135056534,
+   "v": 1,
+   "ts": "2026-08-30T14:39:24Z",
+   "lat": 28.4198694,
+   "lon": 77.0518632,
+   "t": {
+    "addr:housenumber": "DG12",
+    "addr:street": "Rodeo Drive",
+    "amenity": "restaurant",
+    "check_date": "2026-08-28",
+    "cuisine": "Indian;mughlai",
+    "name": "Kulinary Kala",
+    "phone": "+91 98219 99982"
+   }
+  },
+  {
+   "loc": "sector-76-noida",
+   "ty": "n",
+   "id": 5464299290,
+   "v": 2,
+   "ts": "2022-02-06T20:37:36Z",
+   "lat": 28.5723405,
+   "lon": 77.3886677,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "McDonald's",
+    "brand:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "brand:ur": "مکڈونلڈز",
+    "brand:wikidata": "Q38076",
+    "brand:wikipedia": "en:McDonald's",
+    "brand:wikipedia:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "brand:wikipedia:ur": "مکڈونلڈز",
+    "cuisine": "burger;sandwich",
+    "name": "McDonald's",
+    "name:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "name:ur": "مکڈونلڈز",
+    "operator": "Jubilant Foods"
+   }
+  },
+  {
+   "loc": "sector-76-noida",
+   "ty": "n",
+   "id": 5464308609,
+   "v": 2,
+   "ts": "2023-01-04T19:00:51Z",
+   "lat": 28.572364,
+   "lon": 77.3887355,
+   "t": {
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "cuisine": "coffee_shop",
+    "name": "Cafe Coffee Day",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "indirapuram",
+   "ty": "n",
+   "id": 11694575102,
+   "v": 3,
+   "ts": "2024-03-05T18:44:08Z",
+   "lat": 28.6376778,
+   "lon": 77.3604734,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Domino's",
+    "brand:wikidata": "Q839466",
+    "cuisine": "pizza",
+    "name": "Domino's",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "indirapuram",
+   "ty": "n",
+   "id": 11694640178,
+   "v": 2,
+   "ts": "2024-03-05T18:44:39Z",
+   "lat": 28.6383645,
+   "lon": 77.3607683,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "kebab",
+    "name": "Kamine kebabs"
+   }
+  },
+  {
+   "loc": "indirapuram",
+   "ty": "n",
+   "id": 11694837189,
+   "v": 1,
+   "ts": "2024-03-05T19:48:43Z",
+   "lat": 28.6376258,
+   "lon": 77.3604907,
+   "t": {
+    "amenity": "restaurant",
+    "brand": "Pizza Hut",
+    "brand:wikidata": "Q191615",
+    "cuisine": "pizza",
+    "name": "Pizza Hut"
+   }
+  },
+  {
+   "loc": "indirapuram",
+   "ty": "n",
+   "id": 3316236810,
+   "v": 3,
+   "ts": "2024-09-02T20:28:32Z",
+   "lat": 28.6396915,
+   "lon": 77.378216,
+   "t": {
+    "alt_name": "Haldiram",
+    "amenity": "fast_food",
+    "brand": "Haldiram's",
+    "brand:wikidata": "Q17054442",
+    "cuisine": "indian",
+    "name": "Haldiram's",
+    "operator": "Haldiram",
+    "smoking": "outside",
+    "takeaway": "yes",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "loc": "indirapuram",
+   "ty": "n",
+   "id": 5350562381,
+   "v": 2,
+   "ts": "2020-12-15T14:56:48Z",
+   "lat": 28.6396558,
+   "lon": 77.369791,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "diet:vegetarian": "yes",
+    "name": "Hira Sweets",
+    "smoking": "no",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "indirapuram",
+   "ty": "n",
+   "id": 5350562382,
+   "v": 1,
+   "ts": "2018-01-20T06:53:12Z",
+   "lat": 28.6397241,
+   "lon": 77.3696032,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "cafe",
+    "level": "1",
+    "name": "The Reader's Cafe",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "outdoor_seating": "no",
+    "smoking": "no"
+   }
+  },
+  {
+   "loc": "indirapuram",
+   "ty": "n",
+   "id": 6592733292,
+   "v": 1,
+   "ts": "2019-07-06T05:57:26Z",
+   "lat": 28.6295889,
+   "lon": 77.3763121,
+   "t": {
+    "addr:city": "noida",
+    "addr:housenumber": "h 73",
+    "addr:street": "noida",
+    "amenity": "restaurant",
+    "cuisine": "burger",
+    "name": "storypay",
+    "phone": "917503515256"
+   }
+  },
+  {
+   "loc": "indirapuram",
+   "ty": "n",
+   "id": 12190324359,
+   "v": 2,
+   "ts": "2026-06-19T10:29:42Z",
+   "lat": 28.6343435,
+   "lon": 77.3699915,
+   "t": {
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "brand": "Punjab Grill",
+    "brand:wikidata": "Q124374761",
+    "contact:mobile": "+91-93198-99144",
+    "cuisine": "north_indian",
+    "delivery": "yes",
+    "diet:lacto_vegetarian": "yes",
+    "diet:vegan": "yes",
+    "level": "2",
+    "name": "Punjab Grill",
+    "operator": "Lite Bite Foods Private Limited",
+    "outdoor_seating": "no",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "indirapuram",
+   "ty": "n",
+   "id": 13127532424,
+   "v": 1,
+   "ts": "2025-09-08T08:39:11Z",
+   "lat": 28.6489779,
+   "lon": 77.3676482,
+   "t": {
+    "amenity": "cafe",
+    "cuisine": "regional",
+    "name": "school cafe",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "loc": "indirapuram",
+   "ty": "n",
+   "id": 13305772276,
+   "v": 1,
+   "ts": "2025-11-15T04:44:45Z",
+   "lat": 28.6463778,
+   "lon": 77.36715,
+   "t": {
+    "addr:city": "Ghaziabad",
+    "addr:housenumber": "66",
+    "addr:place": "Shakti Khand 2",
+    "addr:postcode": "201014",
+    "addr:state": "UP",
+    "addr:suburb": "Indirapuram",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "brand": "Rom's Pizza",
+    "contact:mobile": "+91-9355-717-077;+91-96436-86921",
+    "cuisine": "pizza",
+    "level": "0",
+    "name": "Rom's Pizza",
+    "service:electricity": "yes",
+    "takeaway": "yes",
+    "toilets": "no",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "loc": "indirapuram",
+   "ty": "n",
+   "id": 13528305299,
+   "v": 2,
+   "ts": "2026-09-11T10:30:59Z",
+   "lat": 28.6464867,
+   "lon": 77.3663559,
+   "t": {
+    "addr:city": "Ghaziabad",
+    "addr:housenumber": "23",
+    "addr:place": "Shakti Khand 2",
+    "addr:postcode": "201014",
+    "addr:state": "UP",
+    "addr:suburb": "Indirapuram",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "image:menu": "47f159c2-b1cd-475c-83da-3dabc7c30896",
+    "indoor_seating": "yes",
+    "level": "0",
+    "name": "Caffyn",
+    "opening_hours": "12:30-22:30",
+    "outdoor_seating": "limited",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "loc": "indirapuram",
+   "ty": "n",
+   "id": 11697434107,
+   "v": 1,
+   "ts": "2024-03-06T13:35:44Z",
+   "lat": 28.6470923,
+   "lon": 77.3756407,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "McDonald's",
+    "brand:wikidata": "Q38076",
+    "cuisine": "burger",
+    "name": "McDonald's",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "indirapuram",
+   "ty": "n",
+   "id": 12584508375,
+   "v": 1,
+   "ts": "2025-02-13T07:35:32Z",
+   "lat": 28.647219,
+   "lon": 77.3717977,
+   "t": {
+    "addr:city": "ghaziabad",
+    "addr:district": "Ghaziabad",
+    "addr:housenumber": "165",
+    "addr:postcode": "201014",
+    "addr:street": "BN tripathi marg, shakti khand-2, Indrapuram",
+    "amenity": "restaurant",
+    "cuisine": "indian;chinese;coffee_shop;regional;chicken;sandwich;ice_cream",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "internet_access": "yes",
+    "name": "Captain's vintage restro and cafe",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "phone": "+91-8810555649",
+    "website": "https://www.instagram.com/captainsvintagerestrocafe6/"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 11111717277,
+   "v": 1,
+   "ts": "2023-08-13T12:46:02Z",
+   "lat": 18.5585132,
+   "lon": 73.7772183,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "McDonald's",
+    "brand:wikidata": "Q38076",
+    "cuisine": "burger",
+    "name": "McDonald's",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 11586139853,
+   "v": 1,
+   "ts": "2024-02-05T06:32:31Z",
+   "lat": 18.5536853,
+   "lon": 73.7795983,
+   "t": {
+    "addr:city": "Pune",
+    "addr:district": "Pune",
+    "addr:housenumber": "Shop No. 9-10, Athashri Society,",
+    "addr:postcode": "411045",
+    "addr:street": "Pan Card Club Rd",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "capacity": "200",
+    "cuisine": "pizza;coffee_shop;regional;burger;italian;sandwich;chicken;indian;asian",
+    "diet:meat": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Neighbourhud",
+    "phone": "90281 04800"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 3987038638,
+   "v": 4,
+   "ts": "2025-02-03T07:40:54Z",
+   "lat": 18.5523223,
+   "lon": 73.7931643,
+   "t": {
+    "addr:city": "Pune",
+    "addr:district": "Pashan",
+    "addr:postcode": "411021",
+    "addr:street": "Baner-Pashan Link Road",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop;sandwich;korean;burger;chicken",
+    "internet_access": "yes",
+    "internet_access:fee": "yes",
+    "name": "Pagdandi cafe",
+    "opening_hours": "Tu-Su 10:00-8:00",
+    "outdoor_seating": "yes",
+    "phone": "8788990609",
+    "website": "https://pagdandi.org/"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 5846549318,
+   "v": 1,
+   "ts": "2018-08-21T15:50:02Z",
+   "lat": 18.5523455,
+   "lon": 73.7938323,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Greedy Man's Pizzeria",
+    "name:mr": "ग्रीडी मॅन्स पिझ्झेरिया"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 10278470291,
+   "v": 4,
+   "ts": "2022-12-22T08:02:15Z",
+   "lat": 18.551853,
+   "lon": 73.7927181,
+   "t": {
+    "addr:postcode": "411045",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "bar": "no",
+    "branch": "बाणेर",
+    "brand": "Fish curry rice",
+    "capacity": "50",
+    "check_date": "2022-12-21",
+    "cuisine": "seafood",
+    "internet_access": "no",
+    "name": "Fish curry rice",
+    "name:en": "Fish curry rice",
+    "name:mr": "फिश करी राइस",
+    "opening_hours": "11:00-15:00,19:00-23:00",
+    "outdoor_seating": "no",
+    "phone": "+918446018133",
+    "source": "survey",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 11159366025,
+   "v": 2,
+   "ts": "2025-05-24T12:17:06Z",
+   "lat": 18.5576035,
+   "lon": 73.7937061,
+   "t": {
+    "amenity": "restaurant",
+    "contact:instagram": "marathacanteen",
+    "cuisine": "indian",
+    "name": "Maratha Canteen",
+    "name:en": "Maratha Canteen",
+    "name:mr": "मराठा कॅटीन"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 12484059101,
+   "v": 3,
+   "ts": "2025-01-28T07:54:18Z",
+   "lat": 18.5522362,
+   "lon": 73.7929231,
+   "t": {
+    "addr:city": "Pune",
+    "addr:district": "Pashan",
+    "addr:postcode": "411021",
+    "addr:street": "Baner-Pashan Link Road",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "cuisine": "pizza;coffee_shop;chinese",
+    "internet_access": "no",
+    "name": "Pan India Eatery",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "phone": "+91 74474 50011"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 12770255667,
+   "v": 1,
+   "ts": "2025-04-20T12:20:11Z",
+   "lat": 18.5581903,
+   "lon": 73.7927862,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "sandwich",
+    "name": "Classic Sandwich",
+    "name:en": "Classic Sandwich",
+    "name:mr": "क्लासिक सँडविच"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13598173712,
+   "v": 1,
+   "ts": "2026-02-25T13:58:19Z",
+   "lat": 18.558282,
+   "lon": 73.7926449,
+   "t": {
+    "amenity": "fast_food",
+    "contact:instagram": "lazzettifoods",
+    "cuisine": "kebab;momos",
+    "name": "Lazzetti",
+    "name:en": "Lazzetti",
+    "name:mr": "लज्जेटी"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13762832063,
+   "v": 1,
+   "ts": "2026-04-26T08:29:18Z",
+   "lat": 18.5587344,
+   "lon": 73.7913204,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "name": "Ganesh Bhel",
+    "name:en": "Ganesh Bhel",
+    "name:mr": "गणेश भेळ"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13762832064,
+   "v": 1,
+   "ts": "2026-04-26T08:29:18Z",
+   "lat": 18.5587002,
+   "lon": 73.7913934,
+   "t": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Kiosk Kaffee",
+    "name:en": "Kiosk Kaffee",
+    "name:mr": "किओस्क काफे"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 2323358533,
+   "v": 1,
+   "ts": "2013-05-28T17:59:07Z",
+   "lat": 18.5617981,
+   "lon": 73.7835145,
+   "t": {
+    "addr:city": "Baner",
+    "addr:postcode": "411045",
+    "addr:street": "Baner Road",
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Do Say Idlicious"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 9148283235,
+   "v": 1,
+   "ts": "2021-10-05T12:25:59Z",
+   "lat": 18.5600932,
+   "lon": 73.7826479,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "sandwich",
+    "name": "The Sandwich Bar"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 9348595002,
+   "v": 4,
+   "ts": "2026-05-06T04:15:49Z",
+   "lat": 18.5659175,
+   "lon": 73.7762913,
+   "t": {
+    "addr:city": "Pune",
+    "addr:postcode": "411045",
+    "addr:street": "Balewadi High Street",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "contact:facebook": "https://www.facebook.com/theoldmansion.pune/",
+    "contact:instagram": "https://www.instagram.com/the_old_mansion/",
+    "cuisine": "indian;asian;western",
+    "delivery": "yes",
+    "delivery:partner": "Swiggy;Zomato",
+    "name": "The Old Mansion",
+    "name:mr": "द ओल्ड मॅन्शन",
+    "opening_hours": "Mo-Su 12:00-24:00",
+    "outdoor_seating": "yes",
+    "phone": "+918010908457",
+    "reservation": "accepted",
+    "takeaway": "yes",
+    "website": "https://casdis.co.in/chat/oldmansion"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 10686342276,
+   "v": 1,
+   "ts": "2023-02-22T16:57:09Z",
+   "lat": 18.5597322,
+   "lon": 73.7811959,
+   "t": {
+    "addr:city": "Pune",
+    "addr:housenumber": "Caffee Delicioso, Pride Valencia Apartment,",
+    "addr:postcode": "411045",
+    "addr:street": "Pancard Club Road, Baner",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop;ice_cream;chocolate",
+    "delivery": "yes",
+    "name": "Caffee Delicioso",
+    "opening_hours": "24/7",
+    "outdoor_seating": "yes",
+    "phone": "+917507657070"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 12871485519,
+   "v": 1,
+   "ts": "2025-05-28T17:31:23Z",
+   "lat": 18.5644836,
+   "lon": 73.7831652,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "chinese;indian",
+    "name": "Signature Bar and Restaurant",
+    "name:en": "Signature Bar and Restaurant"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13598173617,
+   "v": 1,
+   "ts": "2026-02-25T13:58:19Z",
+   "lat": 18.5643264,
+   "lon": 73.7786403,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "diet:vegetarian": "yes",
+    "name": "Indian Darbaar Pure Veg",
+    "name:en": "Indian Darbaar Pure Veg",
+    "name:mr": "इंडीयन दरबार प्युअर व्हेज"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13767096738,
+   "v": 1,
+   "ts": "2026-04-27T13:48:40Z",
+   "lat": 18.5623729,
+   "lon": 73.7837627,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "mobile": "+91 93563 26855",
+    "name": "Mathurawala",
+    "name:en": "Mathurawala",
+    "name:hi": "मथुरावाला",
+    "name:mr": "मथुरावाला"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13767535920,
+   "v": 1,
+   "ts": "2026-04-27T16:45:30Z",
+   "lat": 18.5618175,
+   "lon": 73.7841973,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "name": "Trimurti Wadewale",
+    "name:en": "Trimurti Wadewale",
+    "name:mr": "त्रिमूर्ती वडेवाले"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13920500459,
+   "v": 1,
+   "ts": "2026-06-08T15:27:57Z",
+   "lat": 18.5632124,
+   "lon": 73.7769299,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Grove Pizzeria",
+    "name:en": "Grove Pizzeria",
+    "name:mr": "ग्रोव्ह पिझ्झेरीया"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13920500460,
+   "v": 1,
+   "ts": "2026-06-08T15:27:57Z",
+   "lat": 18.5630875,
+   "lon": 73.7769294,
+   "t": {
+    "amenity": "fast_food",
+    "contact:instagram": "layers.pune",
+    "cuisine": "sandwich",
+    "name": "Layers",
+    "name:en": "Layers"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 2384119753,
+   "v": 4,
+   "ts": "2026-02-25T13:58:19Z",
+   "lat": 18.5596449,
+   "lon": 73.7900382,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Hotel Nilayam Family Restaurant",
+    "name:en": "Hotel Nilayam Family Restaurant",
+    "name:mr": "होटल निलायम फॅमिली रेस्टॉरंट"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 11111717291,
+   "v": 3,
+   "ts": "2026-04-26T08:29:18Z",
+   "lat": 18.5613095,
+   "lon": 73.7865224,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Surve's",
+    "name:en": "Surve's",
+    "name:mr": "सुर्वेज"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 11245210010,
+   "v": 2,
+   "ts": "2026-04-26T08:29:18Z",
+   "lat": 18.561303,
+   "lon": 73.7866211,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "Chinese Wok"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13762876231,
+   "v": 1,
+   "ts": "2026-04-26T08:29:18Z",
+   "lat": 18.5611617,
+   "lon": 73.7879274,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "burger",
+    "name": "Burger Singh",
+    "name:en": "Burger Singh",
+    "name:mr": "बर्गर सिंग"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13762876299,
+   "v": 1,
+   "ts": "2026-04-26T08:29:18Z",
+   "lat": 18.5612864,
+   "lon": 73.7860216,
+   "t": {
+    "amenity": "cafe",
+    "cuisine": "tea",
+    "name": "Golden",
+    "name:en": "Golden",
+    "name:mr": "गोल्डन"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13762876300,
+   "v": 1,
+   "ts": "2026-04-26T08:29:18Z",
+   "lat": 18.5612824,
+   "lon": 73.7860515,
+   "t": {
+    "amenity": "cafe",
+    "cuisine": "tea",
+    "name": "Indorilal",
+    "name:en": "Indorilal",
+    "name:mr": "इंदौरीलाल"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13762876304,
+   "v": 1,
+   "ts": "2026-04-26T08:29:18Z",
+   "lat": 18.561708,
+   "lon": 73.7858521,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Spice It Up",
+    "name:en": "Spice It Up",
+    "name:mr": "स्पाईस ईट अप"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13762876320,
+   "v": 1,
+   "ts": "2026-04-26T08:29:18Z",
+   "lat": 18.5618371,
+   "lon": 73.7850837,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Circle of Crust",
+    "name:en": "Circle of Crust",
+    "name:mr": "सर्कल ऑफ क्रस्ट"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13762876327,
+   "v": 1,
+   "ts": "2026-04-26T08:29:18Z",
+   "lat": 18.5614844,
+   "lon": 73.785045,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Kaveri Veg Maharashtrian Thali",
+    "name:en": "Kaveri Veg Maharashtrian Thali",
+    "name:mr": "कावेरी व्हेज महाराष्टीयन थाळी"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "n",
+   "id": 13920500332,
+   "v": 1,
+   "ts": "2026-06-08T15:27:57Z",
+   "lat": 18.561265,
+   "lon": 73.7863446,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "mobile": "+91 83808 78666",
+    "name": "Hyderabadi Laziz",
+    "name:en": "Hyderabadi Laziz",
+    "takeaway": "only"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "w",
+   "id": 709192752,
+   "v": 2,
+   "ts": "2024-02-06T02:04:18Z",
+   "lat": 18.5657124,
+   "lon": 73.7762234,
+   "t": {
+    "addr:city": "Pune",
+    "addr:postcode": "411045",
+    "addr:street": "Balewadi High Street",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "italian;french",
+    "delivery": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "pablo's pizza",
+    "opening_hours": "Mo-Su 08:00-22:00"
+   }
+  },
+  {
+   "loc": "baner",
+   "ty": "w",
+   "id": 1389359452,
+   "v": 1,
+   "ts": "2025-05-24T19:12:46Z",
+   "lat": 18.5670233,
+   "lon": 73.7763272,
+   "t": {
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "indian",
+    "name": "Hotel Chul Mutton",
+    "name:en": "Hotel Chul Mutton",
+    "name:mr": "हॉटेल चुल मटण",
+    "outdoor_seating": "yes"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 5256255286,
+   "v": 1,
+   "ts": "2017-11-30T17:22:31Z",
+   "lat": 18.5867371,
+   "lon": 73.7379157,
+   "t": {
+    "addr:city": "Pune",
+    "addr:postcode": "411057",
+    "amenity": "cafe",
+    "cuisine": "regional",
+    "name": "Symbiosis International",
+    "outdoor_seating": "yes"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 6501779297,
+   "v": 2,
+   "ts": "2022-12-16T05:13:47Z",
+   "lat": 18.5868697,
+   "lon": 73.7339916,
+   "t": {
+    "amenity": "cafe",
+    "brand": "Chai Point",
+    "brand:wikidata": "Q28173415",
+    "cuisine": "coffee_shop",
+    "name": "Chai Point",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 6501779300,
+   "v": 1,
+   "ts": "2019-05-26T10:20:05Z",
+   "lat": 18.5880227,
+   "lon": 73.7350591,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "pizza",
+    "name": "Mojo Pizza"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 10725363173,
+   "v": 4,
+   "ts": "2024-01-15T10:20:15Z",
+   "lat": 18.584581,
+   "lon": 73.7311004,
+   "t": {
+    "addr:city": "Pune",
+    "addr:postcode": "411057",
+    "addr:street": "Maan road, Hinjewadi",
+    "amenity": "restaurant",
+    "check_date": "2024-01-15",
+    "cuisine": "regional",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Gavkari",
+    "name:en": "Gavkari",
+    "name:mr": "गावकरी"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 10807006340,
+   "v": 1,
+   "ts": "2023-04-13T08:49:16Z",
+   "lat": 18.5847052,
+   "lon": 73.7312659,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Hotel Gaonkari"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 5784324238,
+   "v": 2,
+   "ts": "2023-08-15T18:15:43Z",
+   "lat": 18.5901739,
+   "lon": 73.7481642,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Domino's",
+    "brand:wikidata": "Q839466",
+    "cuisine": "pizza",
+    "name": "Domino's",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 10159016972,
+   "v": 3,
+   "ts": "2023-07-18T22:28:24Z",
+   "lat": 18.5909457,
+   "lon": 73.7478906,
+   "t": {
+    "alt_name": "Kentucky Fried Chicken",
+    "alt_name:en": "Kentucky Fried Chicken",
+    "alt_name:hi": "केंटुकी फ्राइड चिकन",
+    "alt_name:pa": "ਕੈਂਟੁਕੀ ਫ੍ਰਾਈਡ ਚਿਕਨ",
+    "alt_name:pnb": "کینٹکی فرائیڈ چکن",
+    "alt_name:ur": "کینٹکی فرائیڈ چکن",
+    "amenity": "fast_food",
+    "brand": "KFC",
+    "brand:en": "KFC",
+    "brand:hi": "केएफसी",
+    "brand:pa": "ਕੇਐਫਸੀ",
+    "brand:pnb": "کے ایف سی",
+    "brand:ur": "کے ایف سی",
+    "brand:wikidata": "Q524757",
+    "cuisine": "chicken",
+    "name": "KFC",
+    "name:en": "KFC",
+    "name:hi": "केएफसी",
+    "name:pa": "ਕੇਐਫਸੀ",
+    "name:pnb": "کے ایف سی",
+    "name:ur": "کے ایف سی",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 10719692405,
+   "v": 2,
+   "ts": "2023-07-06T11:55:39Z",
+   "lat": 18.5904029,
+   "lon": 73.7456214,
+   "t": {
+    "amenity": "restaurant",
+    "check_date": "2023-07-06",
+    "cuisine": "bar;indian",
+    "name": "Kiro",
+    "name:en": "Kiro",
+    "name:mr": "कीरो"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 11117347766,
+   "v": 1,
+   "ts": "2023-08-15T18:15:43Z",
+   "lat": 18.5904741,
+   "lon": 73.7482568,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Burger King",
+    "brand:wikidata": "Q177054",
+    "cuisine": "burger",
+    "name": "Burger King",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 13582741398,
+   "v": 1,
+   "ts": "2026-02-19T19:17:16Z",
+   "lat": 18.5903325,
+   "lon": 73.7481265,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Circle of Crust",
+    "name:en": "Circle of Crust"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 13852176744,
+   "v": 1,
+   "ts": "2026-05-20T10:42:41Z",
+   "lat": 18.5897091,
+   "lon": 73.7385527,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "pizza",
+    "name": "Mojo Pizza",
+    "name:en": "Mojo Pizza",
+    "name:mr": "मोजो पिझ्झा"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 13852176745,
+   "v": 1,
+   "ts": "2026-05-20T10:42:41Z",
+   "lat": 18.5896838,
+   "lon": 73.7385497,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "name": "Box8",
+    "name:en": "Box8"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 13852176751,
+   "v": 1,
+   "ts": "2026-05-20T10:42:41Z",
+   "lat": 18.5889942,
+   "lon": 73.73872,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "mobile": "+91 91759 10910;+91 95957 13666",
+    "name": "Mahesh Andhra Mess",
+    "name:en": "Mahesh Andhra Mess",
+    "name:mr": "महेश आंध्रा मेस"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 13852176758,
+   "v": 1,
+   "ts": "2026-05-20T10:42:41Z",
+   "lat": 18.588676,
+   "lon": 73.7387105,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "juice",
+    "name": "Jai Shri Ram Juice and Fruits Center",
+    "name:en": "Jai Shri Ram Juice and Fruits Center",
+    "name:mr": "जय श्री राम ज्यूस अँड फ्रुट्स सेंटर"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 13852176766,
+   "v": 1,
+   "ts": "2026-05-20T10:42:41Z",
+   "lat": 18.5884224,
+   "lon": 73.7386452,
+   "t": {
+    "air_conditioning": "no",
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Chamunda Purohit Dining Hall",
+    "name:en": "Chamunda Purohit Dining Hall",
+    "name:mr": "चामुण्डा पुरोहीत डायनिंग हॉल"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 13852176768,
+   "v": 1,
+   "ts": "2026-05-20T10:42:41Z",
+   "lat": 18.5883386,
+   "lon": 73.7386287,
+   "t": {
+    "air_conditioning": "no",
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "mobile": "+91 95852 51141",
+    "name": "Tamil Nadu Restaurant",
+    "name:en": "Tamil Nadu Restaurant",
+    "name:mr": "तामिल नाडु रेस्टॉरंट"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 13852176769,
+   "v": 1,
+   "ts": "2026-05-20T10:42:41Z",
+   "lat": 18.58829,
+   "lon": 73.7386175,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "mobile": "+91 73502 00023",
+    "name": "Apna Indore",
+    "name:en": "Apna Indore",
+    "name:hi": "अपना इंदौर",
+    "name:mr": "अपना इंदौर"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 13852176782,
+   "v": 1,
+   "ts": "2026-05-20T10:42:41Z",
+   "lat": 18.5882575,
+   "lon": 73.7386046,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "juice",
+    "name": "Navnath Sugarcane Juice Bar",
+    "name:en": "Navnath Sugarcane Juice Bar",
+    "name:mr": "नवनाथ रसवंती गृह"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 13852176783,
+   "v": 1,
+   "ts": "2026-05-20T10:42:41Z",
+   "lat": 18.5882213,
+   "lon": 73.7385993,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "juice",
+    "name": "Dilvar Juice Center",
+    "name:en": "Dilvar Juice Center",
+    "name:mr": "दिलवार ज्युस सेंटर"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 1624135303,
+   "v": 4,
+   "ts": "2022-02-06T20:37:36Z",
+   "lat": 18.5938762,
+   "lon": 73.7356779,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "McDonald's",
+    "brand:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "brand:ur": "مکڈونلڈز",
+    "brand:wikidata": "Q38076",
+    "brand:wikipedia": "en:McDonald's",
+    "brand:wikipedia:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "brand:wikipedia:ur": "مکڈونلڈز",
+    "cuisine": "burger",
+    "name": "McDonald's",
+    "name:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "name:ur": "مکڈونلڈز",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 2145288004,
+   "v": 1,
+   "ts": "2013-02-07T12:48:11Z",
+   "lat": 18.5940851,
+   "lon": 73.7341604,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Indian In A Box"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 2646072235,
+   "v": 2,
+   "ts": "2014-03-04T19:03:47Z",
+   "lat": 18.5941458,
+   "lon": 73.7333771,
+   "t": {
+    "addr:postcode": "411057",
+    "amenity": "restaurant",
+    "capacity": "50",
+    "cuisine": "indian",
+    "name": "Ghar Kaa Khana",
+    "opening_hours": "10:00-23:30"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 13907256038,
+   "v": 1,
+   "ts": "2026-06-03T13:35:30Z",
+   "lat": 18.5950413,
+   "lon": 73.728837,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Kolhapuri Khanaval Tambda Pandhra Rassa",
+    "name:en": "Kolhapuri Khanaval Tambda Pandhra Rassa",
+    "name:mr": "कोल्हापुरी खानावळ तांबडा पांढरा रस्सा"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 13907256039,
+   "v": 1,
+   "ts": "2026-06-03T13:35:30Z",
+   "lat": 18.5951005,
+   "lon": 73.7288383,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "SRK Hyderabadi Dum Biryani Restaurant",
+    "name:en": "SRK Hyderabadi Dum Biryani Restaurant"
+   }
+  },
+  {
+   "loc": "hinjawadi",
+   "ty": "n",
+   "id": 11162472127,
+   "v": 2,
+   "ts": "2023-09-03T22:41:16Z",
+   "lat": 18.603292,
+   "lon": 73.7457164,
+   "t": {
+    "addr:city": "Pune",
+    "addr:district": "Maharashtra",
+    "addr:housenumber": "2",
+    "addr:postcode": "411057",
+    "addr:street": "Bhumkar Das Gugre Road",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "check_date": "2023-09-02",
+    "contact:facebook": "gravityrestobarpune",
+    "contact:instagram": "gravityrestobarpune",
+    "contact:linkedin": "gravityrestobar",
+    "contact:pinterest": "gravityrestobar",
+    "contact:twitter": "gravityrestobar",
+    "contact:youtube": "GravityRestoBar",
+    "cuisine": "indian;chinese;seafood;italian",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Gravity Family Resto Bar",
+    "opening_hours": "Mo-Su 11:00-01:30",
+    "outdoor_seating": "yes",
+    "phone": "+91 915 6451606",
+    "website": "https://gravityrestobar.com/"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 1563323284,
+   "v": 4,
+   "ts": "2022-03-09T12:34:40Z",
+   "lat": 18.4965595,
+   "lon": 73.802295,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Punjab Canteen"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 2566241277,
+   "v": 2,
+   "ts": "2024-05-18T18:25:30Z",
+   "lat": 18.5023108,
+   "lon": 73.8050581,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Rana",
+    "name:mr": "वेदांत"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 13508178527,
+   "v": 1,
+   "ts": "2026-01-29T04:58:08Z",
+   "lat": 18.5031204,
+   "lon": 73.7967836,
+   "t": {
+    "addr:city": "Pune",
+    "addr:district": "Kothrud",
+    "addr:housenumber": "Dp road",
+    "addr:street": "Guruganesh Nagar",
+    "amenity": "fast_food",
+    "cuisine": "pani_puri",
+    "diet:vegetarian": "yes",
+    "drive_through": "yes",
+    "name": "Ganesh Pani Puri",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "operator": "Ganesh"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 2192111448,
+   "v": 3,
+   "ts": "2018-08-07T18:12:28Z",
+   "lat": 18.501756,
+   "lon": 73.8105515,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Greenfood",
+    "name:mr": "ग्रीनफूड"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 2206571165,
+   "v": 3,
+   "ts": "2026-03-15T04:25:15Z",
+   "lat": 18.4987975,
+   "lon": 73.8132784,
+   "t": {
+    "amenity": "restaurant",
+    "check_date": "2026-03-15",
+    "cuisine": "pizza",
+    "name": "Smokin' Joe's",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "takeaway": "yes",
+    "website": "https://www.smokinjoespizza.com/"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 2561173076,
+   "v": 7,
+   "ts": "2026-03-15T04:23:37Z",
+   "lat": 18.502359,
+   "lon": 73.8154137,
+   "t": {
+    "addr:city": "Pune",
+    "addr:housenumber": "147/8",
+    "addr:postcode": "411038",
+    "addr:street": "Karve Road",
+    "amenity": "fast_food",
+    "brand": "Domino's",
+    "brand:ks": "ڈومینوز",
+    "brand:pa": "ਡੋਮੀਨੋਜ਼",
+    "brand:ur": "ڈومینوز",
+    "brand:wikidata": "Q839466",
+    "brand:wikipedia": "en:Domino's Pizza",
+    "check_date": "2026-03-15",
+    "cuisine": "pizza",
+    "name": "Domino's",
+    "name:ks": "ڈومینوز",
+    "name:pa": "ਡੋਮੀਨੋਜ਼",
+    "name:ur": "ڈومینوز",
+    "opening_hours": "Mo-Su 11:00-03:00",
+    "outdoor_seating": "no",
+    "phone": "18602100000",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 2561173086,
+   "v": 1,
+   "ts": "2013-12-02T12:41:15Z",
+   "lat": 18.4981982,
+   "lon": 73.8139826,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Konkan Express",
+    "name:mr": "कोकण एक्स्प्रेस"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 2561173094,
+   "v": 2,
+   "ts": "2019-01-04T14:22:58Z",
+   "lat": 18.5024496,
+   "lon": 73.8161157,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Sheetal",
+    "name:mr": "शीतल"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 5815976626,
+   "v": 2,
+   "ts": "2026-03-15T04:23:37Z",
+   "lat": 18.5019711,
+   "lon": 73.8147421,
+   "t": {
+    "amenity": "restaurant",
+    "check_date": "2026-03-15",
+    "cuisine": "italian",
+    "name": "La Gustosa",
+    "name:mr": "ला गुस्तोसा"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 6183911090,
+   "v": 2,
+   "ts": "2026-03-15T04:24:08Z",
+   "lat": 18.5023698,
+   "lon": 73.8156651,
+   "t": {
+    "amenity": "fast_food",
+    "check_date": "2026-03-15",
+    "cuisine": "donut",
+    "name": "Mad Over Donuts",
+    "name:mr": "मॅड ओव्हर डोनट्स"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 14404629636,
+   "v": 1,
+   "ts": "2026-11-22T01:52:20Z",
+   "lat": 18.5056436,
+   "lon": 73.814704,
+   "t": {
+    "addr:city": "Pune",
+    "addr:district": "Pune",
+    "addr:postcode": "411038",
+    "addr:street": "Pu. Bha. Bhave Path",
+    "amenity": "cafe",
+    "cuisine": "japanese;western;asian",
+    "name": "Munch Rush",
+    "opening_hours": "12:30-22:45",
+    "phone": "+917821947840"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 2420756047,
+   "v": 4,
+   "ts": "2022-02-06T20:37:36Z",
+   "lat": 18.5081003,
+   "lon": 73.7965181,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "McDonald's",
+    "brand:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "brand:ur": "مکڈونلڈز",
+    "brand:wikidata": "Q38076",
+    "brand:wikipedia": "en:McDonald's",
+    "brand:wikipedia:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "brand:wikipedia:ur": "مکڈونلڈز",
+    "cuisine": "burger",
+    "name": "McDonald's",
+    "name:mr": "मॅकडॉनल्ड्स",
+    "name:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "name:ur": "مکڈونلڈز",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 9128906269,
+   "v": 2,
+   "ts": "2026-05-05T05:03:18Z",
+   "lat": 18.5084498,
+   "lon": 73.795336,
+   "t": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "cuisine": "coffee_shop",
+    "name": "Cafe Coffee Day",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 11259029337,
+   "v": 1,
+   "ts": "2023-10-13T04:38:10Z",
+   "lat": 18.5080757,
+   "lon": 73.7951174,
+   "t": {
+    "addr:city": "Pune",
+    "addr:district": "Pune",
+    "addr:housenumber": "Shivam Arcade",
+    "addr:postcode": "411038",
+    "addr:street": "Paud Road",
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Shri Krushnai  Hotel",
+    "opening_hours": "Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 11700234650,
+   "v": 1,
+   "ts": "2024-03-07T10:26:30Z",
+   "lat": 18.5074609,
+   "lon": 73.7983162,
+   "t": {
+    "addr:city": "Pune",
+    "addr:district": "Pune",
+    "addr:postcode": "411029",
+    "addr:street": "Paud Road",
+    "amenity": "restaurant",
+    "cuisine": "maharashtrian",
+    "diet:vegetarian": "yes",
+    "name": "Sudamyache Pohe"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 11700285796,
+   "v": 2,
+   "ts": "2024-03-23T14:59:38Z",
+   "lat": 18.5073795,
+   "lon": 73.7985657,
+   "t": {
+    "addr:city": "Pune",
+    "addr:district": "Pune",
+    "addr:postcode": "411029",
+    "addr:street": "Paud Road",
+    "amenity": "restaurant",
+    "cuisine": "maharashtrian;south_indian",
+    "diet:vegetarian": "yes",
+    "name": "Anand Snacks Centre"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 13321772577,
+   "v": 1,
+   "ts": "2025-11-21T11:20:26Z",
+   "lat": 18.5080952,
+   "lon": 73.7947308,
+   "t": {
+    "addr:city": "Pune",
+    "addr:district": "Pune",
+    "addr:postcode": "411038",
+    "addr:street": "Paud Road",
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "diet:vegetarian": "yes",
+    "drive_through": "no",
+    "name": "Ganesh Bhel",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "operator": "Swapnilkatore"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 2784700384,
+   "v": 1,
+   "ts": "2014-04-12T03:07:09Z",
+   "lat": 18.50746,
+   "lon": 73.8083522,
+   "t": {
+    "addr:city": "Pune",
+    "addr:postcode": "411038",
+    "addr:street": "Paud Road",
+    "amenity": "restaurant",
+    "capacity": "50",
+    "cuisine": "regional",
+    "name": "Samarath Hotel",
+    "smoking": "no"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 2784700927,
+   "v": 2,
+   "ts": "2014-04-12T05:33:43Z",
+   "lat": 18.5103419,
+   "lon": 73.8164334,
+   "t": {
+    "addr:city": "Pune",
+    "addr:postcode": "411038",
+    "addr:street": "Paud Road",
+    "amenity": "restaurant",
+    "capacity": "50",
+    "cuisine": "burger",
+    "name": "Royal Only Chicken",
+    "smoking": "no"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 2785784969,
+   "v": 2,
+   "ts": "2022-10-12T14:53:46Z",
+   "lat": 18.5137007,
+   "lon": 73.8155415,
+   "t": {
+    "addr:city": "Rambaug Colony, Kothrud, Pune - 411038",
+    "addr:street": "MIT College Road",
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "cuisine": "coffee_shop",
+    "internet_access": "yes",
+    "name": "Cafe Coffee Day",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 2785802454,
+   "v": 1,
+   "ts": "2014-04-12T16:31:56Z",
+   "lat": 18.5155055,
+   "lon": 73.8155019,
+   "t": {
+    "amenity": "cafe",
+    "cuisine": "regional",
+    "internet_access": "no",
+    "name": "cafe durga",
+    "smoking": "outside"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 2860338155,
+   "v": 3,
+   "ts": "2024-10-13T09:27:45Z",
+   "lat": 18.510171,
+   "lon": 73.8159984,
+   "t": {
+    "addr:city": "Pune",
+    "addr:postcode": "411038",
+    "addr:street": "Opposite MSEB office, Paud Road",
+    "amenity": "restaurant",
+    "capacity": "25",
+    "cuisine": "regional;arab",
+    "name": "Zanbaqq",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "phone": "+918856850050",
+    "smoking": "no"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 4351483520,
+   "v": 3,
+   "ts": "2026-03-10T10:54:00Z",
+   "lat": 18.5103602,
+   "lon": 73.8157272,
+   "t": {
+    "addr:city": "Pune",
+    "addr:postcode": "411038",
+    "addr:street": "Rambaug Colony Road",
+    "amenity": "restaurant",
+    "cuisine": "maharashtrian;konkani",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Majghar"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 6167600876,
+   "v": 1,
+   "ts": "2018-12-28T06:50:56Z",
+   "lat": 18.5147195,
+   "lon": 73.8154745,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "french_fries",
+    "name": "The J"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 10241751327,
+   "v": 1,
+   "ts": "2022-12-06T07:35:00Z",
+   "lat": 18.5110698,
+   "lon": 73.815449,
+   "t": {
+    "addr:city": "Pune",
+    "addr:postcode": "411038",
+    "addr:street": "Rambaug Colony Road",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "It's Street Coffee"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 10241751329,
+   "v": 1,
+   "ts": "2022-12-06T07:35:00Z",
+   "lat": 18.5107939,
+   "lon": 73.8156124,
+   "t": {
+    "addr:city": "Pune",
+    "addr:postcode": "411038",
+    "addr:street": "Vishwashanti Marg",
+    "amenity": "fast_food",
+    "cuisine": "juice",
+    "name": "Farmberry Fuzznn"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "n",
+   "id": 11581224950,
+   "v": 1,
+   "ts": "2024-02-03T05:27:17Z",
+   "lat": 18.5124738,
+   "lon": 73.8089403,
+   "t": {
+    "addr:city": "Pune",
+    "addr:district": "Pune",
+    "addr:postcode": "411038",
+    "addr:street": "Rambaug Colony Road",
+    "amenity": "cafe",
+    "cuisine": "cake;dessert;donut",
+    "internet_access": "no",
+    "name": "Crown Bakery",
+    "opening_hours": "Mo-Su 09:00-21:00"
+   }
+  },
+  {
+   "loc": "kothrud",
+   "ty": "w",
+   "id": 359991973,
+   "v": 2,
+   "ts": "2018-11-24T15:04:37Z",
+   "lat": 18.512155,
+   "lon": 73.8146894,
+   "t": {
+    "addr:city": "Rambaug Colony, Kothrud, Pune",
+    "addr:housenumber": "121-122",
+    "addr:postcode": "411038",
+    "addr:street": "Vishwashanti Marg",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "indian;italian;american;fast_food;chinese",
+    "delivery": "yes",
+    "name": "Wood Fire Grill",
+    "opening_hours": "Mo-Su 11:30-23:30",
+    "outdoor_seating": "yes",
+    "smoking": "isolated",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 1985561846,
+   "v": 1,
+   "ts": "2012-10-27T11:35:03Z",
+   "lat": 17.4409145,
+   "lon": 78.360695,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "internet_access": "no",
+    "name": "Udupi Uphar",
+    "smoking": "no",
+    "stars": "5",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 2093444964,
+   "v": 3,
+   "ts": "2025-05-15T12:06:43Z",
+   "lat": 17.441271,
+   "lon": 78.358934,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Domino's",
+    "brand:ks": "ڈومینوز",
+    "brand:pa": "ਡੋਮੀਨੋਜ਼",
+    "brand:ur": "ڈومینوز",
+    "brand:wikidata": "Q839466",
+    "brand:wikipedia": "en:Domino's Pizza",
+    "cuisine": "pizza",
+    "name": "Domino's",
+    "name:ks": "ڈومینوز",
+    "name:pa": "ਡੋਮੀਨੋਜ਼",
+    "name:ur": "ڈومینوز",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 2550415995,
+   "v": 2,
+   "ts": "2015-05-22T04:48:32Z",
+   "lat": 17.4419399,
+   "lon": 78.359374,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Manpasand Veg restaurant"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 2957337541,
+   "v": 2,
+   "ts": "2015-05-22T04:48:19Z",
+   "lat": 17.4411629,
+   "lon": 78.3603222,
+   "t": {
+    "addr:city": "Hyderabad",
+    "addr:postcode": "500032",
+    "addr:street": "Old Bombay Road",
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Cafe Nandini",
+    "smoking": "no",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 3382720701,
+   "v": 7,
+   "ts": "2025-05-15T12:06:43Z",
+   "lat": 17.4427741,
+   "lon": 78.3572702,
+   "t": {
+    "addr:city": "Hyderabad",
+    "addr:postcode": "500032",
+    "addr:street": "Indra Nagar Colony, Gachibowlo",
+    "alt_name": "Kentucky Fried Chicken",
+    "alt_name:en": "Kentucky Fried Chicken",
+    "alt_name:hi": "केंटुकी फ्राइड चिकन",
+    "alt_name:pa": "ਕੈਂਟੁਕੀ ਫ੍ਰਾਈਡ ਚਿਕਨ",
+    "alt_name:pnb": "کینٹکی فرائیڈ چکن",
+    "alt_name:ur": "کینٹکی فرائیڈ چکن",
+    "amenity": "fast_food",
+    "brand": "KFC",
+    "brand:en": "KFC",
+    "brand:hi": "केएफसी",
+    "brand:pa": "ਕੇਐਫਸੀ",
+    "brand:pnb": "کے ایف سی",
+    "brand:ur": "کے ایف سی",
+    "brand:wikidata": "Q524757",
+    "brand:wikipedia": "en:KFC",
+    "brand:wikipedia:pa": "ਕੇਐਫਸੀ",
+    "brand:wikipedia:ur": "کینٹکی فرائیڈ چکن",
+    "cuisine": "chicken",
+    "name": "KFC",
+    "name:en": "KFC",
+    "name:hi": "केएफसी",
+    "name:pa": "ਕੇਐਫਸੀ",
+    "name:pnb": "کے ایف سی",
+    "name:ur": "کے ایف سی",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 4705439089,
+   "v": 3,
+   "ts": "2025-05-15T12:06:43Z",
+   "lat": 17.4420207,
+   "lon": 78.3572301,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Subway",
+    "brand:pa": "ਸਬਵੇਅ",
+    "brand:ur": "سب وے",
+    "brand:wikidata": "Q244457",
+    "brand:wikipedia": "en:Subway (restaurant)",
+    "cuisine": "sandwich",
+    "name": "Subway",
+    "name:pa": "ਸਬਵੇਅ",
+    "name:ur": "سب وے",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 4729107489,
+   "v": 2,
+   "ts": "2025-05-15T12:06:43Z",
+   "lat": 17.4426308,
+   "lon": 78.355663,
+   "t": {
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "cuisine": "coffee_shop",
+    "name": "Cafe Coffee Day",
+    "name:en": "Cafe Coffee Day",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 4729118789,
+   "v": 2,
+   "ts": "2021-07-30T04:29:24Z",
+   "lat": 17.4427579,
+   "lon": 78.3557117,
+   "t": {
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "capacity": "80",
+    "cuisine": "regional;chinese;indian;kebab",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "internet_access": "wlan",
+    "name": "Olive Kitchen",
+    "name:en": "Olive Kitchen",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+91-8500036622"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 5405055072,
+   "v": 3,
+   "ts": "2025-05-15T12:06:43Z",
+   "lat": 17.4417982,
+   "lon": 78.3577844,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Domino's",
+    "brand:ks": "ڈومینوز",
+    "brand:pa": "ਡੋਮੀਨੋਜ਼",
+    "brand:ur": "ڈومینوز",
+    "brand:wikidata": "Q839466",
+    "brand:wikipedia": "en:Domino's Pizza",
+    "cuisine": "pizza",
+    "name": "Domino's",
+    "name:ks": "ڈومینوز",
+    "name:pa": "ਡੋਮੀਨੋਜ਼",
+    "name:ur": "ڈومینوز",
+    "shop": "bakery",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 5405056143,
+   "v": 2,
+   "ts": "2025-05-15T12:06:43Z",
+   "lat": 17.4414476,
+   "lon": 78.3589374,
+   "t": {
+    "amenity": "restaurant",
+    "brand": "Pizza Hut",
+    "brand:wikidata": "Q191615",
+    "cuisine": "pizza",
+    "name": "Pizza Hut"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 5405056431,
+   "v": 2,
+   "ts": "2025-05-15T12:06:43Z",
+   "lat": 17.442773,
+   "lon": 78.3556843,
+   "t": {
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "cuisine": "coffee_shop",
+    "description": "gachibowli",
+    "name": "Cafe Coffee Day",
+    "shop": "coffee",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 4736930768,
+   "v": 7,
+   "ts": "2026-10-29T05:45:17Z",
+   "lat": 17.4470188,
+   "lon": 78.3475412,
+   "t": {
+    "access": "permissive",
+    "amenity": "fast_food",
+    "check_date:opening_hours": "2026-01-14",
+    "cuisine": "indian",
+    "delivery": "no",
+    "diet:jain": "yes",
+    "diet:vegetarian": "only",
+    "drive_through": "no",
+    "fast_food": "cafeteria",
+    "indoor": "yes",
+    "indoor:level": "1",
+    "indoor_seating": "yes",
+    "name": "Yuktahar Mess",
+    "opening_hours": "Mo-Su 07:30-09:30,12:30-14:30,19:30-21:30",
+    "self_service": "yes",
+    "smoking": "no",
+    "takeaway": "yes",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 14208969543,
+   "v": 3,
+   "ts": "2026-10-29T05:45:17Z",
+   "lat": 17.4470578,
+   "lon": 78.3477024,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "indian;south_indian",
+    "diet:non-vegetarian": "yes",
+    "drive_through": "no",
+    "fast_food": "cafeteria",
+    "indoor": "yes",
+    "indoor:level": "0",
+    "indoor_seating": "yes",
+    "name": "Kadamba Mess",
+    "opening_hours": "Mo-Su 07:30-09:30,12:30-14:30,19:30-21:30"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 14335421061,
+   "v": 3,
+   "ts": "2026-11-04T18:00:35Z",
+   "lat": 17.4477942,
+   "lon": 78.347787,
+   "t": {
+    "amenity": "cafe",
+    "cuisine": "tea",
+    "name": "Dammam's Tea Stall",
+    "opening_hours": "Mo-Su 17:00-02:00"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 14335618063,
+   "v": 2,
+   "ts": "2026-11-26T19:55:31Z",
+   "lat": 17.446189,
+   "lon": 78.3492531,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "juice",
+    "name": "Vindhya Juice Canteen"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 6864399992,
+   "v": 1,
+   "ts": "2019-10-09T17:21:25Z",
+   "lat": 17.4437602,
+   "lon": 78.3586988,
+   "t": {
+    "addr:city": "Hyderabad",
+    "addr:postcode": "500032",
+    "addr:street": "Near KFC , Rajiv gandhi Nagar, Gachibowli,",
+    "amenity": "restaurant",
+    "cuisine": "regional;kebab;indian",
+    "level": "0",
+    "name": "Hi-Tech Bawarchi Multi Cuisine Restaurant",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "phone": "088856 14567"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "n",
+   "id": 13285248840,
+   "v": 1,
+   "ts": "2025-11-06T14:04:21Z",
+   "lat": 17.4484906,
+   "lon": 78.3588434,
+   "t": {
+    "amenity": "restaurant",
+    "check_date": "2025-11-06",
+    "cuisine": "pizza",
+    "name": "Mojo Pizza"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "w",
+   "id": 96346275,
+   "v": 8,
+   "ts": "2026-10-31T09:47:24Z",
+   "lat": 17.4448176,
+   "lon": 78.3457858,
+   "t": {
+    "amenity": "fast_food",
+    "building": "yes",
+    "building:levels": "2",
+    "cuisine": "regional",
+    "drive_through": "no",
+    "fast_food": "cafeteria",
+    "name": "Palash Mess",
+    "opening_hours": "Mo-Su,PH 07:30-09:30,12:30-14:30,19:30-21:30",
+    "roof:colour": "#e0e0de"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "w",
+   "id": 540025634,
+   "v": 7,
+   "ts": "2026-11-26T19:54:29Z",
+   "lat": 17.4459563,
+   "lon": 78.347144,
+   "t": {
+    "amenity": "fast_food",
+    "building": "kiosk",
+    "building:levels": "1",
+    "cuisine": "indian;breakfast;dosa;maggi",
+    "fast_food": "cafeteria",
+    "loc_name": "BBC",
+    "name": "Bolledupati Sitaram and Brothers (BSB) Canteen",
+    "opening_hours": "Mo-Su 09:00-01:00",
+    "outdoor_seating": "yes",
+    "smoking": "no",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "w",
+   "id": 1459903876,
+   "v": 6,
+   "ts": "2026-11-26T19:54:21Z",
+   "lat": 17.4458634,
+   "lon": 78.3470442,
+   "t": {
+    "alt_name": "David's",
+    "amenity": "fast_food",
+    "building": "kiosk",
+    "building:levels": "1",
+    "cuisine": "indian;rolls;fried_maggi",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "drive_through": "no",
+    "fast_food": "cafeteria",
+    "name": "Badugu David's Canteen",
+    "opening_hours": "Mo-Sa 16:00-02:00",
+    "roof:direction": "NW",
+    "roof:shape": "skillion"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "w",
+   "id": 1460129001,
+   "v": 6,
+   "ts": "2026-11-26T19:54:45Z",
+   "lat": 17.4479902,
+   "lon": 78.3476231,
+   "t": {
+    "alt_name": "JC",
+    "amenity": "fast_food",
+    "building": "kiosk",
+    "building:levels": "1",
+    "cuisine": "juice",
+    "diet:dairy": "yes",
+    "diet:lactose_free": "yes",
+    "name": "Juice Canteen",
+    "opening_hours": "Mo-Su 13:00-01:00",
+    "roof:shape": "flat"
+   }
+  },
+  {
+   "loc": "gachibowli",
+   "ty": "w",
+   "id": 793742731,
+   "v": 4,
+   "ts": "2024-02-13T09:23:21Z",
+   "lat": 17.4469192,
+   "lon": 78.3532541,
+   "t": {
+    "addr:city": "Hyderabad",
+    "addr:district": "Medchal",
+    "addr:postcode": "500032",
+    "addr:street": "DLF road",
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "indian",
+    "internet_access": "yes",
+    "internet_access:fee": "yes",
+    "name": "Am- Pm cafe",
+    "opening_hours": "24/7",
+    "outdoor_seating": "yes"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 888520029,
+   "v": 4,
+   "ts": "2025-02-17T06:40:35Z",
+   "lat": 17.4131908,
+   "lon": 78.44904,
+   "t": {
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "cuisine": "coffee_shop",
+    "name": "Cafe Coffee Day",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 890311840,
+   "v": 1,
+   "ts": "2010-08-31T11:25:38Z",
+   "lat": 17.415128,
+   "lon": 78.4492107,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Sahib Sindh Sultan"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 2352123652,
+   "v": 2,
+   "ts": "2025-02-17T06:40:35Z",
+   "lat": 17.416347,
+   "lon": 78.4479294,
+   "t": {
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "cuisine": "coffee_shop",
+    "internet_access": "yes",
+    "name": "Cafe Coffee Day",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 5358760122,
+   "v": 2,
+   "ts": "2025-02-17T06:40:35Z",
+   "lat": 17.4147537,
+   "lon": 78.4482967,
+   "t": {
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "name": "Cafe Coffee Day",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 1883487156,
+   "v": 2,
+   "ts": "2018-06-24T13:57:48Z",
+   "lat": 17.425911,
+   "lon": 78.4354774,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Basil",
+    "name:te": "బేసిల్"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 14144416901,
+   "v": 1,
+   "ts": "2026-09-03T12:29:53Z",
+   "lat": 17.4223998,
+   "lon": 78.4340276,
+   "t": {
+    "addr:postcode": "500034",
+    "addr:street": "Banjara Hills Road Number 14",
+    "amenity": "cafe",
+    "cuisine": "italian",
+    "name": "Conçu",
+    "opening_hours": "Mo-Su 09:00-21:00"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 453580264,
+   "v": 3,
+   "ts": "2010-08-31T01:51:12Z",
+   "lat": 17.4186379,
+   "lon": 78.4448824,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "coffee_shop",
+    "name": "Cafe Mocha"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 513016922,
+   "v": 3,
+   "ts": "2018-06-30T16:52:07Z",
+   "lat": 17.4263318,
+   "lon": 78.4475017,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "south_indian",
+    "name": "Chutneys",
+    "name:te": "చట్నీస్"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 813570814,
+   "v": 5,
+   "ts": "2025-02-17T06:40:35Z",
+   "lat": 17.4262926,
+   "lon": 78.4480231,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Subway",
+    "brand:pa": "ਸਬਵੇਅ",
+    "brand:ur": "سب وے",
+    "brand:wikidata": "Q244457",
+    "brand:wikipedia": "en:Subway (restaurant)",
+    "cuisine": "sandwich",
+    "name": "Subway",
+    "name:pa": "ਸਬਵੇਅ",
+    "name:te": "సబ్వే",
+    "name:ur": "سب وے",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 817354267,
+   "v": 5,
+   "ts": "2025-02-17T06:40:35Z",
+   "lat": 17.4261299,
+   "lon": 78.4484993,
+   "t": {
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "cuisine": "coffee_shop",
+    "name": "Cafe Coffee Day",
+    "name:te": "కేఫ్ కాఫీ డే",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 889642289,
+   "v": 2,
+   "ts": "2025-02-17T06:40:35Z",
+   "lat": 17.418702,
+   "lon": 78.4486137,
+   "t": {
+    "amenity": "restaurant",
+    "brand": "Hard Rock Cafe",
+    "brand:wikidata": "Q918151",
+    "cuisine": "american",
+    "level": "1",
+    "name": "Hard Rock Cafe",
+    "name:te": "హార్డ్ రాక్ కేఫ్"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 4826996023,
+   "v": 3,
+   "ts": "2018-06-30T16:52:09Z",
+   "lat": 17.4185781,
+   "lon": 78.4487684,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Khan Saab",
+    "name:en": "Khan Saab",
+    "name:te": "ఖాన్ సాబ్"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 5620024292,
+   "v": 6,
+   "ts": "2025-02-17T06:40:35Z",
+   "lat": 17.4193666,
+   "lon": 78.4482191,
+   "t": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:pa": "ਸਟਾਰਬਕਸ",
+    "brand:ur": "اسٹاربکس",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "en:Starbucks",
+    "cuisine": "coffee_shop",
+    "level": "-1",
+    "name": "Starbucks",
+    "name:pa": "ਸਟਾਰਬਕਸ",
+    "name:te": "స్టార్ బక్స్",
+    "name:ur": "اسٹاربکس",
+    "official_name": "Starbucks Coffee",
+    "official_name:pa": "ਸਟਾਰਬਕਸ ਕੌਫੀ",
+    "official_name:ur": "اسٹاربکس کافی",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 5622280681,
+   "v": 5,
+   "ts": "2025-02-17T06:40:35Z",
+   "lat": 17.4188116,
+   "lon": 78.4485887,
+   "t": {
+    "alt_name": "Kentucky Fried Chicken",
+    "alt_name:en": "Kentucky Fried Chicken",
+    "alt_name:hi": "केंटुकी फ्राइड चिकन",
+    "alt_name:pa": "ਕੈਂਟੁਕੀ ਫ੍ਰਾਈਡ ਚਿਕਨ",
+    "alt_name:pnb": "کینٹکی فرائیڈ چکن",
+    "alt_name:ur": "کینٹکی فرائیڈ چکن",
+    "amenity": "fast_food",
+    "brand": "KFC",
+    "brand:en": "KFC",
+    "brand:hi": "केएफसी",
+    "brand:pa": "ਕੇਐਫਸੀ",
+    "brand:pnb": "کے ایف سی",
+    "brand:ur": "کے ایف سی",
+    "brand:wikidata": "Q524757",
+    "brand:wikipedia": "en:KFC",
+    "brand:wikipedia:pa": "ਕੇਐਫਸੀ",
+    "brand:wikipedia:ur": "کینٹکی فرائیڈ چکن",
+    "cuisine": "chicken",
+    "name": "KFC",
+    "name:en": "KFC",
+    "name:hi": "केएफसी",
+    "name:pa": "ਕੇਐਫਸੀ",
+    "name:pnb": "کے ایف سی",
+    "name:te": "కె ఎఫ్ సి",
+    "name:ur": "کے ایف سی",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 5626709756,
+   "v": 5,
+   "ts": "2022-02-06T20:40:55Z",
+   "lat": 17.4191639,
+   "lon": 78.4486928,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Burger King",
+    "brand:pa": "ਬਰਗਰ ਕਿੰਗ",
+    "brand:ur": "برگر کنگ",
+    "brand:wikidata": "Q177054",
+    "brand:wikipedia": "en:Burger King",
+    "brand:wikipedia:pa": "ਬਰਗਰ ਕਿੰਗ",
+    "brand:wikipedia:ur": "برگر کنگ",
+    "cuisine": "burger",
+    "name": "Burger King",
+    "name:pa": "ਬਰਗਰ ਕਿੰਗ",
+    "name:ru": "Бургер Кинг",
+    "name:te": "బర్గర్ కింగ్",
+    "name:ur": "برگر کنگ",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 6822126533,
+   "v": 2,
+   "ts": "2026-05-26T05:00:57Z",
+   "lat": 17.4192438,
+   "lon": 78.4418493,
+   "t": {
+    "amenity": "cafe",
+    "cuisine": "tea",
+    "name": "Telangana Tea Stall",
+    "source": "survey"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "n",
+   "id": 12410053301,
+   "v": 3,
+   "ts": "2026-05-26T05:00:57Z",
+   "lat": 17.419217,
+   "lon": 78.4427265,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "asian",
+    "name": "Hibacci - Asian Fusion Restaurant",
+    "website:menu": "https://www.zomato.com/hyderabad/hibacci-north-east-asian-kitchen-4-banjara-hills/menu"
+   }
+  },
+  {
+   "loc": "banjara-hills",
+   "ty": "w",
+   "id": 1059327349,
+   "v": 3,
+   "ts": "2026-05-05T19:59:06Z",
+   "lat": 17.4235714,
+   "lon": 78.4322918,
+   "t": {
+    "addr:city": "Hyderabad",
+    "addr:district": "Hyderabad",
+    "addr:housenumber": "Road No.3",
+    "addr:postcode": "500034",
+    "addr:street": "GAR Laxmi Pinnacle, BNR colony, Venkat Nagar",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "brand": "ROAST",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Roast CCx",
+    "opening_hours": "24/7",
+    "outdoor_seating": "yes",
+    "phone": "+91-8096116999",
+    "smoking": "outside",
+    "takeaway": "yes",
+    "website": "https://roastcoffee.in/"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 1042239879,
+   "v": 4,
+   "ts": "2025-05-15T12:06:43Z",
+   "lat": 17.4579981,
+   "lon": 78.3716555,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Subway",
+    "brand:pa": "ਸਬਵੇਅ",
+    "brand:ur": "سب وے",
+    "brand:wikidata": "Q244457",
+    "brand:wikipedia": "en:Subway (restaurant)",
+    "cuisine": "sandwich",
+    "name": "Subway",
+    "name:pa": "ਸਬਵੇਅ",
+    "name:te": "సబ్‌వే",
+    "name:ur": "سب وے",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 1042239883,
+   "v": 3,
+   "ts": "2025-05-15T12:06:43Z",
+   "lat": 17.4579701,
+   "lon": 78.3717132,
+   "t": {
+    "amenity": "cafe",
+    "brand": "Barista",
+    "brand:wikidata": "Q644735",
+    "cuisine": "coffee_shop",
+    "name": "Barista",
+    "smoking": "outside",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 1215250883,
+   "v": 3,
+   "ts": "2023-01-21T17:25:33Z",
+   "lat": 17.4582319,
+   "lon": 78.3661208,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Oysters Blue"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 4515082115,
+   "v": 1,
+   "ts": "2016-11-22T09:33:47Z",
+   "lat": 17.4580828,
+   "lon": 78.3715746,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "regional",
+    "name": "Rice Bowl",
+    "name:te": "రైస్ బౌల్"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 7121846779,
+   "v": 1,
+   "ts": "2020-01-10T10:07:54Z",
+   "lat": 17.4582743,
+   "lon": 78.3712218,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "diet:vegetarian": "yes",
+    "name": "Blue Fox"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 7611061441,
+   "v": 1,
+   "ts": "2020-06-11T05:21:52Z",
+   "lat": 17.4576146,
+   "lon": 78.3645591,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Taco Bell",
+    "brand:wikidata": "Q752941",
+    "brand:wikipedia": "en:Taco Bell",
+    "cuisine": "tex-mex",
+    "name": "Taco Bell",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 7611073999,
+   "v": 1,
+   "ts": "2020-06-11T05:23:10Z",
+   "lat": 17.4575081,
+   "lon": 78.364418,
+   "t": {
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "brand:wikipedia": "en:Café Coffee Day",
+    "cuisine": "coffee_shop",
+    "name": "Cafe Coffee Day",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 7721071786,
+   "v": 3,
+   "ts": "2025-05-15T12:06:43Z",
+   "lat": 17.4572696,
+   "lon": 78.3643728,
+   "t": {
+    "addr:street": "Gachibowli - Miyapur Highway",
+    "amenity": "fast_food",
+    "brand": "McDonald's",
+    "brand:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "brand:ur": "مکڈونلڈز",
+    "brand:wikidata": "Q38076",
+    "brand:wikipedia": "en:McDonald's",
+    "brand:wikipedia:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "brand:wikipedia:ur": "مکڈونلڈز",
+    "cuisine": "burger",
+    "name": "McDonald's",
+    "name:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "name:ur": "مکڈونلڈز",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 11730656638,
+   "v": 1,
+   "ts": "2024-03-14T13:28:12Z",
+   "lat": 17.4518424,
+   "lon": 78.3655372,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "diet:vegetarian": "yes",
+    "name": "Dosa Street"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 12972335835,
+   "v": 2,
+   "ts": "2025-07-10T05:28:54Z",
+   "lat": 17.4581097,
+   "lon": 78.3715642,
+   "t": {
+    "addr:city": "Hyderabad",
+    "addr:postcode": "500084",
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Maryada Ramanna",
+    "name:te": "మర్యాద రామన్న హోటల్"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 12972335836,
+   "v": 2,
+   "ts": "2025-07-10T05:28:54Z",
+   "lat": 17.4581003,
+   "lon": 78.3716247,
+   "t": {
+    "addr:city": "Hyderabad",
+    "addr:postcode": "500084",
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Swaraaj military hotel",
+    "name:te": "స్వరాజ్ మిలిటరీ హోటల్"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 12972335837,
+   "v": 2,
+   "ts": "2025-07-04T03:56:27Z",
+   "lat": 17.4580228,
+   "lon": 78.3729279,
+   "t": {
+    "addr:city": "Hyderabad",
+    "addr:postcode": "500081",
+    "addr:street": "Hitec City - Kondapur Main Road",
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "level": "0",
+    "name": "Mamagoto"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 12972335840,
+   "v": 2,
+   "ts": "2025-07-04T03:56:27Z",
+   "lat": 17.4573947,
+   "lon": 78.3720037,
+   "t": {
+    "addr:city": "Hyderabad",
+    "addr:postcode": "500084",
+    "addr:street": "Hitec City - Kondapur Main Road",
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Taara South Indian Kitchen"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 12972335841,
+   "v": 2,
+   "ts": "2025-07-04T03:56:27Z",
+   "lat": 17.457471,
+   "lon": 78.3719505,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "pizza",
+    "name": "Figaro Pizza"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 13737411702,
+   "v": 1,
+   "ts": "2026-04-17T12:26:18Z",
+   "lat": 17.4572805,
+   "lon": 78.3656635,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "BARBEQUE NATION"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 344033876,
+   "v": 6,
+   "ts": "2025-05-15T12:06:43Z",
+   "lat": 17.4507642,
+   "lon": 78.3793915,
+   "t": {
+    "alt_name": "Kentucky Fried Chicken",
+    "alt_name:en": "Kentucky Fried Chicken",
+    "alt_name:hi": "केंटुकी फ्राइड चिकन",
+    "alt_name:pa": "ਕੈਂਟੁਕੀ ਫ੍ਰਾਈਡ ਚਿਕਨ",
+    "alt_name:pnb": "کینٹکی فرائیڈ چکن",
+    "alt_name:ur": "کینٹکی فرائیڈ چکن",
+    "amenity": "fast_food",
+    "brand": "KFC",
+    "brand:en": "KFC",
+    "brand:hi": "केएफसी",
+    "brand:pa": "ਕੇਐਫਸੀ",
+    "brand:pnb": "کے ایف سی",
+    "brand:ur": "کے ایف سی",
+    "brand:wikidata": "Q524757",
+    "brand:wikipedia": "en:KFC",
+    "brand:wikipedia:pa": "ਕੇਐਫਸੀ",
+    "brand:wikipedia:ur": "کینٹکی فرائیڈ چکن",
+    "check_date": "2024-03-29",
+    "cuisine": "chicken",
+    "name": "KFC",
+    "name:en": "KFC",
+    "name:hi": "केएफसी",
+    "name:pa": "ਕੇਐਫਸੀ",
+    "name:pnb": "کے ایف سی",
+    "name:te": "కె.ఎఫ్.సి",
+    "name:ur": "کے ایف سی",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 344033883,
+   "v": 2,
+   "ts": "2017-12-17T07:13:25Z",
+   "lat": 17.4506168,
+   "lon": 78.3792198,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "pizza",
+    "name": "Pizza Corner",
+    "name:te": "పిజ్జా కార్నెర్"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 3159028268,
+   "v": 3,
+   "ts": "2017-12-17T07:13:25Z",
+   "lat": 17.4506148,
+   "lon": 78.3791786,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Paradise",
+    "name:te": "పారడైస్ బిర్యానీ",
+    "opening_hours": "11:00-22:00",
+    "smoking": "no",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 12976261868,
+   "v": 1,
+   "ts": "2025-07-04T05:26:00Z",
+   "lat": 17.4565417,
+   "lon": 78.3762981,
+   "t": {
+    "addr:city": "Hyderabad",
+    "addr:postcode": "500081",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "cuisine": "italian;mexican;spanish",
+    "description": "Place is famous for Churros and Gourmet food.",
+    "drive_through": "no",
+    "highchair": "yes",
+    "internet_access": "wlan",
+    "level": "1",
+    "name": "Churrolto",
+    "outdoor_seating": "no",
+    "reservation": "yes",
+    "website": "https://www.churrolto.com/",
+    "website:menu": "https://www.churrolto.com/c/menu"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 1215214987,
+   "v": 4,
+   "ts": "2013-05-03T23:28:08Z",
+   "lat": 17.4631866,
+   "lon": 78.3673211,
+   "t": {
+    "amenity": "fast_food",
+    "cuisine": "chicken;fish",
+    "name": "Wings n Fries"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 1215744396,
+   "v": 2,
+   "ts": "2011-03-24T09:04:37Z",
+   "lat": 17.46463,
+   "lon": 78.3663797,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Tasty Food TamilNadu cuisine"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 1452415913,
+   "v": 2,
+   "ts": "2011-10-02T18:07:09Z",
+   "lat": 17.4596243,
+   "lon": 78.3659996,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "kebab",
+    "name": "Roll Cal"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 3379686130,
+   "v": 4,
+   "ts": "2025-05-15T12:06:43Z",
+   "lat": 17.4637258,
+   "lon": 78.3694047,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Domino's",
+    "brand:wikidata": "Q839466",
+    "cuisine": "pizza",
+    "name": "Domino's",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 3554603085,
+   "v": 1,
+   "ts": "2015-05-28T17:15:55Z",
+   "lat": 17.4594714,
+   "lon": 78.3659499,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Minerva"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 3554603086,
+   "v": 1,
+   "ts": "2015-05-28T17:15:56Z",
+   "lat": 17.4620094,
+   "lon": 78.3672971,
+   "t": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Parathas"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "n",
+   "id": 7608653251,
+   "v": 1,
+   "ts": "2020-06-10T11:09:00Z",
+   "lat": 17.4646797,
+   "lon": 78.3653234,
+   "t": {
+    "addr:city": "Hyderabad",
+    "addr:postcode": "500084",
+    "addr:street": "police colny road",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "no",
+    "name": "Ye Lo Chai",
+    "outdoor_seating": "no"
+   }
+  },
+  {
+   "loc": "kondapur",
+   "ty": "w",
+   "id": 356548235,
+   "v": 3,
+   "ts": "2021-12-06T03:13:36Z",
+   "lat": 17.459708,
+   "lon": 78.3686024,
+   "t": {
+    "addr:city": "Hyderabad",
+    "addr:housenumber": "B 7 & 8",
+    "addr:postcode": "500084",
+    "addr:street": "Jubilee Garden, Behind TCS Building, E Park, Kothaguda, Land Mark Residency, Kothaguda",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza;burger;coffee_shop;regional",
+    "name": "Heart Cup Coffee",
+    "opening_hours": "10:00-24:00",
+    "smoking": "outside"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 3677394126,
+   "v": 3,
+   "ts": "2023-12-05T13:55:36Z",
+   "lat": 22.5880118,
+   "lon": 88.4082873,
+   "t": {
+    "alt_name": "Kentucky Fried Chicken",
+    "alt_name:en": "Kentucky Fried Chicken",
+    "alt_name:hi": "केंटुकी फ्राइड चिकन",
+    "alt_name:pa": "ਕੈਂਟੁਕੀ ਫ੍ਰਾਈਡ ਚਿਕਨ",
+    "alt_name:pnb": "کینٹکی فرائیڈ چکن",
+    "alt_name:ur": "کینٹکی فرائیڈ چکن",
+    "amenity": "fast_food",
+    "brand": "KFC",
+    "brand:en": "KFC",
+    "brand:hi": "केएफसी",
+    "brand:pa": "ਕੇਐਫਸੀ",
+    "brand:pnb": "کے ایف سی",
+    "brand:ur": "کے ایف سی",
+    "brand:wikidata": "Q524757",
+    "brand:wikipedia": "en:KFC",
+    "brand:wikipedia:pa": "ਕੇਐਫਸੀ",
+    "brand:wikipedia:ur": "کینٹکی فرائیڈ چکن",
+    "cuisine": "chicken",
+    "name": "KFC",
+    "name:en": "KFC",
+    "name:hi": "केएफसी",
+    "name:pa": "ਕੇਐਫਸੀ",
+    "name:pnb": "کے ایف سی",
+    "name:ur": "کے ایف سی",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 3677394127,
+   "v": 2,
+   "ts": "2023-12-05T11:43:17Z",
+   "lat": 22.5879437,
+   "lon": 88.4081651,
+   "t": {
+    "amenity": "restaurant",
+    "brand": "Pizza Hut",
+    "brand:wikidata": "Q191615",
+    "cuisine": "pizza",
+    "name": "Pizza Hut"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 4563514490,
+   "v": 2,
+   "ts": "2016-12-24T07:05:57Z",
+   "lat": 22.5894675,
+   "lon": 88.4089049,
+   "t": {
+    "addr:street": "2nd Cross Road",
+    "amenity": "fast_food",
+    "cuisine": "sandwich;sausage;local;chinese;noodles;pancake;chicken;thai",
+    "name": "The Fat Monk",
+    "name:en": "The Fat Monk",
+    "name:hi": "दि फेट मंक",
+    "opening_hours": "Mo-Su 14:00-22:30",
+    "operator": "Gautam Sherpa & Sachiko Seth",
+    "phone": "+91 82857 19879"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 4679601931,
+   "v": 2,
+   "ts": "2025-02-05T14:50:04Z",
+   "lat": 22.5902422,
+   "lon": 88.4092378,
+   "t": {
+    "amenity": "restaurant",
+    "check_date": "2025-02-05",
+    "cuisine": "regional",
+    "name": "6 Ballygunge Place",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 4679622354,
+   "v": 2,
+   "ts": "2023-12-05T11:43:17Z",
+   "lat": 22.5881233,
+   "lon": 88.4087142,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Wow! Momo",
+    "brand:wikidata": "Q8037446",
+    "cuisine": "momo",
+    "name": "Wow! Momo",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 6700782253,
+   "v": 2,
+   "ts": "2022-02-26T17:39:52Z",
+   "lat": 22.5904744,
+   "lon": 88.4082609,
+   "t": {
+    "addr:city": "Kolkata",
+    "addr:housenumber": "CD18",
+    "addr:postcode": "700064",
+    "addr:street": "2nd Cross Road",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "cuisine": "asian;chinese",
+    "name": "Momo I Am",
+    "name:en": "Momo i am",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "phone": "+91 7044519815",
+    "website": "https://momoiam.in"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 6700824101,
+   "v": 2,
+   "ts": "2025-02-05T14:50:31Z",
+   "lat": 22.5921214,
+   "lon": 88.4118194,
+   "t": {
+    "addr:city": "Kolkata",
+    "addr:housenumber": "86",
+    "addr:postcode": "700064",
+    "addr:street": "2nd Avenue",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "check_date": "2025-02-05",
+    "cuisine": "awadhi;mughlai",
+    "name": "Oudh 1590",
+    "opening_hours": "Mo-Su 12:00-15:30,18:30-22:30",
+    "phone": "033 30859078"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 9497006698,
+   "v": 2,
+   "ts": "2023-12-05T11:43:17Z",
+   "lat": 22.5872789,
+   "lon": 88.4078443,
+   "t": {
+    "addr:postcode": "700064",
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 3807066487,
+   "v": 1,
+   "ts": "2015-10-28T18:03:53Z",
+   "lat": 22.6012625,
+   "lon": 88.4075467,
+   "t": {
+    "addr:city": "Kolkata",
+    "addr:housenumber": "188, Block - B",
+    "addr:postcode": "700089",
+    "addr:street": "Lake Town Road",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Aqua Java Air"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 9640611217,
+   "v": 2,
+   "ts": "2023-12-06T08:23:04Z",
+   "lat": 22.5996432,
+   "lon": 88.4053793,
+   "t": {
+    "amenity": "restaurant",
+    "brand": "Pizza Hut",
+    "brand:wikidata": "Q191615",
+    "cuisine": "pizza",
+    "name": "Pizza Hut"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 9640618217,
+   "v": 2,
+   "ts": "2023-12-06T08:23:04Z",
+   "lat": 22.5988685,
+   "lon": 88.4039787,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Domino's",
+    "brand:wikidata": "Q839466",
+    "cuisine": "pizza",
+    "name": "Domino's",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 10091511619,
+   "v": 2,
+   "ts": "2023-12-06T08:23:04Z",
+   "lat": 22.6020032,
+   "lon": 88.4055599,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Subway",
+    "brand:wikidata": "Q244457",
+    "cuisine": "sandwich",
+    "name": "Subway",
+    "name:en": "Subway",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 10091514217,
+   "v": 2,
+   "ts": "2023-12-06T08:23:04Z",
+   "lat": 22.6013375,
+   "lon": 88.4057768,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Wow! Momo",
+    "brand:wikidata": "Q8037446",
+    "cuisine": "momo",
+    "name": "Wow! Momo",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 11511919022,
+   "v": 2,
+   "ts": "2024-01-27T10:58:47Z",
+   "lat": 22.5958575,
+   "lon": 88.4067038,
+   "t": {
+    "addr:city": "SaltLake City",
+    "addr:district": "Kolkata",
+    "addr:housenumber": "AD-67",
+    "addr:postcode": "700064",
+    "addr:street": "Block AD, 1st Avenue Road, Sector 1",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "bar": "no",
+    "contact:facebook": "https://www.facebook.com/profile.php?id=61555278081491&mibextid=ZbWKwL",
+    "cuisine": "coffee_shop;chinese;italian;pizza;sandwich;indian;dessert;salad;pasta",
+    "description": "Que Pasa, An All Day Cafe, is a vibrant new addition to the culinary landscape of Salt Lake City, invites you to embark on a gastronomic journey through the flavours of the world. Nestled amidst the bustling streets of Block AD, Sector 1, Saltlake.",
+    "drive_through": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "level": "1",
+    "name": "Que Pasa",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "outdoor_seating": "yes",
+    "payment:app": "yes",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:diners_club": "yes",
+    "payment:google_pay": "yes",
+    "payment:maestro": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "payment:visa_debit": "yes",
+    "phone": "+91-8100-606767",
+    "reservation": "yes",
+    "start_date": "2023-12-24",
+    "takeaway": "yes",
+    "toilets": "yes",
+    "toilets:wheelchair": "no",
+    "website:menu": "https://airmenus.in/quepasa/order/Dine-In",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 13437657267,
+   "v": 3,
+   "ts": "2026-01-18T08:39:35Z",
+   "lat": 22.6015697,
+   "lon": 88.4073341,
+   "t": {
+    "addr:city": "Kolkata",
+    "addr:district": "North 24 Paraganas",
+    "addr:housenumber": "183 Block - B",
+    "addr:postcode": "700089",
+    "addr:street": "Lake Town Road",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "brand": "Bean Stop",
+    "capacity": "60",
+    "contact:facebook": "https://www.facebook.com/profile.php?id=61583867202600#",
+    "cuisine": "cafe;coffee_shop",
+    "delivery": "yes",
+    "drive_through": "yes",
+    "email": "beanstop183@gmail.com",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "mobile": "+916289492311",
+    "name": "Bean Stop",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "outdoor_seating": "yes",
+    "payment:american_express": "yes",
+    "payment:app": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:maestro": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+916289492311",
+    "smoking": "outside",
+    "start_date": "2022-03-20",
+    "takeaway": "yes",
+    "toilets": "yes",
+    "website": "https://www.beanstop.in/laketown",
+    "website:menu": "https://www.beanstop.in/our-menu",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 6700794347,
+   "v": 1,
+   "ts": "2019-08-11T19:11:05Z",
+   "lat": 22.5949904,
+   "lon": 88.4207912,
+   "t": {
+    "addr:city": "Kolkata",
+    "addr:housenumber": "BF189",
+    "addr:postcode": "700064",
+    "addr:street": "5th Cross Road",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "cuisine": "seafood;chinese",
+    "name": "Santa's Fantasea",
+    "opening_hours": "Mo-Su 12:00-22:30",
+    "phone": "033 30990174",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "loc": "salt-lake",
+   "ty": "n",
+   "id": 10091524217,
+   "v": 2,
+   "ts": "2023-12-05T13:55:36Z",
+   "lat": 22.5990056,
+   "lon": 88.413356,
+   "t": {
+    "amenity": "fast_food",
+    "brand": "Wow! Momo",
+    "brand:wikidata": "Q8037446",
+    "cuisine": "momo",
+    "name": "Wow! Momo",
+    "takeaway": "yes"
+   }
+  }
+ ]
+}

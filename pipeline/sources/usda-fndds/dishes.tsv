@@ -1,0 +1,29 @@
+fdcId	slug	productName	veg	servingG	servingLabel	energyKcal	proteinG	totalFatG	carbohydrateG	fiberG	sugarsG	saturatedFatG	sodiumMg	usdaDescription
+2708346	idli	Idli (Steamed Rice Cake)	true	38	1 idli (38 g)	128	6.36	0.35	24.98	5.8	1.85	0.056	252	Idli
+2708347	dosa-plain	Plain Dosa	true	80	1 medium dosa (80 g)	210	5.7	4.05	37.04	1.8	0.3	0.576	309	Dosa, plain
+2709129	masala-dosa-dosa-with-filling	Masala Dosa (Dosa with Filling)	true	267	1 medium filled dosa (267 g)	184	5.46	4.27	30.8	2.2	1.1	0.583	330	Dosa, with filling
+2709128	upma	Upma	true	170	1 cup cooked (170 g)	87	1.98	2.64	13.81	1.3	1.61	0.36	98	Upma
+2707430	sambar-vegetable-stew	Sambar (Vegetable Lentil Stew)	true	248	1 cup (248 g)	86	4.33	2.71	11.77	4	1.97	0.367	207	Sambar, vegetable stew
+2709130	vada-lentil-fritter	Vada (Lentil Fritter)	true	30	1 vada (30 g)	266	12.75	9.73	33.25	5.8	1.31	1.309	315	Vada
+2707427	dal-cooked-lentils	Dal (Cooked Lentils with Butter Oil)	true	240	1 cup (240 g)	145	8.6	4.31	19.17	7.5	1.71	2.508	309	Dal
+2707431	lentil-curry	Lentil Curry	true	240	1 cup (240 g)	111	3.68	5.65	12.33	3.4	3.21	1.288	383	Lentil curry
+2707432	lentil-curry-with-rice	Lentil Curry with Rice	true	200	1 cup (200 g)	118	3.28	3.5	18.6	2.2	1.95	0.804	328	Lentil curry with rice
+2707429	papad-roasted	Papad, Roasted	true	9	1 papad (9 g)	371	25.56	3.25	59.87	18.6	0	1.084	1745	Papad, grilled or broiled
+2709631	palak-paneer	Palak Paneer	true	200	1 cup (200 g)	101	5.42	7.02	4.28	0.9	1.89	1.81	242	Palak Paneer
+2709632	chana-saag	Chana Saag (Chickpeas with Spinach)	true	245	1 cup (245 g)	89	4.1	4.33	8.79	3	1.81	0.553	270	Channa Saag
+2710067	vegetable-curry	Vegetable Curry	true	240	1 cup (240 g)	86	1.6	5.27	8.81	1.8	3.18	1.256	388	Vegetable curry
+2710068	vegetable-curry-with-rice	Vegetable Curry with Rice	true	200	1 cup (200 g)	103	2.03	3.27	16.48	1.3	1.93	0.784	331	Vegetable curry with rice
+2710066	pakora	Pakora (Mixed Vegetable)	true	12	1 pakora (12 g)	125	4.92	4.77	16.24	3.2	2.97	0.598	380	Pakora
+2708730	samosa	Samosa (Potato and Peas)	true	100	1 regular samosa (100 g)	310	5.14	17.47	33.16	1.8	1.28	4.406	388	Samosa
+2707714	puri	Puri (Fried Bread)	true	36	1 puri (36 g)	409	6.84	24.94	39.23	3.5	0.18	3.339	170	Bread, puri
+2708985	vegetable-biryani	Vegetable Biryani	true	172	1 cup (172 g)	109	1.93	3.2	17.91	1.2	1.18	1.705	177	Biryani with vegetables
+2706538	chicken-biryani	Chicken Biryani	false	196	1 cup (196 g)	104	7.15	2.38	13.55	1.1	1.88	0.907	161	Biryani with chicken
+2706490	meat-biryani	Meat Biryani	false	196	1 cup (196 g)	145	8.5	6.79	12.19	1	1.69	2.969	98	Biryani with meat
+2706437	chicken-curry	Chicken Curry	false	240	1 cup (240 g)	107	6.48	6.48	6.54	1.4	2.56	1.557	376	Chicken curry
+2706438	chicken-curry-with-rice	Chicken Curry with Rice	false	200	1 cup (200 g)	116	4.96	4	15.12	1	1.56	0.965	324	Chicken curry with rice
+2706460	fish-curry	Fish Curry	false	240	1 cup (240 g)	93	4.94	5.42	6.65	1.4	2.56	1.292	351	Fish curry
+2706461	fish-curry-with-rice	Fish Curry with Rice	false	200	1 cup (200 g)	107	4.03	3.36	15.19	1	1.56	0.806	309	Fish curry with rice
+2705686	firni-rice-pudding	Firni (Indian Rice Pudding)	true	130	½ cup (130 g)	144	3.58	3.11	25.13	0.3	15.66	1.491	30	Firni, Indian pudding
+2705700	barfi	Barfi (Milk Sweet)	true	45	1 piece (45 g)	284	5.42	11.36	40.43	0.4	36.97	6.114	71	Barfi or Burfi, Indian dessert
+2710351	ladoo	Ladoo (Chickpea Flour Sweet)	true	60	1 ladoo (60 g)	411	6.92	22.25	46.74	4	29.8	11.396	140	Ladoo, round ball
+2710506	tea-with-milk-and-sugar	Tea with Milk and Sugar (Chai-style)	true	240	1 cup (240 g)	51	1.58	1.05	8.95	0.1	8.72	0.604	20	Tea, hot, with milk

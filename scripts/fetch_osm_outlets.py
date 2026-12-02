@@ -6,6 +6,7 @@
     python3 scripts/fetch_osm_outlets.py --from-snapshot pipeline/sources/osm/osm-metro-batch1.snapshot.json
     python3 scripts/fetch_osm_outlets.py --batch metro-batch2 --from-snapshot pipeline/sources/osm/osm-metro-batch2.snapshot.json
     python3 scripts/fetch_osm_outlets.py --batch metro-batch3 --from-snapshot pipeline/sources/osm/osm-metro-batch3.snapshot.json
+    python3 scripts/fetch_osm_outlets.py --batch metro-batch4 --from-snapshot pipeline/sources/osm/osm-metro-batch4.snapshot.json
 
 Then: python3 scripts/pseo_food_pipeline.py --ingest pipeline/raw/directory/osm-metro-batch1.csv --publish-limit 30 --export
 
@@ -159,7 +160,44 @@ LOCALITIES_BATCH3: list[dict[str, Any]] = [
      "osm": "node/2217106695", "lat": 26.8528761, "lon": 80.9988505, "radius_km": 1.2, "match": ["gomti", "gomtinagar"]},
 ]
 
-BATCHES: dict[str, list[dict[str, Any]]] = {"metro-batch1": LOCALITIES, "metro-batch2": LOCALITIES_BATCH2, "metro-batch3": LOCALITIES_BATCH3}
+LOCALITIES_BATCH4: list[dict[str, Any]] = [
+    # Gurugram. DLF Phase 4 = its admin boundary relation; Sohna Road is a road, not an OSM place:
+    # centre = the Sohna Road trunk way at Sector 49.
+    {"key": "dlf-phase-4", "locality": "DLF Phase 4", "city": "Gurugram", "state": "Haryana",
+     "osm": "relation/3594710", "lat": 28.4640865, "lon": 77.0836441, "radius_km": 1.0,
+     "match": ["dlf phase 4", "dlf phase iv", "dlf city phase 4", "phase 4", "phase iv", "galleria", "sector 27", "sector 28"]},
+    {"key": "sohna-road", "locality": "Sohna Road", "city": "Gurugram", "state": "Haryana",
+     "osm": "way/1289325142", "lat": 28.4115396, "lon": 77.0420415, "radius_km": 1.0,
+     "match": ["sohna", "sector 48", "sector 49", "sector 50", "sector 47", "malibu", "south city"]},
+    # Noida. Sector 76 = the Noida Sector 76 metro station (no OSM place node).
+    {"key": "sector-76-noida", "locality": "Sector 76", "city": "Noida", "state": "Uttar Pradesh",
+     "osm": "node/4950923223", "lat": 28.5653305, "lon": 77.3796581, "radius_km": 1.0,
+     "match": ["sector 76", "sector-76", "sector 75", "sector 77", "sector 78"]},
+    # Ghaziabad. Indirapuram has no OSM place node: centre = Indirapuram Habitat Centre (shop=mall way).
+    {"key": "indirapuram", "locality": "Indirapuram", "city": "Ghaziabad", "state": "Uttar Pradesh",
+     "osm": "way/536967391", "lat": 28.6399139, "lon": 77.3683422, "radius_km": 1.2,
+     "match": ["indirapuram", "indira puram", "niti khand", "shakti khand", "nyay khand", "gyan khand", "ahinsa khand", "abhay khand"]},
+    # Pune
+    {"key": "baner", "locality": "Baner", "city": "Pune", "state": "Maharashtra",
+     "osm": "node/6616602606", "lat": 18.5589937, "lon": 73.7845232, "radius_km": 1.0, "match": ["baner"]},
+    {"key": "hinjawadi", "locality": "Hinjawadi", "city": "Pune", "state": "Maharashtra",
+     "osm": "node/9455603476", "lat": 18.5927532, "lon": 73.7382151, "radius_km": 1.2, "match": ["hinjawadi", "hinjewadi", "hinjawdi"]},
+    {"key": "kothrud", "locality": "Kothrud", "city": "Pune", "state": "Maharashtra",
+     "osm": "relation/19586503", "lat": 18.5072618, "lon": 73.8056676, "radius_km": 1.2, "match": ["kothrud", "karve"]},
+    # Hyderabad
+    {"key": "gachibowli", "locality": "Gachibowli", "city": "Hyderabad", "state": "Telangana",
+     "osm": "node/701232038", "lat": 17.4436222, "lon": 78.3519638, "radius_km": 1.0, "match": ["gachibowli", "gachibowl"]},
+    {"key": "banjara-hills", "locality": "Banjara Hills", "city": "Hyderabad", "state": "Telangana",
+     "osm": "node/1986351715", "lat": 17.4177464, "lon": 78.4399014, "radius_km": 1.0, "match": ["banjara", "road no"]},
+    {"key": "kondapur", "locality": "Kondapur", "city": "Hyderabad", "state": "Telangana",
+     "osm": "node/2237665097", "lat": 17.4587912, "lon": 78.3730556, "radius_km": 1.0, "match": ["kondapur"]},
+    # Kolkata. Salt Lake centre = the Sector I place node (Sector V is already in batch 3).
+    {"key": "salt-lake", "locality": "Salt Lake", "city": "Kolkata", "state": "West Bengal",
+     "osm": "node/10792425148", "lat": 22.5949519, "lon": 88.4130952, "radius_km": 1.0,
+     "match": ["salt lake", "saltlake", "bidhannagar", "bidhan nagar", "sector i", "sector 1", "sector ii", "sector 2", "sector iii", "sector 3"]},
+]
+
+BATCHES: dict[str, list[dict[str, Any]]] = {"metro-batch1": LOCALITIES, "metro-batch2": LOCALITIES_BATCH2, "metro-batch3": LOCALITIES_BATCH3, "metro-batch4": LOCALITIES_BATCH4}
 
 AMENITY_TYPE = {"restaurant": "restaurant", "cafe": "cafe", "fast_food": "fast_food"}
 CLOSED_KEYS = ("disused", "abandoned", "was:amenity", "disused:amenity", "demolished", "razed", "end_date")
