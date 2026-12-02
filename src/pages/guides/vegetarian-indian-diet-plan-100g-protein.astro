@@ -1,0 +1,240 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k, pct, type Food } from '../../lib/guides';
+import { toolPath } from '../../lib/tools';
+
+const masoor = food('aashirvaad-organic-masoor-dal');
+const moong = food('aashirvaad-organic-moong-dal');
+const tur = food('aashirvaad-organic-arhar-tur-dal');
+const chana = food('aashirvaad-organic-chana-dal');
+const rajma = food('aashirvaad-organic-rajma');
+const besan = food('aashirvaad-besan');
+const multi = food('aashirvaad-atta-with-multigrains');
+const chakki = food('aashirvaad-shudh-chakki-atta');
+const paneer = food('amul-malai-paneer-fresh');
+const soyFlour = food('soy-flour-defatted-usda');
+const tofu = food('tofu-firm-raw-usda');
+const soybean = food('soybeans-raw-usda');
+const curdLow = food('plain-yogurt-curd-low-fat-usda');
+const curd = food('plain-yogurt-curd-whole-milk-usda');
+const greek = food('greek-yogurt-plain-nonfat-usda');
+const milk = food('whole-milk-3-25-percent-fat-usda');
+const milk2 = food('milk-reduced-fat-2-percent-usda');
+const oats = food('rolled-oats-dry-usda');
+const peanuts = food('peanuts-dry-roasted-unsalted-usda');
+const sprouts = food('moong-sprouts-raw-usda');
+const lentilsBoiled = food('lentils-boiled-usda');
+
+const per100kcal = (f: Food) => (f.protein / f.kcal) * 100;
+const ingredients = [masoor, moong, tur, chana, rajma, besan, soyFlour, soybean, tofu, paneer, greek, curdLow, milk, multi, chakki, peanuts]
+  .sort((a, b) => per100kcal(b) - per100kcal(a));
+
+type Row = { meal: string; label: string; f: Food; g: number; group: 'pulse' | 'dairy' | 'soy' | 'cereal' | 'nut' };
+const sum = (rows: Row[], key: 'protein' | 'kcal') => rows.reduce((s, r) => s + r.f.at(r.g)[key], 0);
+const byGroup = (rows: Row[], group: Row['group']) => rows.filter((r) => r.group === group).reduce((s, r) => s + r.f.at(r.g).protein, 0);
+
+// Plan A: dal, dairy and paneer, no soy. Weights are dry/raw as bought, before cooking.
+const planA: Row[] = [
+  { meal: 'Breakfast', label: 'Besan chilla (besan, dry)', f: besan, g: 60, group: 'pulse' },
+  { meal: 'Breakfast', label: 'Low-fat curd', f: curdLow, g: 200, group: 'dairy' },
+  { meal: 'Mid-morning', label: 'Glass of whole milk', f: milk, g: 250, group: 'dairy' },
+  { meal: 'Lunch', label: 'Masoor dal (dry weight)', f: masoor, g: 60, group: 'pulse' },
+  { meal: 'Lunch', label: 'Multigrain atta for 3 rotis', f: multi, g: 90, group: 'cereal' },
+  { meal: 'Lunch', label: 'Whole-milk curd', f: curd, g: 100, group: 'dairy' },
+  { meal: 'Evening', label: 'Roasted peanuts', f: peanuts, g: 30, group: 'nut' },
+  { meal: 'Evening', label: 'Moong sprouts', f: sprouts, g: 100, group: 'pulse' },
+  { meal: 'Dinner', label: 'Paneer bhurji (paneer)', f: paneer, g: 100, group: 'dairy' },
+  { meal: 'Dinner', label: 'Moong dal (dry weight)', f: moong, g: 50, group: 'pulse' },
+  { meal: 'Dinner', label: 'Multigrain atta for 2 rotis', f: multi, g: 60, group: 'cereal' },
+];
+// Plan B: brings in soy, keeps the calories lower.
+const planB: Row[] = [
+  { meal: 'Breakfast', label: 'Rolled oats (dry)', f: oats, g: 40, group: 'cereal' },
+  { meal: 'Breakfast', label: 'Toned-style milk (2% fat)', f: milk2, g: 250, group: 'dairy' },
+  { meal: 'Lunch', label: 'Chana dal (dry weight)', f: chana, g: 60, group: 'pulse' },
+  { meal: 'Lunch', label: 'Chakki atta for 3 rotis', f: chakki, g: 90, group: 'cereal' },
+  { meal: 'Lunch', label: 'Tofu bhurji (firm tofu)', f: tofu, g: 100, group: 'soy' },
+  { meal: 'Evening', label: 'Hung curd (non-fat Greek-style)', f: greek, g: 200, group: 'dairy' },
+  { meal: 'Dinner', label: 'Rajma (dry weight)', f: rajma, g: 60, group: 'pulse' },
+  { meal: 'Dinner', label: 'Defatted soy flour, kneaded into the atta', f: soyFlour, g: 20, group: 'soy' },
+  { meal: 'Dinner', label: 'Chakki atta for 2 rotis', f: chakki, g: 60, group: 'cereal' },
+  { meal: 'Dinner', label: 'Low-fat curd', f: curdLow, g: 150, group: 'dairy' },
+];
+const aP = sum(planA, 'protein'), aK = sum(planA, 'kcal');
+const bP = sum(planB, 'protein'), bK = sum(planB, 'kcal');
+const share = (rows: Row[], group: Row['group'], total: number) => pct((byGroup(rows, group) / total) * 100);
+
+const paneerPer100 = per100kcal(paneer);
+const masoorPer100 = per100kcal(masoor);
+const extraFromMulti = multi.at(150).protein - chakki.at(150).protein;
+const soyIn20 = soyFlour.at(20).protein;
+const masoorForTofu = (tofu.at(100).protein / masoor.protein) * 100;
+const masoorForGreek = (greek.at(200).protein / masoor.protein) * 100;
+const dryToCooked = lentilsBoiled.kcal > 0 ? food('lentils-raw-usda').kcal / lentilsBoiled.kcal : 0;
+---
+<GuideLayout
+  slug="vegetarian-indian-diet-plan-100g-protein"
+  sources={[
+    { label: 'Aashirvaad (ITC Limited) product pages: nutrition information per 100 g for the dals, besan and atta used here. Each food page links its exact source.', url: masoor.p.sourceUrl },
+    { label: 'Amul (GCMMF): Malai Paneer nutrition information per 100 g.', url: paneer.p.sourceUrl },
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy (public domain): soy, milk, curd, oats, peanuts and sprouts.', url: 'https://fdc.nal.usda.gov/' },
+  ]}
+>
+  <p>
+    A hundred grams of protein in a day is easy to write down and surprisingly hard to eat on a vegetarian Indian menu.
+    Two bowls of thin dal, four rotis, a cup of chai and some curd usually lands somewhere around half of that. People
+    who set themselves the 100 g target, often after a trainer or an app suggests it, tend to discover the gap only
+    when they start logging.
+  </p>
+  <p>
+    This guide does the arithmetic for you. It builds two full days from ordinary kitchen ingredients, shows where
+    every gram comes from, and points out which swaps move the total and which barely matter. The dals, besan and atta
+    figures are from the per-100 g panels Aashirvaad publishes for its products; paneer is from Amul's panel; soy,
+    milk, curd and the rest come from USDA FoodData Central. Whether 100 g is the right number for you is a separate
+    question. Your body weight, activity and any medical condition decide that, and the
+    {' '}<a href={toolPath('daily-protein-calculator')}>daily protein calculator</a> is a better starting point than a round
+    number.
+  </p>
+
+  <h2>Which ingredients give the most protein per calorie</h2>
+  <p>
+    Grams of protein per 100 g only tells half the story, because a food can be protein-rich and also very rich in
+    fat. The column worth staring at is the last one: protein for every 100 kcal you eat. When you are trying to hit a
+    big protein number without the calories running away, that column decides what goes on the plate.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Ingredient (as bought)</th><th class="num">Protein / 100 g</th><th class="num">kcal / 100 g</th><th class="num">Protein / 100 kcal</th></tr></thead>
+      <tbody>
+        {ingredients.map((f) => (
+          <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{g1(f.protein)} g</td><td class="num">{k(f.kcal)}</td><td class="num">{g1(per100kcal(f))} g</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Dals, besan, atta, soy flour and soybeans are dry weights. Paneer, tofu, curd and milk are as sold.</p>
+  <p>
+    Three things jump out. Defatted soy flour sits in a class of its own at {g1(soyFlour.protein)} g of protein per
+    100 g. Non-fat hung curd does better per calorie than almost anything else on the list, because there is so little
+    fat in it. And the packaged dals all land in a tight band: masoor at {g1(masoor.protein)} g, moong at
+    {' '}{g1(moong.protein)} g, tur at {g1(tur.protein)} g and chana dal at {g1(chana.protein)} g per 100 g dry. You do
+    not need to hunt for a magic dal. Any of them works; the amount you cook is what changes the day.
+  </p>
+
+  <h2>Plan A: dal, dairy and paneer, no soy</h2>
+  <p>
+    This is the version most North and West Indian households could cook without buying anything new. Every weight is
+    what goes into the pot or onto the scale before cooking, which is the only way to log dal honestly.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Meal</th><th>Portion</th><th class="num">Weight</th><th class="num">Protein</th><th class="num">kcal</th></tr></thead>
+      <tbody>
+        {planA.map((r) => <tr><td>{r.meal}</td><td><a href={r.f.url}>{r.label}</a></td><td class="num">{r.g} g</td><td class="num">{g1(r.f.at(r.g).protein)} g</td><td class="num">{k(r.f.at(r.g).kcal)}</td></tr>)}
+        <tr><th colspan="3">Total</th><th class="num">{g1(aP)} g</th><th class="num">{k(aK)}</th></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    That comes to {k(aP)} g of protein and roughly {k(aK)} kcal, before the oil or ghee for the tadka, the vegetables
+    and any sugar in tea. Pulses supply {share(planA, 'pulse', aP)} of the protein, milk products
+    {' '}{share(planA, 'dairy', aP)}, the rotis {share(planA, 'cereal', aP)} and the peanuts the rest. The breakdown matters
+    because it tells you where the slack is. If you skip the evening sprouts and peanuts, you lose a little over
+    {' '}{k(peanuts.at(30).protein + sprouts.at(100).protein)} g. If you skip the paneer, you lose
+    {' '}{k(paneer.at(100).protein)} g, which pushes the day below the target on its own.
+  </p>
+  <p>
+    Notice that the dal portions are not huge. Sixty grams of dry masoor is a normal-sized bowl for one person once
+    it is cooked. The trick is having dal at two meals instead of one, and starting the day with besan instead of
+    poha or bread.
+  </p>
+
+  <h2>Plan B: bring in soy and keep calories lower</h2>
+  <p>
+    Plan A is not light. If you are also trying to stay near 1,600 kcal, soy and non-fat curd do the work that paneer
+    did above, at a much lower calorie cost.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Meal</th><th>Portion</th><th class="num">Weight</th><th class="num">Protein</th><th class="num">kcal</th></tr></thead>
+      <tbody>
+        {planB.map((r) => <tr><td>{r.meal}</td><td><a href={r.f.url}>{r.label}</a></td><td class="num">{r.g} g</td><td class="num">{g1(r.f.at(r.g).protein)} g</td><td class="num">{k(r.f.at(r.g).kcal)}</td></tr>)}
+        <tr><th colspan="3">Total</th><th class="num">{g1(bP)} g</th><th class="num">{k(bK)}</th></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Here the day reaches {k(bP)} g of protein for about {k(bK)} kcal, some {k(aK - bK)} kcal less than Plan A. Soy accounts
+    for {share(planB, 'soy', bP)} of the protein and milk products for {share(planB, 'dairy', bP)}. The tofu and the
+    200 g bowl of hung curd are the two big moves. Swap either out and you need roughly another {k(masoorForTofu)} to
+    {' '}{k(masoorForGreek)} g of dry masoor to make up the difference.
+  </p>
+
+  <h2>Paneer: generous with protein, more generous with fat</h2>
+  <p>
+    Amul's malai paneer panel shows {g1(paneer.protein)} g of protein and {g1(paneer.fat)} g of fat per 100 g, for
+    {' '}{k(paneer.kcal)} kcal. That works out to {g1(paneerPer100)} g of protein per 100 kcal, a little less than masoor dal
+    at {g1(masoorPer100)} g. Paneer is excellent food and easy to love, but it is not the efficient protein source many
+    people assume it is. A 200 g portion in a restaurant-style paneer butter masala brings {k(paneer.at(200).kcal)} kcal
+    from the paneer alone, before the cream and butter in the gravy.
+  </p>
+  <p>
+    If paneer is your favourite route to protein, keep it to a 100 g portion and cook it dry: bhurji, tikka, or cubes
+    tossed into a sabzi. If you buy a lower-fat paneer, read its own label; we only use products whose panels we have checked,
+    so none is in this plan.
+  </p>
+
+  <h2>Soya without the chunks</h2>
+  <p>
+    Soya chunks are the usual answer to "how do vegetarians get protein", and you may wonder why they are missing.
+    The only soya chunk panel we found on a brand site stated its values per 200 g with no per-100 g column we could
+    check, so we have not published it. Rather than estimate, this guide uses two soy products with clean data.
+  </p>
+  <p>
+    Firm tofu gives {g1(tofu.protein)} g of protein per 100 g and fits anywhere paneer would. Defatted soy flour is the
+    quieter option: {k(20)} g kneaded into the evening atta adds {g1(soyIn20)} g of protein, and most people cannot taste
+    it in a roti once it is cooked. Whole dry soybeans ({g1(soybean.protein)} g per 100 g) work in a usal or a mixed
+    sprout bowl, but they need overnight soaking and a pressure cooker, which is why fewer families use them every day.
+  </p>
+
+  <h2>Does the atta matter?</h2>
+  <p>
+    A little. Aashirvaad's multigrain atta declares {g1(multi.protein)} g of protein per 100 g against
+    {' '}{g1(chakki.protein)} g for its shudh chakki atta. Across 150 g of flour, which is about five medium rotis, that
+    difference is {g1(extraFromMulti)} g of protein. Useful, not decisive. If your family prefers the taste of plain
+    chakki atta, keep it and add a bowl of dal; you will get further than by changing flour.
+  </p>
+
+  <h2>Weighing dal, and why the cooked bowl confuses everyone</h2>
+  <p>
+    The per-100 g figures for dal are for dry lentils. Cooked lentils hold a lot of water, so going by USDA's raw and boiled
+    lentil entries, the energy per gram after boiling is the dry figure divided by about {g1(dryToCooked)}. The
+    protein is all still there; it is just spread over a heavier bowl. If you log a cooked katori of dal using the dry
+    number, you will over-count by a wide margin.
+  </p>
+  <p>
+    The easiest habit is to weigh the dry dal for the whole family once, divide the cooked pot into bowls, and note how
+    many bowls you got. After a week you will know that one of your katoris holds about so many grams of dry dal, and
+    you can stop weighing.
+  </p>
+
+  <h2>Making 100 g realistic on a normal day</h2>
+  <ul>
+    <li>Put a pulse or a milk product at breakfast. Besan chilla, moong dal cheela, curd with oats, or milk all count; plain poha does not do much.</li>
+    <li>Have dal at both lunch and dinner. Two modest bowls do more than one big one, because you are more likely to finish them.</li>
+    <li>Pick one anchor food for the day: 100 g of paneer, 100 g of tofu or 200 g of hung curd. Each one carries 17 to 20 g.</li>
+    <li>Treat peanuts and sprouts as top-ups, not the main source. They add a few grams each.</li>
+    <li>Log the dry weight of dals and flours, not the cooked weight.</li>
+  </ul>
+
+  <h2>What this plan leaves out</h2>
+  <p>
+    The totals above skip cooking oil, ghee, vegetables, salt and sugar, because those vary too much from kitchen to
+    kitchen to print a single number. Add them in the
+    {' '}<a href={toolPath('indian-meal-calorie-calculator')}>Indian meal calorie calculator</a> if you want a full day's
+    energy. We also have not included protein powders or supplements; this is a food-only plan. If you have a kidney
+    condition, are pregnant, or are managing any illness, talk to your doctor or a registered dietitian before raising
+    your protein intake sharply. For per-100 g figures on every pulse and dairy product mentioned here, open the linked
+    food pages, which show the full label and the exact source we read it from.
+  </p>
+</GuideLayout>

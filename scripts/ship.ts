@@ -124,7 +124,8 @@ for (const g of GUIDES) {
   if (!html.includes('"Article"')) errors.push(`guide ${guidePath(g)} has no Article schema`);
   const text = guideText(html);
   const words = text.split(' ').length;
-  if (words < GUIDE_MIN_WORDS) errors.push(`guide ${guidePath(g)} has ${words} words of prose; the minimum is ${GUIDE_MIN_WORDS} (thin content)`);
+  const minWords = Math.max(GUIDE_MIN_WORDS, g.minWords ?? 0);
+  if (words < minWords) errors.push(`guide ${guidePath(g)} has ${words} words of prose; the minimum is ${minWords} (thin content)`);
   guideStats.push({ path: guidePath(g), words, sh: shingles(text) });
 }
 for (let i = 0; i < guideStats.length; i++) {

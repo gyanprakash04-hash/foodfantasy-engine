@@ -1,0 +1,218 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k, pct, type Food } from '../../lib/guides';
+import { guidePath } from '../../lib/guides';
+
+const SODIUM_REF = 2000; // mg/day, FSSAI daily reference used for %RDA on labels
+const SALT_PER_SODIUM = 2.5; // sodium chloride is about 39% sodium by weight
+const TBSP = 15; // a level tablespoon of sauce, as a worked example
+
+const maggi = food('maggi-2-minute-noodles-masala');
+const cuppa = food('maggi-masala-cuppa-noodles');
+const atta = food('maggi-nutri-licious-atta-masala-noodles');
+const pazzta = food('maggi-pazzta-cheese-macaroni');
+const ketchup = food('maggi-rich-tomato-ketchup');
+const hotSweet = food('maggi-hot-and-sweet-tomato-chilli-sauce');
+const imli = food('maggi-pichkoo-imli-sauce');
+const cheeseSlice = food('amul-pure-milk-cheese-slice');
+const cheeseBlock = food('amul-pure-milk-cheese-block');
+const butter = food('amul-butter');
+const butterUnsalted = food('butter-unsalted-usda');
+const pavBhaji = food('mtr-ready-to-eat-pav-bhaji');
+const mixVeg = food('mtr-ready-to-eat-mixed-vegetable-curry');
+const pulao = food('mtr-ready-to-eat-vegetable-pulao');
+const cornflakes = food('kelloggs-corn-flakes-original');
+const multiCf = food('kelloggs-multigrain-corn-flakes');
+const honeyCf = food('kelloggs-corn-flakes-real-honey');
+const frootLoops = food('kelloggs-froot-loops-original');
+const chocos = food('kelloggs-multigrain-chocos');
+const oats = food('kelloggs-oats');
+const muesli0 = food('kelloggs-muesli-with-0-added-sugar');
+const fruitMuesli = food('kelloggs-muesli-fruit-magic');
+const granola = food('kelloggs-crunchy-granola-honey-almonds-cranberries-and-pumpkin-seeds');
+const darkChoc = food('amul-dark-chocolate');
+const milkChoc = food('amul-milk-chocolate');
+const peanutSpread = food('amul-peanut-spread-creamy');
+
+type Line = { f: Food; g: number; portion: string };
+const sodiumLines: Line[] = [
+  { f: maggi, g: maggi.servingG, portion: `one ${maggi.servingG} g pack` },
+  { f: pavBhaji, g: pavBhaji.servingG, portion: `declared serve, ${pavBhaji.servingG} g` },
+  { f: mixVeg, g: mixVeg.servingG, portion: `declared serve, ${mixVeg.servingG} g` },
+  { f: cheeseSlice, g: cheeseSlice.servingG, portion: `one ${cheeseSlice.servingG} g slice` },
+  { f: ketchup, g: TBSP, portion: `${TBSP} g tablespoon` },
+  { f: imli, g: TBSP, portion: `${TBSP} g tablespoon` },
+  { f: cornflakes, g: cornflakes.servingG, portion: `${cornflakes.servingG} g bowl` },
+  { f: butter, g: butter.servingG, portion: `${butter.servingG} g, one generous pat` },
+].sort((a, b) => (b.f.at(b.g).sodium ?? 0) - (a.f.at(a.g).sodium ?? 0));
+
+const sugarFoods = [oats, cornflakes, muesli0, multiCf, fruitMuesli, chocos, granola, frootLoops, ketchup, honeyCf, darkChoc, imli, milkChoc]
+  .sort((a, b) => (a.sugars ?? 0) - (b.sugars ?? 0));
+
+const salt = (mgSodium: number) => (mgSodium * SALT_PER_SODIUM) / 1000;
+const maggiPack = maggi.at(maggi.servingG);
+const twoTbspKetchup = ketchup.at(TBSP * 2);
+const honeyBowl = honeyCf.at(honeyCf.servingG);
+const plainBowl = cornflakes.at(cornflakes.servingG);
+const butterGap = butter.sodium! - butterUnsalted.sodium!;
+---
+<GuideLayout
+  slug="sodium-and-sugar-in-indian-packaged-foods"
+  sources={[
+    { label: "Nestlé India (MAGGI), Kellogg India, Amul (GCMMF) and MTR (Orkla India): per-100 g and per-serve nutrition panels as published on each brand's official site. Every food page here links its exact source.", url: maggi.p.sourceUrl },
+    { label: 'Food Safety and Standards (Labelling and Display) Regulations, 2020, regulation 5(3): daily reference of 2,000 mg sodium used for %RDA on labels.', url: 'https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Labelling_Display_04_01_2022.pdf' },
+    { label: 'U.S. Department of Agriculture. FoodData Central, SR Legacy: unsalted butter, used for comparison.', url: butterUnsalted.p.sourceUrl },
+  ]}
+>
+  <p>
+    Calories get all the attention on a food label. Sodium and sugar sit a few lines lower, in smaller type, and most
+    shoppers never get that far. Yet these are the two numbers where packaged food differs most from what you would
+    cook at home. A bowl of home dal has almost no sodium until you salt it. A pack of instant noodles arrives with the
+    salt already in it, decided by someone else.
+  </p>
+  <p>
+    This guide reads the sodium and sugar lines on real Indian packaged foods: instant noodles, sauces, breakfast
+    cereals, cheese, butter, chocolate and ready-to-eat curries. Every figure is copied from the brand's own published
+    panel. For the general layout of an Indian label, including the veg mark, allergens and front-of-pack claims, our
+    {' '}<a href={guidePath('how-to-read-indian-nutrition-labels-fssai')}>FSSAI label reading guide</a> covers the basics.
+    This page goes deep on just two lines.
+  </p>
+
+  <h2>Sodium is not the same number as salt</h2>
+  <p>
+    Indian labels list sodium in milligrams, not salt. Table salt is sodium chloride, and only about two-fifths of it
+    by weight is sodium. To turn a sodium figure into grams of salt, multiply by {SALT_PER_SODIUM} and divide by 1,000. So
+    {' '}{k(maggiPack.sodium!)} mg of sodium, the amount in one pack of MAGGI masala noodles, is about
+    {' '}{g1(salt(maggiPack.sodium!))} g of salt.
+  </p>
+  <p>
+    The other number to keep in mind is the one FSSAI uses for the percentage column on labels: {SODIUM_REF.toLocaleString('en-IN')} mg
+    of sodium a day. When a label prints "%RDA" next to sodium, that is the base. It is a labelling reference, not a
+    personal target, but it is a useful yardstick for asking how big a share one food takes.
+  </p>
+
+  <h2>Sodium in a normal portion</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Food</th><th>Portion</th><th class="num">Sodium</th><th class="num">≈ Salt</th><th class="num">Share of {SODIUM_REF} mg</th></tr></thead>
+      <tbody>
+        {sodiumLines.map(({ f, g, portion }) => {
+          const na = f.at(g).sodium ?? 0;
+          return <tr><td><a href={f.url}>{f.name}</a></td><td>{portion}</td><td class="num">{k(na)} mg</td><td class="num">{g1(salt(na))} g</td><td class="num">{pct((na / SODIUM_REF) * 100)}</td></tr>;
+        })}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Portions marked "declared" are the serve printed on the pack. Others are worked examples; weigh your own.</p>
+  <p>
+    Instant noodles are the clearest case. Per 100 g, MAGGI's masala noodles list {k(maggi.sodium!)} mg, the masala
+    Cuppa {k(cuppa.sodium!)} mg, the Nutri-licious atta noodles {k(atta.sodium!)} mg and the cheese macaroni Pazzta
+    {' '}{k(pazzta.sodium!)} mg. The atta version is lower in calories than the classic, but its sodium
+    per 100 g is higher, not lower. Words like "atta" or "oats" on the front tell you about the noodle, not the
+    tastemaker.
+  </p>
+  <p>
+    Cheese surprises people too. Amul's processed cheese slice lists {k(cheeseSlice.sodium!)} mg of sodium per 100 g,
+    and the cheese block {k(cheeseBlock.sodium!)} mg. One slice is small, but two slices in a sandwich plus a sauce add
+    up fast.
+  </p>
+
+  <h2>Breakfast cereal carries sodium too</h2>
+  <p>
+    Most people think of cereal as a sugar question, but the sodium line is worth a look. Kellogg's original corn
+    flakes list {k(cornflakes.sodium!)} mg of sodium per 100 g, and the honey version {k(honeyCf.sodium!)} mg. Plain
+    Kellogg's oats list {k(oats.sodium!)} mg. A {k(cornflakes.servingG)} g bowl of corn flakes brings
+    {' '}{k(plainBowl.sodium!)} mg of sodium to the table before the milk goes in. It is not a large amount on its own, but
+    it shows that "sweet" foods and "salty" foods are not separate categories on a label.
+  </p>
+
+  <h2>Salted butter: the hidden salt shaker</h2>
+  <p>
+    Amul butter lists {k(butter.sodium!)} mg of sodium per 100 g. USDA's unsalted butter lists {k(butterUnsalted.sodium!)}
+    {' '}mg. Almost all of that {k(butterGap)} mg difference is added salt. On a buttered toast it does not matter much,
+    but if you cook pav bhaji or dal makhani with a large block of salted butter, the butter carries salt into the dish
+    before you have reached for the salt jar. Taste before you season.
+  </p>
+
+  <h2>Sugar: where it hides and where it does not</h2>
+  <p>
+    The sugar line on Indian labels is "total sugars", which includes sugar that is naturally present in milk, fruit and
+    grains as well as sugar added in the factory. Under the FSSAI labelling rules, added sugars are declared on a
+    separate line too, and that line is the more telling one when you compare two products. Our database stores
+    total sugars, which is what the table below shows.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Product</th><th class="num">Total sugars / 100 g</th><th class="num">Serve</th><th class="num">Sugars per serve</th></tr></thead>
+      <tbody>
+        {sugarFoods.map((f) => (
+          <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{g1(f.sugars)} g</td><td class="num">{k(f.servingG)} g</td><td class="num">{g1(f.at(f.servingG).sugars)} g</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Serve sizes are those declared by each brand. Sauces and chocolates are declared per 100 g or per small piece.</p>
+
+  <h2>Breakfast cereals: one brand, a wide range</h2>
+  <p>
+    Kellogg's India publishes panels for almost its whole range, which makes a fair comparison possible. Plain Kellogg's
+    oats list {g1(oats.sugars)} g of sugars per 100 g. The original corn flakes list {g1(cornflakes.sugars)} g. Once flavours
+    enter, the number climbs: the honey corn flakes list {g1(honeyCf.sugars)} g, Froot Loops {g1(frootLoops.sugars)} g and
+    the multigrain Chocos {g1(chocos.sugars)} g.
+  </p>
+  <p>
+    The per-serve column softens this, because cereal serves are small. A {k(honeyCf.servingG)} g bowl of honey corn
+    flakes carries {g1(honeyBowl.sugars)} g of sugars, against {g1(plainBowl.sugars)} g for the same bowl of plain corn
+    flakes. The catch is that very few people pour exactly {k(honeyCf.servingG)} g. Pour once into a bowl on a kitchen
+    scale and you will see how your usual bowl compares with the declared serve.
+  </p>
+  <p>
+    The "0% added sugar" muesli is a good example of why the two sugar lines matter. Its panel still shows
+    {' '}{g1(muesli0.sugars)} g of total sugars per 100 g. That is not a contradiction. "No added sugar" describes what was
+    added during manufacture, while the total-sugars line counts sugars from every ingredient in the mix.
+  </p>
+
+  <h2>Sauces: small spoons, big numbers</h2>
+  <p>
+    Sauces combine both problems. MAGGI Rich Tomato Ketchup lists {g1(ketchup.sugars)} g of sugars and
+    {' '}{k(ketchup.sodium!)} mg of sodium per 100 g. The Hot &amp; Sweet tomato chilli sauce lists {g1(hotSweet.sugars)} g
+    and {k(hotSweet.sodium!)} mg, and the Pichkoo imli sauce {g1(imli.sugars)} g and {k(imli.sodium!)} mg. Two level
+    tablespoons of ketchup with your samosa add {g1(twoTbspKetchup.sugars)} g of sugars and {k(twoTbspKetchup.sodium!)} mg of
+    sodium. That is not a reason to give up ketchup; it is a reason to stop at two spoons.
+  </p>
+
+  <h2>Chocolate and spreads</h2>
+  <p>
+    Chocolate is the one category where nobody expects low sugar, and the labels confirm it: Amul's milk chocolate lists
+    {' '}{g1(milkChoc.sugars)} g of sugars per 100 g and the dark chocolate {g1(darkChoc.sugars)} g. Dark chocolate is
+    lower, but not by as much as many people assume. Amul's creamy peanut spread lists {g1(peanutSpread.sugars)} g of
+    sugars per 100 g, far below the chocolates, though at {k(peanutSpread.kcal)} kcal per 100 g it is still a food to spread
+    thinly.
+  </p>
+
+  <h2>Ready-to-eat curries</h2>
+  <p>
+    Ready-to-eat pouches are generally low in sugar; the MTR vegetable pulao serve lists
+    {' '}{g1(pulao.at(pulao.servingG).sugars)} g. Their sodium is the line to read. The pav bhaji serve lists
+    {' '}{k(pavBhaji.at(pavBhaji.servingG).sodium!)} mg, roughly {pct((pavBhaji.at(pavBhaji.servingG).sodium! / SODIUM_REF) * 100)}
+    {' '}of the daily reference in a single portion. Pair a pouch with unsalted rice or rotis rather than with salted
+    papad or pickle.
+  </p>
+
+  <h2>A thirty-second check in the shop</h2>
+  <ol>
+    <li>Find the serve size, then check how many serves the pack holds. A noodle pack is often a single serve, while a sauce bottle holds many.</li>
+    <li>Read sodium per serve and compare it with {SODIUM_REF.toLocaleString('en-IN')} mg. Anything over a quarter of that in one portion is worth noticing.</li>
+    <li>Read total sugars and, where the panel shows it, added sugars. Compare products per 100 g, not per serve, because brands choose different serve sizes.</li>
+    <li>Ignore the front-of-pack words until you have read the back.</li>
+  </ol>
+
+  <h2>Limits of this guide</h2>
+  <p>
+    We only include products whose panels we could read on the brand's own site. We could not find nutrition panels on the
+    official sites of Britannia, Haldiram's or Parle, so biscuits, bhujia and namkeen are missing here.
+    That is a gap in what is published, not a sign that those foods are low in sodium or sugar. Check their packs with
+    the same four steps. If you have a medical reason to limit salt or sugar, your doctor's number takes priority over
+    the general labelling reference used on this page.
+  </p>
+</GuideLayout>

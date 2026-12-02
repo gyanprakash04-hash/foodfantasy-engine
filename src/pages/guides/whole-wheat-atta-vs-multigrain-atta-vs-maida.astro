@@ -1,0 +1,192 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k, type Food } from '../../lib/guides';
+import { guidePath } from '../../lib/guides';
+import { toolPath } from '../../lib/tools';
+
+const chakki = food('aashirvaad-shudh-chakki-atta');
+const fortified = food('aashirvaad-fortified-chakki-atta');
+const mp = food('aashirvaad-m-p-chakki-atta');
+const sharbati = food('aashirvaad-select-100-mp-sharbati-atta');
+const superior = food('aashirvaad-superior-mp-atta');
+const organic = food('aashirvaad-organic-whole-wheat-atta');
+const multi = food('aashirvaad-atta-with-multigrains');
+const millets = food('aashirvaad-atta-with-millets');
+const hp = food('aashirvaad-atta-with-high-protein');
+const src = food('aashirvaad-sugar-release-control-atta');
+const gf = food('aashirvaad-gluten-free-flour');
+const ragi = food('aashirvaad-ragi-flour');
+const maida = food('wheat-flour-white-all-purpose-maida-type-usda');
+const usdaWW = food('whole-wheat-flour-soft-wheat-usda');
+const jowar = food('sorghum-jowar-grain-usda');
+const sooji = food('semolina-sooji-rava-unenriched-usda');
+const rtc = food('aashirvaad-ready-to-cook-chapati');
+const naan = food('aashirvaad-tandoori-naan');
+const malabar = food('aashirvaad-malabar-paratha');
+const chapatiUsda = food('chapati-roti-plain-commercial-usda');
+
+const flours: Food[] = [chakki, mp, sharbati, superior, organic, multi, millets, hp, gf, ragi, maida, usdaWW, jowar, sooji];
+
+// Worked example: flour for one medium roti. Weigh your own; 30 g is a common home figure, not a standard.
+const ROTI_FLOUR = 30;
+const DAY_FLOUR = ROTI_FLOUR * 4;
+const roti = (f: Food) => f.at(ROTI_FLOUR);
+const fibreGapDay = chakki.at(DAY_FLOUR).fibre! - maida.at(DAY_FLOUR).fibre!;
+const proteinGapDay = multi.at(DAY_FLOUR).protein - chakki.at(DAY_FLOUR).protein;
+const fibreRatio = chakki.fibre! / maida.fibre!;
+const sameHpSrc = hp.kcal === src.kcal && hp.protein === src.protein && hp.fibre === src.fibre;
+---
+<GuideLayout
+  slug="whole-wheat-atta-vs-multigrain-atta-vs-maida"
+  sources={[
+    { label: 'Aashirvaad (ITC Limited) product pages: nutrition information per 100 g for each atta, flour and ready-to-cook bread listed. Each food page links its exact source.', url: chakki.p.sourceUrl },
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy (public domain): white all-purpose flour (used for maida), whole-wheat flour, sorghum, semolina and chapati.', url: 'https://fdc.nal.usda.gov/' },
+  ]}
+>
+  <p>
+    Walk down the flour aisle of any Indian supermarket and you will find a dozen bags that all promise a better roti:
+    chakki atta, sharbati atta, MP atta, multigrain, millet blends, and somewhere at the end, a bag of maida that
+    nobody admits to buying for rotis. This guide puts their actual label numbers next to each other so you can see
+    which differences are real and which are mostly packaging.
+  </p>
+  <p>
+    The atta figures come from the per-100 g panels Aashirvaad publishes for its range. India's big flour brands do
+    not all publish panels online, which is why one brand dominates the chart; that is a gap in what is available, not
+    a recommendation. Maida, jowar and sooji come from USDA FoodData Central. USDA has no entry called "maida", so we
+    use its unenriched white all-purpose wheat flour, which is the same kind of refined flour.
+  </p>
+
+  <h2>Every flour, per 100 g</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Flour (dry)</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Carbs</th><th class="num">Fibre</th><th class="num">Fat</th></tr></thead>
+      <tbody>
+        {flours.map((f) => (
+          <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{k(f.kcal)}</td><td class="num">{g1(f.protein)} g</td><td class="num">{g1(f.carbs)} g</td><td class="num">{g1(f.fibre)} g</td><td class="num">{g1(f.fat)} g</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Aashirvaad values are from each pack's panel. Maida, whole-wheat flour, jowar and sooji are USDA reference values.</p>
+
+  <h2>Atta vs maida: the one comparison that matters most</h2>
+  <p>
+    Calories are almost a tie. Shudh chakki atta lists {k(chakki.kcal)} kcal per 100 g and the USDA white flour lists
+    {' '}{k(maida.kcal)}. Protein is close too, {g1(chakki.protein)} g against {g1(maida.protein)} g. If you only looked at
+    those two columns you would think they were interchangeable.
+  </p>
+  <p>
+    Fibre is where they part ways. The atta carries {g1(chakki.fibre)} g of fibre per 100 g; the white flour has
+    {' '}{g1(maida.fibre)} g. That is roughly {k(fibreRatio)} times as much. Milling white flour strips away the bran,
+    and the bran is where most of the wheat grain's fibre lives. Over a day of four rotis made with about
+    {' '}{DAY_FLOUR} g of flour, choosing atta over maida gives you about {g1(fibreGapDay)} g more fibre.
+  </p>
+  <p>
+    So when someone says maida is "empty", they are half right. It still has energy and some protein. What it has lost
+    is nearly all of the fibre.
+  </p>
+
+  <h2>Chakki, sharbati, MP: does the wheat variety change anything?</h2>
+  <p>
+    Very little, on these labels. Shudh chakki atta lists {g1(chakki.protein)} g of protein and {g1(chakki.fibre)} g of
+    fibre per 100 g. The Select sharbati atta lists {g1(sharbati.protein)} g and {g1(sharbati.fibre)} g. The MP chakki atta
+    lists {g1(mp.protein)} g and {g1(mp.fibre)} g. The organic whole-wheat atta, {g1(organic.protein)} g and
+    {' '}{g1(organic.fibre)} g. These differences come to a fraction of a gram.
+  </p>
+  <p>
+    The fortified chakki atta has the same macronutrient panel as the plain chakki atta ({k(fortified.kcal)} kcal,
+    {' '}{g1(fortified.protein)} g protein, {g1(fortified.fibre)} g fibre). Fortification adds vitamins and minerals, which do
+    not show up in the macro columns at all. The one outlier is the Superior MP atta, whose panel lists
+    {' '}{k(superior.kcal)} kcal per 100 g, higher than its siblings, with a similar protein and fibre profile.
+  </p>
+  <p>
+    Choose between these on taste, softness of the roti and price. The nutrition panel does not give you a reason to
+    pay more for one variety over another.
+  </p>
+
+  <h2>Multigrain and millet atta: what the extra grains add</h2>
+  <p>
+    Here the panel does show a real difference. Aashirvaad's multigrain atta lists {g1(multi.protein)} g of protein and
+    {' '}{g1(multi.fibre)} g of fibre per 100 g, against {g1(chakki.protein)} g and {g1(chakki.fibre)} g for shudh chakki.
+    Over {DAY_FLOUR} g of flour, that is about {g1(proteinGapDay)} g more protein a day. Useful, especially in a vegetarian
+    diet where every few grams help, but not dramatic.
+  </p>
+  <p>
+    The millet atta is a different story. Its panel ({g1(millets.protein)} g protein, {g1(millets.fibre)} g fibre) is
+    almost the same as the plain chakki atta. The pack is sold as atta with millets added, and its
+    numbers follow wheat closely. If you want what a millet brings, a roti made fully from ragi or jowar is a different
+    food from a wheat roti with some millet mixed in.
+  </p>
+  <p>
+    Two more packs in the range are worth a mention. The bag Aashirvaad sells as "Atta with High Protein" lists
+    {' '}{g1(hp.protein)} g of protein and {g1(hp.fibre)} g of fibre per 100 g; the name is the brand's own, not our
+    description. {sameHpSrc
+      ? 'Its panel is identical, number for number, to the panel for the "Sugar Release Control" atta, which suggests both packs use the same blend under two names.'
+      : 'The "Sugar Release Control" atta lists a similar panel.'} Front-of-pack names like these are marketing claims
+    regulated by FSSAI. The panel on the back is what tells you what is in the flour.
+  </p>
+
+  <h2>Ragi, jowar and gluten-free flour</h2>
+  <p>
+    Aashirvaad's ragi flour lists {g1(ragi.protein)} g of protein and {g1(ragi.fibre)} g of fibre per 100 g. Protein is
+    lower than wheat, fibre about the same. USDA's whole sorghum grain, the closest entry to jowar atta, lists
+    {' '}{g1(jowar.protein)} g of protein and {g1(jowar.fibre)} g of fibre. The gluten-free flour blend lists
+    {' '}{g1(gf.protein)} g of protein and {g1(gf.fibre)} g of fibre. These flours make sense for people who cannot eat
+    gluten or who enjoy the taste, but on these numbers they do not beat a plain whole-wheat atta.
+  </p>
+
+  <h2>One roti, made five ways</h2>
+  <p>
+    Here is what {ROTI_FLOUR} g of dry flour, a common amount for one medium home roti, brings from each. Weigh the
+    dough ball for your own rotis once; it is the only way to know.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Flour</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fibre</th></tr></thead>
+      <tbody>
+        {[chakki, multi, ragi, jowar, maida].map((f) => (
+          <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{k(roti(f).kcal)}</td><td class="num">{g1(roti(f).protein)} g</td><td class="num">{g1(roti(f).fibre)} g</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    The calorie column barely changes. A roti costs about {k(roti(chakki).kcal)} kcal whichever flour you use, plus
+    whatever ghee you brush on top. The fibre column is the one that moves.
+  </p>
+
+  <h2>Ready-made breads: chapati, naan and Malabar paratha</h2>
+  <p>
+    Packaged breads are sold by the piece, but their panels are per 100 g of bread as eaten, which already includes the
+    water in the dough. Aashirvaad's ready-to-cook chapati lists {k(rtc.kcal)} kcal, {g1(rtc.protein)} g of protein and
+    {' '}{g1(rtc.fibre)} g of fibre per 100 g, with {k(rtc.sodium!)} mg of sodium. USDA's commercial chapati lists
+    {' '}{k(chapatiUsda.kcal)} kcal. The frozen tandoori naan lists {k(naan.kcal)} kcal and the Malabar paratha
+    {' '}{k(malabar.kcal)} kcal with {g1(malabar.fat)} g of fat. The paratha is the richest because of the fat layered into
+    the dough.
+  </p>
+  <p>
+    Home rotis are often made with no salt at all, while every ready bread here lists a few hundred milligrams of
+    sodium per 100 g. If you eat them daily, that is the column to watch.
+  </p>
+
+  <h2>Sooji and the "it's not maida" question</h2>
+  <p>
+    Sooji (rava) is made from wheat too, but it is coarsely ground from the inner part of the grain. USDA lists
+    unenriched semolina at {g1(sooji.protein)} g of protein and {g1(sooji.fibre)} g of fibre per 100 g. That fibre is
+    higher than maida's but well below whole-wheat atta. Upma and rava dosa are perfectly good food; just do not count
+    them as whole grain.
+  </p>
+
+  <h2>What to buy, based on the numbers</h2>
+  <ul>
+    <li>For everyday rotis, any plain whole-wheat atta is a sound choice. The variety on the bag matters far less than buying atta instead of maida.</li>
+    <li>If you want a bit more protein and fibre without changing your habits, the multigrain atta is the one pack that shows a clear gain on its panel.</li>
+    <li>Keep maida for the dishes that need it, like bhatura or baking, and count it as a lower-fibre food.</li>
+    <li>Watch the fat you add at the tawa. It changes a roti's calories more than any flour swap.</li>
+  </ul>
+  <p>
+    To see how rotis compare with rice on your actual plate, read our
+    {' '}<a href={guidePath('roti-vs-rice-calories')}>roti vs rice calorie guide</a> or try the
+    {' '}<a href={toolPath('roti-rice-calorie-converter')}>roti and rice converter</a>.
+  </p>
+</GuideLayout>

@@ -3534,5 +3534,33 @@
     "sourceCitation": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy, FDC ID 171314: Butter, Clarified butter (ghee). Public domain (CC0). Accessed 2026-12-01.",
     "verifiedAt": "2026-12-01",
     "status": "approved"
+  },
+  {
+    "id": "usda-fdc-169761",
+    "slug": "wheat-flour-white-all-purpose-maida-type-usda",
+    "brand": "USDA FoodData Central",
+    "productName": "White All-Purpose Flour (Maida-type), Unenriched (USDA reference)",
+    "category": "staple-ingredients",
+    "isVegetarian": true,
+    "servingSizeG": 100,
+    "servingLabel": "100 g",
+    "additionalServings": [],
+    "packSizesG": [],
+    "nutritionPer100g": {
+      "energyKcal": 364,
+      "proteinG": 10.3,
+      "totalFatG": 0.98,
+      "carbohydrateG": 76.3,
+      "fiberG": 2.7,
+      "sugarsG": 0.27,
+      "saturatedFatG": 0.155,
+      "sodiumMg": 2
+    },
+    "customizationNotes": "USDA reference values for \"Wheat flour, white, all-purpose, unenriched\" (FDC ID 169761), analysed on US samples. Indian varieties and brands can differ; check the pack where there is one.",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+    "sourceType": "database",
+    "sourceCitation": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy, FDC ID 169761: Wheat flour, white, all-purpose, unenriched. Public domain (CC0). Accessed 2026-12-01.",
+    "verifiedAt": "2026-12-01",
+    "status": "approved"
   }
 ]

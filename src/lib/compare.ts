@@ -97,11 +97,39 @@ export const EXTRA_PAIRS: Array<[string, string]> = [
   ['mcdonalds-india-spicy-chicken-wrap', 'kfc-india-chicken-roll'],
   ['mcdonalds-india-spicy-paneer-wrap', 'kfc-india-veg-roll'],
   ['mcdonalds-india-chocolate-express-cake', 'kfc-india-choco-lava-cake'],
+  // Batch 7: packaged staples and ready meals (Aashirvaad, MTR) plus USDA reference flours.
+  ['aashirvaad-organic-moong-dal', 'aashirvaad-organic-arhar-tur-dal'],
+  ['aashirvaad-organic-chana-dal', 'aashirvaad-organic-moong-dal'],
+  ['aashirvaad-organic-masoor-dal', 'aashirvaad-organic-arhar-tur-dal'],
+  ['aashirvaad-atta-with-multigrains', 'aashirvaad-shudh-chakki-atta'],
+  ['aashirvaad-shudh-chakki-atta', 'wheat-flour-white-all-purpose-maida-type-usda'],
+  ['aashirvaad-atta-with-multigrains', 'wheat-flour-white-all-purpose-maida-type-usda'],
+  ['aashirvaad-shudh-chakki-atta', 'whole-wheat-flour-soft-wheat-usda'],
+  ['aashirvaad-ragi-flour', 'aashirvaad-shudh-chakki-atta'],
+  ['aashirvaad-besan', 'chickpea-flour-besan-usda'],
+  ['aashirvaad-besan', 'aashirvaad-organic-chana-dal'],
+  ['aashirvaad-organic-kabuli-chana', 'chickpeas-kabuli-chana-raw-usda'],
+  ['aashirvaad-organic-arhar-tur-dal', 'whole-toor-pigeon-peas-raw-usda'],
+  ['aashirvaad-ready-to-cook-chapati', 'aashirvaad-malabar-paratha'],
+  ['aashirvaad-ready-to-cook-chapati', 'chapati-roti-whole-wheat-frozen-usda'],
+  ['aashirvaad-aloo-paratha', 'aashirvaad-paneer-paratha'],
+  ['aashirvaad-tandoori-naan', 'aashirvaad-garlic-and-coriander-naan'],
+  ['aashirvaad-bansi-rava', 'aashirvaad-double-roasted-suji-rava'],
+  ['mtr-ready-to-eat-dal-makhani', 'mtr-ready-to-eat-dal-fry'],
+  ['mtr-ready-to-eat-rajma-masala', 'mtr-ready-to-eat-chana-masala'],
+  ['mtr-ready-to-eat-paneer-butter-masala', 'mtr-ready-to-eat-paneer-makhani'],
+  ['mtr-ready-to-eat-palak-paneer', 'mtr-ready-to-eat-mutter-paneer'],
+  ['mtr-ready-to-eat-jeera-rice', 'mtr-ready-to-eat-lemon-rice'],
+  ['mtr-ready-to-eat-vegetable-pulao', 'mtr-ready-to-eat-jeera-rice'],
+  ['mtr-ready-to-eat-sambar-rice', 'mtr-ready-to-eat-bisibele-bhath'],
+  ['mtr-ready-to-eat-pongal', 'mtr-ready-to-eat-sambar-rice'],
 ];
 
 const TYPES = ['hot cake', 'burger', 'wrap', 'fries', 'nuggets', 'wings', 'fried chicken', 'mcflurry', 'sundae', 'soft serve', 'shake', 'cake', 'sauce', 'dip', 'biscuit', 'chips', 'namkeen', 'milk chocolate', 'milk cheese', 'milk', 'chocolate',
   // Batch 6 (packaged foods + KFC India). Appended so earlier items keep their type.
-  'noodles', 'muesli', 'corn flakes', 'chocos', 'granola', 'pazzta', 'cheese', 'rice bowl', 'roll', 'mayo', 'strips', 'krisper'];
+  'noodles', 'muesli', 'corn flakes', 'chocos', 'granola', 'pazzta', 'cheese', 'rice bowl', 'roll', 'mayo', 'strips', 'krisper',
+  // Batch 7 (Aashirvaad + MTR). Appended so earlier items keep their type.
+  'atta', 'dal', 'paratha', 'naan', 'rice', 'vermicelli', 'rava', 'paneer'];
 const itemType = (p: Product) => {
   const name = p.productName.toLowerCase();
   return TYPES.find((t) => name.includes(t)) ?? null;

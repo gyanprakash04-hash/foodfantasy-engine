@@ -1,0 +1,226 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k, type Food } from '../../lib/guides';
+import { guidePath } from '../../lib/guides';
+import { toolPath } from '../../lib/tools';
+
+const LIMIT = 500;
+const roti = food('chapati-roti-plain-commercial-usda');
+const rice = food('white-rice-long-grain-cooked-usda');
+const lentils = food('lentils-boiled-usda');
+const rajmaB = food('red-kidney-beans-rajma-boiled-usda');
+const choleB = food('chickpeas-kabuli-chana-boiled-usda');
+const curd = food('plain-yogurt-curd-whole-milk-usda');
+const curdLow = food('plain-yogurt-curd-low-fat-usda');
+const paneer = food('amul-malai-paneer-fresh');
+const cucumber = food('cucumber-kheera-with-peel-raw-usda');
+const onion = food('onion-raw-usda');
+const tomato = food('tomato-red-ripe-raw-usda');
+const pomegranate = food('pomegranate-anar-raw-usda');
+const carrot = food('carrot-raw-usda');
+const sprouts = food('moong-sprouts-raw-usda');
+const rtc = food('aashirvaad-ready-to-cook-chapati');
+const ghee = food('ghee-clarified-butter-usda');
+const oilAny = food('mustard-oil-usda');
+
+const mtrDalMakhani = food('mtr-ready-to-eat-dal-makhani');
+const mtrRajma = food('mtr-ready-to-eat-rajma-masala');
+const mtrChana = food('mtr-ready-to-eat-chana-masala');
+const mtrJeera = food('mtr-ready-to-eat-jeera-rice');
+const mtrPulao = food('mtr-ready-to-eat-vegetable-pulao');
+const mtrPbm = food('mtr-ready-to-eat-paneer-butter-masala');
+const mtrPavBhaji = food('mtr-ready-to-eat-pav-bhaji');
+const mtrMixVeg = food('mtr-ready-to-eat-mixed-vegetable-curry');
+const mtrBisibele = food('mtr-ready-to-eat-bisibele-bhath');
+const mtrSambarRice = food('mtr-ready-to-eat-sambar-rice');
+const maggi = food('maggi-2-minute-noodles-masala');
+const mAloo = food('mcdonalds-india-mcaloo-tikki-burger');
+const mCorn = food('mcdonalds-india-sweet-corn');
+
+type Item = { f: Food; g: number; label: string };
+type Lunch = { title: string; note: string; items: Item[] };
+const serve = (f: Food, label: string): Item => ({ f, g: f.servingG, label });
+const lunches: Lunch[] = [
+  { title: 'Dal, two rotis and curd', note: 'The classic tiffin. Pack dal in a leak-proof box; rotis stay soft wrapped in a cloth.', items: [
+    { f: roti, g: 80, label: 'Chapati, 2 thin (80 g)' }, { f: lentils, g: 150, label: 'Dal, boiled (150 g)' }, { f: curd, g: 100, label: 'Curd (100 g)' }, { f: cucumber, g: 100, label: 'Cucumber (100 g)' } ] },
+  { title: 'Rajma chawal, office-sized', note: 'Heats well in a microwave. Keep the rice to one level katori.', items: [
+    { f: rice, g: 150, label: 'Cooked rice (150 g)' }, { f: rajmaB, g: 150, label: 'Rajma, boiled (150 g)' }, { f: onion, g: 30, label: 'Raw onion (30 g)' }, { f: curdLow, g: 100, label: 'Low-fat curd (100 g)' } ] },
+  { title: 'Paneer bhurji with rotis', note: 'Dry bhurji travels better than a gravy and needs no reheating.', items: [
+    { f: paneer, g: 60, label: 'Paneer (60 g)' }, { f: roti, g: 80, label: 'Chapati, 2 thin (80 g)' }, { f: tomato, g: 50, label: 'Tomato (50 g)' }, { f: carrot, g: 60, label: 'Carrot sticks (60 g)' } ] },
+  { title: 'Curd rice with pomegranate', note: 'Made in the morning, eaten cold. No microwave needed.', items: [
+    { f: rice, g: 150, label: 'Cooked rice (150 g)' }, { f: curd, g: 150, label: 'Curd (150 g)' }, { f: pomegranate, g: 50, label: 'Pomegranate (50 g)' }, { f: cucumber, g: 50, label: 'Cucumber (50 g)' } ] },
+  { title: 'Chole with a small rice portion', note: 'Chickpeas keep well for two days in the fridge.', items: [
+    { f: choleB, g: 150, label: 'Chickpeas, boiled (150 g)' }, { f: rice, g: 100, label: 'Cooked rice (100 g)' }, { f: onion, g: 30, label: 'Raw onion (30 g)' }, { f: tomato, g: 50, label: 'Tomato (50 g)' } ] },
+  { title: 'MTR dal makhani with plain rice', note: 'A ready-to-eat pouch from the desk drawer, plus home rice.', items: [
+    serve(mtrDalMakhani, `MTR Dal Makhani, one declared serve (${mtrDalMakhani.servingG} g)`), { f: rice, g: 150, label: 'Cooked rice (150 g)' }, { f: curd, g: 100, label: 'Curd (100 g)' } ] },
+  { title: 'MTR rajma with jeera rice and sprouts', note: 'Two pouches from the same shelf, with a box of sprouts for crunch.', items: [
+    serve(mtrRajma, `MTR Rajma Masala, one declared serve (${mtrRajma.servingG} g)`), serve(mtrJeera, `MTR Jeera Rice, one declared serve (${mtrJeera.servingG} g)`), { f: sprouts, g: 100, label: 'Moong sprouts (100 g)' } ] },
+];
+const tot = (l: Lunch) => l.items.reduce((a, i) => {
+  const v = i.f.at(i.g);
+  return { kcal: a.kcal + v.kcal, protein: a.protein + v.protein, fibre: a.fibre + (v.fibre ?? 0), sodium: a.sodium + (v.sodium ?? 0) };
+}, { kcal: 0, protein: 0, fibre: 0, sodium: 0 });
+const rows = lunches.map((l) => ({ ...l, t: tot(l) }));
+const highest = Math.max(...rows.map((r) => r.t.kcal));
+const lowest = Math.min(...rows.map((r) => r.t.kcal));
+
+const pouches = [mtrDalMakhani, mtrRajma, mtrChana, mtrPbm, mtrPavBhaji, mtrMixVeg, mtrBisibele, mtrSambarRice, mtrJeera, mtrPulao]
+  .map((f) => ({ f, v: f.at(f.servingG) }))
+  .sort((a, b) => a.v.kcal - b.v.kcal);
+const maggiPack = maggi.at(maggi.servingG);
+const mcLunch = mAloo.at(mAloo.servingG).kcal + mCorn.at(mCorn.servingG).kcal;
+const byProtein = [...rows].sort((a, b) => b.t.protein - a.t.protein);
+const tsp = 5;
+const roomForTsp = rows.filter((r) => r.t.kcal + ghee.at(tsp).kcal <= LIMIT).length;
+---
+<GuideLayout
+  slug="indian-office-lunch-under-500-calories"
+  sources={[
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy (public domain): rice, chapati, pulses, curd and vegetables.', url: 'https://fdc.nal.usda.gov/' },
+    { label: 'MTR Foods (Orkla India): back-of-pack nutrition panels for the ready-to-eat range, as shown on the official store. Each food page names its exact pack image.', url: mtrRajma.p.sourceUrl },
+    { label: 'Amul (GCMMF): Malai Paneer nutrition panel. Aashirvaad (ITC): ready-to-cook chapati panel.', url: paneer.p.sourceUrl },
+    { label: "McDonald's India, Nutrition Information, West & South India (PDF).", url: mAloo.p.sourceUrl },
+  ]}
+>
+  <p>
+    Office lunch has its own rules. It has to survive a two-hour commute in a bag, be eaten at a desk or in a crowded
+    pantry in twenty minutes, and not leave you fighting sleep through the 3 pm meeting. It also has to be something
+    you will actually pack on a Tuesday when you woke up late. Calorie targets that ignore all of that tend to last
+    about a week.
+  </p>
+  <p>
+    So this guide starts from what Indian office-goers already carry: dal and roti, rajma chawal, curd rice, a paneer
+    sabzi, a ready-to-eat pouch, and once in a while a burger. Each lunch is worked out from verified data and kept
+    under {LIMIT} kcal. The portions are not tiny. They are what a normal person eats when the dabba is packed
+    sensibly and the ghee is measured rather than poured.
+  </p>
+
+  <h2>Seven lunches under {LIMIT} kcal</h2>
+  <p>
+    Totals below cover the food itself. Cooking fat is not included, because every kitchen uses a different amount; the
+    section after the table shows how to add it.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Lunch</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fibre</th><th class="num">Sodium</th></tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr>
+            <td><strong>{r.title}</strong><br /><small>{r.items.map((i, n) => <>{n > 0 && ' · '}<a href={i.f.url}>{i.label}</a></>)}</small></td>
+            <td class="num">{k(r.t.kcal)}</td><td class="num">{g1(r.t.protein)} g</td><td class="num">{g1(r.t.fibre)} g</td><td class="num">{k(r.t.sodium)} mg</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Home-cooked items use USDA values with no added salt. MTR values are per the serve printed on each pack, where the panel declares one.</p>
+  <p>
+    The lunches range from {k(lowest)} to {k(highest)} kcal before cooking fat. Add one {tsp} g teaspoon of ghee or oil and
+    {' '}{roomForTsp} of the {rows.length} boxes still stay under {LIMIT}; the heavier ones need a lighter hand with the tadka.
+  </p>
+  <ul>
+    {rows.map((r) => <li><strong>{r.title}.</strong> {r.note}</li>)}
+  </ul>
+
+  <h2>Which lunch keeps you going longest?</h2>
+  <p>
+    Calories are only half of a good lunch. The boxes with a solid portion of pulses or paneer carry far more protein
+    than the rice-heavy ones. In this set, the “{byProtein[0].title}” box comes out on top at
+    {' '}{g1(byProtein[0].t.protein)} g of protein, followed by “{byProtein[1].title}” at
+    {' '}{g1(byProtein[1].t.protein)} g. At the other end, “{byProtein[byProtein.length - 1].title}” has
+    {' '}{g1(byProtein[byProtein.length - 1].t.protein)} g. If your lunch is on the low side, add a katori of curd or a
+    small box of sprouts; both are easy to carry and barely move the calorie total.
+  </p>
+
+  <h2>The fat you cannot see in the dabba</h2>
+  <p>
+    A plain-boiled dal and a dal with a proper tadka are different lunches. Ghee is {k(ghee.kcal)} kcal per 100 g, so a
+    {' '}{tsp} g teaspoon adds about {k(ghee.at(tsp).kcal)} kcal. Mustard oil and other cooking oils land in the same place,
+    about {k(oilAny.at(tsp).kcal)} kcal per {tsp} g. Two teaspoons across the dal and sabzi add roughly
+    {' '}{k(oilAny.at(tsp * 2).kcal)} kcal, which is why a home tiffin that "should" be 400 kcal often turns out closer to
+    500.
+  </p>
+  <p>
+    You do not have to cook without fat. Just measure it with a spoon for a week, so you know what your normal tadka
+    actually costs. After that, the guesswork goes away.
+  </p>
+
+  <h2>Ready-to-eat pouches: what one serve gives you</h2>
+  <p>
+    Ready-to-eat pouches are a lifesaver for people who cannot cook every morning. MTR prints its panel per serve,
+    and most of its curries declare a 150 g serve. Here is what that serve carries for the pouches most likely to be in
+    an office drawer.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Pouch</th><th class="num">Serve</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fat</th><th class="num">Sodium</th></tr></thead>
+      <tbody>
+        {pouches.map(({ f, v }) => (
+          <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{k(f.servingG)} g</td><td class="num">{k(v.kcal)}</td><td class="num">{g1(v.protein)} g</td><td class="num">{g1(v.fat)} g</td><td class="num">{k(v.sodium ?? 0)} mg</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Two things stand out. First, a single serve of most MTR curries is modest on calories, so you have space to add
+    plain rice or rotis and still stay well under {LIMIT}. Second, the protein in a serve is low compared with a home
+    katori of dal: the rajma masala serve lists {g1(mtrRajma.at(mtrRajma.servingG).protein)} g, against
+    {' '}{g1(rajmaB.at(150).protein)} g in 150 g of plainly boiled rajma. Pouch curries contain more gravy and less bean.
+  </p>
+  <p>
+    Sodium is the other number to check. The pav bhaji serve lists {k(mtrPavBhaji.at(mtrPavBhaji.servingG).sodium!)} mg
+    and the mixed vegetable curry {k(mtrMixVeg.at(mtrMixVeg.servingG).sodium!)} mg. A pouch lunch plus a salted snack in
+    the afternoon adds up quickly, so balance it with unsalted sides like plain rice, cucumber or curd.
+  </p>
+  <p>
+    If a pack holds more than one serve, the panel's per-serve numbers are for part of the pack. Check the "servings
+    per pack" line before you assume the whole pouch is one portion.
+  </p>
+
+  <h2>Ready-to-cook chapati in the office pantry</h2>
+  <p>
+    Some offices have a tawa or an induction plate in the pantry, and ready-to-cook chapatis make that useful.
+    Aashirvaad's panel lists {k(rtc.kcal)} kcal, {g1(rtc.protein)} g of protein and {g1(rtc.fibre)} g of fibre per 100 g,
+    with {k(rtc.sodium!)} mg of sodium. Weigh a pair once at home to know what two of them cost, since the panel is
+    per 100 g rather than per piece.
+  </p>
+
+  <h2>The instant noodle lunch</h2>
+  <p>
+    Many of us have eaten instant noodles at our desk more often than we would admit. A 75 g pack of MAGGI 2-Minute
+    Masala lists {k(maggiPack.kcal)} kcal, {g1(maggiPack.protein)} g of protein and {k(maggiPack.sodium!)} mg of sodium.
+    It fits under {LIMIT} kcal easily, but it is low in protein and high in salt for a single meal. If it is the only
+    option, add a boiled egg, a cup of curd or a handful of sprouts on the side rather than a second pack.
+  </p>
+
+  <h2>When lunch is fast food</h2>
+  <p>
+    Team lunches and late days happen. A McDonald's McAloo Tikki with a cup of sweet corn comes to {k(mcLunch)} kcal by
+    the chain's own chart, which sits inside the same {LIMIT} kcal frame as the tiffins above. Our
+    {' '}<a href={guidePath('low-calorie-fast-food-orders-india')}>guide to lower-calorie fast-food orders</a> covers more
+    McDonald's and KFC combinations, including the dips and sides that push a meal over.
+  </p>
+
+  <h2>Packing habits that make this easier</h2>
+  <ul>
+    <li>Use the same katori for rice every day. Once you know it holds about 150 g of cooked rice, you never need to weigh it again.</li>
+    <li>Pack the curd separately and add it at lunch, so the rice or rotis do not go soggy.</li>
+    <li>Cook dal and rajma in bulk on Sunday. Pulses keep for two or three days in the fridge and reheat well.</li>
+    <li>Keep one or two pouches in the office drawer for mornings when cooking does not happen.</li>
+    <li>Carry cut vegetables in a separate box. They add bulk to the meal for very few calories.</li>
+  </ul>
+  <p>
+    To build your own version, put your actual portions into the
+    {' '}<a href={toolPath('indian-meal-calorie-calculator')}>Indian meal calorie calculator</a>. If you want to see how
+    swapping two rotis for a katori of rice changes the total, the
+    {' '}<a href={toolPath('roti-rice-calorie-converter')}>roti and rice converter</a> works it out in one step.
+  </p>
+
+  <h2>What this guide does not cover</h2>
+  <p>
+    Office canteen food is the big gap. Canteen kitchens vary so much in oil and portion size that any number we gave
+    would be a guess. The same goes for dabba services that deliver home-style meals, since we have no verified panels
+    for them. We have also left out salt added at home, since the boiled values above are unsalted. If a
+    doctor has asked you to follow a specific diet, follow that advice over a general guide like this one.
+  </p>
+</GuideLayout>

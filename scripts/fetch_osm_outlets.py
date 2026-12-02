@@ -5,6 +5,7 @@
     python3 scripts/fetch_osm_outlets.py --snapshot-out pipeline/sources/osm/osm-metro-batch1.snapshot.json
     python3 scripts/fetch_osm_outlets.py --from-snapshot pipeline/sources/osm/osm-metro-batch1.snapshot.json
     python3 scripts/fetch_osm_outlets.py --batch metro-batch2 --from-snapshot pipeline/sources/osm/osm-metro-batch2.snapshot.json
+    python3 scripts/fetch_osm_outlets.py --batch metro-batch3 --from-snapshot pipeline/sources/osm/osm-metro-batch3.snapshot.json
 
 Then: python3 scripts/pseo_food_pipeline.py --ingest pipeline/raw/directory/osm-metro-batch1.csv --publish-limit 30 --export
 
@@ -120,7 +121,45 @@ LOCALITIES_BATCH2: list[dict[str, Any]] = [
      "osm": "node/12866376980", "lat": 18.5703877, "lon": 73.9133336, "radius_km": 1.0, "match": ["viman"]},
 ]
 
-BATCHES: dict[str, list[dict[str, Any]]] = {"metro-batch1": LOCALITIES, "metro-batch2": LOCALITIES_BATCH2}
+LOCALITIES_BATCH3: list[dict[str, Any]] = [
+    # Chennai
+    {"key": "t-nagar", "locality": "T. Nagar", "city": "Chennai", "state": "Tamil Nadu",
+     "osm": "node/12255801857", "lat": 13.0385946, "lon": 80.2335793, "radius_km": 1.0,
+     "match": ["t. nagar", "t.nagar", "t nagar", "thyagaraya", "thiyagaraya", "tnagar"]},
+    {"key": "nungambakkam", "locality": "Nungambakkam", "city": "Chennai", "state": "Tamil Nadu",
+     "osm": "node/247688962", "lat": 13.0620626, "lon": 80.2404870, "radius_km": 1.0, "match": ["nungambakkam"]},
+    # Kolkata. Park Street is a street, not an OSM place: centre = Park Street metro station.
+    {"key": "park-street", "locality": "Park Street", "city": "Kolkata", "state": "West Bengal",
+     "osm": "node/5421528503", "lat": 22.5551591, "lon": 88.3501171, "radius_km": 0.8,
+     "match": ["park street", "park st", "mother teresa sarani", "camac", "free school", "mirza ghalib", "middleton", "russel", "esplanade", "dharmatala"]},
+    {"key": "salt-lake-sector-v", "locality": "Salt Lake Sector V", "city": "Kolkata", "state": "West Bengal",
+     "osm": "node/10792425145", "lat": 22.5754543, "lon": 88.4322569, "radius_km": 1.0,
+     "match": ["sector v", "sector 5", "sector-v", "salt lake", "bidhannagar", "bidhan nagar"]},
+    # Ahmedabad
+    {"key": "navrangpura", "locality": "Navrangpura", "city": "Ahmedabad", "state": "Gujarat",
+     "osm": "node/1868642126", "lat": 23.0359998, "lon": 72.5643429, "radius_km": 1.0, "match": ["navrangpura"]},
+    {"key": "vastrapur", "locality": "Vastrapur", "city": "Ahmedabad", "state": "Gujarat",
+     "osm": "node/3415668799", "lat": 23.0400861, "lon": 72.5290418, "radius_km": 1.0, "match": ["vastrapur"]},
+    # Jaipur
+    {"key": "vaishali-nagar-jaipur", "locality": "Vaishali Nagar", "city": "Jaipur", "state": "Rajasthan",
+     "osm": "node/8067954684", "lat": 26.9095703, "lon": 75.7391732, "radius_km": 1.0, "match": ["vaishali"]},
+    {"key": "bani-park", "locality": "Bani Park", "city": "Jaipur", "state": "Rajasthan",
+     "osm": "node/245754854", "lat": 26.9316554, "lon": 75.7958012, "radius_km": 1.0, "match": ["bani park", "banipark"]},
+    # Chandigarh
+    {"key": "sector-17-chandigarh", "locality": "Sector 17", "city": "Chandigarh", "state": "Chandigarh",
+     "osm": "relation/7893056", "lat": 30.7400652, "lon": 76.7825889, "radius_km": 0.8, "match": ["sector 17", "sector-17", "17"],
+     "bbox": (30.7334212, 76.7742476, 30.7466288, 76.7909706)},
+    {"key": "sector-35-chandigarh", "locality": "Sector 35", "city": "Chandigarh", "state": "Chandigarh",
+     "osm": "relation/7896549", "lat": 30.7261215, "lon": 76.7598867, "radius_km": 0.8, "match": ["sector 35", "sector-35", "35"],
+     "bbox": (30.7193483, 76.7517313, 30.7330002, 76.7683301)},
+    # Lucknow. Hazratganj centre = its landuse=commercial way (the place node sits 0.8 km north).
+    {"key": "hazratganj", "locality": "Hazratganj", "city": "Lucknow", "state": "Uttar Pradesh",
+     "osm": "way/213237648", "lat": 26.8475285, "lon": 80.9432003, "radius_km": 0.8, "match": ["hazratganj", "hazrat ganj"]},
+    {"key": "gomti-nagar", "locality": "Gomti Nagar", "city": "Lucknow", "state": "Uttar Pradesh",
+     "osm": "node/2217106695", "lat": 26.8528761, "lon": 80.9988505, "radius_km": 1.2, "match": ["gomti", "gomtinagar"]},
+]
+
+BATCHES: dict[str, list[dict[str, Any]]] = {"metro-batch1": LOCALITIES, "metro-batch2": LOCALITIES_BATCH2, "metro-batch3": LOCALITIES_BATCH3}
 
 AMENITY_TYPE = {"restaurant": "restaurant", "cafe": "cafe", "fast_food": "fast_food"}
 CLOSED_KEYS = ("disused", "abandoned", "was:amenity", "disused:amenity", "demolished", "razed", "end_date")

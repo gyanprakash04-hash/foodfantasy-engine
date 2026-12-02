@@ -1,0 +1,228 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k, type Food } from '../../lib/guides';
+import { guidePath } from '../../lib/guides';
+import { toolPath } from '../../lib/tools';
+
+// Per-serving values: every QSR record is declared per the chain's own serving.
+const s = (f: Food) => f.at(f.servingG);
+
+const kSmoky1 = food('kfc-india-smoky-chicken-1-pc');
+const kSmoky2 = food('kfc-india-smoky-chicken-2-pc');
+const kGrilled = food('kfc-india-grilled-leg-piece');
+const kHotCrispy1 = food('kfc-india-hot-and-crispy-leg-piece-1-pc');
+const kStrips2 = food('kfc-india-boneless-strips-2-pc');
+const kPopcorn = food('kfc-india-popcorn-chicken');
+const kChizza = food('kfc-india-chizza');
+const kZinger = food('kfc-india-classic-zinger-burger');
+const kVegZinger = food('kfc-india-veg-zinger-burger');
+const kChanna = food('kfc-india-chatpta-channa-burger');
+const kVegPatty = food('kfc-india-veg-patty-single');
+const kFriesR = food('kfc-india-french-fries-regular');
+const kFriesL = food('kfc-india-french-fries-large');
+const kMayo = food('kfc-india-creamy-veg-mayo');
+const kPlainBowl = food('kfc-india-plain-rice-bowl');
+const kPopBowl = food('kfc-india-popcorn-chicken-rice-bowl');
+const kVegRoll = food('kfc-india-veg-roll');
+const kChickenRoll = food('kfc-india-chicken-roll');
+
+const mAloo = food('mcdonalds-india-mcaloo-tikki-burger');
+const mSurprise = food('mcdonalds-india-chicken-surprise-burger');
+const mVegSurprise = food('mcdonalds-india-veg-surprise-burger');
+const mFish = food('mcdonalds-india-filet-o-fish-burger');
+const mMcChicken = food('mcdonalds-india-mcchicken-burger');
+const mMcVeggie = food('mcdonalds-india-mcveggie-burger');
+const mSaladWrap = food('mcdonalds-india-salad-wrap');
+const mSpicyWrap = food('mcdonalds-india-spicy-paneer-wrap');
+const mVegMaharaja = food('mcdonalds-india-veg-maharaja-mac');
+const mChickenMaharaja = food('mcdonalds-india-chicken-maharaja-mac');
+const mCorn = food('mcdonalds-india-sweet-corn');
+const mFries = food('mcdonalds-india-french-fries');
+const mNuggets = food('mcdonalds-india-chicken-mcnuggets');
+const mCone = food('mcdonalds-india-soft-serve-cone');
+const mMcFlurry = food('mcdonalds-india-mcflurry-oreo-regular');
+const mCheeseFries = food('mcdonalds-india-classic-cheese-fries');
+const mCheeseSlice = food('mcdonalds-india-cheese-slice');
+
+type Order = { title: string; items: Food[] };
+const orders: Order[] = [
+  { title: 'KFC, two pieces of Smoky Chicken', items: [kSmoky2] },
+  { title: "McDonald's, McAloo Tikki with sweet corn", items: [mAloo, mCorn] },
+  { title: "McDonald's, Chicken Surprise with a soft-serve cone", items: [mSurprise, mCone] },
+  { title: "McDonald's, Filet-O-Fish with sweet corn", items: [mFish, mCorn] },
+  { title: 'KFC, Chatpata Channa burger on its own', items: [kChanna] },
+  { title: 'KFC, Grilled leg piece with one Smoky Chicken piece', items: [kGrilled, kSmoky1] },
+  { title: "McDonald's, McChicken with a serving of McNuggets", items: [mMcChicken, mNuggets] },
+];
+const tot = (o: Order) => o.items.reduce(
+  (a, f) => ({ kcal: a.kcal + s(f).kcal, protein: a.protein + s(f).protein, fat: a.fat + s(f).fat, sodium: a.sodium + (s(f).sodium ?? 0) }),
+  { kcal: 0, protein: 0, fat: 0, sodium: 0 },
+);
+const ranked = orders.map((o) => ({ ...o, t: tot(o) })).sort((a, b) => a.t.kcal - b.t.kcal);
+
+const pieces = [kSmoky1, kHotCrispy1, kStrips2, kPopcorn, kGrilled].map((f) => ({ f, v: s(f) })).sort((a, b) => a.v.kcal - b.v.kcal);
+const friesJump = s(kFriesL).kcal - s(kFriesR).kcal;
+const twoMayo = s(kMayo).kcal * 2;
+const alooFries = s(mAloo).kcal + s(mFries).kcal;
+const popcornFatRatio = s(kPopcorn).fat / s(kSmoky1).fat;
+const pp100 = (f: Food) => (s(f).protein / s(f).kcal) * 100;
+const wrapGap = s(mSaladWrap).kcal - s(mAloo).kcal;
+---
+<GuideLayout
+  slug="low-calorie-fast-food-orders-india"
+  sources={[
+    { label: "McDonald's India (Westlife Foodworld), Nutrition Information, West & South India (PDF). Per-serving values as published.", url: mAloo.p.sourceUrl },
+    { label: 'KFC India, published nutrition information per serving. Each item page here links its exact source.', url: kSmoky1.p.sourceUrl },
+  ]}
+>
+  <p>
+    Sometimes the plan is dal and roti, and sometimes the plan collapses at 9 pm in a mall food court. This guide is
+    for the second situation. It takes the two Indian fast-food chains that publish gram-weighted nutrition for their
+    menus, McDonald's India and KFC India, and works out which orders keep a whole meal under roughly 400 to 450 kcal,
+    and which innocent-looking extras quietly double it.
+  </p>
+  <p>
+    You may have expected Domino's and Burger King here as well. We looked. Domino's India shows calories per pizza
+    on its menu but not the weight of a slice or a pizza, so there is no way to compare it fairly with anything else
+    or to check the figures against the macros. Burger King India's nutrition document is only reachable after signing
+    in to its app or site, and we do not publish numbers we cannot point readers to. If either chain makes a weighted
+    chart public, we will add it. Until then, guessing would defeat the point of this page.
+  </p>
+
+  <h2>Seven complete orders, lowest calories first</h2>
+  <p>
+    Each line below is a whole order, not a single item, using the serving sizes the chains themselves declare. Drinks
+    are not included because neither chain's chart in our database covers soft drinks; water or an unsweetened drink
+    keeps these totals honest.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Order</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fat</th><th class="num">Sodium</th></tr></thead>
+      <tbody>
+        {ranked.map((o) => (
+          <tr><td>{o.title}<br /><small>{o.items.map((f, i) => <>{i > 0 && ' + '}<a href={f.url}>{f.name}</a></>)}</small></td><td class="num">{k(o.t.kcal)}</td><td class="num">{g1(o.t.protein)} g</td><td class="num">{g1(o.t.fat)} g</td><td class="num">{k(o.t.sodium)} mg</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Totals add the per-serving values from each chain's chart. Your local menu and portion may differ.</p>
+  <p>
+    The two Smoky Chicken pieces are the standout: {k(s(kSmoky2).kcal)} kcal with {k(s(kSmoky2).protein)} g of protein,
+    which is a lot of protein for the calories by fast-food standards. On the McDonald's side, a McAloo Tikki with a cup
+    of sweet corn comes to {k(tot({ title: '', items: [mAloo, mCorn] }).kcal)} kcal. It is not a light meal in the
+    dieting sense, but it is a complete one, and it is the order most people can repeat without feeling punished.
+  </p>
+
+  <h2>At KFC, the coating is the whole story</h2>
+  <p>
+    KFC's chart lets you compare chicken pieces directly, and the gap between them is bigger than the menu photos
+    suggest. Here is one serving of each, as KFC lists it:
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Chicken item</th><th class="num">Serving</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fat</th><th class="num">Sodium</th></tr></thead>
+      <tbody>
+        {pieces.map(({ f, v }) => (
+          <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{k(f.servingG)} g</td><td class="num">{k(v.kcal)}</td><td class="num">{g1(v.protein)} g</td><td class="num">{g1(v.fat)} g</td><td class="num">{k(v.sodium ?? 0)} mg</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    The Smoky Chicken piece carries {g1(s(kSmoky1).fat)} g of fat; one Hot &amp; Crispy leg piece carries
+    {' '}{g1(s(kHotCrispy1).fat)} g. Both are chicken; most of the gap sits in the crispy batter.
+    The grilled leg piece is a heavier serving at {k(kGrilled.servingG)} g, so its calories are higher in absolute terms,
+    but it also brings {k(s(kGrilled).protein)} g of protein. The catch is salt: that one piece lists
+    {' '}{k(s(kGrilled).sodium ?? 0)} mg of sodium. If you have been told to watch salt, the Smoky Chicken is the
+    lower-sodium pick of the two.
+  </p>
+  <p>
+    Popcorn chicken looks like a snack, yet the serving KFC lists comes to {k(s(kPopcorn).kcal)} kcal and
+    {' '}{g1(s(kPopcorn).fat)} g of fat, about {k(popcornFatRatio)} times the fat of one Smoky Chicken piece.
+  </p>
+
+  <h2>At McDonald's, the smaller burgers win</h2>
+  <p>
+    The McDonald's India chart has a clear pattern: the single-patty, sauce-light burgers sit between about 340 and 360 kcal,
+    and anything with "Maharaja", "Cheese" or "Double" in the name climbs fast. The McAloo Tikki lists
+    {' '}{k(s(mAloo).kcal)} kcal, the Veg Surprise {k(s(mVegSurprise).kcal)}, the Chicken Surprise {k(s(mSurprise).kcal)} and
+    the Filet-O-Fish {k(s(mFish).kcal)}. The Veg Maharaja Mac lists {k(s(mVegMaharaja).kcal)} kcal and the Chicken
+    Maharaja Mac {k(s(mChickenMaharaja).kcal)}, so one big burger costs about as much as two small ones.
+  </p>
+  <p>
+    The wraps are where people get caught. A "Salad Wrap" sounds like the light choice, but McDonald's lists it at
+    {' '}{k(s(mSaladWrap).kcal)} kcal, which is {k(wrapGap)} kcal more than a McAloo Tikki. The Spicy Paneer Wrap is
+    {' '}{k(s(mSpicyWrap).kcal)} kcal with {g1(s(mSpicyWrap).fat)} g of fat. A wrap is a large flatbread with sauce rolled
+    into it; the word "salad" describes the filling, not the total.
+  </p>
+  <p>
+    If protein matters to you, the McChicken ({k(s(mMcChicken).kcal)} kcal, {g1(s(mMcChicken).protein)} g protein) and the
+    Filet-O-Fish ({g1(s(mFish).protein)} g protein) do better than the potato and vegetable patties, which sit nearer
+    {' '}{k(s(mAloo).protein)} to {k(s(mMcVeggie).protein)} g.
+  </p>
+
+  <h2>Protein for the calories: a quick ranking</h2>
+  <p>
+    If you are counting protein as well as calories, divide one by the other. A Smoky Chicken piece gives
+    {' '}{g1(pp100(kSmoky1))} g of protein for every 100 kcal. The grilled leg piece gives {g1(pp100(kGrilled))} g, the
+    Filet-O-Fish {g1(pp100(mFish))} g, the McChicken {g1(pp100(mMcChicken))} g and the McAloo Tikki {g1(pp100(mAloo))} g.
+    Fried items with a thick coating, like the Hot &amp; Crispy leg piece at {g1(pp100(kHotCrispy1))} g, fall in between.
+    None of this makes the potato burger a bad choice; it simply tells you that a vegetarian fast-food meal will need
+    a protein top-up later in the day, perhaps a bowl of dal or curd at dinner.
+  </p>
+
+  <h2>The add-ons that quietly double a meal</h2>
+  <p>
+    Most people choose the main item carefully and then say yes to everything the counter offers. The extras are
+    where a 350 kcal meal turns into a 750 kcal one.
+  </p>
+  <ul>
+    <li><strong>Fries size.</strong> KFC's regular fries list {k(s(kFriesR).kcal)} kcal and the large {k(s(kFriesL).kcal)}, a jump of {k(friesJump)} kcal for one size step. McDonald's regular-serving fries list {k(s(mFries).kcal)} kcal.</li>
+    <li><strong>Loaded fries.</strong> McDonald's Classic Cheese Fries list {k(s(mCheeseFries).kcal)} kcal, more than a McAloo Tikki and regular fries together ({k(alooFries)} kcal).</li>
+    <li><strong>Mayo dips.</strong> Each 20 g KFC Creamy Veg Mayo lists {k(s(kMayo).kcal)} kcal and {g1(s(kMayo).fat)} g of fat. Two of them add {k(twoMayo)} kcal, as much as a small snack.</li>
+    <li><strong>An extra cheese slice.</strong> Adding one McDonald's cheese slice is {k(s(mCheeseSlice).kcal)} kcal and {k(s(mCheeseSlice).sodium ?? 0)} mg of sodium.</li>
+    <li><strong>Dessert.</strong> A plain soft-serve cone is {k(s(mCone).kcal)} kcal. A regular Oreo McFlurry is {k(s(mMcFlurry).kcal)}.</li>
+  </ul>
+  <p>
+    The swap that does the most is the simplest one: instead of fries, take McDonald's sweet corn ({k(s(mCorn).kcal)} kcal)
+    or skip the side. If you really want fries, order the regular and share it.
+  </p>
+
+  <h2>Rice bowls and rolls: filling, but check the salt</h2>
+  <p>
+    KFC's rice bowls look like a sensible "proper meal" option, and on calories some of them are reasonable: the plain
+    rice bowl lists {k(s(kPlainBowl).kcal)} kcal. Sodium is the issue. The popcorn chicken rice bowl lists
+    {' '}{k(s(kPopBowl).sodium ?? 0)} mg in one serving, which is close to the 2,000 mg daily reference that Indian labels
+    use for their percentage figures. The veg roll ({k(s(kVegRoll).kcal)} kcal) and chicken roll
+    {' '}({k(s(kChickenRoll).kcal)} kcal) are middle-of-the-road on calories but also well over 800 mg of sodium each.
+  </p>
+  <p>
+    Vegetarians at KFC have fewer light options. The Chatpata Channa burger at {k(s(kChanna).kcal)} kcal is the best of
+    the burgers; the Veg Zinger lists {k(s(kVegZinger).kcal)}, close to the chicken Zinger's {k(s(kZinger).kcal)}. A single
+    veg patty on its own is {k(s(kVegPatty).kcal)} kcal if you only want something small. The Chizza, which many
+    people order as a sharing item, lists {k(s(kChizza).kcal)} kcal per serving with {k(s(kChizza).sodium ?? 0)} mg of sodium.
+  </p>
+
+  <h2>A simple way to order</h2>
+  <ol>
+    <li>Pick one main item from the single-patty burgers or the grilled and smoked chicken.</li>
+    <li>Choose one side at most, and make it corn or a regular fries you share.</li>
+    <li>Say no to dips you will not miss, and drink water.</li>
+    <li>If you want dessert, a plain cone is the cheapest treat on the menu in calorie terms.</li>
+  </ol>
+  <p>
+    That pattern lands most people between 350 and 450 kcal for a meal that still feels like eating out. For the
+    full McDonald's India list sorted from lightest to heaviest, see our
+    {' '}<a href={guidePath('mcdonalds-india-menu-calories')}>McDonald's India menu calories guide</a>. To fit a fast-food
+    meal into the rest of your day, add it to the
+    {' '}<a href={toolPath('indian-meal-calorie-calculator')}>meal calorie calculator</a> alongside what you ate at home.
+  </p>
+
+  <h2>About these numbers</h2>
+  <p>
+    Every value here is copied from the chains' own published charts and scaled to their stated serving size. Menus
+    change by region and season, and an item missing from this page is usually missing from the published chart. We
+    have not estimated anything that the chains do not publish themselves, which is also why Domino's and Burger King
+    are not part of this comparison yet.
+  </p>
+</GuideLayout>

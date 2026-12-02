@@ -1,0 +1,217 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k, type Food } from '../../lib/guides';
+import { guidePath } from '../../lib/guides';
+import { toolPath } from '../../lib/tools';
+
+const label = [
+  'aashirvaad-organic-masoor-dal',
+  'aashirvaad-organic-kabuli-chana',
+  'aashirvaad-organic-urad-dal-split',
+  'aashirvaad-organic-moong-dal',
+  'aashirvaad-organic-arhar-tur-dal',
+  'aashirvaad-organic-chana-dal',
+  'aashirvaad-organic-rajma',
+  'aashirvaad-besan',
+].map(food);
+const byProtein = [...label].sort((a, b) => b.protein - a.protein);
+const byFibre = [...label].sort((a, b) => (b.fibre ?? 0) - (a.fibre ?? 0));
+
+const masoor = food('aashirvaad-organic-masoor-dal');
+const moong = food('aashirvaad-organic-moong-dal');
+const tur = food('aashirvaad-organic-arhar-tur-dal');
+const chanaDal = food('aashirvaad-organic-chana-dal');
+const urad = food('aashirvaad-organic-urad-dal-split');
+const uradWhole = food('aashirvaad-organic-urad-dal-whole');
+const rajma = food('aashirvaad-organic-rajma');
+const kabuli = food('aashirvaad-organic-kabuli-chana');
+const besan = food('aashirvaad-besan');
+
+// Same pulse, two sources: the Aashirvaad label next to the closest USDA raw entry.
+const pairs: Array<[string, Food, Food]> = [
+  ['Masoor', masoor, food('red-lentils-masoor-raw-usda')],
+  ['Moong', moong, food('whole-moong-mung-beans-raw-usda')],
+  ['Tur / arhar', tur, food('whole-toor-pigeon-peas-raw-usda')],
+  ['Urad', urad, food('urad-black-gram-whole-raw-usda')],
+  ['Rajma', rajma, food('red-kidney-beans-rajma-raw-usda')],
+  ['Kabuli chana', kabuli, food('chickpeas-kabuli-chana-raw-usda')],
+  ['Besan', besan, food('chickpea-flour-besan-usda')],
+];
+
+// Cooked pulses (USDA boiled, no salt) for a 150 g katori.
+const KATORI = 150;
+const cooked = [
+  food('lentils-boiled-usda'),
+  food('chickpeas-kabuli-chana-boiled-usda'),
+  food('red-kidney-beans-rajma-boiled-usda'),
+  food('urad-black-gram-whole-boiled-usda'),
+  food('whole-moong-mung-beans-boiled-usda'),
+  food('whole-toor-pigeon-peas-boiled-usda'),
+].sort((a, b) => b.protein - a.protein);
+
+const usdaMoong = food('whole-moong-mung-beans-raw-usda');
+const lobia = food('black-eyed-peas-lobia-raw-usda');
+const matki = food('moth-beans-matki-raw-usda');
+const usdaKabuli = food('chickpeas-kabuli-chana-raw-usda');
+const lentilRaw = food('lentils-raw-usda');
+const lentilBoiled = food('lentils-boiled-usda');
+const swell = lentilRaw.kcal / lentilBoiled.kcal;
+---
+<GuideLayout
+  slug="indian-dals-pulses-nutrition-chart"
+  sources={[
+    { label: 'Aashirvaad (ITC Limited) product pages, nutrition information per 100 g for its organic dals, rajma, kabuli chana and besan. Each food page links its exact source.', url: masoor.p.sourceUrl },
+    { label: 'U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy (public domain): raw and boiled pulses used for the cross-check and the cooked katori.', url: 'https://fdc.nal.usda.gov/' },
+  ]}
+>
+  <p>
+    Every Indian kitchen has four or five jars of dal on the shelf, and most of us pick between them by mood, region
+    and what the sabzi needs. Nutritionally they are closer than the arguments at the dinner table suggest, but they
+    are not identical. This chart puts the main dals side by side using two kinds of evidence: the per-100 g panels
+    that Aashirvaad prints for its packaged organic range, and the matching raw and boiled entries in USDA FoodData
+    Central.
+  </p>
+  <p>
+    Using both is deliberate. A brand panel tells you what is in the specific packet you might buy. A reference database
+    tells you what a typical sample of that pulse looks like. Where the two agree, you can trust the number. Where they
+    disagree, that is worth knowing too, and we point it out instead of quietly picking one.
+  </p>
+
+  <h2>The chart: packaged dals, per 100 g dry</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Dal (Aashirvaad label)</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Carbs</th><th class="num">Fibre</th><th class="num">Fat</th><th class="num">Sodium</th></tr></thead>
+      <tbody>
+        {byProtein.map((f) => (
+          <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{k(f.kcal)}</td><td class="num">{g1(f.protein)} g</td><td class="num">{g1(f.carbs)} g</td><td class="num">{g1(f.fibre)} g</td><td class="num">{g1(f.fat)} g</td><td class="num">{f.sodium === undefined ? '–' : `${g1(f.sodium)} mg`}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Sorted by protein. Values are for the dry, uncooked product as printed on each pack's nutrition panel.</p>
+
+  <h2>Reading the protein column</h2>
+  <p>
+    Masoor tops the packaged list at {g1(masoor.protein)} g of protein per 100 g, with kabuli chana right behind at
+    {' '}{g1(kabuli.protein)} g. Urad follows at {g1(urad.protein)} g, then moong at {g1(moong.protein)} g and tur at
+    {' '}{g1(tur.protein)} g. Chana dal and rajma bring up the rear at {g1(chanaDal.protein)} g and {g1(rajma.protein)} g.
+  </p>
+  <p>
+    The spread from top to bottom is about {k(masoor.protein - rajma.protein)} g per 100 g dry. In a normal bowl, which
+    starts with perhaps 40 to 60 g of dry dal, that gap shrinks to a few grams. So if you love rajma, there is no case
+    for swapping it for masoor on protein grounds alone. If you cook dal every day and want a small, steady gain,
+    rotating masoor and urad into the week does it without anyone noticing.
+  </p>
+  <p>
+    Calories barely move. Every dal in the chart sits between {k(Math.min(...label.map((f) => f.kcal)))} and
+    {' '}{k(Math.max(...label.map((f) => f.kcal)))} kcal per 100 g dry. What changes the calories of a dal you eat is the
+    tadka, not the pulse.
+  </p>
+
+  <h2>Fibre: where the dals really differ</h2>
+  <p>
+    Fibre shows a much wider range than protein. Sorted from most to least, the packaged list runs:
+    {' '}{byFibre.map((f, i) => <>{i > 0 && ', '}{f.name.replace(/^Aashirvaad (Organic )?/, '')} ({g1(f.fibre)} g)</>)}.
+  </p>
+  <p>
+    Whole pulses with the skin on, such as rajma and kabuli chana, tend to sit at the top, and split, husked dals sit
+    lower. That pattern is what you would expect, since much of the fibre is in the seed coat. One figure stands out:
+    Aashirvaad's kabuli chana panel lists {g1(kabuli.fibre)} g of fibre per 100 g, while USDA's raw chickpea entry lists
+    {' '}{g1(usdaKabuli.fibre)} g. Fibre methods differ between labs and labels, and we print the panel as published rather
+    than adjusting it. If fibre is the reason you are reading this, treat the kabuli figure as the brand's measurement
+    and the USDA figure as a second opinion.
+  </p>
+
+  <h2>Label vs reference: how well do they agree?</h2>
+  <p>
+    Here each packaged dal sits next to the closest USDA raw entry. The USDA entries are often for the whole pulse,
+    while some packets are split and husked, so small gaps are normal.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Pulse</th><th class="num">Label protein</th><th class="num">USDA protein</th><th class="num">Label kcal</th><th class="num">USDA kcal</th><th class="num">Label fibre</th><th class="num">USDA fibre</th></tr></thead>
+      <tbody>
+        {pairs.map(([n, a, b]) => (
+          <tr><td>{n} (<a href={a.url}>label</a>, <a href={b.url}>USDA</a>)</td><td class="num">{g1(a.protein)} g</td><td class="num">{g1(b.protein)} g</td><td class="num">{k(a.kcal)}</td><td class="num">{k(b.kcal)}</td><td class="num">{g1(a.fibre)} g</td><td class="num">{g1(b.fibre)} g</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Masoor and besan line up almost exactly. Rajma is the largest gap on protein: {g1(rajma.protein)} g on the label
+    against {g1(pairs[4][2].protein)} g in USDA's entry for raw red kidney beans. Kidney beans vary a lot by variety and
+    growing region, and the rajma in an Indian packet may well be a different bean from an American sample. Neither number is wrong; they are
+    measuring different beans.
+  </p>
+  <p>
+    Two smaller things a careful reader will spot. Aashirvaad's panels for split urad and whole urad are identical,
+    {' '}{g1(urad.protein)} g of protein and {g1(uradWhole.fibre)} g of fibre each, which suggests the brand uses one panel
+    for both packs. And the tur and chana dal panels list {g1(tur.sodium)} mg and {g1(chanaDal.sodium)} mg of sodium per
+    100 g, far above the single-digit figures for the other dals and for USDA's raw pulses. Plain dals are not salty,
+    so these may reflect processing or a measurement quirk; we have not changed them, but they are a reminder that one
+    odd number on one label is worth a second look.
+  </p>
+
+  <h2>What a cooked katori actually holds</h2>
+  <p>
+    Dry figures are useful for shopping and logging, but nobody eats dry dal. Cooking adds a lot of water: by USDA's
+    raw and boiled lentil entries, the energy per gram falls by a factor of about {g1(swell)}. Here is what a
+    {' '}{KATORI} g katori of plainly boiled pulses gives you, before any tadka or salt.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Boiled pulse</th><th class="num">kcal in {KATORI} g</th><th class="num">Protein</th><th class="num">Carbs</th><th class="num">Fibre</th></tr></thead>
+      <tbody>
+        {cooked.map((f) => (
+          <tr><td><a href={f.url}>{f.name}</a></td><td class="num">{k(f.at(KATORI).kcal)}</td><td class="num">{g1(f.at(KATORI).protein)} g</td><td class="num">{g1(f.at(KATORI).carbs)} g</td><td class="num">{g1(f.at(KATORI).fibre)} g</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    A katori of boiled pulses lands somewhere around 10 to 14 g of protein and 150 to 250 kcal. Thin, watery dal
+    holds less than this, and thick restaurant dal makhani with butter and cream holds a lot more energy. The table is
+    for pulses boiled until soft and drained of nothing, which is close to a home dal before the tadka goes in.
+  </p>
+
+  <h2>Split dal or whole pulse?</h2>
+  <p>
+    The same pulse can reach your plate as a whole bean with its skin, as a split dal with the skin on, or as a
+    husked, polished dal. Moong is the easiest example. Aashirvaad's split moong dal lists {g1(moong.fibre)} g of fibre
+    per 100 g; USDA's whole moong bean lists {g1(usdaMoong.fibre)} g. The protein is similar in both. If you like the
+    yellow, quick-cooking dal, keep cooking it. If you want more fibre from the same pulse, sprouted or whole moong in a
+    usal or a salad is the easy switch, and it costs nothing in protein.
+  </p>
+
+  <h2>Pulses we do not have a packet panel for</h2>
+  <p>
+    Lobia (black-eyed peas) and matki (moth beans) are everyday pulses in Maharashtra, Gujarat and Rajasthan, but we
+    have not found an official per-100 g panel for a packaged version yet. USDA lists raw lobia at
+    {' '}{g1(lobia.protein)} g of protein per 100 g and raw matki at {g1(matki.protein)} g, which puts both firmly in the same
+    band as the dals above. Horse gram (kulthi), very popular in the South, has no entry in either source we use, so
+    we have left it out instead of borrowing a figure from somewhere we cannot check.
+  </p>
+
+  <h2>Besan is a dal too</h2>
+  <p>
+    Besan is just ground chana dal, and its numbers show it: Aashirvaad's besan panel lists {g1(besan.protein)} g of
+    protein and {g1(besan.fibre)} g of fibre per 100 g. That makes a besan chilla or a bowl of kadhi a pulse meal in
+    nutritional terms, even though it rarely gets counted as one. Pakoras are a different matter, because the oil they soak up
+    in the kadhai is added on top of everything the besan brings.
+  </p>
+
+  <h2>Using this chart in a week of cooking</h2>
+  <ul>
+    <li>For the most protein per bowl, lean on masoor, urad and kabuli chana. The difference is real but small.</li>
+    <li>For the most fibre, choose whole pulses with the skin on, such as rajma, chana and whole moong.</li>
+    <li>Log dals by dry weight. If you only know the cooked weight, use the boiled figures, not the dry ones.</li>
+    <li>Count the tadka separately. A teaspoon of ghee or oil adds more energy than switching dals ever will.</li>
+  </ul>
+  <p>
+    For a full day built around these dals, see our
+    {' '}<a href={guidePath('vegetarian-indian-diet-plan-100g-protein')}>vegetarian 100 g protein day plan</a>. For dals next
+    to milk, nuts, soy and grains, the <a href={guidePath('indian-vegetarian-protein-chart')}>vegetarian protein chart</a>
+    {' '}has the broader picture, and the <a href={toolPath('indian-meal-calorie-calculator')}>meal calorie calculator</a>
+    {' '}lets you add a dal to the rest of your plate.
+  </p>
+</GuideLayout>

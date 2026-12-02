@@ -13,6 +13,8 @@ export interface Guide {
   description: string;
   published: string; // YYYY-MM-DD
   updated: string; // YYYY-MM-DD
+  /** Prose-word floor for this guide, when it is stricter than GUIDE_MIN_WORDS. */
+  minWords?: number;
 }
 
 export const GUIDES: Guide[] = [
@@ -72,6 +74,54 @@ export const GUIDES: Guide[] = [
     published: '2026-12-02',
     updated: '2026-12-02',
   },
+  {
+    slug: 'vegetarian-indian-diet-plan-100g-protein',
+    title: 'Vegetarian Indian Diet Plan for 100 g Protein a Day (Dal, Paneer & Soya)',
+    description: 'Two full vegetarian days that reach 100 g of protein using dals, besan, paneer, curd, tofu and soy flour, with every gram traced to label or USDA data.',
+    published: '2026-12-02',
+    updated: '2026-12-02',
+    minWords: 1200,
+  },
+  {
+    slug: 'low-calorie-fast-food-orders-india',
+    title: "Lowest-Calorie Fast Food Orders in India: McDonald's & KFC Compared",
+    description: "Complete McDonald's India and KFC India orders worked out per serving, the add-ons that double a meal, and why Domino's and Burger King are not included yet.",
+    published: '2026-12-02',
+    updated: '2026-12-02',
+    minWords: 1200,
+  },
+  {
+    slug: 'indian-dals-pulses-nutrition-chart',
+    title: 'Indian Dals & Pulses Nutrition Chart: Protein, Fibre & Calories Compared',
+    description: 'Masoor, moong, tur, urad, chana dal, rajma, kabuli chana and besan compared from pack labels, cross-checked against USDA, plus what a cooked katori holds.',
+    published: '2026-12-02',
+    updated: '2026-12-02',
+    minWords: 1200,
+  },
+  {
+    slug: 'whole-wheat-atta-vs-multigrain-atta-vs-maida',
+    title: 'Whole Wheat Atta vs Multigrain Atta vs Maida: Roti Flour Nutrition Guide',
+    description: 'Chakki, sharbati, MP, multigrain, millet, ragi and gluten-free atta compared with maida on calories, protein and fibre, per 100 g and per roti.',
+    published: '2026-12-02',
+    updated: '2026-12-02',
+    minWords: 1200,
+  },
+  {
+    slug: 'indian-office-lunch-under-500-calories',
+    title: 'Indian Office Lunch Ideas Under 500 Calories',
+    description: 'Seven tiffin, ready-to-eat and takeaway lunches under 500 kcal, worked out from verified data, with the cooking fat and sodium most people miss.',
+    published: '2026-12-02',
+    updated: '2026-12-02',
+    minWords: 1200,
+  },
+  {
+    slug: 'sodium-and-sugar-in-indian-packaged-foods',
+    title: 'Sodium & Sugar in Indian Packaged Foods: How to Read the Label',
+    description: 'Sodium and total sugars in MAGGI noodles, sauces, Kellogg’s cereals, Amul cheese, butter and chocolate, and MTR ready meals, read straight from each brand’s panel.',
+    published: '2026-12-02',
+    updated: '2026-12-02',
+    minWords: 1200,
+  },
 ];
 
 export const guidePath = (g: Guide | string) => `/guides/${typeof g === 'string' ? g : g.slug}/`;
@@ -97,7 +147,9 @@ export interface Food {
   sugars?: number;
   sodium?: number;
   /** Values for `grams` of the food. */
-  at: (grams: number) => { kcal: number; protein: number; carbs: number; fat: number; fibre?: number; satFat?: number; sodium?: number };
+  at: (grams: number) => { kcal: number; protein: number; carbs: number; fat: number; fibre?: number; satFat?: number; sugars?: number; sodium?: number };
+  /** Serving size the source declares, in grams. */
+  servingG: number;
   /** Grams of this food that contain `kcal` kilocalories. */
   gramsFor: (kcal: number) => number;
 }
@@ -125,8 +177,10 @@ export function food(slug: string): Food {
       fat: (n.totalFatG * g) / 100,
       fibre: scale(n.fiberG, g),
       satFat: scale(n.saturatedFatG, g),
+      sugars: scale(n.sugarsG, g),
       sodium: scale(n.sodiumMg, g),
     }),
+    servingG: p.servingSizeG,
     gramsFor: (kcal) => (kcal / n.energyKcal) * 100,
   };
 }

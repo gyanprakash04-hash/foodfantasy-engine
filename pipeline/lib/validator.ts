@@ -18,6 +18,7 @@ const CATEGORY_ATWATER_TOLERANCE: Record<ProductCategory, number> = {
   'instant-foods': 0.15,
   // Sauces and spreads: low-energy sauces have small absolute kcal, so the ratio is noisier.
   'sauces-spreads': 0.20,
+  'flours-pulses': 0.15,
 };
 
 export function runQualityGate(record: ProductRecord): ValidationOutcome {
