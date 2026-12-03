@@ -76,8 +76,8 @@ jobs:
         if: steps.diff.outputs.changed == 'true'
         run: |
           npm ci --no-audit --no-fund
+          npm run ingest # the tests read the approved data that ingest generates
           npx vitest run
-          npm run ingest
           npx astro build
 
       - name: Commit and push
