@@ -1,0 +1,64 @@
+{
+  "address": null,
+  "amenities": {
+    "outdoor_seating": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee",
+    "tea"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12951553766",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.973135,
+  "lng": 77.750533,
+  "locality": "Whitefield",
+  "locality_slug": "whitefield",
+  "must_try_dishes": [],
+  "name": "Street Chai",
+  "nearby": [
+    {
+      "distance_km": 0.7,
+      "locality": "Whitefield",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-whitefield"
+    },
+    {
+      "distance_km": 1.05,
+      "locality": "Whitefield",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-whitefield-bengaluru"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-04T01:19:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "street-chai-whitefield",
+  "source_reference": "https://www.openstreetmap.org/node/12951553766",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-08-26",
+  "website": null
+}

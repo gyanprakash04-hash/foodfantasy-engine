@@ -31,18 +31,18 @@
       "slug": "turtle-matcha-indiranagar"
     },
     {
+      "distance_km": 0.57,
+      "locality": "Indiranagar",
+      "name": "Onestà",
+      "outlet_type": "restaurant",
+      "slug": "onest-indiranagar"
+    },
+    {
       "distance_km": 0.96,
       "locality": "Indiranagar",
       "name": "Ainmane",
       "outlet_type": "cafe",
       "slug": "ainmane-indiranagar"
-    },
-    {
-      "distance_km": 1.07,
-      "locality": "Indiranagar",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-indiranagar"
     }
   ],
   "opening_hours": null,

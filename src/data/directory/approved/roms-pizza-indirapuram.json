@@ -1,0 +1,65 @@
+{
+  "address": "66, Shakti Khand 2, Indirapuram 201014",
+  "amenities": {
+    "air_conditioning": "yes",
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Ghaziabad",
+  "city_slug": "ghaziabad",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13305772276",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.646378,
+  "lng": 77.36715,
+  "locality": "Indirapuram",
+  "locality_slug": "indirapuram",
+  "must_try_dishes": [],
+  "name": "Rom's Pizza",
+  "nearby": [
+    {
+      "distance_km": 1.17,
+      "locality": "Indirapuram",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-indirapuram"
+    },
+    {
+      "distance_km": 1.17,
+      "locality": "Indirapuram",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-indirapuram"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+91-9355-717-077",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-04T01:19:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "roms-pizza-indirapuram",
+  "source_reference": "https://www.openstreetmap.org/node/13305772276",
+  "state": "Uttar Pradesh",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-11-15",
+  "website": null
+}

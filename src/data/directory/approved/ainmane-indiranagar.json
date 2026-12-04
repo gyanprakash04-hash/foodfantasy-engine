@@ -22,6 +22,13 @@
   "name": "Ainmane",
   "nearby": [
     {
+      "distance_km": 0.36,
+      "locality": "Indiranagar",
+      "name": "The Pizza Bakery",
+      "outlet_type": "restaurant",
+      "slug": "the-pizza-bakery-indiranagar"
+    },
+    {
       "distance_km": 0.4,
       "locality": "Indiranagar",
       "name": "Third Wave Coffee Roasters",
@@ -34,13 +41,6 @@
       "name": "Kopitiam Lah",
       "outlet_type": "cafe",
       "slug": "kopitiam-lah-indiranagar"
-    },
-    {
-      "distance_km": 0.55,
-      "locality": "Indiranagar",
-      "name": "Mai Mai",
-      "outlet_type": "restaurant",
-      "slug": "mai-mai-indiranagar"
     }
   ],
   "opening_hours": null,

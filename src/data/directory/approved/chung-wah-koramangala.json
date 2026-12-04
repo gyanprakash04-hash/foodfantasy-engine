@@ -29,18 +29,18 @@
       "slug": "momoz-koramangala"
     },
     {
+      "distance_km": 0.47,
+      "locality": "Koramangala",
+      "name": "The Tower Of Pizza",
+      "outlet_type": "restaurant",
+      "slug": "the-tower-of-pizza-koramangala"
+    },
+    {
       "distance_km": 0.66,
       "locality": "Koramangala",
       "name": "Fast Coffee",
       "outlet_type": "cafe",
       "slug": "fast-coffee-koramangala"
-    },
-    {
-      "distance_km": 0.81,
-      "locality": "Koramangala",
-      "name": "Gully Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "gully-coffee-roasters-koramangala"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,71 @@
+{
+  "address": "919, 4th main road",
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-14177298323",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.909514,
+  "lng": 77.632699,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Third Wave Coffee Roasters",
+  "nearby": [
+    {
+      "distance_km": 0.56,
+      "locality": "HSR Layout",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-hsr-layout"
+    },
+    {
+      "distance_km": 1.62,
+      "locality": "HSR Layout",
+      "name": "Mara Coffee & Roasters",
+      "outlet_type": "cafe",
+      "slug": "mara-coffee-and-roasters-hsr-layout"
+    },
+    {
+      "distance_km": 2.0,
+      "locality": "Koramangala",
+      "name": "The Craftery by Subko, BLR",
+      "outlet_type": "cafe",
+      "slug": "the-craftery-by-subko-blr-koramangala"
+    }
+  ],
+  "opening_hours": "Mo-Su 07:30-23:00",
+  "outlet_type": "cafe",
+  "phone": "09901528921",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-04T01:19:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "third-wave-coffee-roasters-hsr-layout-bengaluru",
+  "source_reference": "https://www.openstreetmap.org/node/14177298323",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-09-23",
+  "website": "https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-hsr-5th-main-bengaluru/"
+}

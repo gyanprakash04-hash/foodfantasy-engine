@@ -22,25 +22,25 @@
   "name": "Fast Coffee",
   "nearby": [
     {
-      "distance_km": 0.66,
+      "distance_km": 0.21,
       "locality": "Koramangala",
-      "name": "Chung wah",
+      "name": "The Tower Of Pizza",
       "outlet_type": "restaurant",
-      "slug": "chung-wah-koramangala"
+      "slug": "the-tower-of-pizza-koramangala"
     },
     {
-      "distance_km": 0.71,
+      "distance_km": 0.56,
       "locality": "Koramangala",
-      "name": "The Craftery by Subko, BLR",
-      "outlet_type": "cafe",
-      "slug": "the-craftery-by-subko-blr-koramangala"
+      "name": "Alt Pizza",
+      "outlet_type": "restaurant",
+      "slug": "alt-pizza-koramangala"
     },
     {
-      "distance_km": 1.01,
+      "distance_km": 0.62,
       "locality": "Koramangala",
-      "name": "Momoz",
+      "name": "Brik Oven",
       "outlet_type": "restaurant",
-      "slug": "momoz-koramangala"
+      "slug": "brik-oven-koramangala"
     }
   ],
   "opening_hours": null,

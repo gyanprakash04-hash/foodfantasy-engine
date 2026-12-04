@@ -38,11 +38,11 @@
       "slug": "chung-wah-koramangala"
     },
     {
-      "distance_km": 1.19,
+      "distance_km": 0.99,
       "locality": "Koramangala",
-      "name": "Fast Coffee",
-      "outlet_type": "cafe",
-      "slug": "fast-coffee-koramangala"
+      "name": "The Tower Of Pizza",
+      "outlet_type": "restaurant",
+      "slug": "the-tower-of-pizza-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

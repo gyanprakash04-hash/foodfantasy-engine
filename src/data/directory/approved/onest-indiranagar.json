@@ -1,0 +1,72 @@
+{
+  "address": "501, Chinmaya Mission Hospital Road 560038",
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes",
+    "wheelchair": "limited"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4059440074",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.978728,
+  "lng": 77.643536,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Onestà",
+  "nearby": [
+    {
+      "distance_km": 0.57,
+      "locality": "Indiranagar",
+      "name": "TEKA",
+      "outlet_type": "cafe",
+      "slug": "teka-indiranagar"
+    },
+    {
+      "distance_km": 0.78,
+      "locality": "Indiranagar",
+      "name": "Ainmane",
+      "outlet_type": "cafe",
+      "slug": "ainmane-indiranagar"
+    },
+    {
+      "distance_km": 0.91,
+      "locality": "Indiranagar",
+      "name": "Turtle Matcha",
+      "outlet_type": "restaurant",
+      "slug": "turtle-matcha-indiranagar"
+    }
+  ],
+  "opening_hours": "12:30-23:00",
+  "outlet_type": "restaurant",
+  "phone": "+918049653087",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-04T01:19:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "onest-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/4059440074",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2018-12-08",
+  "website": "http://www.onesta-onesta.com/"
+}

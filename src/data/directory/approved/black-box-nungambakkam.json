@@ -1,0 +1,69 @@
+{
+  "address": "1/3, Kumarappa Street",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Chennai",
+  "city_slug": "chennai",
+  "cons": [],
+  "cuisines": [
+    "pizza",
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-7054233385",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 13.059307,
+  "lng": 80.244689,
+  "locality": "Nungambakkam",
+  "locality_slug": "nungambakkam",
+  "must_try_dishes": [],
+  "name": "Black Box",
+  "nearby": [
+    {
+      "distance_km": 0.7,
+      "locality": "Nungambakkam",
+      "name": "Blah Bistro",
+      "outlet_type": "restaurant",
+      "slug": "blah-bistro-nungambakkam"
+    },
+    {
+      "distance_km": 0.7,
+      "locality": "Nungambakkam",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-nungambakkam"
+    },
+    {
+      "distance_km": 1.62,
+      "locality": "T. Nagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-t-nagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": "9962725840",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-04T01:19:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "black-box-nungambakkam",
+  "source_reference": "https://www.openstreetmap.org/node/7054233385",
+  "state": "Tamil Nadu",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-08-24",
+  "website": "https://www.instagram.com/blackbox001"
+}

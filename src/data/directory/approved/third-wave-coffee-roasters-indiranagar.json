@@ -34,18 +34,18 @@
       "slug": "kopitiam-lah-indiranagar"
     },
     {
+      "distance_km": 0.28,
+      "locality": "Indiranagar",
+      "name": "Pizza 4P's",
+      "outlet_type": "restaurant",
+      "slug": "pizza-4ps-indiranagar"
+    },
+    {
       "distance_km": 0.4,
       "locality": "Indiranagar",
       "name": "Ainmane",
       "outlet_type": "cafe",
       "slug": "ainmane-indiranagar"
-    },
-    {
-      "distance_km": 0.67,
-      "locality": "Indiranagar",
-      "name": "Turtle Matcha",
-      "outlet_type": "restaurant",
-      "slug": "turtle-matcha-indiranagar"
     }
   ],
   "opening_hours": null,

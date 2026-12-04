@@ -1,0 +1,66 @@
+{
+  "address": "46, Church Street",
+  "amenities": {
+    "delivery": "yes",
+    "outdoor_seating": "yes",
+    "takeaway": "yes",
+    "wheelchair": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11035521590",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.975761,
+  "lng": 77.602407,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "The Caffeine Baar",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "MG Road",
+      "name": "Maverick and Farmer Coffee",
+      "outlet_type": "cafe",
+      "slug": "maverick-and-farmer-coffee-mg-road"
+    },
+    {
+      "distance_km": 0.55,
+      "locality": "MG Road",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-mg-road"
+    }
+  ],
+  "opening_hours": "08:00-23:00",
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-04T01:19:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "the-caffeine-baar-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/11035521590",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-05-18",
+  "website": "https://thecaffeinebaar.com"
+}

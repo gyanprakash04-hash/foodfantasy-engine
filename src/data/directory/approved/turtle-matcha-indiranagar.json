@@ -35,18 +35,18 @@
       "slug": "teka-indiranagar"
     },
     {
+      "distance_km": 0.61,
+      "locality": "Indiranagar",
+      "name": "Pizza 4P's",
+      "outlet_type": "restaurant",
+      "slug": "pizza-4ps-indiranagar"
+    },
+    {
       "distance_km": 0.67,
       "locality": "Indiranagar",
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-indiranagar"
-    },
-    {
-      "distance_km": 0.68,
-      "locality": "Indiranagar",
-      "name": "Kopitiam Lah",
-      "outlet_type": "cafe",
-      "slug": "kopitiam-lah-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-22:00",

@@ -1,0 +1,68 @@
+{
+  "address": "226, pu4 vijay nagar 452010",
+  "amenities": {
+    "air_conditioning": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Indore",
+  "city_slug": "indore",
+  "cons": [],
+  "cuisines": [
+    "pizza",
+    "burgers",
+    "coffee",
+    "chinese",
+    "sandwiches",
+    "italian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11286463788",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 22.747273,
+  "lng": 75.895767,
+  "locality": "Vijay Nagar",
+  "locality_slug": "vijay-nagar",
+  "must_try_dishes": [],
+  "name": "Sunset Bistro",
+  "nearby": [
+    {
+      "distance_km": 0.16,
+      "locality": "Vijay Nagar",
+      "name": "ChaiKetly",
+      "outlet_type": "cafe",
+      "slug": "chaiketly-vijay-nagar"
+    },
+    {
+      "distance_km": 0.75,
+      "locality": "Vijay Nagar",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-vijay-nagar"
+    }
+  ],
+  "opening_hours": "Mo-Su 12:00-24:00",
+  "outlet_type": "cafe",
+  "phone": "8085553770",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-04T01:19:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "sunset-bistro-vijay-nagar",
+  "source_reference": "https://www.openstreetmap.org/node/11286463788",
+  "state": "Madhya Pradesh",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-03-09",
+  "website": null
+}

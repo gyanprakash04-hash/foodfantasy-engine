@@ -1,0 +1,70 @@
+{
+  "address": "B 7 & 8, Jubilee Garden, Behind TCS Building, E Park, Kothaguda, Land Mark Residency, Kothaguda 500084",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "pizza",
+    "burgers",
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-356548235",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.459708,
+  "lng": 78.368602,
+  "locality": "Kondapur",
+  "locality_slug": "kondapur",
+  "must_try_dishes": [],
+  "name": "Heart Cup Coffee",
+  "nearby": [
+    {
+      "distance_km": 0.43,
+      "locality": "Kondapur",
+      "name": "Figaro Pizza",
+      "outlet_type": "fast_food",
+      "slug": "figaro-pizza-kondapur"
+    },
+    {
+      "distance_km": 0.45,
+      "locality": "Kondapur",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-kondapur"
+    },
+    {
+      "distance_km": 1.62,
+      "locality": "Gachibowli",
+      "name": "Mojo Pizza",
+      "outlet_type": "restaurant",
+      "slug": "mojo-pizza-gachibowli"
+    }
+  ],
+  "opening_hours": "10:00-24:00",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-04T01:19:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "heart-cup-coffee-kondapur",
+  "source_reference": "https://www.openstreetmap.org/way/356548235",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2021-12-06",
+  "website": null
+}

@@ -32,18 +32,18 @@
       "slug": "fast-coffee-koramangala"
     },
     {
-      "distance_km": 1.29,
+      "distance_km": 0.84,
       "locality": "Koramangala",
-      "name": "Chung wah",
+      "name": "The Tower Of Pizza",
       "outlet_type": "restaurant",
-      "slug": "chung-wah-koramangala"
+      "slug": "the-tower-of-pizza-koramangala"
     },
     {
-      "distance_km": 1.48,
+      "distance_km": 1.04,
       "locality": "Koramangala",
-      "name": "Gully Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "gully-coffee-roasters-koramangala"
+      "name": "Brik Oven",
+      "outlet_type": "restaurant",
+      "slug": "brik-oven-koramangala"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,61 @@
+{
+  "address": "1073, 24th A Cross Road, HSR Layout 560102",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12406020970",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.907903,
+  "lng": 77.647524,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Mara Coffee & Roasters",
+  "nearby": [
+    {
+      "distance_km": 1.07,
+      "locality": "HSR Layout",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-hsr-layout"
+    },
+    {
+      "distance_km": 1.62,
+      "locality": "HSR Layout",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-hsr-layout-bengaluru"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": "+91 7353075761",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-04T01:19:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "mara-coffee-and-roasters-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/12406020970",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-12-09",
+  "website": "https://www.maracoffeeroasters.com/"
+}

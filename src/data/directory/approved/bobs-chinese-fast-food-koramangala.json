@@ -25,25 +25,25 @@
   "name": "Bob's Chinese Fast Food",
   "nearby": [
     {
+      "distance_km": 1.14,
+      "locality": "Koramangala",
+      "name": "Alt Pizza",
+      "outlet_type": "restaurant",
+      "slug": "alt-pizza-koramangala"
+    },
+    {
+      "distance_km": 1.26,
+      "locality": "Koramangala",
+      "name": "Brik Oven",
+      "outlet_type": "restaurant",
+      "slug": "brik-oven-koramangala"
+    },
+    {
       "distance_km": 1.34,
       "locality": "Koramangala",
       "name": "Chung wah",
       "outlet_type": "restaurant",
       "slug": "chung-wah-koramangala"
-    },
-    {
-      "distance_km": 1.51,
-      "locality": "Koramangala",
-      "name": "Fast Coffee",
-      "outlet_type": "cafe",
-      "slug": "fast-coffee-koramangala"
-    },
-    {
-      "distance_km": 1.73,
-      "locality": "Koramangala",
-      "name": "Momoz",
-      "outlet_type": "restaurant",
-      "slug": "momoz-koramangala"
     }
   ],
   "opening_hours": "09:30-13:30,14:30-21:00",

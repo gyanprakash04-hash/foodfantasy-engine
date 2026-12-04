@@ -1,0 +1,63 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2352123652",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.416347,
+  "lng": 78.447929,
+  "locality": "Banjara Hills",
+  "locality_slug": "banjara-hills",
+  "must_try_dishes": [],
+  "name": "Cafe Coffee Day",
+  "nearby": [
+    {
+      "distance_km": 0.18,
+      "locality": "Banjara Hills",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-banjara-hills-hyderabad"
+    },
+    {
+      "distance_km": 0.34,
+      "locality": "Banjara Hills",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-banjara-hills"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-04T01:19:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "cafe-coffee-day-banjara-hills",
+  "source_reference": "https://www.openstreetmap.org/node/2352123652",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-02-17",
+  "website": null
+}

@@ -1,0 +1,66 @@
+{
+  "address": "SG-004, DLF Galleria Road 122009",
+  "amenities": {
+    "air_conditioning": "yes",
+    "delivery": "yes",
+    "outdoor_seating": "no",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Gurugram",
+  "city_slug": "gurugram",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-6952063402",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.467575,
+  "lng": 77.082215,
+  "locality": "DLF Phase 4",
+  "locality_slug": "dlf-phase-4",
+  "must_try_dishes": [],
+  "name": "Starbucks",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "DLF Phase 4",
+      "name": "Blue Tokai Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-coffee-roasters-dlf-phase-4"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "DLF Phase 4",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-dlf-phase-4"
+    }
+  ],
+  "opening_hours": "Mo-Su 08:00-01:00",
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-04T01:19:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "starbucks-dlf-phase-4",
+  "source_reference": "https://www.openstreetmap.org/node/6952063402",
+  "state": "Haryana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-04-01",
+  "website": "https://www.starbucks.in"
+}
