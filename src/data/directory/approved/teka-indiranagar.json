@@ -24,6 +24,13 @@
   "name": "TEKA",
   "nearby": [
     {
+      "distance_km": 0.35,
+      "locality": "Indiranagar",
+      "name": "The Rameshwaram Cafe",
+      "outlet_type": "fast_food",
+      "slug": "the-rameshwaram-cafe-indiranagar"
+    },
+    {
       "distance_km": 0.56,
       "locality": "Indiranagar",
       "name": "Turtle Matcha",
@@ -36,13 +43,6 @@
       "name": "Onestà",
       "outlet_type": "restaurant",
       "slug": "onest-indiranagar"
-    },
-    {
-      "distance_km": 0.96,
-      "locality": "Indiranagar",
-      "name": "Ainmane",
-      "outlet_type": "cafe",
-      "slug": "ainmane-indiranagar"
     }
   ],
   "opening_hours": null,

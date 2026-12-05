@@ -25,18 +25,25 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
-      "distance_km": 1.05,
+      "distance_km": 0.24,
       "locality": "Whitefield",
-      "name": "Street Chai",
-      "outlet_type": "cafe",
-      "slug": "street-chai-whitefield"
+      "name": "Udupi Adithya",
+      "outlet_type": "restaurant",
+      "slug": "udupi-adithya-whitefield"
     },
     {
-      "distance_km": 1.75,
+      "distance_km": 0.49,
       "locality": "Whitefield",
-      "name": "Cafe Coffee Day",
+      "name": "Mitti Cafe",
       "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-whitefield"
+      "slug": "mitti-cafe-whitefield"
+    },
+    {
+      "distance_km": 0.62,
+      "locality": "Whitefield",
+      "name": "Kerala Home Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "kerala-home-kitchen-whitefield"
     }
   ],
   "opening_hours": null,

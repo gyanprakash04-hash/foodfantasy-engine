@@ -1,0 +1,64 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Kochi",
+  "city_slug": "kochi",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-6926314829",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 9.978153,
+  "lng": 76.283101,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Pizza Hut",
+  "nearby": [
+    {
+      "distance_km": 0.05,
+      "locality": "MG Road",
+      "name": "Cafe Canopy by ABAD",
+      "outlet_type": "restaurant",
+      "slug": "cafe-canopy-by-abad-mg-road"
+    },
+    {
+      "distance_km": 1.06,
+      "locality": "MG Road",
+      "name": "Big Fat Momo",
+      "outlet_type": "restaurant",
+      "slug": "big-fat-momo-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+91-484 406 1109",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-05T08:13:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "pizza-hut-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/6926314829",
+  "state": "Kerala",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-05-05",
+  "website": null
+}

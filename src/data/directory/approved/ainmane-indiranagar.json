@@ -36,11 +36,11 @@
       "slug": "third-wave-coffee-roasters-indiranagar"
     },
     {
-      "distance_km": 0.48,
+      "distance_km": 0.41,
       "locality": "Indiranagar",
-      "name": "Kopitiam Lah",
-      "outlet_type": "cafe",
-      "slug": "kopitiam-lah-indiranagar"
+      "name": "The Veg & Veg",
+      "outlet_type": "restaurant",
+      "slug": "the-veg-and-veg-indiranagar"
     }
   ],
   "opening_hours": null,

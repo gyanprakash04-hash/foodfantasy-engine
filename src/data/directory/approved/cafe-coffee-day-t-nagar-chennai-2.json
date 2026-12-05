@@ -31,18 +31,18 @@
       "slug": "cafe-coffee-day-t-nagar-chennai"
     },
     {
-      "distance_km": 1.09,
+      "distance_km": 0.42,
       "locality": "T. Nagar",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-t-nagar"
+      "name": "Chintamani Softy and Juice Parlour",
+      "outlet_type": "fast_food",
+      "slug": "chintamani-softy-and-juice-parlour-t-nagar"
     },
     {
-      "distance_km": 2.61,
-      "locality": "Nungambakkam",
-      "name": "Black Box",
+      "distance_km": 0.61,
+      "locality": "T. Nagar",
+      "name": "அன்பழகன் பழக்கடை",
       "outlet_type": "fast_food",
-      "slug": "black-box-nungambakkam"
+      "slug": "-t-nagar-chennai"
     }
   ],
   "opening_hours": null,

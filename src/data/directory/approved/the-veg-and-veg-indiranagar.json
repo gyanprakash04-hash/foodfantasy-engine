@@ -1,0 +1,68 @@
+{
+  "address": "611, 12th Main Road, Indiranagar",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12364237329",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.97057,
+  "lng": 77.645413,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "The Veg & Veg",
+  "nearby": [
+    {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
+      "name": "The Pizza Bakery",
+      "outlet_type": "restaurant",
+      "slug": "the-pizza-bakery-indiranagar"
+    },
+    {
+      "distance_km": 0.16,
+      "locality": "Indiranagar",
+      "name": "Mai Mai",
+      "outlet_type": "restaurant",
+      "slug": "mai-mai-indiranagar"
+    },
+    {
+      "distance_km": 0.41,
+      "locality": "Indiranagar",
+      "name": "Ainmane",
+      "outlet_type": "cafe",
+      "slug": "ainmane-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-05T08:13:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "the-veg-and-veg-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/12364237329",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-11-22",
+  "website": null
+}

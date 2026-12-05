@@ -24,25 +24,25 @@
   "name": "Heart Cup Coffee",
   "nearby": [
     {
+      "distance_km": 0.36,
+      "locality": "Kondapur",
+      "name": "Maryada Ramanna",
+      "outlet_type": "restaurant",
+      "slug": "maryada-ramanna-kondapur"
+    },
+    {
+      "distance_km": 0.41,
+      "locality": "Kondapur",
+      "name": "BARBEQUE NATION",
+      "outlet_type": "restaurant",
+      "slug": "barbeque-nation-kondapur"
+    },
+    {
       "distance_km": 0.43,
       "locality": "Kondapur",
       "name": "Figaro Pizza",
       "outlet_type": "fast_food",
       "slug": "figaro-pizza-kondapur"
-    },
-    {
-      "distance_km": 0.45,
-      "locality": "Kondapur",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-kondapur"
-    },
-    {
-      "distance_km": 1.62,
-      "locality": "Gachibowli",
-      "name": "Mojo Pizza",
-      "outlet_type": "restaurant",
-      "slug": "mojo-pizza-gachibowli"
     }
   ],
   "opening_hours": "10:00-24:00",

@@ -31,18 +31,18 @@
       "slug": "heart-cup-coffee-kondapur"
     },
     {
+      "distance_km": 0.67,
+      "locality": "Kondapur",
+      "name": "Maryada Ramanna",
+      "outlet_type": "restaurant",
+      "slug": "maryada-ramanna-kondapur"
+    },
+    {
       "distance_km": 0.75,
       "locality": "Kondapur",
       "name": "Figaro Pizza",
       "outlet_type": "fast_food",
       "slug": "figaro-pizza-kondapur"
-    },
-    {
-      "distance_km": 2.03,
-      "locality": "Gachibowli",
-      "name": "Mojo Pizza",
-      "outlet_type": "restaurant",
-      "slug": "mojo-pizza-gachibowli"
     }
   ],
   "opening_hours": null,

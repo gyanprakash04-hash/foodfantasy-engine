@@ -39,11 +39,11 @@
       "slug": "hakkasan-bandra-west"
     },
     {
-      "distance_km": 0.9,
+      "distance_km": 0.61,
       "locality": "Bandra West",
-      "name": "Sahibaan",
-      "outlet_type": "restaurant",
-      "slug": "sahibaan-bandra-west"
+      "name": "Tea Shop",
+      "outlet_type": "cafe",
+      "slug": "tea-shop-bandra-west"
     }
   ],
   "opening_hours": null,

@@ -24,6 +24,13 @@
   "name": "Katte Kulture",
   "nearby": [
     {
+      "distance_km": 0.26,
+      "locality": "Jayanagar",
+      "name": "ibaco",
+      "outlet_type": "fast_food",
+      "slug": "ibaco-jayanagar"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Jayanagar",
       "name": "Firefly Coffee Roasters",
@@ -36,13 +43,6 @@
       "name": "KAHALE - Filter kaapi bar",
       "outlet_type": "cafe",
       "slug": "kahale-filter-kaapi-bar-jayanagar"
-    },
-    {
-      "distance_km": 2.77,
-      "locality": "Koramangala",
-      "name": "Gully Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "gully-coffee-roasters-koramangala"
     }
   ],
   "opening_hours": "10:00-21:00",

@@ -1,0 +1,73 @@
+{
+  "address": "New Kantwadi Road, Bandra West 400050",
+  "amenities": {
+    "delivery": "yes",
+    "outdoor_seating": "no",
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-5281312529",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.060469,
+  "lng": 72.824354,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Blue Tokai Coffee Roasters",
+  "nearby": [
+    {
+      "distance_km": 0.55,
+      "locality": "Bandra West",
+      "name": "Sahibaan",
+      "outlet_type": "restaurant",
+      "slug": "sahibaan-bandra-west"
+    },
+    {
+      "distance_km": 0.61,
+      "locality": "Bandra West",
+      "name": "Tea Shop",
+      "outlet_type": "cafe",
+      "slug": "tea-shop-bandra-west"
+    },
+    {
+      "distance_km": 0.91,
+      "locality": "Bandra West",
+      "name": "Eat Around the Corner",
+      "outlet_type": "fast_food",
+      "slug": "eat-around-the-corner-bandra-west"
+    }
+  ],
+  "opening_hours": "Mo-Su 09:00-22:00",
+  "outlet_type": "cafe",
+  "phone": "+91 90825 66400",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-05T08:13:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "blue-tokai-coffee-roasters-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/5281312529",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-09-22",
+  "website": "https://bluetokaicoffee.com"
+}

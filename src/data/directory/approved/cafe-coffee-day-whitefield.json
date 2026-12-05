@@ -32,6 +32,13 @@
       "slug": "street-chai-whitefield"
     },
     {
+      "distance_km": 1.14,
+      "locality": "Whitefield",
+      "name": "Kerala Home Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "kerala-home-kitchen-whitefield"
+    },
+    {
       "distance_km": 1.75,
       "locality": "Whitefield",
       "name": "Cafe Coffee Day",

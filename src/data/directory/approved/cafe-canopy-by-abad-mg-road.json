@@ -1,0 +1,73 @@
+{
+  "address": "ABAD Plaza Building, MG Road Shenoys 682035",
+  "amenities": {
+    "air_conditioning": "yes",
+    "diet_vegetarian": "yes",
+    "wheelchair": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Kochi",
+  "city_slug": "kochi",
+  "cons": [],
+  "cuisines": [
+    "pizza",
+    "burgers",
+    "coffee",
+    "chinese",
+    "desserts",
+    "sandwiches",
+    "seafood",
+    "chicken",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10575927708",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 9.978496,
+  "lng": 76.283358,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Cafe Canopy by ABAD",
+  "nearby": [
+    {
+      "distance_km": 0.05,
+      "locality": "MG Road",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-mg-road"
+    },
+    {
+      "distance_km": 1.05,
+      "locality": "MG Road",
+      "name": "Big Fat Momo",
+      "outlet_type": "restaurant",
+      "slug": "big-fat-momo-mg-road"
+    }
+  ],
+  "opening_hours": "Mo-Su 08:00-00:00",
+  "outlet_type": "restaurant",
+  "phone": "+919400045800",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-05T08:13:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "cafe-canopy-by-abad-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/10575927708",
+  "state": "Kerala",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-10-10",
+  "website": "https://www.abadhotels.com"
+}

@@ -31,18 +31,18 @@
       "slug": "dominos-gachibowli-hyderabad"
     },
     {
+      "distance_km": 0.15,
+      "locality": "Gachibowli",
+      "name": "Cafe Nandini",
+      "outlet_type": "restaurant",
+      "slug": "cafe-nandini-gachibowli"
+    },
+    {
       "distance_km": 0.8,
       "locality": "Gachibowli",
       "name": "Mojo Pizza",
       "outlet_type": "restaurant",
       "slug": "mojo-pizza-gachibowli"
-    },
-    {
-      "distance_km": 2.27,
-      "locality": "Kondapur",
-      "name": "Figaro Pizza",
-      "outlet_type": "fast_food",
-      "slug": "figaro-pizza-kondapur"
     }
   ],
   "opening_hours": null,

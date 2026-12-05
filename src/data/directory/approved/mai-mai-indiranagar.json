@@ -22,6 +22,13 @@
   "name": "Mai Mai",
   "nearby": [
     {
+      "distance_km": 0.16,
+      "locality": "Indiranagar",
+      "name": "The Veg & Veg",
+      "outlet_type": "restaurant",
+      "slug": "the-veg-and-veg-indiranagar"
+    },
+    {
       "distance_km": 0.24,
       "locality": "Indiranagar",
       "name": "The Pizza Bakery",
@@ -29,18 +36,11 @@
       "slug": "the-pizza-bakery-indiranagar"
     },
     {
-      "distance_km": 0.55,
+      "distance_km": 0.27,
       "locality": "Indiranagar",
-      "name": "Ainmane",
-      "outlet_type": "cafe",
-      "slug": "ainmane-indiranagar"
-    },
-    {
-      "distance_km": 0.89,
-      "locality": "Indiranagar",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-indiranagar"
+      "name": "Sendhoor Coffee",
+      "outlet_type": "restaurant",
+      "slug": "sendhoor-coffee-indiranagar"
     }
   ],
   "opening_hours": null,

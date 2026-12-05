@@ -1,0 +1,61 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Jaipur",
+  "city_slug": "jaipur",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11764154269",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 26.91487,
+  "lng": 75.804759,
+  "locality": "C-Scheme",
+  "locality_slug": "c-scheme",
+  "must_try_dishes": [],
+  "name": "Annpoornam",
+  "nearby": [
+    {
+      "distance_km": 0.44,
+      "locality": "C-Scheme",
+      "name": "thali and more",
+      "outlet_type": "restaurant",
+      "slug": "thali-and-more-c-scheme"
+    },
+    {
+      "distance_km": 0.84,
+      "locality": "C-Scheme",
+      "name": "Banana Leaf",
+      "outlet_type": "restaurant",
+      "slug": "banana-leaf-c-scheme"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-05T08:13:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "annpoornam-c-scheme",
+  "source_reference": "https://www.openstreetmap.org/node/11764154269",
+  "state": "Rajasthan",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-03-26",
+  "website": null
+}

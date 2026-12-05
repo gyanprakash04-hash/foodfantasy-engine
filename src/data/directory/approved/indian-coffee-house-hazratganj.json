@@ -1,0 +1,62 @@
+{
+  "address": "Jahangirabad Mansion 1, Ashok Marg",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Lucknow",
+  "city_slug": "lucknow",
+  "cons": [],
+  "cuisines": [
+    "coffee",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-1496526472",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 26.84734,
+  "lng": 80.946382,
+  "locality": "Hazratganj",
+  "locality_slug": "hazratganj",
+  "must_try_dishes": [],
+  "name": "Indian Coffee House",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Hazratganj",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-hazratganj-lucknow"
+    },
+    {
+      "distance_km": 0.63,
+      "locality": "Hazratganj",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-hazratganj"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+91-99568-86023",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-05T08:13:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "indian-coffee-house-hazratganj",
+  "source_reference": "https://www.openstreetmap.org/way/1496526472",
+  "state": "Uttar Pradesh",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-04-05",
+  "website": null
+}

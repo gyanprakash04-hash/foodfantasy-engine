@@ -33,11 +33,18 @@
       "slug": "the-caffeine-baar-mg-road"
     },
     {
-      "distance_km": 0.54,
+      "distance_km": 0.05,
       "locality": "MG Road",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-mg-road"
+      "name": "Wendy's",
+      "outlet_type": "fast_food",
+      "slug": "wendys-mg-road"
+    },
+    {
+      "distance_km": 0.46,
+      "locality": "MG Road",
+      "name": "Beyondburg Inc.",
+      "outlet_type": "restaurant",
+      "slug": "beyondburg-inc-mg-road"
     }
   ],
   "opening_hours": null,

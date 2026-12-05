@@ -1,0 +1,73 @@
+{
+  "address": "847/A, 100 Feet Road",
+  "amenities": {
+    "diet_vegetarian": "yes",
+    "outdoor_seating": "yes",
+    "takeaway": "yes",
+    "wheelchair": "limited"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9545465489",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.981799,
+  "lng": 77.64097,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "The Rameshwaram Cafe",
+  "nearby": [
+    {
+      "distance_km": 0.35,
+      "locality": "Indiranagar",
+      "name": "TEKA",
+      "outlet_type": "cafe",
+      "slug": "teka-indiranagar"
+    },
+    {
+      "distance_km": 0.44,
+      "locality": "Indiranagar",
+      "name": "Onestà",
+      "outlet_type": "restaurant",
+      "slug": "onest-indiranagar"
+    },
+    {
+      "distance_km": 0.9,
+      "locality": "Indiranagar",
+      "name": "Turtle Matcha",
+      "outlet_type": "restaurant",
+      "slug": "turtle-matcha-indiranagar"
+    }
+  ],
+  "opening_hours": "05:00-01:00",
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-05T08:13:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "the-rameshwaram-cafe-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/9545465489",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-04-22",
+  "website": "https://therameshwaramcafe.org"
+}

@@ -39,11 +39,11 @@
       "slug": "fast-coffee-koramangala"
     },
     {
-      "distance_km": 0.7,
+      "distance_km": 0.66,
       "locality": "Koramangala",
-      "name": "The Tower Of Pizza",
-      "outlet_type": "restaurant",
-      "slug": "the-tower-of-pizza-koramangala"
+      "name": "Belgian Waffle",
+      "outlet_type": "cafe",
+      "slug": "belgian-waffle-koramangala"
     }
   ],
   "opening_hours": "12:30-22:30",

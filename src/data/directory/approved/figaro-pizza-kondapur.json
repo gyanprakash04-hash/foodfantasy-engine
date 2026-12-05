@@ -22,25 +22,25 @@
   "name": "Figaro Pizza",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Kondapur",
+      "name": "Taara South Indian Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "taara-south-indian-kitchen-kondapur"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Kondapur",
+      "name": "Maryada Ramanna",
+      "outlet_type": "restaurant",
+      "slug": "maryada-ramanna-kondapur"
+    },
+    {
       "distance_km": 0.43,
       "locality": "Kondapur",
       "name": "Heart Cup Coffee",
       "outlet_type": "restaurant",
       "slug": "heart-cup-coffee-kondapur"
-    },
-    {
-      "distance_km": 0.75,
-      "locality": "Kondapur",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-kondapur"
-    },
-    {
-      "distance_km": 1.71,
-      "locality": "Gachibowli",
-      "name": "Mojo Pizza",
-      "outlet_type": "restaurant",
-      "slug": "mojo-pizza-gachibowli"
     }
   ],
   "opening_hours": null,

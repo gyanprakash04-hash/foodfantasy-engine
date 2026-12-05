@@ -1,0 +1,70 @@
+{
+  "address": "DLF road 500032",
+  "amenities": {
+    "outdoor_seating": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-793742731",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.446919,
+  "lng": 78.353254,
+  "locality": "Gachibowli",
+  "locality_slug": "gachibowli",
+  "must_try_dishes": [],
+  "name": "Am- Pm cafe",
+  "nearby": [
+    {
+      "distance_km": 0.61,
+      "locality": "Gachibowli",
+      "name": "Yuktahar Mess",
+      "outlet_type": "fast_food",
+      "slug": "yuktahar-mess-gachibowli"
+    },
+    {
+      "distance_km": 0.62,
+      "locality": "Gachibowli",
+      "name": "Mojo Pizza",
+      "outlet_type": "restaurant",
+      "slug": "mojo-pizza-gachibowli"
+    },
+    {
+      "distance_km": 0.75,
+      "locality": "Gachibowli",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-gachibowli-hyderabad"
+    }
+  ],
+  "opening_hours": "24/7",
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-05T08:13:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "am-pm-cafe-gachibowli",
+  "source_reference": "https://www.openstreetmap.org/way/793742731",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-02-13",
+  "website": null
+}

@@ -39,11 +39,11 @@
       "slug": "the-tower-of-pizza-koramangala"
     },
     {
-      "distance_km": 1.04,
+      "distance_km": 0.97,
       "locality": "Koramangala",
-      "name": "Brik Oven",
-      "outlet_type": "restaurant",
-      "slug": "brik-oven-koramangala"
+      "name": "Belgian Waffle",
+      "outlet_type": "cafe",
+      "slug": "belgian-waffle-koramangala"
     }
   ],
   "opening_hours": null,

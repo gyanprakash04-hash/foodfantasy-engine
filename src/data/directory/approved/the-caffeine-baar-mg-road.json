@@ -34,11 +34,18 @@
       "slug": "maverick-and-farmer-coffee-mg-road"
     },
     {
-      "distance_km": 0.55,
+      "distance_km": 0.06,
       "locality": "MG Road",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-mg-road"
+      "name": "Wendy's",
+      "outlet_type": "fast_food",
+      "slug": "wendys-mg-road"
+    },
+    {
+      "distance_km": 0.5,
+      "locality": "MG Road",
+      "name": "Beyondburg Inc.",
+      "outlet_type": "restaurant",
+      "slug": "beyondburg-inc-mg-road"
     }
   ],
   "opening_hours": "08:00-23:00",

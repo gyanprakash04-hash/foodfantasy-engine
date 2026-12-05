@@ -26,6 +26,13 @@
   "name": "Onestà",
   "nearby": [
     {
+      "distance_km": 0.44,
+      "locality": "Indiranagar",
+      "name": "The Rameshwaram Cafe",
+      "outlet_type": "fast_food",
+      "slug": "the-rameshwaram-cafe-indiranagar"
+    },
+    {
       "distance_km": 0.57,
       "locality": "Indiranagar",
       "name": "TEKA",
@@ -38,13 +45,6 @@
       "name": "Ainmane",
       "outlet_type": "cafe",
       "slug": "ainmane-indiranagar"
-    },
-    {
-      "distance_km": 0.91,
-      "locality": "Indiranagar",
-      "name": "Turtle Matcha",
-      "outlet_type": "restaurant",
-      "slug": "turtle-matcha-indiranagar"
     }
   ],
   "opening_hours": "12:30-23:00",

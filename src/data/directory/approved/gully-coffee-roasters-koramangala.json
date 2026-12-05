@@ -24,25 +24,25 @@
   "name": "Gully Coffee Roasters",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Koramangala",
+      "name": "Truffles",
+      "outlet_type": "fast_food",
+      "slug": "truffles-koramangala"
+    },
+    {
+      "distance_km": 0.23,
+      "locality": "Koramangala",
+      "name": "Krispy Kreme",
+      "outlet_type": "fast_food",
+      "slug": "krispy-kreme-koramangala"
+    },
+    {
       "distance_km": 0.4,
       "locality": "Koramangala",
       "name": "Momoz",
       "outlet_type": "restaurant",
       "slug": "momoz-koramangala"
-    },
-    {
-      "distance_km": 0.81,
-      "locality": "Koramangala",
-      "name": "Chung wah",
-      "outlet_type": "restaurant",
-      "slug": "chung-wah-koramangala"
-    },
-    {
-      "distance_km": 0.99,
-      "locality": "Koramangala",
-      "name": "The Tower Of Pizza",
-      "outlet_type": "restaurant",
-      "slug": "the-tower-of-pizza-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

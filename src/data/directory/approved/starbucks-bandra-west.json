@@ -1,0 +1,70 @@
+{
+  "address": "Chapel Road 400050",
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-3645808418",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.050539,
+  "lng": 72.82726,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Starbucks",
+  "nearby": [
+    {
+      "distance_km": 0.34,
+      "locality": "Bandra West",
+      "name": "Four Chopsticks",
+      "outlet_type": "restaurant",
+      "slug": "four-chopsticks-bandra-west"
+    },
+    {
+      "distance_km": 0.46,
+      "locality": "Bandra West",
+      "name": "Imbiss Meating Joint",
+      "outlet_type": "restaurant",
+      "slug": "imbiss-meating-joint-bandra-west"
+    },
+    {
+      "distance_km": 1.0,
+      "locality": "Bandra West",
+      "name": "Sahibaan",
+      "outlet_type": "restaurant",
+      "slug": "sahibaan-bandra-west"
+    }
+  ],
+  "opening_hours": "Mo-Su 07:00-01:00",
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-05T08:13:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "starbucks-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/3645808418",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-02-06",
+  "website": null
+}

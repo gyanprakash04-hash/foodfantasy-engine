@@ -27,6 +27,13 @@
       "name": "thali and more",
       "outlet_type": "restaurant",
       "slug": "thali-and-more-c-scheme"
+    },
+    {
+      "distance_km": 0.84,
+      "locality": "C-Scheme",
+      "name": "Annpoornam",
+      "outlet_type": "restaurant",
+      "slug": "annpoornam-c-scheme"
     }
   ],
   "opening_hours": null,

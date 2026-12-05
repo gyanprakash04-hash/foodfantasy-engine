@@ -31,18 +31,18 @@
       "slug": "dominos-gachibowli"
     },
     {
-      "distance_km": 0.75,
+      "distance_km": 0.28,
       "locality": "Gachibowli",
-      "name": "Mojo Pizza",
+      "name": "Cafe Nandini",
       "outlet_type": "restaurant",
-      "slug": "mojo-pizza-gachibowli"
+      "slug": "cafe-nandini-gachibowli"
     },
     {
-      "distance_km": 2.3,
-      "locality": "Kondapur",
-      "name": "Figaro Pizza",
-      "outlet_type": "fast_food",
-      "slug": "figaro-pizza-kondapur"
+      "distance_km": 0.75,
+      "locality": "Gachibowli",
+      "name": "Am- Pm cafe",
+      "outlet_type": "cafe",
+      "slug": "am-pm-cafe-gachibowli"
     }
   ],
   "opening_hours": null,

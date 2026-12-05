@@ -30,18 +30,18 @@
       "slug": "four-chopsticks-bandra-west"
     },
     {
+      "distance_km": 0.46,
+      "locality": "Bandra West",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-bandra-west"
+    },
+    {
       "distance_km": 0.6,
       "locality": "Bandra West",
       "name": "Sahibaan",
       "outlet_type": "restaurant",
       "slug": "sahibaan-bandra-west"
-    },
-    {
-      "distance_km": 0.9,
-      "locality": "Bandra West",
-      "name": "Hakkasan",
-      "outlet_type": "restaurant",
-      "slug": "hakkasan-bandra-west"
     }
   ],
   "opening_hours": "Tu-Su 11:30-15:00,18:00-23:00",

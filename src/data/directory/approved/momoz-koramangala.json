@@ -24,25 +24,25 @@
   "name": "Momoz",
   "nearby": [
     {
+      "distance_km": 0.31,
+      "locality": "Koramangala",
+      "name": "Krispy Kreme",
+      "outlet_type": "fast_food",
+      "slug": "krispy-kreme-koramangala"
+    },
+    {
+      "distance_km": 0.34,
+      "locality": "Koramangala",
+      "name": "Truffles",
+      "outlet_type": "fast_food",
+      "slug": "truffles-koramangala"
+    },
+    {
       "distance_km": 0.4,
       "locality": "Koramangala",
       "name": "Gully Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "gully-coffee-roasters-koramangala"
-    },
-    {
-      "distance_km": 0.47,
-      "locality": "Koramangala",
-      "name": "Chung wah",
-      "outlet_type": "restaurant",
-      "slug": "chung-wah-koramangala"
-    },
-    {
-      "distance_km": 0.8,
-      "locality": "Koramangala",
-      "name": "The Tower Of Pizza",
-      "outlet_type": "restaurant",
-      "slug": "the-tower-of-pizza-koramangala"
     }
   ],
   "opening_hours": "12 Noon to 3:30 PM, 7 PM to 11 PM",

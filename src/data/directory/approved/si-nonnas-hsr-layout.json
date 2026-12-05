@@ -1,0 +1,71 @@
+{
+  "address": "5th Main Road, HSR Layout 560102",
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13013588747",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.915584,
+  "lng": 77.632499,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Si Nonna's",
+  "nearby": [
+    {
+      "distance_km": 0.68,
+      "locality": "HSR Layout",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-hsr-layout"
+    },
+    {
+      "distance_km": 0.68,
+      "locality": "HSR Layout",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-hsr-layout-bengaluru"
+    },
+    {
+      "distance_km": 0.85,
+      "locality": "HSR Layout",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-05T08:13:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "si-nonnas-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/13013588747",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-07-20",
+  "website": "https://sinonnas.com/"
+}

@@ -1,0 +1,74 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegetarian": "yes",
+    "outdoor_seating": "no",
+    "wheelchair": "limited"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "south-indian",
+    "north-indian",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9838632467",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.961785,
+  "lng": 77.747918,
+  "locality": "Whitefield",
+  "locality_slug": "whitefield",
+  "must_try_dishes": [],
+  "name": "Udupi Adithya",
+  "nearby": [
+    {
+      "distance_km": 0.24,
+      "locality": "Whitefield",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-whitefield-bengaluru"
+    },
+    {
+      "distance_km": 0.26,
+      "locality": "Whitefield",
+      "name": "Mitti Cafe",
+      "outlet_type": "cafe",
+      "slug": "mitti-cafe-whitefield"
+    },
+    {
+      "distance_km": 0.86,
+      "locality": "Whitefield",
+      "name": "Kerala Home Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "kerala-home-kitchen-whitefield"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-05T08:13:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "udupi-adithya-whitefield",
+  "source_reference": "https://www.openstreetmap.org/node/9838632467",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-02-28",
+  "website": null
+}

@@ -1,0 +1,72 @@
+{
+  "address": "AD-67, Block AD, 1st Avenue Road, Sector 1 700064",
+  "amenities": {
+    "air_conditioning": "yes",
+    "outdoor_seating": "yes",
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Kolkata",
+  "city_slug": "kolkata",
+  "cons": [],
+  "cuisines": [
+    "coffee",
+    "chinese",
+    "italian",
+    "pizza",
+    "sandwiches",
+    "desserts",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11511919022",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 22.595858,
+  "lng": 88.406704,
+  "locality": "Salt Lake",
+  "locality_slug": "salt-lake",
+  "must_try_dishes": [],
+  "name": "Que Pasa",
+  "nearby": [
+    {
+      "distance_km": 0.61,
+      "locality": "Salt Lake",
+      "name": "Aqua Java Air",
+      "outlet_type": "cafe",
+      "slug": "aqua-java-air-salt-lake"
+    },
+    {
+      "distance_km": 0.64,
+      "locality": "Salt Lake",
+      "name": "Bean Stop",
+      "outlet_type": "cafe",
+      "slug": "bean-stop-salt-lake"
+    }
+  ],
+  "opening_hours": "Mo-Su 10:00-22:00",
+  "outlet_type": "cafe",
+  "phone": "+91-8100-606767",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-05T08:13:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "que-pasa-salt-lake",
+  "source_reference": "https://www.openstreetmap.org/node/11511919022",
+  "state": "West Bengal",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-01-27",
+  "website": null
+}

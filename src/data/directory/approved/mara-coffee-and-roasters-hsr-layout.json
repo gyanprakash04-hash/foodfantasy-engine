@@ -22,6 +22,13 @@
   "name": "Mara Coffee & Roasters",
   "nearby": [
     {
+      "distance_km": 0.7,
+      "locality": "HSR Layout",
+      "name": "Brik Oven",
+      "outlet_type": "restaurant",
+      "slug": "brik-oven-hsr-layout"
+    },
+    {
       "distance_km": 1.07,
       "locality": "HSR Layout",
       "name": "Third Wave Coffee Roasters",
@@ -29,11 +36,11 @@
       "slug": "third-wave-coffee-roasters-hsr-layout"
     },
     {
-      "distance_km": 1.62,
+      "distance_km": 1.17,
       "locality": "HSR Layout",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-hsr-layout-bengaluru"
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-hsr-layout"
     }
   ],
   "opening_hours": null,

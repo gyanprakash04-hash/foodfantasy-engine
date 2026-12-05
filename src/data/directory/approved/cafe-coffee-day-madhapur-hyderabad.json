@@ -24,25 +24,25 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Madhapur",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-madhapur"
+    },
+    {
+      "distance_km": 0.71,
+      "locality": "Madhapur",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-madhapur"
+    },
+    {
       "distance_km": 0.75,
       "locality": "Madhapur",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-madhapur"
-    },
-    {
-      "distance_km": 1.67,
-      "locality": "Madhapur",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-madhapur-hyderabad-2"
-    },
-    {
-      "distance_km": 2.06,
-      "locality": "Kondapur",
-      "name": "Figaro Pizza",
-      "outlet_type": "fast_food",
-      "slug": "figaro-pizza-kondapur"
     }
   ],
   "opening_hours": null,

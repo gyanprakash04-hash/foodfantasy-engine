@@ -28,6 +28,13 @@
   "name": "Third Wave Coffee Roasters",
   "nearby": [
     {
+      "distance_km": 0.25,
+      "locality": "HSR Layout",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-hsr-layout"
+    },
+    {
       "distance_km": 0.56,
       "locality": "HSR Layout",
       "name": "Third Wave Coffee Roasters",
@@ -35,18 +42,11 @@
       "slug": "third-wave-coffee-roasters-hsr-layout-bengaluru"
     },
     {
-      "distance_km": 1.07,
+      "distance_km": 0.85,
       "locality": "HSR Layout",
-      "name": "Mara Coffee & Roasters",
-      "outlet_type": "cafe",
-      "slug": "mara-coffee-and-roasters-hsr-layout"
-    },
-    {
-      "distance_km": 2.23,
-      "locality": "Koramangala",
-      "name": "The Craftery by Subko, BLR",
-      "outlet_type": "cafe",
-      "slug": "the-craftery-by-subko-blr-koramangala"
+      "name": "Si Nonna's",
+      "outlet_type": "restaurant",
+      "slug": "si-nonnas-hsr-layout"
     }
   ],
   "opening_hours": "Mo-Su 07:30-24:00",

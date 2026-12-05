@@ -28,6 +28,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.2,
+      "locality": "MG Road",
+      "name": "Krok Burgers",
+      "outlet_type": "restaurant",
+      "slug": "krok-burgers-mg-road"
+    },
+    {
       "distance_km": 0.54,
       "locality": "MG Road",
       "name": "Maverick and Farmer Coffee",
