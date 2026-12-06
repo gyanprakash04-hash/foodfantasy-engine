@@ -22,18 +22,25 @@
   "name": "Manchow",
   "nearby": [
     {
-      "distance_km": 0.84,
+      "distance_km": 0.54,
       "locality": "Park Street",
-      "name": "Wow! China Diner",
-      "outlet_type": "fast_food",
-      "slug": "wow-china-diner-park-street"
+      "name": "Kulture - Specialty Coffee & Bistro",
+      "outlet_type": "cafe",
+      "slug": "kulture-specialty-coffee-and-bistro-park-street"
     },
     {
-      "distance_km": 0.98,
+      "distance_km": 0.65,
       "locality": "Park Street",
-      "name": "Roll It Out",
-      "outlet_type": "fast_food",
-      "slug": "roll-it-out-park-street"
+      "name": "Blue Tokai Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-coffee-roasters-park-street"
+    },
+    {
+      "distance_km": 0.84,
+      "locality": "Park Street",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-park-street"
     }
   ],
   "opening_hours": null,

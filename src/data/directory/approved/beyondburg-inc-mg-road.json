@@ -25,6 +25,13 @@
   "name": "Beyondburg Inc.",
   "nearby": [
     {
+      "distance_km": 0.23,
+      "locality": "MG Road",
+      "name": "Si Nonna's",
+      "outlet_type": "restaurant",
+      "slug": "si-nonnas-mg-road"
+    },
+    {
       "distance_km": 0.46,
       "locality": "MG Road",
       "name": "Maverick and Farmer Coffee",
@@ -37,13 +44,6 @@
       "name": "Wendy's",
       "outlet_type": "fast_food",
       "slug": "wendys-mg-road"
-    },
-    {
-      "distance_km": 0.5,
-      "locality": "MG Road",
-      "name": "The Caffeine Baar",
-      "outlet_type": "cafe",
-      "slug": "the-caffeine-baar-mg-road"
     }
   ],
   "opening_hours": null,

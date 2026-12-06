@@ -32,11 +32,18 @@
       "slug": "barista-andheri-west"
     },
     {
-      "distance_km": 0.95,
+      "distance_km": 0.59,
       "locality": "Andheri West",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-andheri-west-mumbai"
+      "name": "Amar Juice Centre",
+      "outlet_type": "restaurant",
+      "slug": "amar-juice-centre-andheri-west"
+    },
+    {
+      "distance_km": 0.77,
+      "locality": "Andheri West",
+      "name": "Orange City Saoji",
+      "outlet_type": "restaurant",
+      "slug": "orange-city-saoji-andheri-west"
     }
   ],
   "opening_hours": "Mo-Su 09:00-21:00",

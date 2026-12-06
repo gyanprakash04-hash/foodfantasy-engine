@@ -22,25 +22,25 @@
   "name": "Mara Coffee & Roasters",
   "nearby": [
     {
+      "distance_km": 0.5,
+      "locality": "HSR Layout",
+      "name": "HSR Fresh Cane Juice",
+      "outlet_type": "fast_food",
+      "slug": "hsr-fresh-cane-juice-hsr-layout"
+    },
+    {
+      "distance_km": 0.67,
+      "locality": "HSR Layout",
+      "name": "Nagashree Juice",
+      "outlet_type": "fast_food",
+      "slug": "nagashree-juice-hsr-layout"
+    },
+    {
       "distance_km": 0.7,
       "locality": "HSR Layout",
       "name": "Brik Oven",
       "outlet_type": "restaurant",
       "slug": "brik-oven-hsr-layout"
-    },
-    {
-      "distance_km": 1.07,
-      "locality": "HSR Layout",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-hsr-layout"
-    },
-    {
-      "distance_km": 1.17,
-      "locality": "HSR Layout",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-hsr-layout"
     }
   ],
   "opening_hours": null,

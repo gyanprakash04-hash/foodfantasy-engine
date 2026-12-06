@@ -34,6 +34,13 @@
   "name": "Cafe Canopy by ABAD",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "MG Road",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-mg-road"
+    },
+    {
       "distance_km": 0.05,
       "locality": "MG Road",
       "name": "Pizza Hut",
@@ -41,11 +48,11 @@
       "slug": "pizza-hut-mg-road"
     },
     {
-      "distance_km": 1.05,
+      "distance_km": 0.25,
       "locality": "MG Road",
-      "name": "Big Fat Momo",
-      "outlet_type": "restaurant",
-      "slug": "big-fat-momo-mg-road"
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-mg-road-kochi"
     }
   ],
   "opening_hours": "Mo-Su 08:00-00:00",

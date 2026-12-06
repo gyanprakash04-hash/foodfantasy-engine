@@ -1,0 +1,84 @@
+{
+  "address": "499/32-4, 9th Main, 46th Cross Rd, 5th Block, Jayanagar 560078",
+  "amenities": {
+    "air_conditioning": "yes",
+    "delivery": "yes",
+    "diet_vegan": "yes",
+    "diet_vegetarian": "yes",
+    "outdoor_seating": "yes",
+    "takeaway": "yes",
+    "wheelchair": "limited"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "italian",
+    "pizza",
+    "burgers",
+    "japanese",
+    "mexican",
+    "thai",
+    "desserts",
+    "middle-eastern",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4360019301",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.916671,
+  "lng": 77.583421,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Garden By Su",
+  "nearby": [
+    {
+      "distance_km": 0.89,
+      "locality": "Jayanagar",
+      "name": "KAHALE - Filter kaapi bar",
+      "outlet_type": "cafe",
+      "slug": "kahale-filter-kaapi-bar-jayanagar"
+    },
+    {
+      "distance_km": 1.06,
+      "locality": "Jayanagar",
+      "name": "Toffee & Talk",
+      "outlet_type": "restaurant",
+      "slug": "toffee-and-talk-jayanagar"
+    },
+    {
+      "distance_km": 1.14,
+      "locality": "Jayanagar",
+      "name": "ibaco",
+      "outlet_type": "fast_food",
+      "slug": "ibaco-jayanagar"
+    }
+  ],
+  "opening_hours": "Mo-Su 12:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": "+918971228404",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "garden-by-su-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/4360019301",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-10-07",
+  "website": "https://www.gardenbysu.com/"
+}

@@ -26,6 +26,13 @@
   "name": "Burger Singh",
   "nearby": [
     {
+      "distance_km": 0.27,
+      "locality": "Connaught Place",
+      "name": "Saravana Bhavan",
+      "outlet_type": "fast_food",
+      "slug": "saravana-bhavan-connaught-place"
+    },
+    {
       "distance_km": 0.41,
       "locality": "Connaught Place",
       "name": "Burger King",
@@ -38,13 +45,6 @@
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.43,
-      "locality": "Connaught Place",
-      "name": "Indian Coffee House",
-      "outlet_type": "restaurant",
-      "slug": "indian-coffee-house-connaught-place"
     }
   ],
   "opening_hours": null,

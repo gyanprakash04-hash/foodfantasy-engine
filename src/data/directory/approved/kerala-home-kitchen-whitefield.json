@@ -23,6 +23,13 @@
   "name": "Kerala Home Kitchen",
   "nearby": [
     {
+      "distance_km": 0.1,
+      "locality": "Whitefield",
+      "name": "Bangalore Mandarin",
+      "outlet_type": "restaurant",
+      "slug": "bangalore-mandarin-whitefield"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Whitefield",
       "name": "Street Chai",
@@ -35,13 +42,6 @@
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-whitefield-bengaluru"
-    },
-    {
-      "distance_km": 0.86,
-      "locality": "Whitefield",
-      "name": "Udupi Adithya",
-      "outlet_type": "restaurant",
-      "slug": "udupi-adithya-whitefield"
     }
   ],
   "opening_hours": null,

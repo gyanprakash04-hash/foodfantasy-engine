@@ -41,11 +41,11 @@
       "slug": "onest-indiranagar"
     },
     {
-      "distance_km": 0.9,
+      "distance_km": 0.64,
       "locality": "Indiranagar",
-      "name": "Turtle Matcha",
-      "outlet_type": "restaurant",
-      "slug": "turtle-matcha-indiranagar"
+      "name": "Good Flippin' Burgers",
+      "outlet_type": "fast_food",
+      "slug": "good-flippin-burgers-indiranagar"
     }
   ],
   "opening_hours": "05:00-01:00",

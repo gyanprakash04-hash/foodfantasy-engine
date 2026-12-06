@@ -1,0 +1,75 @@
+{
+  "address": "36, Mahatma Gandhi Road 560001",
+  "amenities": {
+    "air_conditioning": "yes",
+    "diet_vegetarian": "only",
+    "outdoor_seating": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza",
+    "sandwiches",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11962616019",
+  "is_claimed": false,
+  "is_pure_veg": true,
+  "lat": 12.974458,
+  "lng": 77.609512,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Shiv Sagar",
+  "nearby": [
+    {
+      "distance_km": 0.24,
+      "locality": "MG Road",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-mg-road"
+    },
+    {
+      "distance_km": 0.34,
+      "locality": "MG Road",
+      "name": "Ferrara",
+      "outlet_type": "restaurant",
+      "slug": "ferrara-mg-road"
+    },
+    {
+      "distance_km": 0.35,
+      "locality": "MG Road",
+      "name": "Krok Burgers",
+      "outlet_type": "restaurant",
+      "slug": "krok-burgers-mg-road"
+    }
+  ],
+  "opening_hours": "09:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": "08041251493",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "shiv-sagar-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/11962616019",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-08-19",
+  "website": null
+}

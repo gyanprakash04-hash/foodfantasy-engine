@@ -36,16 +36,16 @@
     {
       "distance_km": 0.2,
       "locality": "Koramangala",
+      "name": "Boss Burger",
+      "outlet_type": "fast_food",
+      "slug": "boss-burger-koramangala"
+    },
+    {
+      "distance_km": 0.2,
+      "locality": "Koramangala",
       "name": "Krispy Kreme",
       "outlet_type": "fast_food",
       "slug": "krispy-kreme-koramangala"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "Koramangala",
-      "name": "Momoz",
-      "outlet_type": "restaurant",
-      "slug": "momoz-koramangala"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,68 @@
+{
+  "address": "25333, 24th Main Rd, Vanganahalli, 1st Sector, HSR Layout 5th Sector, Bengaluru, 560102",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "juices"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11085582503",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.9122,
+  "lng": 77.648903,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "HSR Fresh Cane Juice",
+  "nearby": [
+    {
+      "distance_km": 0.17,
+      "locality": "HSR Layout",
+      "name": "Nagashree Juice",
+      "outlet_type": "fast_food",
+      "slug": "nagashree-juice-hsr-layout"
+    },
+    {
+      "distance_km": 0.46,
+      "locality": "HSR Layout",
+      "name": "Brik Oven",
+      "outlet_type": "restaurant",
+      "slug": "brik-oven-hsr-layout"
+    },
+    {
+      "distance_km": 0.5,
+      "locality": "HSR Layout",
+      "name": "Mara Coffee & Roasters",
+      "outlet_type": "cafe",
+      "slug": "mara-coffee-and-roasters-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "hsr-fresh-cane-juice-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/11085582503",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-08-03",
+  "website": null
+}

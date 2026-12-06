@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "asian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13205068199",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.065852,
+  "lng": 72.833273,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Vietnom Mumbai",
+  "nearby": [
+    {
+      "distance_km": 0.12,
+      "locality": "Bandra West",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-bandra-west"
+    },
+    {
+      "distance_km": 0.39,
+      "locality": "Bandra West",
+      "name": "Eat Around the Corner",
+      "outlet_type": "fast_food",
+      "slug": "eat-around-the-corner-bandra-west"
+    },
+    {
+      "distance_km": 0.51,
+      "locality": "Bandra West",
+      "name": "Tea Shop",
+      "outlet_type": "cafe",
+      "slug": "tea-shop-bandra-west"
+    }
+  ],
+  "opening_hours": "Mo-Su 12:00-24:00",
+  "outlet_type": "restaurant",
+  "phone": "+9170212 17355",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "vietnom-mumbai-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/13205068199",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-10-11",
+  "website": "http://www.vietnommumbai.com/"
+}

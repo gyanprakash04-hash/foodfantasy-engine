@@ -38,11 +38,11 @@
       "slug": "tea-shop-bandra-west"
     },
     {
-      "distance_km": 0.42,
+      "distance_km": 0.39,
       "locality": "Bandra West",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-bandra-west"
+      "name": "Vietnom Mumbai",
+      "outlet_type": "restaurant",
+      "slug": "vietnom-mumbai-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

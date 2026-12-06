@@ -37,11 +37,11 @@
       "slug": "chung-wah-koramangala"
     },
     {
-      "distance_km": 0.7,
+      "distance_km": 0.48,
       "locality": "Koramangala",
-      "name": "Alt Pizza",
-      "outlet_type": "restaurant",
-      "slug": "alt-pizza-koramangala"
+      "name": "Original Burger Co.",
+      "outlet_type": "fast_food",
+      "slug": "original-burger-co-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:30-03:30",

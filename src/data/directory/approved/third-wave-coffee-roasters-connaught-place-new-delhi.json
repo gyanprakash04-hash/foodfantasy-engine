@@ -36,18 +36,18 @@
       "slug": "burger-king-connaught-place-new-delhi-2"
     },
     {
+      "distance_km": 0.13,
+      "locality": "Connaught Place",
+      "name": "Andhra Canteen",
+      "outlet_type": "restaurant",
+      "slug": "andhra-canteen-connaught-place"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Connaught Place",
       "name": "Blue Tokai Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "blue-tokai-coffee-roasters-connaught-place"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Connaught Place",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-connaught-place-new-delhi"
     }
   ],
   "opening_hours": null,

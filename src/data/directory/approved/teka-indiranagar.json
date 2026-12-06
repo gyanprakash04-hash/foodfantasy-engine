@@ -24,6 +24,13 @@
   "name": "TEKA",
   "nearby": [
     {
+      "distance_km": 0.29,
+      "locality": "Indiranagar",
+      "name": "Good Flippin' Burgers",
+      "outlet_type": "fast_food",
+      "slug": "good-flippin-burgers-indiranagar"
+    },
+    {
       "distance_km": 0.35,
       "locality": "Indiranagar",
       "name": "The Rameshwaram Cafe",
@@ -36,13 +43,6 @@
       "name": "Turtle Matcha",
       "outlet_type": "restaurant",
       "slug": "turtle-matcha-indiranagar"
-    },
-    {
-      "distance_km": 0.57,
-      "locality": "Indiranagar",
-      "name": "Onestà",
-      "outlet_type": "restaurant",
-      "slug": "onest-indiranagar"
     }
   ],
   "opening_hours": null,

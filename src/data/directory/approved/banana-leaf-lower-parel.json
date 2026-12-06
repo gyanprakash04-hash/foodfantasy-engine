@@ -1,0 +1,66 @@
+{
+  "address": "Kamala Mills Compound, Ground Floor, Trade Tower, B Wing, Lower Parel, Senapati Bapat Marg 400013",
+  "amenities": {
+    "air_conditioning": "yes",
+    "delivery": "yes",
+    "diet_vegetarian": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9879398059",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.004146,
+  "lng": 72.827484,
+  "locality": "Lower Parel",
+  "locality_slug": "lower-parel",
+  "must_try_dishes": [],
+  "name": "Banana Leaf",
+  "nearby": [
+    {
+      "distance_km": 0.46,
+      "locality": "Lower Parel",
+      "name": "Delhi Highway",
+      "outlet_type": "restaurant",
+      "slug": "delhi-highway-lower-parel"
+    },
+    {
+      "distance_km": 1.03,
+      "locality": "Lower Parel",
+      "name": "Firki",
+      "outlet_type": "restaurant",
+      "slug": "firki-lower-parel"
+    }
+  ],
+  "opening_hours": "Mo-Su 10:30-23:00",
+  "outlet_type": "restaurant",
+  "phone": "+91 8080891111",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "banana-leaf-lower-parel",
+  "source_reference": "https://www.openstreetmap.org/node/9879398059",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-03-24",
+  "website": null
+}

@@ -1,0 +1,68 @@
+{
+  "address": "Forum Rex Walk, 171-172, Brigade Road, Ashok Nagar 560001",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12511758515",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.972711,
+  "lng": 77.606963,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Ferrara",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "MG Road",
+      "name": "Krok Burgers",
+      "outlet_type": "restaurant",
+      "slug": "krok-burgers-mg-road"
+    },
+    {
+      "distance_km": 0.21,
+      "locality": "MG Road",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-mg-road"
+    },
+    {
+      "distance_km": 0.34,
+      "locality": "MG Road",
+      "name": "Shiv Sagar",
+      "outlet_type": "restaurant",
+      "slug": "shiv-sagar-mg-road"
+    }
+  ],
+  "opening_hours": "12:30-02:00",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "ferrara-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/12511758515",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-01-18",
+  "website": null
+}

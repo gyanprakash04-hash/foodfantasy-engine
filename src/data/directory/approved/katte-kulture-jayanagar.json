@@ -31,18 +31,18 @@
       "slug": "ibaco-jayanagar"
     },
     {
+      "distance_km": 0.33,
+      "locality": "Jayanagar",
+      "name": "Toffee & Talk",
+      "outlet_type": "restaurant",
+      "slug": "toffee-and-talk-jayanagar"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Jayanagar",
       "name": "Firefly Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "firefly-coffee-roasters-jayanagar"
-    },
-    {
-      "distance_km": 0.49,
-      "locality": "Jayanagar",
-      "name": "KAHALE - Filter kaapi bar",
-      "outlet_type": "cafe",
-      "slug": "kahale-filter-kaapi-bar-jayanagar"
     }
   ],
   "opening_hours": "10:00-21:00",

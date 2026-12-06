@@ -35,18 +35,18 @@
       "slug": "pizza-hut-hsr-layout"
     },
     {
+      "distance_km": 0.29,
+      "locality": "HSR Layout",
+      "name": "Frozen Bottle",
+      "outlet_type": "fast_food",
+      "slug": "frozen-bottle-hsr-layout"
+    },
+    {
       "distance_km": 0.56,
       "locality": "HSR Layout",
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-hsr-layout-bengaluru"
-    },
-    {
-      "distance_km": 0.85,
-      "locality": "HSR Layout",
-      "name": "Si Nonna's",
-      "outlet_type": "restaurant",
-      "slug": "si-nonnas-hsr-layout"
     }
   ],
   "opening_hours": "Mo-Su 07:30-24:00",

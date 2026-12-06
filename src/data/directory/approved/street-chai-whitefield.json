@@ -25,6 +25,13 @@
   "name": "Street Chai",
   "nearby": [
     {
+      "distance_km": 0.34,
+      "locality": "Whitefield",
+      "name": "Bangalore Mandarin",
+      "outlet_type": "restaurant",
+      "slug": "bangalore-mandarin-whitefield"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Whitefield",
       "name": "Kerala Home Kitchen",
@@ -32,18 +39,11 @@
       "slug": "kerala-home-kitchen-whitefield"
     },
     {
-      "distance_km": 0.7,
+      "distance_km": 0.68,
       "locality": "Whitefield",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-whitefield"
-    },
-    {
-      "distance_km": 1.05,
-      "locality": "Whitefield",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-whitefield-bengaluru"
+      "name": "Chung WAH",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-whitefield"
     }
   ],
   "opening_hours": null,

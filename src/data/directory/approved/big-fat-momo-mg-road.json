@@ -33,6 +33,13 @@
   "name": "Big Fat Momo",
   "nearby": [
     {
+      "distance_km": 0.88,
+      "locality": "MG Road",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-mg-road-kochi"
+    },
+    {
       "distance_km": 1.05,
       "locality": "MG Road",
       "name": "Cafe Canopy by ABAD",

@@ -24,6 +24,13 @@
   "name": "Firefly Coffee Roasters",
   "nearby": [
     {
+      "distance_km": 0.18,
+      "locality": "Jayanagar",
+      "name": "Toffee & Talk",
+      "outlet_type": "restaurant",
+      "slug": "toffee-and-talk-jayanagar"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Jayanagar",
       "name": "Katte Kulture",
@@ -36,13 +43,6 @@
       "name": "ibaco",
       "outlet_type": "fast_food",
       "slug": "ibaco-jayanagar"
-    },
-    {
-      "distance_km": 0.79,
-      "locality": "Jayanagar",
-      "name": "KAHALE - Filter kaapi bar",
-      "outlet_type": "cafe",
-      "slug": "kahale-filter-kaapi-bar-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 09:00-21:00",

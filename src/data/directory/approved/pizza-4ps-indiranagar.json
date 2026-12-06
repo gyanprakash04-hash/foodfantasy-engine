@@ -24,6 +24,13 @@
   "name": "Pizza 4P's",
   "nearby": [
     {
+      "distance_km": 0.11,
+      "locality": "Indiranagar",
+      "name": "Burgerman",
+      "outlet_type": "restaurant",
+      "slug": "burgerman-indiranagar"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Indiranagar",
       "name": "Kopitiam Lah",
@@ -36,13 +43,6 @@
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-indiranagar"
-    },
-    {
-      "distance_km": 0.61,
-      "locality": "Indiranagar",
-      "name": "Turtle Matcha",
-      "outlet_type": "restaurant",
-      "slug": "turtle-matcha-indiranagar"
     }
   ],
   "opening_hours": null,

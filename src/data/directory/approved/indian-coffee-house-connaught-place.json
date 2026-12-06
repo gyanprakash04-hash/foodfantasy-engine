@@ -28,6 +28,13 @@
   "name": "Indian Coffee House",
   "nearby": [
     {
+      "distance_km": 0.17,
+      "locality": "Connaught Place",
+      "name": "Saravana Bhavan",
+      "outlet_type": "fast_food",
+      "slug": "saravana-bhavan-connaught-place"
+    },
+    {
       "distance_km": 0.4,
       "locality": "Connaught Place",
       "name": "McDonald's",
@@ -40,13 +47,6 @@
       "name": "Burger Singh",
       "outlet_type": "fast_food",
       "slug": "burger-singh-connaught-place"
-    },
-    {
-      "distance_km": 0.57,
-      "locality": "Connaught Place",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-connaught-place"
     }
   ],
   "opening_hours": "08:30-21:00",

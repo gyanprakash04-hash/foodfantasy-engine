@@ -1,0 +1,68 @@
+{
+  "address": "3/3, Whitefield Main Road 560066",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1081506759",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.979206,
+  "lng": 77.751303,
+  "locality": "Whitefield",
+  "locality_slug": "whitefield",
+  "must_try_dishes": [],
+  "name": "Chung WAH",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Whitefield",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-whitefield"
+    },
+    {
+      "distance_km": 0.68,
+      "locality": "Whitefield",
+      "name": "Street Chai",
+      "outlet_type": "cafe",
+      "slug": "street-chai-whitefield"
+    },
+    {
+      "distance_km": 1.02,
+      "locality": "Whitefield",
+      "name": "Bangalore Mandarin",
+      "outlet_type": "restaurant",
+      "slug": "bangalore-mandarin-whitefield"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+91-80-41641300",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "chung-wah-whitefield",
+  "source_reference": "https://www.openstreetmap.org/node/1081506759",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-07-24",
+  "website": null
+}

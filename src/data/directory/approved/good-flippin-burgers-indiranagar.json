@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12294001116",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.97836,
+  "lng": 77.636276,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Good Flippin' Burgers",
+  "nearby": [
+    {
+      "distance_km": 0.29,
+      "locality": "Indiranagar",
+      "name": "TEKA",
+      "outlet_type": "cafe",
+      "slug": "teka-indiranagar"
+    },
+    {
+      "distance_km": 0.32,
+      "locality": "Indiranagar",
+      "name": "Turtle Matcha",
+      "outlet_type": "restaurant",
+      "slug": "turtle-matcha-indiranagar"
+    },
+    {
+      "distance_km": 0.64,
+      "locality": "Indiranagar",
+      "name": "The Rameshwaram Cafe",
+      "outlet_type": "fast_food",
+      "slug": "the-rameshwaram-cafe-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "good-flippin-burgers-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/12294001116",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-10-28",
+  "website": "https://goodflippin.com/"
+}

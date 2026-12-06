@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.38,
+      "locality": "Madhapur",
+      "name": "Sambal",
+      "outlet_type": "restaurant",
+      "slug": "sambal-madhapur"
+    },
+    {
       "distance_km": 0.95,
       "locality": "Madhapur",
       "name": "Cafe Coffee Day",
@@ -36,13 +43,6 @@
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-madhapur"
-    },
-    {
-      "distance_km": 1.13,
-      "locality": "Madhapur",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-madhapur-hyderabad-2"
     }
   ],
   "opening_hours": null,

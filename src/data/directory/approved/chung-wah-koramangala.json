@@ -22,6 +22,13 @@
   "name": "Chung wah",
   "nearby": [
     {
+      "distance_km": 0.37,
+      "locality": "Koramangala",
+      "name": "Original Burger Co.",
+      "outlet_type": "fast_food",
+      "slug": "original-burger-co-koramangala"
+    },
+    {
       "distance_km": 0.47,
       "locality": "Koramangala",
       "name": "Momoz",
@@ -34,13 +41,6 @@
       "name": "The Tower Of Pizza",
       "outlet_type": "restaurant",
       "slug": "the-tower-of-pizza-koramangala"
-    },
-    {
-      "distance_km": 0.66,
-      "locality": "Koramangala",
-      "name": "Fast Coffee",
-      "outlet_type": "cafe",
-      "slug": "fast-coffee-koramangala"
     }
   ],
   "opening_hours": null,

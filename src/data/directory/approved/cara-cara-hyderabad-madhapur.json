@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "asian",
+    "italian",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-1279292305",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.436946,
+  "lng": 78.398308,
+  "locality": "Madhapur",
+  "locality_slug": "madhapur",
+  "must_try_dishes": [],
+  "name": "Cara Cara Hyderabad",
+  "nearby": [
+    {
+      "distance_km": 0.27,
+      "locality": "Madhapur",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-madhapur-hyderabad-2"
+    },
+    {
+      "distance_km": 1.05,
+      "locality": "Madhapur",
+      "name": "Sambal",
+      "outlet_type": "restaurant",
+      "slug": "sambal-madhapur"
+    },
+    {
+      "distance_km": 1.22,
+      "locality": "Madhapur",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-madhapur-hyderabad"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "cara-cara-hyderabad-madhapur",
+  "source_reference": "https://www.openstreetmap.org/way/1279292305",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-05-13",
+  "website": "https://www.caracara.in/"
+}

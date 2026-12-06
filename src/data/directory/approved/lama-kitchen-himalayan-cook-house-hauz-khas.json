@@ -1,0 +1,63 @@
+{
+  "address": "50A Second Floor, Hauz Khas Village Road 110017",
+  "amenities": {
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "asian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2422518839",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.553613,
+  "lng": 77.194228,
+  "locality": "Hauz Khas",
+  "locality_slug": "hauz-khas",
+  "must_try_dishes": [],
+  "name": "Lama Kitchen Himalayan Cook House",
+  "nearby": [
+    {
+      "distance_km": 0.85,
+      "locality": "Hauz Khas",
+      "name": "Kidang",
+      "outlet_type": "restaurant",
+      "slug": "kidang-hauz-khas"
+    },
+    {
+      "distance_km": 0.89,
+      "locality": "Hauz Khas",
+      "name": "Oh! Assam",
+      "outlet_type": "restaurant",
+      "slug": "oh-assam-hauz-khas"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+911141008883",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "lama-kitchen-himalayan-cook-house-hauz-khas",
+  "source_reference": "https://www.openstreetmap.org/node/2422518839",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-07-24",
+  "website": "https://lamakitchenhkv.wixsite.com/mysite/menu"
+}

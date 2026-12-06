@@ -1,0 +1,64 @@
+{
+  "address": "126, Todi Building, Mathuradas Mill Compound,, Senapati Bapat Marg (Tulsi Pipe Road) 400013",
+  "amenities": {
+    "air_conditioning": "yes",
+    "delivery": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-7058058366",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.000544,
+  "lng": 72.829627,
+  "locality": "Lower Parel",
+  "locality_slug": "lower-parel",
+  "must_try_dishes": [],
+  "name": "Delhi Highway",
+  "nearby": [
+    {
+      "distance_km": 0.46,
+      "locality": "Lower Parel",
+      "name": "Banana Leaf",
+      "outlet_type": "restaurant",
+      "slug": "banana-leaf-lower-parel"
+    },
+    {
+      "distance_km": 0.72,
+      "locality": "Lower Parel",
+      "name": "Firki",
+      "outlet_type": "restaurant",
+      "slug": "firki-lower-parel"
+    }
+  ],
+  "opening_hours": "Mo-Su 11:30-23:30",
+  "outlet_type": "restaurant",
+  "phone": "+912249710101",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "delhi-highway-lower-parel",
+  "source_reference": "https://www.openstreetmap.org/node/7058058366",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2019-12-15",
+  "website": null
+}

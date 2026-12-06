@@ -29,18 +29,18 @@
       "slug": "cool-joint-jayanagar"
     },
     {
+      "distance_km": 0.8,
+      "locality": "Jayanagar",
+      "name": "Quattro Ristorante",
+      "outlet_type": "restaurant",
+      "slug": "quattro-ristorante-jayanagar"
+    },
+    {
       "distance_km": 0.91,
       "locality": "Jayanagar",
       "name": "ibaco",
       "outlet_type": "fast_food",
       "slug": "ibaco-jayanagar"
-    },
-    {
-      "distance_km": 1.01,
-      "locality": "Jayanagar",
-      "name": "KAHALE - Filter kaapi bar",
-      "outlet_type": "cafe",
-      "slug": "kahale-filter-kaapi-bar-jayanagar"
     }
   ],
   "opening_hours": null,

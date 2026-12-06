@@ -28,6 +28,13 @@
   "name": "Turtle Matcha",
   "nearby": [
     {
+      "distance_km": 0.32,
+      "locality": "Indiranagar",
+      "name": "Good Flippin' Burgers",
+      "outlet_type": "fast_food",
+      "slug": "good-flippin-burgers-indiranagar"
+    },
+    {
       "distance_km": 0.56,
       "locality": "Indiranagar",
       "name": "TEKA",
@@ -40,13 +47,6 @@
       "name": "Pizza 4P's",
       "outlet_type": "restaurant",
       "slug": "pizza-4ps-indiranagar"
-    },
-    {
-      "distance_km": 0.67,
-      "locality": "Indiranagar",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-22:00",

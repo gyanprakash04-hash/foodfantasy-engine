@@ -29,18 +29,18 @@
       "slug": "third-wave-coffee-roasters-indiranagar"
     },
     {
-      "distance_km": 0.21,
+      "distance_km": 0.11,
       "locality": "Indiranagar",
-      "name": "Pizza 4P's",
+      "name": "Burgerman",
       "outlet_type": "restaurant",
-      "slug": "pizza-4ps-indiranagar"
+      "slug": "burgerman-indiranagar"
     },
     {
-      "distance_km": 0.48,
+      "distance_km": 0.12,
       "locality": "Indiranagar",
-      "name": "Ainmane",
-      "outlet_type": "cafe",
-      "slug": "ainmane-indiranagar"
+      "name": "Smash Guys",
+      "outlet_type": "restaurant",
+      "slug": "smash-guys-indiranagar"
     }
   ],
   "opening_hours": "Tu-Su 08:30-11:30,12:30-16:30",

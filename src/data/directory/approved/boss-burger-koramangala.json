@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12862846443",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.935284,
+  "lng": 77.61373,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Boss Burger",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Krispy Kreme",
+      "outlet_type": "fast_food",
+      "slug": "krispy-kreme-koramangala"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Koramangala",
+      "name": "The Chocolate Room",
+      "outlet_type": "cafe",
+      "slug": "the-chocolate-room-koramangala"
+    },
+    {
+      "distance_km": 0.2,
+      "locality": "Koramangala",
+      "name": "Truffles",
+      "outlet_type": "fast_food",
+      "slug": "truffles-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "boss-burger-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/12862846443",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-05-25",
+  "website": null
+}

@@ -1,0 +1,71 @@
+{
+  "address": "Forum Value Mall",
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1147232667",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.959838,
+  "lng": 77.747697,
+  "locality": "Whitefield",
+  "locality_slug": "whitefield",
+  "must_try_dishes": [],
+  "name": "Beijing Bites",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "Whitefield",
+      "name": "Mitti Cafe",
+      "outlet_type": "cafe",
+      "slug": "mitti-cafe-whitefield"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "Whitefield",
+      "name": "Udupi Adithya",
+      "outlet_type": "restaurant",
+      "slug": "udupi-adithya-whitefield"
+    },
+    {
+      "distance_km": 0.46,
+      "locality": "Whitefield",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-whitefield-bengaluru"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "beijing-bites-whitefield",
+  "source_reference": "https://www.openstreetmap.org/node/1147232667",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-09-20",
+  "website": null
+}

@@ -25,7 +25,22 @@
   "locality_slug": "colaba",
   "must_try_dishes": [],
   "name": "Starbucks",
-  "nearby": [],
+  "nearby": [
+    {
+      "distance_km": 0.4,
+      "locality": "Colaba",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-colaba-mumbai"
+    },
+    {
+      "distance_km": 1.65,
+      "locality": "Colaba",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-colaba"
+    }
+  ],
   "opening_hours": "Mo-Su 07:00-01:00",
   "outlet_type": "cafe",
   "phone": null,

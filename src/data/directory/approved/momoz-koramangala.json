@@ -24,25 +24,25 @@
   "name": "Momoz",
   "nearby": [
     {
+      "distance_km": 0.15,
+      "locality": "Koramangala",
+      "name": "The Chocolate Room",
+      "outlet_type": "cafe",
+      "slug": "the-chocolate-room-koramangala"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "Koramangala",
+      "name": "Boss Burger",
+      "outlet_type": "fast_food",
+      "slug": "boss-burger-koramangala"
+    },
+    {
       "distance_km": 0.31,
       "locality": "Koramangala",
       "name": "Krispy Kreme",
       "outlet_type": "fast_food",
       "slug": "krispy-kreme-koramangala"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "Koramangala",
-      "name": "Truffles",
-      "outlet_type": "fast_food",
-      "slug": "truffles-koramangala"
-    },
-    {
-      "distance_km": 0.4,
-      "locality": "Koramangala",
-      "name": "Gully Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "gully-coffee-roasters-koramangala"
     }
   ],
   "opening_hours": "12 Noon to 3:30 PM, 7 PM to 11 PM",

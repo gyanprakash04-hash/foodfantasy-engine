@@ -1,0 +1,68 @@
+{
+  "address": "East West road No 3, Gulmohar Road 400056",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-1543023465",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.109389,
+  "lng": 72.836922,
+  "locality": "Andheri West",
+  "locality_slug": "andheri-west",
+  "must_try_dishes": [],
+  "name": "Amar Juice Centre",
+  "nearby": [
+    {
+      "distance_km": 0.59,
+      "locality": "Andheri West",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-andheri-west"
+    },
+    {
+      "distance_km": 0.7,
+      "locality": "Andheri West",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-andheri-west"
+    },
+    {
+      "distance_km": 1.11,
+      "locality": "Andheri West",
+      "name": "Orange City Saoji",
+      "outlet_type": "restaurant",
+      "slug": "orange-city-saoji-andheri-west"
+    }
+  ],
+  "opening_hours": "Mo-Su 11:00-02:00",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "amar-juice-centre-andheri-west",
+  "source_reference": "https://www.openstreetmap.org/way/1543023465",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-07-22",
+  "website": null
+}

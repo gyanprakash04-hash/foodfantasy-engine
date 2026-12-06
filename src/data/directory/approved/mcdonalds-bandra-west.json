@@ -25,6 +25,13 @@
   "name": "McDonald's",
   "nearby": [
     {
+      "distance_km": 0.12,
+      "locality": "Bandra West",
+      "name": "Vietnom Mumbai",
+      "outlet_type": "restaurant",
+      "slug": "vietnom-mumbai-bandra-west"
+    },
+    {
       "distance_km": 0.42,
       "locality": "Bandra West",
       "name": "Eat Around the Corner",
@@ -37,13 +44,6 @@
       "name": "Hakkasan",
       "outlet_type": "restaurant",
       "slug": "hakkasan-bandra-west"
-    },
-    {
-      "distance_km": 0.61,
-      "locality": "Bandra West",
-      "name": "Tea Shop",
-      "outlet_type": "cafe",
-      "slug": "tea-shop-bandra-west"
     }
   ],
   "opening_hours": null,

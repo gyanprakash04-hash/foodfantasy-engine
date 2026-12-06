@@ -37,11 +37,11 @@
       "slug": "starbucks-bandra-west"
     },
     {
-      "distance_km": 0.6,
+      "distance_km": 0.51,
       "locality": "Bandra West",
-      "name": "Sahibaan",
+      "name": "Yam Sai",
       "outlet_type": "restaurant",
-      "slug": "sahibaan-bandra-west"
+      "slug": "yam-sai-bandra-west"
     }
   ],
   "opening_hours": "Tu-Su 11:30-15:00,18:00-23:00",

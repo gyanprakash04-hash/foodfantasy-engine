@@ -25,6 +25,13 @@
   "name": "Wow! China Diner",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Park Street",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-park-street"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Park Street",
       "name": "Roll It Out",
@@ -32,11 +39,11 @@
       "slug": "roll-it-out-park-street"
     },
     {
-      "distance_km": 0.84,
+      "distance_km": 0.3,
       "locality": "Park Street",
-      "name": "Manchow",
-      "outlet_type": "fast_food",
-      "slug": "manchow-park-street"
+      "name": "Blue Tokai Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-coffee-roasters-park-street"
     }
   ],
   "opening_hours": null,

@@ -22,6 +22,13 @@
   "name": "Hakkasan",
   "nearby": [
     {
+      "distance_km": 0.26,
+      "locality": "Bandra West",
+      "name": "Seasee",
+      "outlet_type": "restaurant",
+      "slug": "seasee-bandra-west"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Bandra West",
       "name": "Eat Around the Corner",
@@ -34,13 +41,6 @@
       "name": "Sahibaan",
       "outlet_type": "restaurant",
       "slug": "sahibaan-bandra-west"
-    },
-    {
-      "distance_km": 0.58,
-      "locality": "Bandra West",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-bandra-west"
     }
   ],
   "opening_hours": null,

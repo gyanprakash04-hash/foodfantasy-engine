@@ -28,6 +28,13 @@
   "name": "Udupi Adithya",
   "nearby": [
     {
+      "distance_km": 0.22,
+      "locality": "Whitefield",
+      "name": "Beijing Bites",
+      "outlet_type": "fast_food",
+      "slug": "beijing-bites-whitefield"
+    },
+    {
       "distance_km": 0.24,
       "locality": "Whitefield",
       "name": "Cafe Coffee Day",
@@ -40,13 +47,6 @@
       "name": "Mitti Cafe",
       "outlet_type": "cafe",
       "slug": "mitti-cafe-whitefield"
-    },
-    {
-      "distance_km": 0.86,
-      "locality": "Whitefield",
-      "name": "Kerala Home Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "kerala-home-kitchen-whitefield"
     }
   ],
   "opening_hours": null,

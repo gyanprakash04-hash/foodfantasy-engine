@@ -25,25 +25,25 @@
   "name": "Brik Oven",
   "nearby": [
     {
+      "distance_km": 0.44,
+      "locality": "HSR Layout",
+      "name": "Nagashree Juice",
+      "outlet_type": "fast_food",
+      "slug": "nagashree-juice-hsr-layout"
+    },
+    {
+      "distance_km": 0.46,
+      "locality": "HSR Layout",
+      "name": "HSR Fresh Cane Juice",
+      "outlet_type": "fast_food",
+      "slug": "hsr-fresh-cane-juice-hsr-layout"
+    },
+    {
       "distance_km": 0.7,
       "locality": "HSR Layout",
       "name": "Mara Coffee & Roasters",
       "outlet_type": "cafe",
       "slug": "mara-coffee-and-roasters-hsr-layout"
-    },
-    {
-      "distance_km": 0.79,
-      "locality": "HSR Layout",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-hsr-layout"
-    },
-    {
-      "distance_km": 0.87,
-      "locality": "HSR Layout",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-hsr-layout"
     }
   ],
   "opening_hours": null,

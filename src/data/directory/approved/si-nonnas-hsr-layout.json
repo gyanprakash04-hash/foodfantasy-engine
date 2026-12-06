@@ -39,11 +39,11 @@
       "slug": "third-wave-coffee-roasters-hsr-layout-bengaluru"
     },
     {
-      "distance_km": 0.85,
+      "distance_km": 0.73,
       "locality": "HSR Layout",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-hsr-layout"
+      "name": "Frozen Bottle",
+      "outlet_type": "fast_food",
+      "slug": "frozen-bottle-hsr-layout"
     }
   ],
   "opening_hours": null,

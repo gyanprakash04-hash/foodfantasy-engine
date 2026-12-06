@@ -1,0 +1,72 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Chennai",
+  "city_slug": "chennai",
+  "cons": [],
+  "cuisines": [
+    "south-indian",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4832843422",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 13.040992,
+  "lng": 80.236758,
+  "locality": "T. Nagar",
+  "locality_slug": "t-nagar",
+  "must_try_dishes": [],
+  "name": "Geetha Cafe",
+  "nearby": [
+    {
+      "distance_km": 0.05,
+      "locality": "T. Nagar",
+      "name": "Chintamani Softy and Juice Parlour",
+      "outlet_type": "fast_food",
+      "slug": "chintamani-softy-and-juice-parlour-t-nagar"
+    },
+    {
+      "distance_km": 0.38,
+      "locality": "T. Nagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-t-nagar-chennai"
+    },
+    {
+      "distance_km": 0.41,
+      "locality": "T. Nagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-t-nagar-chennai-2"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "geetha-cafe-t-nagar",
+  "source_reference": "https://www.openstreetmap.org/node/4832843422",
+  "state": "Tamil Nadu",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-04-19",
+  "website": null
+}

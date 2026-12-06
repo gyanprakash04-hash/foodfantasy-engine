@@ -24,18 +24,25 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.25,
+      "locality": "Andheri West",
+      "name": "Dakshinayan",
+      "outlet_type": "restaurant",
+      "slug": "dakshinayan-andheri-west"
+    },
+    {
+      "distance_km": 0.27,
+      "locality": "Andheri West",
+      "name": "Orange City Saoji",
+      "outlet_type": "restaurant",
+      "slug": "orange-city-saoji-andheri-west"
+    },
+    {
       "distance_km": 0.95,
       "locality": "Andheri West",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-andheri-west"
-    },
-    {
-      "distance_km": 1.51,
-      "locality": "Andheri West",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-andheri-west"
     }
   ],
   "opening_hours": null,

@@ -35,18 +35,18 @@
       "slug": "krok-burgers-mg-road"
     },
     {
-      "distance_km": 0.54,
+      "distance_km": 0.21,
       "locality": "MG Road",
-      "name": "Maverick and Farmer Coffee",
-      "outlet_type": "cafe",
-      "slug": "maverick-and-farmer-coffee-mg-road"
+      "name": "Ferrara",
+      "outlet_type": "restaurant",
+      "slug": "ferrara-mg-road"
     },
     {
-      "distance_km": 0.55,
+      "distance_km": 0.24,
       "locality": "MG Road",
-      "name": "The Caffeine Baar",
-      "outlet_type": "cafe",
-      "slug": "the-caffeine-baar-mg-road"
+      "name": "Shiv Sagar",
+      "outlet_type": "restaurant",
+      "slug": "shiv-sagar-mg-road"
     }
   ],
   "opening_hours": "PH,Mo-Su 08:00-23:30",

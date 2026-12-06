@@ -1,0 +1,70 @@
+{
+  "address": "25B, Park Street",
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Kolkata",
+  "city_slug": "kolkata",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-3512180085",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 22.5529,
+  "lng": 88.352838,
+  "locality": "Park Street",
+  "locality_slug": "park-street",
+  "must_try_dishes": [],
+  "name": "Barista",
+  "nearby": [
+    {
+      "distance_km": 0.0,
+      "locality": "Park Street",
+      "name": "Wow! China Diner",
+      "outlet_type": "fast_food",
+      "slug": "wow-china-diner-park-street"
+    },
+    {
+      "distance_km": 0.15,
+      "locality": "Park Street",
+      "name": "Roll It Out",
+      "outlet_type": "fast_food",
+      "slug": "roll-it-out-park-street"
+    },
+    {
+      "distance_km": 0.3,
+      "locality": "Park Street",
+      "name": "Blue Tokai Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-coffee-roasters-park-street"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-06T07:57:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "barista-park-street",
+  "source_reference": "https://www.openstreetmap.org/node/3512180085",
+  "state": "West Bengal",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-11-09",
+  "website": null
+}
