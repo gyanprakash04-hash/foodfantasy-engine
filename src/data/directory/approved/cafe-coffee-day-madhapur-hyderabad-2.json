@@ -24,6 +24,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.24,
+      "locality": "Madhapur",
+      "name": "Nectar Kitchen & Bar",
+      "outlet_type": "restaurant",
+      "slug": "nectar-kitchen-and-bar-madhapur"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Madhapur",
       "name": "Cara Cara Hyderabad",
@@ -36,13 +43,6 @@
       "name": "Sambal",
       "outlet_type": "restaurant",
       "slug": "sambal-madhapur"
-    },
-    {
-      "distance_km": 1.13,
-      "locality": "Madhapur",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-madhapur-hyderabad"
     }
   ],
   "opening_hours": null,

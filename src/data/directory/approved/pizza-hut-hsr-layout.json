@@ -36,11 +36,11 @@
       "slug": "third-wave-coffee-roasters-hsr-layout"
     },
     {
-      "distance_km": 0.62,
+      "distance_km": 0.36,
       "locality": "HSR Layout",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-hsr-layout-bengaluru"
+      "name": "Cinnamon",
+      "outlet_type": "restaurant",
+      "slug": "cinnamon-hsr-layout"
     }
   ],
   "opening_hours": null,

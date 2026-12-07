@@ -23,6 +23,13 @@
   "name": "Poetry by Love and Cheesecake",
   "nearby": [
     {
+      "distance_km": 0.16,
+      "locality": "Powai",
+      "name": "PizzaExpress",
+      "outlet_type": "restaurant",
+      "slug": "pizzaexpress-powai"
+    },
+    {
       "distance_km": 0.49,
       "locality": "Powai",
       "name": "Starbucks",

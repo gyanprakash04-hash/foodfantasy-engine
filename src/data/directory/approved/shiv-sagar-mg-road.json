@@ -29,6 +29,13 @@
   "name": "Shiv Sagar",
   "nearby": [
     {
+      "distance_km": 0.12,
+      "locality": "MG Road",
+      "name": "Green Onion",
+      "outlet_type": "restaurant",
+      "slug": "green-onion-mg-road"
+    },
+    {
       "distance_km": 0.24,
       "locality": "MG Road",
       "name": "Starbucks",
@@ -41,13 +48,6 @@
       "name": "Ferrara",
       "outlet_type": "restaurant",
       "slug": "ferrara-mg-road"
-    },
-    {
-      "distance_km": 0.35,
-      "locality": "MG Road",
-      "name": "Krok Burgers",
-      "outlet_type": "restaurant",
-      "slug": "krok-burgers-mg-road"
     }
   ],
   "opening_hours": "09:00-23:00",

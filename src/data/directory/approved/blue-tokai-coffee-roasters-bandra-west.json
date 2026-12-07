@@ -34,18 +34,18 @@
       "slug": "sahibaan-bandra-west"
     },
     {
+      "distance_km": 0.6,
+      "locality": "Bandra West",
+      "name": "MIRARI",
+      "outlet_type": "restaurant",
+      "slug": "mirari-bandra-west"
+    },
+    {
       "distance_km": 0.61,
       "locality": "Bandra West",
       "name": "Tea Shop",
       "outlet_type": "cafe",
       "slug": "tea-shop-bandra-west"
-    },
-    {
-      "distance_km": 0.91,
-      "locality": "Bandra West",
-      "name": "Eat Around the Corner",
-      "outlet_type": "fast_food",
-      "slug": "eat-around-the-corner-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 09:00-22:00",

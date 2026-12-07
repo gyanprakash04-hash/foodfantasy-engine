@@ -24,6 +24,13 @@
   "name": "Lama Kitchen Himalayan Cook House",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "Hauz Khas",
+      "name": "Burger Bar",
+      "outlet_type": "fast_food",
+      "slug": "fork-you-steakhouse-and-burger-bar-hauz-khas"
+    },
+    {
       "distance_km": 0.85,
       "locality": "Hauz Khas",
       "name": "Kidang",
@@ -31,11 +38,11 @@
       "slug": "kidang-hauz-khas"
     },
     {
-      "distance_km": 0.89,
+      "distance_km": 0.85,
       "locality": "Hauz Khas",
-      "name": "Oh! Assam",
-      "outlet_type": "restaurant",
-      "slug": "oh-assam-hauz-khas"
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-hauz-khas"
     }
   ],
   "opening_hours": null,

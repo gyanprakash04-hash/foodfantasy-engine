@@ -27,25 +27,25 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.37,
+      "locality": "Lajpat Nagar",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-lajpat-nagar"
+    },
+    {
+      "distance_km": 0.55,
+      "locality": "Lajpat Nagar",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-lajpat-nagar"
+    },
+    {
       "distance_km": 0.79,
       "locality": "Lajpat Nagar",
       "name": "Chicago Pizza",
       "outlet_type": "fast_food",
       "slug": "chicago-pizza-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.81,
-      "locality": "Lajpat Nagar",
-      "name": "Madras Coffee Hoise",
-      "outlet_type": "fast_food",
-      "slug": "madras-coffee-hoise-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.9,
-      "locality": "Lajpat Nagar",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-lajpat-nagar"
     }
   ],
   "opening_hours": null,

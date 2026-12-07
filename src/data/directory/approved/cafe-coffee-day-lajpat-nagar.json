@@ -38,11 +38,11 @@
       "slug": "dominos-lajpat-nagar"
     },
     {
-      "distance_km": 1.13,
+      "distance_km": 0.93,
       "locality": "Lajpat Nagar",
-      "name": "Madras Coffee Hoise",
+      "name": "McDonald's",
       "outlet_type": "fast_food",
-      "slug": "madras-coffee-hoise-lajpat-nagar"
+      "slug": "mcdonalds-lajpat-nagar"
     }
   ],
   "opening_hours": null,

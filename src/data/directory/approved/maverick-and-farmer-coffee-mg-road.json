@@ -28,6 +28,13 @@
     {
       "distance_km": 0.04,
       "locality": "MG Road",
+      "name": "Shenzhen Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "shenzhen-kitchen-mg-road"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "MG Road",
       "name": "The Caffeine Baar",
       "outlet_type": "cafe",
       "slug": "the-caffeine-baar-mg-road"
@@ -38,13 +45,6 @@
       "name": "Wendy's",
       "outlet_type": "fast_food",
       "slug": "wendys-mg-road"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "MG Road",
-      "name": "Si Nonna's",
-      "outlet_type": "restaurant",
-      "slug": "si-nonnas-mg-road"
     }
   ],
   "opening_hours": null,

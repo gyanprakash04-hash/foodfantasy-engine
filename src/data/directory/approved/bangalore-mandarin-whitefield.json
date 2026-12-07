@@ -22,6 +22,13 @@
   "name": "Bangalore Mandarin",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Whitefield",
+      "name": "Mayuri Bar And Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "mayuri-bar-and-restaurant-whitefield"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Whitefield",
       "name": "Kerala Home Kitchen",
@@ -29,18 +36,11 @@
       "slug": "kerala-home-kitchen-whitefield"
     },
     {
-      "distance_km": 0.34,
+      "distance_km": 0.13,
       "locality": "Whitefield",
-      "name": "Street Chai",
-      "outlet_type": "cafe",
-      "slug": "street-chai-whitefield"
-    },
-    {
-      "distance_km": 0.71,
-      "locality": "Whitefield",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-whitefield-bengaluru"
+      "name": "Emperor",
+      "outlet_type": "restaurant",
+      "slug": "emperor-whitefield"
     }
   ],
   "opening_hours": null,

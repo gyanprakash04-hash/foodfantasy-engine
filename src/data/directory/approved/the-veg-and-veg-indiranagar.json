@@ -36,11 +36,11 @@
       "slug": "mai-mai-indiranagar"
     },
     {
-      "distance_km": 0.41,
+      "distance_km": 0.33,
       "locality": "Indiranagar",
-      "name": "Ainmane",
-      "outlet_type": "cafe",
-      "slug": "ainmane-indiranagar"
+      "name": "Beijing Bites",
+      "outlet_type": "restaurant",
+      "slug": "beijing-bites-indiranagar"
     }
   ],
   "opening_hours": null,

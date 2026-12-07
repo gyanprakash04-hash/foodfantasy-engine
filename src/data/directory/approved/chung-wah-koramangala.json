@@ -22,6 +22,13 @@
   "name": "Chung wah",
   "nearby": [
     {
+      "distance_km": 0.34,
+      "locality": "Koramangala",
+      "name": "Thar - Rajasthani Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "thar-rajasthani-restaurant-koramangala"
+    },
+    {
       "distance_km": 0.37,
       "locality": "Koramangala",
       "name": "Original Burger Co.",
@@ -29,18 +36,11 @@
       "slug": "original-burger-co-koramangala"
     },
     {
-      "distance_km": 0.47,
+      "distance_km": 0.38,
       "locality": "Koramangala",
-      "name": "Momoz",
+      "name": "Amritsari",
       "outlet_type": "restaurant",
-      "slug": "momoz-koramangala"
-    },
-    {
-      "distance_km": 0.47,
-      "locality": "Koramangala",
-      "name": "The Tower Of Pizza",
-      "outlet_type": "restaurant",
-      "slug": "the-tower-of-pizza-koramangala"
+      "slug": "amritsari-koramangala"
     }
   ],
   "opening_hours": null,

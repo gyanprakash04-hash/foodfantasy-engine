@@ -35,18 +35,18 @@
       "slug": "good-flippin-burgers-indiranagar"
     },
     {
+      "distance_km": 0.43,
+      "locality": "Indiranagar",
+      "name": "Beijing Bites",
+      "outlet_type": "fast_food",
+      "slug": "beijing-bites-indiranagar-bengaluru"
+    },
+    {
       "distance_km": 0.56,
       "locality": "Indiranagar",
       "name": "TEKA",
       "outlet_type": "cafe",
       "slug": "teka-indiranagar"
-    },
-    {
-      "distance_km": 0.61,
-      "locality": "Indiranagar",
-      "name": "Pizza 4P's",
-      "outlet_type": "restaurant",
-      "slug": "pizza-4ps-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-22:00",

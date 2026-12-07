@@ -33,6 +33,13 @@
   "name": "Big Fat Momo",
   "nearby": [
     {
+      "distance_km": 0.49,
+      "locality": "MG Road",
+      "name": "Vappa's Jigarthanda",
+      "outlet_type": "fast_food",
+      "slug": "vappas-jigarthanda-mg-road"
+    },
+    {
       "distance_km": 0.88,
       "locality": "MG Road",
       "name": "McDonald's",
@@ -45,13 +52,6 @@
       "name": "Cafe Canopy by ABAD",
       "outlet_type": "restaurant",
       "slug": "cafe-canopy-by-abad-mg-road"
-    },
-    {
-      "distance_km": 1.06,
-      "locality": "MG Road",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-mg-road"
     }
   ],
   "opening_hours": "Mo-Su,PH 10:00-23:30",

@@ -39,11 +39,11 @@
       "slug": "wow-china-diner-park-street"
     },
     {
-      "distance_km": 0.38,
+      "distance_km": 0.31,
       "locality": "Park Street",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-park-street"
+      "name": "Koshe Kosha",
+      "outlet_type": "restaurant",
+      "slug": "koshe-kosha-park-street"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

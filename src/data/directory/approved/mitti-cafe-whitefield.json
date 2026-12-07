@@ -36,11 +36,11 @@
       "slug": "udupi-adithya-whitefield"
     },
     {
-      "distance_km": 0.49,
+      "distance_km": 0.31,
       "locality": "Whitefield",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-whitefield-bengaluru"
+      "name": "Herbs & Spices",
+      "outlet_type": "restaurant",
+      "slug": "herbs-and-spices-whitefield"
     }
   ],
   "opening_hours": null,

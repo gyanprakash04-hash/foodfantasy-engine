@@ -31,18 +31,18 @@
       "slug": "blue-tokai-coffee-roasters-connaught-place"
     },
     {
-      "distance_km": 0.28,
+      "distance_km": 0.22,
       "locality": "Connaught Place",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-connaught-place-new-delhi"
+      "name": "Punjab Grill",
+      "outlet_type": "restaurant",
+      "slug": "punjab-grill-connaught-place"
     },
     {
-      "distance_km": 0.31,
+      "distance_km": 0.25,
       "locality": "Connaught Place",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-connaught-place-new-delhi-2"
+      "name": "Pind Balluchi",
+      "outlet_type": "restaurant",
+      "slug": "pind-balluchi-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 10:00-12:00",

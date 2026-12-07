@@ -1,0 +1,72 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegan": "yes",
+    "diet_vegetarian": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12037752775",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.962275,
+  "lng": 77.748842,
+  "locality": "Whitefield",
+  "locality_slug": "whitefield",
+  "must_try_dishes": [],
+  "name": "Herbs & Spices",
+  "nearby": [
+    {
+      "distance_km": 0.11,
+      "locality": "Whitefield",
+      "name": "Udupi Adithya",
+      "outlet_type": "restaurant",
+      "slug": "udupi-adithya-whitefield"
+    },
+    {
+      "distance_km": 0.18,
+      "locality": "Whitefield",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-whitefield-bengaluru"
+    },
+    {
+      "distance_km": 0.3,
+      "locality": "Whitefield",
+      "name": "Beijing Bites",
+      "outlet_type": "fast_food",
+      "slug": "beijing-bites-whitefield"
+    }
+  ],
+  "opening_hours": "Mo-Su 12:00-15:00,19:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": "+91 9036691010",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-07T08:45:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "herbs-and-spices-whitefield",
+  "source_reference": "https://www.openstreetmap.org/node/12037752775",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-07-06",
+  "website": "https://www.herbsnspices.in/"
+}

@@ -26,6 +26,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.33,
+      "locality": "Powai",
+      "name": "PizzaExpress",
+      "outlet_type": "restaurant",
+      "slug": "pizzaexpress-powai"
+    },
+    {
       "distance_km": 0.45,
       "locality": "Powai",
       "name": "The Nutcracker",

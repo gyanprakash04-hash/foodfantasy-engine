@@ -25,6 +25,13 @@
   "name": "Si Nonna's",
   "nearby": [
     {
+      "distance_km": 0.46,
+      "locality": "HSR Layout",
+      "name": "Cinnamon",
+      "outlet_type": "restaurant",
+      "slug": "cinnamon-hsr-layout"
+    },
+    {
       "distance_km": 0.68,
       "locality": "HSR Layout",
       "name": "Pizza Hut",
@@ -37,13 +44,6 @@
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-hsr-layout-bengaluru"
-    },
-    {
-      "distance_km": 0.73,
-      "locality": "HSR Layout",
-      "name": "Frozen Bottle",
-      "outlet_type": "fast_food",
-      "slug": "frozen-bottle-hsr-layout"
     }
   ],
   "opening_hours": null,

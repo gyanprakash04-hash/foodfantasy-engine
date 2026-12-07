@@ -26,6 +26,13 @@
   "name": "Saravana Bhavan",
   "nearby": [
     {
+      "distance_km": 0.17,
+      "locality": "Connaught Place",
+      "name": "Punjab Grill",
+      "outlet_type": "restaurant",
+      "slug": "punjab-grill-connaught-place"
+    },
+    {
       "distance_km": 0.38,
       "locality": "Connaught Place",
       "name": "McDonald's",
@@ -33,18 +40,11 @@
       "slug": "mcdonalds-connaught-place-new-delhi"
     },
     {
-      "distance_km": 0.5,
+      "distance_km": 0.43,
       "locality": "Connaught Place",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-connaught-place"
-    },
-    {
-      "distance_km": 0.55,
-      "locality": "Connaught Place",
-      "name": "Indian Coffee House",
+      "name": "Pind Balluchi",
       "outlet_type": "restaurant",
-      "slug": "indian-coffee-house-connaught-place"
+      "slug": "pind-balluchi-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "north-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11398011950",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.938161,
+  "lng": 77.617766,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Thar - Rajasthani Restaurant",
+  "nearby": [
+    {
+      "distance_km": 0.1,
+      "locality": "Koramangala",
+      "name": "Amritsari",
+      "outlet_type": "restaurant",
+      "slug": "amritsari-koramangala"
+    },
+    {
+      "distance_km": 0.3,
+      "locality": "Koramangala",
+      "name": "Momoz",
+      "outlet_type": "restaurant",
+      "slug": "momoz-koramangala"
+    },
+    {
+      "distance_km": 0.34,
+      "locality": "Koramangala",
+      "name": "Chung wah",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-07T08:45:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "thar-rajasthani-restaurant-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/11398011950",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-12-06",
+  "website": null
+}

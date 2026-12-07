@@ -1,0 +1,79 @@
+{
+  "address": "1/2, Plot No, 8-2-293/82/A/727, Jubilee Hills Road No 36 500033",
+  "amenities": {
+    "diet_vegan": "yes",
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "chinese",
+    "desserts",
+    "pizza",
+    "burgers",
+    "chicken",
+    "kebabs",
+    "seafood",
+    "juices",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10178228307",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.438449,
+  "lng": 78.399027,
+  "locality": "Madhapur",
+  "locality_slug": "madhapur",
+  "must_try_dishes": [],
+  "name": "Nectar Kitchen & Bar",
+  "nearby": [
+    {
+      "distance_km": 0.18,
+      "locality": "Madhapur",
+      "name": "Cara Cara Hyderabad",
+      "outlet_type": "restaurant",
+      "slug": "cara-cara-hyderabad-madhapur"
+    },
+    {
+      "distance_km": 0.24,
+      "locality": "Madhapur",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-madhapur-hyderabad-2"
+    },
+    {
+      "distance_km": 1.12,
+      "locality": "Madhapur",
+      "name": "Sambal",
+      "outlet_type": "restaurant",
+      "slug": "sambal-madhapur"
+    }
+  ],
+  "opening_hours": "Mo-Su 11:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": "+919459454888",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-07T08:45:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "nectar-kitchen-and-bar-madhapur",
+  "source_reference": "https://www.openstreetmap.org/node/10178228307",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-06-18",
+  "website": "https://amovebo.com/nectarmenu"
+}

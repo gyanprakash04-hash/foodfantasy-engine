@@ -41,9 +41,9 @@
     {
       "distance_km": 0.24,
       "locality": "MG Road",
-      "name": "Wendy's",
-      "outlet_type": "fast_food",
-      "slug": "wendys-mg-road"
+      "name": "Shenzhen Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "shenzhen-kitchen-mg-road"
     }
   ],
   "opening_hours": null,

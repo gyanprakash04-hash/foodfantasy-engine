@@ -28,6 +28,13 @@
   "name": "Indian Coffee House",
   "nearby": [
     {
+      "distance_km": 0.15,
+      "locality": "Connaught Place",
+      "name": "Pind Balluchi",
+      "outlet_type": "restaurant",
+      "slug": "pind-balluchi-connaught-place"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Connaught Place",
       "name": "Saravana Bhavan",
@@ -40,13 +47,6 @@
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.43,
-      "locality": "Connaught Place",
-      "name": "Burger Singh",
-      "outlet_type": "fast_food",
-      "slug": "burger-singh-connaught-place"
     }
   ],
   "opening_hours": "08:30-21:00",

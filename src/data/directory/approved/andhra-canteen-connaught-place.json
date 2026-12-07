@@ -43,11 +43,11 @@
       "slug": "third-wave-coffee-roasters-connaught-place-new-delhi"
     },
     {
-      "distance_km": 0.29,
+      "distance_km": 0.21,
       "locality": "Connaught Place",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-connaught-place"
+      "name": "Rajasthali",
+      "outlet_type": "restaurant",
+      "slug": "rajasthali-connaught-place"
     }
   ],
   "opening_hours": "10:00-22:30",

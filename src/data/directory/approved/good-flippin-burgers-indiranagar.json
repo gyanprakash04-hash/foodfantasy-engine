@@ -25,6 +25,13 @@
   "name": "Good Flippin' Burgers",
   "nearby": [
     {
+      "distance_km": 0.28,
+      "locality": "Indiranagar",
+      "name": "Beijing Bites",
+      "outlet_type": "fast_food",
+      "slug": "beijing-bites-indiranagar-bengaluru"
+    },
+    {
       "distance_km": 0.29,
       "locality": "Indiranagar",
       "name": "TEKA",
@@ -37,13 +44,6 @@
       "name": "Turtle Matcha",
       "outlet_type": "restaurant",
       "slug": "turtle-matcha-indiranagar"
-    },
-    {
-      "distance_km": 0.64,
-      "locality": "Indiranagar",
-      "name": "The Rameshwaram Cafe",
-      "outlet_type": "fast_food",
-      "slug": "the-rameshwaram-cafe-indiranagar"
     }
   ],
   "opening_hours": null,

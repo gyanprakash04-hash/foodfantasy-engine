@@ -36,11 +36,11 @@
       "slug": "spicy-hub-madhapur"
     },
     {
-      "distance_km": 0.71,
+      "distance_km": 0.3,
       "locality": "Madhapur",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-madhapur-hyderabad"
+      "name": "B- Eats",
+      "outlet_type": "restaurant",
+      "slug": "b-eats-madhapur"
     }
   ],
   "opening_hours": null,

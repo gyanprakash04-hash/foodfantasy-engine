@@ -1,0 +1,67 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "diet_vegan": "yes",
+    "diet_vegetarian": "yes",
+    "outdoor_seating": "no",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-5952600457",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.528034,
+  "lng": 77.21908,
+  "locality": "Saket",
+  "locality_slug": "saket",
+  "must_try_dishes": [],
+  "name": "Carl's Jr.",
+  "nearby": [
+    {
+      "distance_km": 0.14,
+      "locality": "Saket",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-saket-new-delhi"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Saket",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-saket-new-delhi"
+    }
+  ],
+  "opening_hours": "Mo-Su 10:00-01:00",
+  "outlet_type": "fast_food",
+  "phone": "+91 74002 74002",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-07T08:45:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "carls-jr-saket",
+  "source_reference": "https://www.openstreetmap.org/node/5952600457",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-05-10",
+  "website": "http://carlsjr.in/delivery/"
+}

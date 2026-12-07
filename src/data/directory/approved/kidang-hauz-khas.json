@@ -29,11 +29,18 @@
       "slug": "oh-assam-hauz-khas"
     },
     {
-      "distance_km": 0.85,
+      "distance_km": 0.33,
       "locality": "Hauz Khas",
-      "name": "Lama Kitchen Himalayan Cook House",
+      "name": "Jai Mata Di",
       "outlet_type": "restaurant",
-      "slug": "lama-kitchen-himalayan-cook-house-hauz-khas"
+      "slug": "jai-mata-di-hauz-khas"
+    },
+    {
+      "distance_km": 0.79,
+      "locality": "Hauz Khas",
+      "name": "Burger Bar",
+      "outlet_type": "fast_food",
+      "slug": "fork-you-steakhouse-and-burger-bar-hauz-khas"
     }
   ],
   "opening_hours": "We-Mo 13:00-22:30",

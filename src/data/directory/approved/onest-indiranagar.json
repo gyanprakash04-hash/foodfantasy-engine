@@ -33,18 +33,18 @@
       "slug": "the-rameshwaram-cafe-indiranagar"
     },
     {
+      "distance_km": 0.52,
+      "locality": "Indiranagar",
+      "name": "Beijing Bites",
+      "outlet_type": "fast_food",
+      "slug": "beijing-bites-indiranagar-bengaluru"
+    },
+    {
       "distance_km": 0.57,
       "locality": "Indiranagar",
       "name": "TEKA",
       "outlet_type": "cafe",
       "slug": "teka-indiranagar"
-    },
-    {
-      "distance_km": 0.78,
-      "locality": "Indiranagar",
-      "name": "Ainmane",
-      "outlet_type": "cafe",
-      "slug": "ainmane-indiranagar"
     }
   ],
   "opening_hours": "12:30-23:00",

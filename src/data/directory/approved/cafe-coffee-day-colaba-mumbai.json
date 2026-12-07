@@ -31,11 +31,18 @@
       "slug": "starbucks-colaba"
     },
     {
-      "distance_km": 1.35,
+      "distance_km": 0.41,
       "locality": "Colaba",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-colaba"
+      "name": "Food Inn",
+      "outlet_type": "restaurant",
+      "slug": "food-inn-colaba"
+    },
+    {
+      "distance_km": 1.34,
+      "locality": "Colaba",
+      "name": "Santoor",
+      "outlet_type": "restaurant",
+      "slug": "santoor-colaba"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,71 @@
+{
+  "address": "78, Ground Floor, Right Wing, 11th Main, 14th Cross, Behind BDA Complex, HSR 560102",
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "italian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4445411931",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.915318,
+  "lng": 77.636752,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Cinnamon",
+  "nearby": [
+    {
+      "distance_km": 0.36,
+      "locality": "HSR Layout",
+      "name": "Frozen Bottle",
+      "outlet_type": "fast_food",
+      "slug": "frozen-bottle-hsr-layout"
+    },
+    {
+      "distance_km": 0.36,
+      "locality": "HSR Layout",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-hsr-layout"
+    },
+    {
+      "distance_km": 0.46,
+      "locality": "HSR Layout",
+      "name": "Si Nonna's",
+      "outlet_type": "restaurant",
+      "slug": "si-nonnas-hsr-layout"
+    }
+  ],
+  "opening_hours": "12:00-15:30,19:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": "080 49653542",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-07T08:45:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "cinnamon-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/4445411931",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-09-17",
+  "website": null
+}

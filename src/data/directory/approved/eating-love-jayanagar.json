@@ -1,0 +1,74 @@
+{
+  "address": "69, 9th Main Road, Jayanagar 560041",
+  "amenities": {
+    "delivery": "yes",
+    "diet_vegan": "yes",
+    "diet_vegetarian": "yes",
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11968859179",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.91936,
+  "lng": 77.583861,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Eating Love",
+  "nearby": [
+    {
+      "distance_km": 0.3,
+      "locality": "Jayanagar",
+      "name": "Garden By Su",
+      "outlet_type": "restaurant",
+      "slug": "garden-by-su-jayanagar"
+    },
+    {
+      "distance_km": 0.35,
+      "locality": "Jayanagar",
+      "name": "Mojo Pizza",
+      "outlet_type": "fast_food",
+      "slug": "mojo-pizza-jayanagar"
+    },
+    {
+      "distance_km": 0.58,
+      "locality": "Jayanagar",
+      "name": "KAHALE - Filter kaapi bar",
+      "outlet_type": "cafe",
+      "slug": "kahale-filter-kaapi-bar-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-07T08:45:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "eating-love-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/11968859179",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-04-28",
+  "website": "https://eatinglove.co.in/"
+}

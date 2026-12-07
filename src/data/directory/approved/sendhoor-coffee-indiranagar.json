@@ -26,25 +26,25 @@
   "name": "Sendhoor Coffee",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Indiranagar",
+      "name": "Spicy Corner",
+      "outlet_type": "fast_food",
+      "slug": "spicy-corner-indiranagar"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Indiranagar",
+      "name": "Beijing Bites",
+      "outlet_type": "restaurant",
+      "slug": "beijing-bites-indiranagar"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Indiranagar",
       "name": "Mai Mai",
       "outlet_type": "restaurant",
       "slug": "mai-mai-indiranagar"
-    },
-    {
-      "distance_km": 0.41,
-      "locality": "Indiranagar",
-      "name": "The Veg & Veg",
-      "outlet_type": "restaurant",
-      "slug": "the-veg-and-veg-indiranagar"
-    },
-    {
-      "distance_km": 0.47,
-      "locality": "Indiranagar",
-      "name": "The Pizza Bakery",
-      "outlet_type": "restaurant",
-      "slug": "the-pizza-bakery-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

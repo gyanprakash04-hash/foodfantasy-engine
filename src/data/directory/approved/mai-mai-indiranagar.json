@@ -29,18 +29,18 @@
       "slug": "the-veg-and-veg-indiranagar"
     },
     {
+      "distance_km": 0.21,
+      "locality": "Indiranagar",
+      "name": "Beijing Bites",
+      "outlet_type": "restaurant",
+      "slug": "beijing-bites-indiranagar"
+    },
+    {
       "distance_km": 0.24,
       "locality": "Indiranagar",
       "name": "The Pizza Bakery",
       "outlet_type": "restaurant",
       "slug": "the-pizza-bakery-indiranagar"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Indiranagar",
-      "name": "Sendhoor Coffee",
-      "outlet_type": "restaurant",
-      "slug": "sendhoor-coffee-indiranagar"
     }
   ],
   "opening_hours": null,

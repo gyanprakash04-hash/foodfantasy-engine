@@ -27,6 +27,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.13,
+      "locality": "Colaba",
+      "name": "Food Inn",
+      "outlet_type": "restaurant",
+      "slug": "food-inn-colaba"
+    },
+    {
       "distance_km": 0.4,
       "locality": "Colaba",
       "name": "Cafe Coffee Day",
@@ -34,11 +41,11 @@
       "slug": "cafe-coffee-day-colaba-mumbai"
     },
     {
-      "distance_km": 1.65,
+      "distance_km": 1.64,
       "locality": "Colaba",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-colaba"
+      "name": "Santoor",
+      "outlet_type": "restaurant",
+      "slug": "santoor-colaba"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

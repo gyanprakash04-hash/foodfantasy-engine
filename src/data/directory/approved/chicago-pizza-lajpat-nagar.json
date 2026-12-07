@@ -34,18 +34,18 @@
       "slug": "madras-coffee-hoise-lajpat-nagar"
     },
     {
-      "distance_km": 0.37,
+      "distance_km": 0.21,
       "locality": "Lajpat Nagar",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-lajpat-nagar"
+      "name": "Jumbo King",
+      "outlet_type": "fast_food",
+      "slug": "jumbo-king-lajpat-nagar"
     },
     {
-      "distance_km": 0.79,
+      "distance_km": 0.34,
       "locality": "Lajpat Nagar",
-      "name": "Domino's",
+      "name": "McDonald's",
       "outlet_type": "fast_food",
-      "slug": "dominos-lajpat-nagar"
+      "slug": "mcdonalds-lajpat-nagar"
     }
   ],
   "opening_hours": null,

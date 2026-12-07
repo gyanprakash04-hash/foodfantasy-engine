@@ -32,18 +32,18 @@
       "slug": "bangalore-mandarin-whitefield"
     },
     {
+      "distance_km": 0.36,
+      "locality": "Whitefield",
+      "name": "Mayuri Bar And Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "mayuri-bar-and-restaurant-whitefield"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Whitefield",
       "name": "Kerala Home Kitchen",
       "outlet_type": "restaurant",
       "slug": "kerala-home-kitchen-whitefield"
-    },
-    {
-      "distance_km": 0.68,
-      "locality": "Whitefield",
-      "name": "Chung WAH",
-      "outlet_type": "restaurant",
-      "slug": "chung-wah-whitefield"
     }
   ],
   "opening_hours": null,

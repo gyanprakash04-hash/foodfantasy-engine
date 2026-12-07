@@ -36,11 +36,11 @@
       "slug": "starbucks-mg-road"
     },
     {
-      "distance_km": 0.35,
+      "distance_km": 0.28,
       "locality": "MG Road",
-      "name": "Shiv Sagar",
+      "name": "Green Onion",
       "outlet_type": "restaurant",
-      "slug": "shiv-sagar-mg-road"
+      "slug": "green-onion-mg-road"
     }
   ],
   "opening_hours": "12:30-01:00",

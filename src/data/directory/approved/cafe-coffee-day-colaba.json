@@ -24,18 +24,25 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Colaba",
+      "name": "Santoor",
+      "outlet_type": "restaurant",
+      "slug": "santoor-colaba"
+    },
+    {
+      "distance_km": 0.25,
+      "locality": "Colaba",
+      "name": "The Village",
+      "outlet_type": "restaurant",
+      "slug": "the-village-colaba"
+    },
+    {
       "distance_km": 1.35,
       "locality": "Colaba",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-colaba-mumbai"
-    },
-    {
-      "distance_km": 1.65,
-      "locality": "Colaba",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-colaba"
     }
   ],
   "opening_hours": null,

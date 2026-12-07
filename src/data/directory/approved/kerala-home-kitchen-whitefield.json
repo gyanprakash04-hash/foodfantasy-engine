@@ -23,6 +23,13 @@
   "name": "Kerala Home Kitchen",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Whitefield",
+      "name": "Emperor",
+      "outlet_type": "restaurant",
+      "slug": "emperor-whitefield"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Whitefield",
       "name": "Bangalore Mandarin",
@@ -30,18 +37,11 @@
       "slug": "bangalore-mandarin-whitefield"
     },
     {
-      "distance_km": 0.44,
+      "distance_km": 0.1,
       "locality": "Whitefield",
-      "name": "Street Chai",
-      "outlet_type": "cafe",
-      "slug": "street-chai-whitefield"
-    },
-    {
-      "distance_km": 0.62,
-      "locality": "Whitefield",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-whitefield-bengaluru"
+      "name": "Mayuri Bar And Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "mayuri-bar-and-restaurant-whitefield"
     }
   ],
   "opening_hours": null,

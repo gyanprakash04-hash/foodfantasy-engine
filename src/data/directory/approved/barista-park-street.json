@@ -38,11 +38,11 @@
       "slug": "roll-it-out-park-street"
     },
     {
-      "distance_km": 0.3,
+      "distance_km": 0.19,
       "locality": "Park Street",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-park-street"
+      "name": "Koshe Kosha",
+      "outlet_type": "restaurant",
+      "slug": "koshe-kosha-park-street"
     }
   ],
   "opening_hours": null,

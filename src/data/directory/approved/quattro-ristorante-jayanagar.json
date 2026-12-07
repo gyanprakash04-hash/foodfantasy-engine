@@ -30,6 +30,13 @@
   "name": "Quattro Ristorante",
   "nearby": [
     {
+      "distance_km": 0.28,
+      "locality": "Jayanagar",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-jayanagar-bengaluru"
+    },
+    {
       "distance_km": 0.8,
       "locality": "Jayanagar",
       "name": "Lassi Park",
@@ -42,13 +49,6 @@
       "name": "Cool Joint",
       "outlet_type": "fast_food",
       "slug": "cool-joint-jayanagar"
-    },
-    {
-      "distance_km": 1.49,
-      "locality": "Jayanagar",
-      "name": "ibaco",
-      "outlet_type": "fast_food",
-      "slug": "ibaco-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-15:30,18:30-23:30",

@@ -22,6 +22,13 @@
   "name": "Mara Coffee & Roasters",
   "nearby": [
     {
+      "distance_km": 0.44,
+      "locality": "HSR Layout",
+      "name": "Fish & Fries",
+      "outlet_type": "restaurant",
+      "slug": "fish-and-fries-hsr-layout"
+    },
+    {
       "distance_km": 0.5,
       "locality": "HSR Layout",
       "name": "HSR Fresh Cane Juice",
@@ -34,13 +41,6 @@
       "name": "Nagashree Juice",
       "outlet_type": "fast_food",
       "slug": "nagashree-juice-hsr-layout"
-    },
-    {
-      "distance_km": 0.7,
-      "locality": "HSR Layout",
-      "name": "Brik Oven",
-      "outlet_type": "restaurant",
-      "slug": "brik-oven-hsr-layout"
     }
   ],
   "opening_hours": null,

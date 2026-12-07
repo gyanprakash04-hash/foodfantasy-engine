@@ -34,18 +34,18 @@
       "slug": "maverick-and-farmer-coffee-mg-road"
     },
     {
+      "distance_km": 0.05,
+      "locality": "MG Road",
+      "name": "Shenzhen Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "shenzhen-kitchen-mg-road"
+    },
+    {
       "distance_km": 0.06,
       "locality": "MG Road",
       "name": "Wendy's",
       "outlet_type": "fast_food",
       "slug": "wendys-mg-road"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "MG Road",
-      "name": "Si Nonna's",
-      "outlet_type": "restaurant",
-      "slug": "si-nonnas-mg-road"
     }
   ],
   "opening_hours": "08:00-23:00",

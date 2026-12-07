@@ -38,11 +38,11 @@
       "slug": "boss-burger-koramangala"
     },
     {
-      "distance_km": 0.31,
+      "distance_km": 0.3,
       "locality": "Koramangala",
-      "name": "Krispy Kreme",
-      "outlet_type": "fast_food",
-      "slug": "krispy-kreme-koramangala"
+      "name": "Thar - Rajasthani Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "thar-rajasthani-restaurant-koramangala"
     }
   ],
   "opening_hours": "12 Noon to 3:30 PM, 7 PM to 11 PM",

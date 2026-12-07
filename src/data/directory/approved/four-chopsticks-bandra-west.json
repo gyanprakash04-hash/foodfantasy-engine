@@ -29,18 +29,18 @@
       "slug": "imbiss-meating-joint-bandra-west"
     },
     {
+      "distance_km": 0.24,
+      "locality": "Bandra West",
+      "name": "Ray's Cafe & Pizzeria",
+      "outlet_type": "restaurant",
+      "slug": "rays-cafe-and-pizzeria-bandra-west"
+    },
+    {
       "distance_km": 0.34,
       "locality": "Bandra West",
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-bandra-west"
-    },
-    {
-      "distance_km": 0.42,
-      "locality": "Bandra West",
-      "name": "Yam Sai",
-      "outlet_type": "restaurant",
-      "slug": "yam-sai-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 12:00-15:30,19:00-23:30",

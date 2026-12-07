@@ -30,18 +30,18 @@
       "slug": "four-chopsticks-bandra-west"
     },
     {
-      "distance_km": 0.46,
+      "distance_km": 0.2,
       "locality": "Bandra West",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-bandra-west"
+      "name": "Ray's Cafe & Pizzeria",
+      "outlet_type": "restaurant",
+      "slug": "rays-cafe-and-pizzeria-bandra-west"
     },
     {
-      "distance_km": 0.51,
+      "distance_km": 0.4,
       "locality": "Bandra West",
-      "name": "Yam Sai",
+      "name": "MIRARI",
       "outlet_type": "restaurant",
-      "slug": "yam-sai-bandra-west"
+      "slug": "mirari-bandra-west"
     }
   ],
   "opening_hours": "Tu-Su 11:30-15:00,18:00-23:00",

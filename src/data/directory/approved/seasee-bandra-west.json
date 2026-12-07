@@ -36,11 +36,11 @@
       "slug": "eat-around-the-corner-bandra-west"
     },
     {
-      "distance_km": 0.61,
+      "distance_km": 0.55,
       "locality": "Bandra West",
-      "name": "McDonald's",
+      "name": "Tossin Pizza",
       "outlet_type": "fast_food",
-      "slug": "mcdonalds-bandra-west"
+      "slug": "tossin-pizza-bandra-west"
     }
   ],
   "opening_hours": null,

@@ -38,25 +38,25 @@
   "name": "Garden By Su",
   "nearby": [
     {
+      "distance_km": 0.24,
+      "locality": "Jayanagar",
+      "name": "Mojo Pizza",
+      "outlet_type": "fast_food",
+      "slug": "mojo-pizza-jayanagar"
+    },
+    {
+      "distance_km": 0.3,
+      "locality": "Jayanagar",
+      "name": "Eating Love",
+      "outlet_type": "restaurant",
+      "slug": "eating-love-jayanagar"
+    },
+    {
       "distance_km": 0.89,
       "locality": "Jayanagar",
       "name": "KAHALE - Filter kaapi bar",
       "outlet_type": "cafe",
       "slug": "kahale-filter-kaapi-bar-jayanagar"
-    },
-    {
-      "distance_km": 1.06,
-      "locality": "Jayanagar",
-      "name": "Toffee & Talk",
-      "outlet_type": "restaurant",
-      "slug": "toffee-and-talk-jayanagar"
-    },
-    {
-      "distance_km": 1.14,
-      "locality": "Jayanagar",
-      "name": "ibaco",
-      "outlet_type": "fast_food",
-      "slug": "ibaco-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-23:00",

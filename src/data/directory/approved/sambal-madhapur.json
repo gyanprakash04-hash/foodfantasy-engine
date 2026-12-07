@@ -29,18 +29,18 @@
       "slug": "dominos-madhapur-hyderabad"
     },
     {
+      "distance_km": 0.6,
+      "locality": "Madhapur",
+      "name": "B- Eats",
+      "outlet_type": "restaurant",
+      "slug": "b-eats-madhapur"
+    },
+    {
       "distance_km": 0.79,
       "locality": "Madhapur",
       "name": "Spicy Hub",
       "outlet_type": "restaurant",
       "slug": "spicy-hub-madhapur"
-    },
-    {
-      "distance_km": 0.86,
-      "locality": "Madhapur",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-madhapur-hyderabad"
     }
   ],
   "opening_hours": null,

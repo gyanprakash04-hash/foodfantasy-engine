@@ -34,18 +34,18 @@
       "slug": "cafe-coffee-day-lajpat-nagar"
     },
     {
+      "distance_km": 0.65,
+      "locality": "Lajpat Nagar",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-lajpat-nagar"
+    },
+    {
       "distance_km": 0.7,
       "locality": "Lajpat Nagar",
       "name": "Madras Coffee Hoise",
       "outlet_type": "fast_food",
       "slug": "madras-coffee-hoise-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.89,
-      "locality": "Lajpat Nagar",
-      "name": "Chicago Pizza",
-      "outlet_type": "fast_food",
-      "slug": "chicago-pizza-lajpat-nagar"
     }
   ],
   "opening_hours": "00:00-01:00, 15:00-00:00; PH off",

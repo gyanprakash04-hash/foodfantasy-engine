@@ -27,25 +27,25 @@
   "name": "Chicking",
   "nearby": [
     {
+      "distance_km": 0.28,
+      "locality": "MG Road",
+      "name": "Ruchi Juice Corner",
+      "outlet_type": "fast_food",
+      "slug": "ruchi-juice-corner-mg-road"
+    },
+    {
+      "distance_km": 0.49,
+      "locality": "MG Road",
+      "name": "Fresh Juice Point",
+      "outlet_type": "fast_food",
+      "slug": "fresh-juice-point-mg-road"
+    },
+    {
       "distance_km": 0.67,
       "locality": "MG Road",
       "name": "Burger King",
       "outlet_type": "fast_food",
       "slug": "burger-king-mg-road"
-    },
-    {
-      "distance_km": 0.68,
-      "locality": "MG Road",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-mg-road"
-    },
-    {
-      "distance_km": 0.7,
-      "locality": "MG Road",
-      "name": "Cafe Canopy by ABAD",
-      "outlet_type": "restaurant",
-      "slug": "cafe-canopy-by-abad-mg-road"
     }
   ],
   "opening_hours": null,

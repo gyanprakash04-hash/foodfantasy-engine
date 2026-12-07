@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-14357979712",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.119647,
+  "lng": 72.901215,
+  "locality": "Powai",
+  "locality_slug": "powai",
+  "must_try_dishes": [],
+  "name": "La Pinoz Pizza",
+  "nearby": [
+    {
+      "distance_km": 0.64,
+      "locality": "Powai",
+      "name": "The Nutcracker",
+      "outlet_type": "restaurant",
+      "slug": "the-nutcracker-powai"
+    },
+    {
+      "distance_km": 0.89,
+      "locality": "Powai",
+      "name": "Poetry by Love and Cheesecake",
+      "outlet_type": "restaurant",
+      "slug": "poetry-by-love-and-cheesecake-powai"
+    },
+    {
+      "distance_km": 0.93,
+      "locality": "Powai",
+      "name": "PizzaExpress",
+      "outlet_type": "restaurant",
+      "slug": "pizzaexpress-powai"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-07T08:45:27Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "la-pinoz-pizza-powai",
+  "source_reference": "https://www.openstreetmap.org/node/14357979712",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-11-08",
+  "website": null
+}
