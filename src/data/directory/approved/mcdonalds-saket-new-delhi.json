@@ -32,11 +32,18 @@
       "slug": "burger-king-saket-new-delhi"
     },
     {
-      "distance_km": 0.14,
+      "distance_km": 0.09,
       "locality": "Saket",
-      "name": "Carl's Jr.",
-      "outlet_type": "fast_food",
-      "slug": "carls-jr-saket"
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-saket"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Saket",
+      "name": "Tim Hortons",
+      "outlet_type": "cafe",
+      "slug": "tim-hortons-saket"
     }
   ],
   "opening_hours": null,

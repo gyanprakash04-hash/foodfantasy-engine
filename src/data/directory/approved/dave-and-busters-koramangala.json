@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "american"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12468378369",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.945399,
+  "lng": 77.619669,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Dave & Buster's",
+  "nearby": [
+    {
+      "distance_km": 0.73,
+      "locality": "Koramangala",
+      "name": "Amritsari",
+      "outlet_type": "restaurant",
+      "slug": "amritsari-koramangala"
+    },
+    {
+      "distance_km": 0.83,
+      "locality": "Koramangala",
+      "name": "Thar - Rajasthani Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "thar-rajasthani-restaurant-koramangala"
+    },
+    {
+      "distance_km": 0.98,
+      "locality": "Koramangala",
+      "name": "Chung wah",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "dave-and-busters-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/12468378369",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-03-03",
+  "website": null
+}

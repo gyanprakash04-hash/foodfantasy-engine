@@ -1,0 +1,63 @@
+{
+  "address": "Paud Road 411038",
+  "amenities": {
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Pune",
+  "city_slug": "pune",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13321772577",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 18.508095,
+  "lng": 73.794731,
+  "locality": "Kothrud",
+  "locality_slug": "kothrud",
+  "must_try_dishes": [],
+  "name": "Ganesh Bhel",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Kothrud",
+      "name": "Shri Krushnai  Hotel",
+      "outlet_type": "restaurant",
+      "slug": "shri-krushnai-hotel-kothrud"
+    },
+    {
+      "distance_km": 1.26,
+      "locality": "Kothrud",
+      "name": "Rana",
+      "outlet_type": "restaurant",
+      "slug": "rana-kothrud"
+    }
+  ],
+  "opening_hours": "Mo-Su 10:00-22:00",
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "ganesh-bhel-kothrud",
+  "source_reference": "https://www.openstreetmap.org/node/13321772577",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-11-21",
+  "website": null
+}

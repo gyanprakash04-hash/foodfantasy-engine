@@ -31,18 +31,18 @@
       "slug": "fork-you-steakhouse-and-burger-bar-hauz-khas"
     },
     {
+      "distance_km": 0.83,
+      "locality": "Hauz Khas",
+      "name": "Golden China Hut",
+      "outlet_type": "restaurant",
+      "slug": "golden-china-hut-hauz-khas"
+    },
+    {
       "distance_km": 0.84,
       "locality": "Hauz Khas",
       "name": "Jai Mata Di",
       "outlet_type": "restaurant",
       "slug": "jai-mata-di-hauz-khas"
-    },
-    {
-      "distance_km": 0.85,
-      "locality": "Hauz Khas",
-      "name": "Lama Kitchen Himalayan Cook House",
-      "outlet_type": "restaurant",
-      "slug": "lama-kitchen-himalayan-cook-house-hauz-khas"
     }
   ],
   "opening_hours": null,

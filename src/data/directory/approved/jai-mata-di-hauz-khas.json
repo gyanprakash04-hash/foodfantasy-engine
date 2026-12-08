@@ -25,25 +25,25 @@
   "name": "Jai Mata Di",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Hauz Khas",
+      "name": "Golden China Hut",
+      "outlet_type": "restaurant",
+      "slug": "golden-china-hut-hauz-khas"
+    },
+    {
+      "distance_km": 0.23,
+      "locality": "Hauz Khas",
+      "name": "Chak-Khum",
+      "outlet_type": "restaurant",
+      "slug": "chak-khum-hauz-khas"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Hauz Khas",
       "name": "Oh! Assam",
       "outlet_type": "restaurant",
       "slug": "oh-assam-hauz-khas"
-    },
-    {
-      "distance_km": 0.33,
-      "locality": "Hauz Khas",
-      "name": "Kidang",
-      "outlet_type": "restaurant",
-      "slug": "kidang-hauz-khas"
-    },
-    {
-      "distance_km": 0.84,
-      "locality": "Hauz Khas",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-hauz-khas"
     }
   ],
   "opening_hours": null,

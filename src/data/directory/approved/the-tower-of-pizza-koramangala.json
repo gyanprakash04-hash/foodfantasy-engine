@@ -30,18 +30,18 @@
       "slug": "fast-coffee-koramangala"
     },
     {
-      "distance_km": 0.47,
+      "distance_km": 0.21,
       "locality": "Koramangala",
-      "name": "Chung wah",
+      "name": "Just Loaf",
       "outlet_type": "restaurant",
-      "slug": "chung-wah-koramangala"
+      "slug": "just-loaf-koramangala"
     },
     {
-      "distance_km": 0.48,
+      "distance_km": 0.32,
       "locality": "Koramangala",
-      "name": "Original Burger Co.",
-      "outlet_type": "fast_food",
-      "slug": "original-burger-co-koramangala"
+      "name": "The Hole In The Wall Cafe",
+      "outlet_type": "cafe",
+      "slug": "the-hole-in-the-wall-cafe-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:30-03:30",

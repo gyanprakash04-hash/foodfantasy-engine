@@ -28,6 +28,13 @@
   "name": "Rajasthali",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Connaught Place",
+      "name": "Hira Sweets",
+      "outlet_type": "restaurant",
+      "slug": "hira-sweets-connaught-place"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Connaught Place",
       "name": "Andhra Canteen",
@@ -40,13 +47,6 @@
       "name": "Burger King",
       "outlet_type": "fast_food",
       "slug": "burger-king-connaught-place-new-delhi-2"
-    },
-    {
-      "distance_km": 0.26,
-      "locality": "Connaught Place",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-connaught-place-new-delhi"
     }
   ],
   "opening_hours": "Mo-Su 12:00-16:00 \"lunch\", 19:00-23:00 \"dinner\"",

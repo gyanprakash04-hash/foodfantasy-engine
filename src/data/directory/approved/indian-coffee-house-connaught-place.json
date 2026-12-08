@@ -42,11 +42,11 @@
       "slug": "saravana-bhavan-connaught-place"
     },
     {
-      "distance_km": 0.4,
+      "distance_km": 0.38,
       "locality": "Connaught Place",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-connaught-place-new-delhi"
+      "name": "Si Nonna's",
+      "outlet_type": "restaurant",
+      "slug": "si-nonnas-connaught-place"
     }
   ],
   "opening_hours": "08:30-21:00",

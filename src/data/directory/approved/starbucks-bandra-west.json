@@ -24,6 +24,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.25,
+      "locality": "Bandra West",
+      "name": "Mokai",
+      "outlet_type": "cafe",
+      "slug": "mokai-bandra-west"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Bandra West",
       "name": "Yam Sai",
@@ -36,13 +43,6 @@
       "name": "Four Chopsticks",
       "outlet_type": "restaurant",
       "slug": "four-chopsticks-bandra-west"
-    },
-    {
-      "distance_km": 0.46,
-      "locality": "Bandra West",
-      "name": "Imbiss Meating Joint",
-      "outlet_type": "restaurant",
-      "slug": "imbiss-meating-joint-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

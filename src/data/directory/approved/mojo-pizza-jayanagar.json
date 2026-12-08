@@ -38,11 +38,11 @@
       "slug": "eating-love-jayanagar"
     },
     {
-      "distance_km": 0.86,
+      "distance_km": 0.74,
       "locality": "Jayanagar",
-      "name": "KAHALE - Filter kaapi bar",
-      "outlet_type": "cafe",
-      "slug": "kahale-filter-kaapi-bar-jayanagar"
+      "name": "Bramha Cafe",
+      "outlet_type": "fast_food",
+      "slug": "bramha-cafe-jayanagar"
     }
   ],
   "opening_hours": null,

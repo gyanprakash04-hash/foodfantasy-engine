@@ -1,0 +1,61 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Pune",
+  "city_slug": "pune",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2566241277",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 18.502311,
+  "lng": 73.805058,
+  "locality": "Kothrud",
+  "locality_slug": "kothrud",
+  "must_try_dishes": [],
+  "name": "Rana",
+  "nearby": [
+    {
+      "distance_km": 1.23,
+      "locality": "Kothrud",
+      "name": "Shri Krushnai  Hotel",
+      "outlet_type": "restaurant",
+      "slug": "shri-krushnai-hotel-kothrud"
+    },
+    {
+      "distance_km": 1.26,
+      "locality": "Kothrud",
+      "name": "Ganesh Bhel",
+      "outlet_type": "fast_food",
+      "slug": "ganesh-bhel-kothrud"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "rana-kothrud",
+  "source_reference": "https://www.openstreetmap.org/node/2566241277",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-05-18",
+  "website": null
+}

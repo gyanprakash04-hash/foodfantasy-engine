@@ -32,18 +32,18 @@
       "slug": "indian-coffee-house-connaught-place"
     },
     {
+      "distance_km": 0.22,
+      "locality": "Connaught Place",
+      "name": "Si Nonna's",
+      "outlet_type": "restaurant",
+      "slug": "si-nonnas-connaught-place"
+    },
+    {
       "distance_km": 0.24,
       "locality": "Connaught Place",
       "name": "Pind Balluchi",
       "outlet_type": "restaurant",
       "slug": "pind-balluchi-connaught-place"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Connaught Place",
-      "name": "Burger Singh",
-      "outlet_type": "fast_food",
-      "slug": "burger-singh-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

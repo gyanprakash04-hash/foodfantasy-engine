@@ -27,6 +27,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.21,
+      "locality": "Lajpat Nagar",
+      "name": "Beliram Degchiwala",
+      "outlet_type": "fast_food",
+      "slug": "beliram-degchiwala-lajpat-nagar"
+    },
+    {
       "distance_km": 0.37,
       "locality": "Lajpat Nagar",
       "name": "Burger King",
@@ -39,13 +46,6 @@
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.79,
-      "locality": "Lajpat Nagar",
-      "name": "Chicago Pizza",
-      "outlet_type": "fast_food",
-      "slug": "chicago-pizza-lajpat-nagar"
     }
   ],
   "opening_hours": null,

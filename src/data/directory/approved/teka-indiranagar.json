@@ -31,18 +31,18 @@
       "slug": "beijing-bites-indiranagar-bengaluru"
     },
     {
+      "distance_km": 0.25,
+      "locality": "Indiranagar",
+      "name": "Fruit Face",
+      "outlet_type": "cafe",
+      "slug": "fruit-face-indiranagar"
+    },
+    {
       "distance_km": 0.29,
       "locality": "Indiranagar",
       "name": "Good Flippin' Burgers",
       "outlet_type": "fast_food",
       "slug": "good-flippin-burgers-indiranagar"
-    },
-    {
-      "distance_km": 0.35,
-      "locality": "Indiranagar",
-      "name": "The Rameshwaram Cafe",
-      "outlet_type": "fast_food",
-      "slug": "the-rameshwaram-cafe-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -32,18 +32,18 @@
       "slug": "devi-sri-juice-and-condiments-koramangala"
     },
     {
+      "distance_km": 1.0,
+      "locality": "Koramangala",
+      "name": "Dave & Buster's",
+      "outlet_type": "restaurant",
+      "slug": "dave-and-busters-koramangala"
+    },
+    {
       "distance_km": 1.14,
       "locality": "Koramangala",
       "name": "Alt Pizza",
       "outlet_type": "restaurant",
       "slug": "alt-pizza-koramangala"
-    },
-    {
-      "distance_km": 1.26,
-      "locality": "Koramangala",
-      "name": "Brik Oven",
-      "outlet_type": "restaurant",
-      "slug": "brik-oven-koramangala"
     }
   ],
   "opening_hours": "09:30-13:30,14:30-21:00",

@@ -22,6 +22,13 @@
   "name": "Pizza Hut",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Madhapur",
+      "name": "Eat Country Style",
+      "outlet_type": "restaurant",
+      "slug": "eat-country-style-madhapur"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Madhapur",
       "name": "Cafe Coffee Day",
@@ -34,13 +41,6 @@
       "name": "Spicy Hub",
       "outlet_type": "restaurant",
       "slug": "spicy-hub-madhapur"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "Madhapur",
-      "name": "B- Eats",
-      "outlet_type": "restaurant",
-      "slug": "b-eats-madhapur"
     }
   ],
   "opening_hours": null,

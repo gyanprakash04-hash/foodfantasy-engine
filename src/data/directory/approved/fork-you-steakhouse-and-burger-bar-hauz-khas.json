@@ -40,9 +40,9 @@
     {
       "distance_km": 0.8,
       "locality": "Hauz Khas",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-hauz-khas"
+      "name": "Chak-Khum",
+      "outlet_type": "restaurant",
+      "slug": "chak-khum-hauz-khas"
     }
   ],
   "opening_hours": null,

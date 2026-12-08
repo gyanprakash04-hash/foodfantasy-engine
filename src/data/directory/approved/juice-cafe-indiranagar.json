@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegan": "yes",
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "juices"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4457262461",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.982417,
+  "lng": 77.638339,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Juice Cafe",
+  "nearby": [
+    {
+      "distance_km": 0.23,
+      "locality": "Indiranagar",
+      "name": "Fruit Face",
+      "outlet_type": "cafe",
+      "slug": "fruit-face-indiranagar"
+    },
+    {
+      "distance_km": 0.29,
+      "locality": "Indiranagar",
+      "name": "TEKA",
+      "outlet_type": "cafe",
+      "slug": "teka-indiranagar"
+    },
+    {
+      "distance_km": 0.29,
+      "locality": "Indiranagar",
+      "name": "The Rameshwaram Cafe",
+      "outlet_type": "fast_food",
+      "slug": "the-rameshwaram-cafe-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "juice-cafe-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/4457262461",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-07-31",
+  "website": null
+}

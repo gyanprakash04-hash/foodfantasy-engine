@@ -25,6 +25,13 @@
   "name": "Tomatina",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "HSR Layout",
+      "name": "Lou Han",
+      "outlet_type": "restaurant",
+      "slug": "lou-han-hsr-layout"
+    },
+    {
       "distance_km": 0.34,
       "locality": "HSR Layout",
       "name": "Nagashree Juice",
@@ -37,13 +44,6 @@
       "name": "HSR Fresh Cane Juice",
       "outlet_type": "fast_food",
       "slug": "hsr-fresh-cane-juice-hsr-layout"
-    },
-    {
-      "distance_km": 0.76,
-      "locality": "HSR Layout",
-      "name": "Brik Oven",
-      "outlet_type": "restaurant",
-      "slug": "brik-oven-hsr-layout"
     }
   ],
   "opening_hours": "10:36 to 15:36 ,19:00 to 220:45",

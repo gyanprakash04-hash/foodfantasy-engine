@@ -38,11 +38,11 @@
       "slug": "sahibaan-bandra-west"
     },
     {
-      "distance_km": 0.51,
+      "distance_km": 0.5,
       "locality": "Bandra West",
-      "name": "Vietnom Mumbai",
+      "name": "Yugo Sushi",
       "outlet_type": "restaurant",
-      "slug": "vietnom-mumbai-bandra-west"
+      "slug": "yugo-sushi-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 08:00-22:00",

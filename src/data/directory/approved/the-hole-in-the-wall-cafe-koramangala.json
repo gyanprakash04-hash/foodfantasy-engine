@@ -1,0 +1,68 @@
+{
+  "address": "3, 8th Main Road 560034",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "american"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-347237497",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.934777,
+  "lng": 77.625486,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "The Hole In The Wall Cafe",
+  "nearby": [
+    {
+      "distance_km": 0.28,
+      "locality": "Koramangala",
+      "name": "Fast Coffee",
+      "outlet_type": "cafe",
+      "slug": "fast-coffee-koramangala"
+    },
+    {
+      "distance_km": 0.32,
+      "locality": "Koramangala",
+      "name": "The Tower Of Pizza",
+      "outlet_type": "restaurant",
+      "slug": "the-tower-of-pizza-koramangala"
+    },
+    {
+      "distance_km": 0.41,
+      "locality": "Koramangala",
+      "name": "Alt Pizza",
+      "outlet_type": "restaurant",
+      "slug": "alt-pizza-koramangala"
+    }
+  ],
+  "opening_hours": "Tu-Su 08:00-21:00",
+  "outlet_type": "cafe",
+  "phone": "+918040949490",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "the-hole-in-the-wall-cafe-koramangala",
+  "source_reference": "https://www.openstreetmap.org/way/347237497",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-02-07",
+  "website": "https://www.theholeinthewallcafe.org/"
+}

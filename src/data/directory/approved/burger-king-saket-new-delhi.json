@@ -31,11 +31,18 @@
       "slug": "mcdonalds-saket-new-delhi"
     },
     {
-      "distance_km": 0.17,
+      "distance_km": 0.12,
       "locality": "Saket",
-      "name": "Carl's Jr.",
-      "outlet_type": "fast_food",
-      "slug": "carls-jr-saket"
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-saket"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Saket",
+      "name": "Tim Hortons",
+      "outlet_type": "cafe",
+      "slug": "tim-hortons-saket"
     }
   ],
   "opening_hours": null,

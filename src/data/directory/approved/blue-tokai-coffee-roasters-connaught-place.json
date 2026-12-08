@@ -28,6 +28,13 @@
   "name": "Blue Tokai Coffee Roasters",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Connaught Place",
+      "name": "The Art House Cafe",
+      "outlet_type": "restaurant",
+      "slug": "the-art-house-cafe-connaught-place"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Connaught Place",
       "name": "Third Wave Coffee Roasters",
@@ -40,13 +47,6 @@
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Connaught Place",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-connaught-place-new-delhi-2"
     }
   ],
   "opening_hours": "Mo-Su 07:30-23:00",

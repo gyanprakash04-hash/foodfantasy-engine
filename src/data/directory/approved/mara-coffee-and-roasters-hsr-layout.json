@@ -29,18 +29,18 @@
       "slug": "fish-and-fries-hsr-layout"
     },
     {
+      "distance_km": 0.48,
+      "locality": "HSR Layout",
+      "name": "Just momo",
+      "outlet_type": "restaurant",
+      "slug": "just-momo-hsr-layout"
+    },
+    {
       "distance_km": 0.5,
       "locality": "HSR Layout",
       "name": "HSR Fresh Cane Juice",
       "outlet_type": "fast_food",
       "slug": "hsr-fresh-cane-juice-hsr-layout"
-    },
-    {
-      "distance_km": 0.67,
-      "locality": "HSR Layout",
-      "name": "Nagashree Juice",
-      "outlet_type": "fast_food",
-      "slug": "nagashree-juice-hsr-layout"
     }
   ],
   "opening_hours": null,

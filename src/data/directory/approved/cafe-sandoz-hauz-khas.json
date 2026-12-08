@@ -1,0 +1,75 @@
+{
+  "address": "SDA Market 110016",
+  "amenities": {
+    "air_conditioning": "yes",
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "chinese",
+    "american",
+    "coffee",
+    "barbecue",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-14048312369",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.546257,
+  "lng": 77.196799,
+  "locality": "Hauz Khas",
+  "locality_slug": "hauz-khas",
+  "must_try_dishes": [],
+  "name": "Cafe Sandoz",
+  "nearby": [
+    {
+      "distance_km": 0.86,
+      "locality": "Hauz Khas",
+      "name": "Lama Kitchen Himalayan Cook House",
+      "outlet_type": "restaurant",
+      "slug": "lama-kitchen-himalayan-cook-house-hauz-khas"
+    },
+    {
+      "distance_km": 0.91,
+      "locality": "Hauz Khas",
+      "name": "Burger Bar",
+      "outlet_type": "fast_food",
+      "slug": "fork-you-steakhouse-and-burger-bar-hauz-khas"
+    },
+    {
+      "distance_km": 1.26,
+      "locality": "Hauz Khas",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-hauz-khas"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+91 91670 82763",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "cafe-sandoz-hauz-khas",
+  "source_reference": "https://www.openstreetmap.org/node/14048312369",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-07-25",
+  "website": "https://sandozrestaurants.com/menucafesandoz"
+}

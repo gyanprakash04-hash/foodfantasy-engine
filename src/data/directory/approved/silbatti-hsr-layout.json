@@ -1,0 +1,73 @@
+{
+  "address": "171",
+  "amenities": {
+    "diet_vegetarian": "yes",
+    "outdoor_seating": "no",
+    "wheelchair": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "chinese",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-1236087650",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.916217,
+  "lng": 77.64458,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Silbatti",
+  "nearby": [
+    {
+      "distance_km": 0.29,
+      "locality": "HSR Layout",
+      "name": "Brik Oven",
+      "outlet_type": "restaurant",
+      "slug": "brik-oven-hsr-layout"
+    },
+    {
+      "distance_km": 0.55,
+      "locality": "HSR Layout",
+      "name": "Nagashree Juice",
+      "outlet_type": "fast_food",
+      "slug": "nagashree-juice-hsr-layout"
+    },
+    {
+      "distance_km": 0.63,
+      "locality": "HSR Layout",
+      "name": "Just momo",
+      "outlet_type": "restaurant",
+      "slug": "just-momo-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "silbatti-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/way/1236087650",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-11-18",
+  "website": null
+}

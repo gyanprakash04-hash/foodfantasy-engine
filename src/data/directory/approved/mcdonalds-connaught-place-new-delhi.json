@@ -24,6 +24,13 @@
   "name": "McDonald's",
   "nearby": [
     {
+      "distance_km": 0.12,
+      "locality": "Connaught Place",
+      "name": "The Art House Cafe",
+      "outlet_type": "restaurant",
+      "slug": "the-art-house-cafe-connaught-place"
+    },
+    {
       "distance_km": 0.19,
       "locality": "Connaught Place",
       "name": "Blue Tokai Coffee Roasters",
@@ -36,13 +43,6 @@
       "name": "Punjab Grill",
       "outlet_type": "restaurant",
       "slug": "punjab-grill-connaught-place"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Connaught Place",
-      "name": "Pind Balluchi",
-      "outlet_type": "restaurant",
-      "slug": "pind-balluchi-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 10:00-12:00",

@@ -25,6 +25,13 @@
   "name": "The Craftery by Subko, BLR",
   "nearby": [
     {
+      "distance_km": 0.63,
+      "locality": "Koramangala",
+      "name": "Just Loaf",
+      "outlet_type": "restaurant",
+      "slug": "just-loaf-koramangala"
+    },
+    {
       "distance_km": 0.71,
       "locality": "Koramangala",
       "name": "Fast Coffee",
@@ -37,13 +44,6 @@
       "name": "The Tower Of Pizza",
       "outlet_type": "restaurant",
       "slug": "the-tower-of-pizza-koramangala"
-    },
-    {
-      "distance_km": 0.97,
-      "locality": "Koramangala",
-      "name": "Belgian Waffle",
-      "outlet_type": "cafe",
-      "slug": "belgian-waffle-koramangala"
     }
   ],
   "opening_hours": null,

@@ -39,11 +39,11 @@
       "slug": "mcdonalds-connaught-place-new-delhi"
     },
     {
-      "distance_km": 0.3,
+      "distance_km": 0.28,
       "locality": "Connaught Place",
-      "name": "Pind Balluchi",
+      "name": "The Art House Cafe",
       "outlet_type": "restaurant",
-      "slug": "pind-balluchi-connaught-place"
+      "slug": "the-art-house-cafe-connaught-place"
     }
   ],
   "opening_hours": null,

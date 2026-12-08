@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "chicken"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-7035236526",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.434871,
+  "lng": 78.387033,
+  "locality": "Madhapur",
+  "locality_slug": "madhapur",
+  "must_try_dishes": [],
+  "name": "KFC",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Madhapur",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-madhapur-hyderabad"
+    },
+    {
+      "distance_km": 0.36,
+      "locality": "Madhapur",
+      "name": "Sambal",
+      "outlet_type": "restaurant",
+      "slug": "sambal-madhapur"
+    },
+    {
+      "distance_km": 0.38,
+      "locality": "Madhapur",
+      "name": "Forget Me Not Cafe",
+      "outlet_type": "restaurant",
+      "slug": "forget-me-not-cafe-madhapur"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "kfc-madhapur",
+  "source_reference": "https://www.openstreetmap.org/node/7035236526",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-05-15",
+  "website": null
+}

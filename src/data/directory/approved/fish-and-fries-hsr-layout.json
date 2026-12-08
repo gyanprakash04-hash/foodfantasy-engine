@@ -40,11 +40,11 @@
       "slug": "hsr-fresh-cane-juice-hsr-layout"
     },
     {
-      "distance_km": 0.64,
+      "distance_km": 0.51,
       "locality": "HSR Layout",
-      "name": "Nagashree Juice",
-      "outlet_type": "fast_food",
-      "slug": "nagashree-juice-hsr-layout"
+      "name": "Just momo",
+      "outlet_type": "restaurant",
+      "slug": "just-momo-hsr-layout"
     }
   ],
   "opening_hours": "12:00-22:35",

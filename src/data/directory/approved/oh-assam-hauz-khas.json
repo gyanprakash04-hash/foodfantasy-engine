@@ -24,6 +24,13 @@
   "name": "Oh! Assam",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Hauz Khas",
+      "name": "Chak-Khum",
+      "outlet_type": "restaurant",
+      "slug": "chak-khum-hauz-khas"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Hauz Khas",
       "name": "Kidang",
@@ -33,16 +40,9 @@
     {
       "distance_km": 0.27,
       "locality": "Hauz Khas",
-      "name": "Jai Mata Di",
+      "name": "Golden China Hut",
       "outlet_type": "restaurant",
-      "slug": "jai-mata-di-hauz-khas"
-    },
-    {
-      "distance_km": 0.83,
-      "locality": "Hauz Khas",
-      "name": "Burger Bar",
-      "outlet_type": "fast_food",
-      "slug": "fork-you-steakhouse-and-burger-bar-hauz-khas"
+      "slug": "golden-china-hut-hauz-khas"
     }
   ],
   "opening_hours": "Mo-Su 13:00-23:00",

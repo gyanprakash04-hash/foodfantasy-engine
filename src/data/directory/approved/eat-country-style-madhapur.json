@@ -1,0 +1,74 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegetarian": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "chicken",
+    "chinese",
+    "seafood",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-5942847663",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.44546,
+  "lng": 78.386239,
+  "locality": "Madhapur",
+  "locality_slug": "madhapur",
+  "must_try_dishes": [],
+  "name": "Eat Country Style",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Madhapur",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-madhapur"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Madhapur",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-madhapur"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Madhapur",
+      "name": "Spicy Hub",
+      "outlet_type": "restaurant",
+      "slug": "spicy-hub-madhapur"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+91 40 2312 2222",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "eat-country-style-madhapur",
+  "source_reference": "https://www.openstreetmap.org/node/5942847663",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-12-21",
+  "website": null
+}

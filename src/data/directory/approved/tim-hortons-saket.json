@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-1524881667",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.528407,
+  "lng": 77.219316,
+  "locality": "Saket",
+  "locality_slug": "saket",
+  "must_try_dishes": [],
+  "name": "Tim Hortons",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Saket",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-saket"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Saket",
+      "name": "Carl's Jr.",
+      "outlet_type": "fast_food",
+      "slug": "carls-jr-saket"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Saket",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-saket"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "tim-hortons-saket",
+  "source_reference": "https://www.openstreetmap.org/way/1524881667",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-05-31",
+  "website": null
+}

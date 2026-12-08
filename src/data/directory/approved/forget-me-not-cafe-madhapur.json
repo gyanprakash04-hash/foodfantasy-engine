@@ -1,0 +1,72 @@
+{
+  "address": "189/3/C/18, Durgam Cheruvu Road 500081",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "chicken",
+    "coffee",
+    "barbecue",
+    "desserts",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13279648101",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.43748,
+  "lng": 78.3893,
+  "locality": "Madhapur",
+  "locality_slug": "madhapur",
+  "must_try_dishes": [],
+  "name": "Forget Me Not Cafe",
+  "nearby": [
+    {
+      "distance_km": 0.1,
+      "locality": "Madhapur",
+      "name": "Sambal",
+      "outlet_type": "restaurant",
+      "slug": "sambal-madhapur"
+    },
+    {
+      "distance_km": 0.38,
+      "locality": "Madhapur",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-madhapur"
+    },
+    {
+      "distance_km": 0.39,
+      "locality": "Madhapur",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-madhapur-hyderabad"
+    }
+  ],
+  "opening_hours": "24/7",
+  "outlet_type": "restaurant",
+  "phone": "+919381733498",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "forget-me-not-cafe-madhapur",
+  "source_reference": "https://www.openstreetmap.org/node/13279648101",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-11-04",
+  "website": null
+}

@@ -39,11 +39,11 @@
       "slug": "teka-indiranagar"
     },
     {
-      "distance_km": 0.32,
+      "distance_km": 0.31,
       "locality": "Indiranagar",
-      "name": "Turtle Matcha",
-      "outlet_type": "restaurant",
-      "slug": "turtle-matcha-indiranagar"
+      "name": "Fruit Face",
+      "outlet_type": "cafe",
+      "slug": "fruit-face-indiranagar"
     }
   ],
   "opening_hours": null,

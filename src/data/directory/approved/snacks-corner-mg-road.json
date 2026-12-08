@@ -1,0 +1,70 @@
+{
+  "address": "B008, Brigade Road, Ashok Nagar 560025",
+  "amenities": {
+    "outdoor_seating": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "juices"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12862846480",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.970492,
+  "lng": 77.606563,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Snacks Corner",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "MG Road",
+      "name": "Kwality Fresh Juice Bar",
+      "outlet_type": "fast_food",
+      "slug": "kwality-fresh-juice-bar-mg-road"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "MG Road",
+      "name": "Cane City",
+      "outlet_type": "fast_food",
+      "slug": "cane-city-mg-road"
+    },
+    {
+      "distance_km": 0.25,
+      "locality": "MG Road",
+      "name": "Ferrara",
+      "outlet_type": "restaurant",
+      "slug": "ferrara-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "snacks-corner-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/12862846480",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-11-19",
+  "website": null
+}

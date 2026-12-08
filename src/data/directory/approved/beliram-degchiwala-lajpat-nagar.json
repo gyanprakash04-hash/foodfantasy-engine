@@ -1,0 +1,72 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegetarian": "yes",
+    "outdoor_seating": "no",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-6112993596",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.568804,
+  "lng": 77.24739,
+  "locality": "Lajpat Nagar",
+  "locality_slug": "lajpat-nagar",
+  "must_try_dishes": [],
+  "name": "Beliram Degchiwala",
+  "nearby": [
+    {
+      "distance_km": 0.21,
+      "locality": "Lajpat Nagar",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-lajpat-nagar"
+    },
+    {
+      "distance_km": 0.34,
+      "locality": "Lajpat Nagar",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-lajpat-nagar"
+    },
+    {
+      "distance_km": 0.61,
+      "locality": "Lajpat Nagar",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-lajpat-nagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "beliram-degchiwala-lajpat-nagar",
+  "source_reference": "https://www.openstreetmap.org/node/6112993596",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-09-29",
+  "website": null
+}

@@ -1,0 +1,80 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "delivery": "yes",
+    "diet_vegan": "yes",
+    "diet_vegetarian": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "pizza",
+    "burgers",
+    "italian",
+    "chinese",
+    "sandwiches",
+    "coffee",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2592537223",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.635353,
+  "lng": 77.220063,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "Hira Sweets",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "Connaught Place",
+      "name": "Rajasthali",
+      "outlet_type": "restaurant",
+      "slug": "rajasthali-connaught-place"
+    },
+    {
+      "distance_km": 0.27,
+      "locality": "Connaught Place",
+      "name": "Burger Singh",
+      "outlet_type": "fast_food",
+      "slug": "burger-singh-connaught-place"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "Connaught Place",
+      "name": "Andhra Canteen",
+      "outlet_type": "restaurant",
+      "slug": "andhra-canteen-connaught-place"
+    }
+  ],
+  "opening_hours": "Mo-Su 08:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": "+91-97736 13336",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "hira-sweets-connaught-place",
+  "source_reference": "https://www.openstreetmap.org/node/2592537223",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-01-24",
+  "website": null
+}

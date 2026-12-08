@@ -31,16 +31,16 @@
     {
       "distance_km": 0.55,
       "locality": "Bandra West",
+      "name": "Kuuraku",
+      "outlet_type": "restaurant",
+      "slug": "kuuraku-bandra-west"
+    },
+    {
+      "distance_km": 0.55,
+      "locality": "Bandra West",
       "name": "Seasee",
       "outlet_type": "restaurant",
       "slug": "seasee-bandra-west"
-    },
-    {
-      "distance_km": 0.61,
-      "locality": "Bandra West",
-      "name": "Imbiss Meating Joint",
-      "outlet_type": "restaurant",
-      "slug": "imbiss-meating-joint-bandra-west"
     }
   ],
   "opening_hours": null,

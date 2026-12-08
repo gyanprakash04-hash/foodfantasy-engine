@@ -22,25 +22,25 @@
   "name": "Sambal",
   "nearby": [
     {
+      "distance_km": 0.1,
+      "locality": "Madhapur",
+      "name": "Forget Me Not Cafe",
+      "outlet_type": "restaurant",
+      "slug": "forget-me-not-cafe-madhapur"
+    },
+    {
+      "distance_km": 0.36,
+      "locality": "Madhapur",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-madhapur"
+    },
+    {
       "distance_km": 0.38,
       "locality": "Madhapur",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-madhapur-hyderabad"
-    },
-    {
-      "distance_km": 0.6,
-      "locality": "Madhapur",
-      "name": "B- Eats",
-      "outlet_type": "restaurant",
-      "slug": "b-eats-madhapur"
-    },
-    {
-      "distance_km": 0.79,
-      "locality": "Madhapur",
-      "name": "Spicy Hub",
-      "outlet_type": "restaurant",
-      "slug": "spicy-hub-madhapur"
     }
   ],
   "opening_hours": null,

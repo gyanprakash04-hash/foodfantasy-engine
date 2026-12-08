@@ -27,25 +27,25 @@
   "name": "Woody's Pizzeria",
   "nearby": [
     {
+      "distance_km": 0.28,
+      "locality": "Lajpat Nagar",
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-lajpat-nagar"
+    },
+    {
+      "distance_km": 0.29,
+      "locality": "Lajpat Nagar",
+      "name": "Nagpal chole bature",
+      "outlet_type": "restaurant",
+      "slug": "nagpal-chole-bature-lajpat-nagar"
+    },
+    {
       "distance_km": 0.63,
       "locality": "Lajpat Nagar",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.65,
-      "locality": "Lajpat Nagar",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.7,
-      "locality": "Lajpat Nagar",
-      "name": "Madras Coffee Hoise",
-      "outlet_type": "fast_food",
-      "slug": "madras-coffee-hoise-lajpat-nagar"
     }
   ],
   "opening_hours": "00:00-01:00, 15:00-00:00; PH off",

@@ -29,6 +29,13 @@
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-sector-18-noida"
+    },
+    {
+      "distance_km": 0.45,
+      "locality": "Sector 18",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-sector-18-noida"
     }
   ],
   "opening_hours": null,

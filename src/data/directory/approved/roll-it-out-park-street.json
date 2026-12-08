@@ -25,6 +25,13 @@
   "name": "Roll It Out",
   "nearby": [
     {
+      "distance_km": 0.11,
+      "locality": "Park Street",
+      "name": "Papaya",
+      "outlet_type": "restaurant",
+      "slug": "papaya-park-street"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Park Street",
       "name": "Barista",
@@ -34,16 +41,9 @@
     {
       "distance_km": 0.15,
       "locality": "Park Street",
-      "name": "Wow! China Diner",
-      "outlet_type": "fast_food",
-      "slug": "wow-china-diner-park-street"
-    },
-    {
-      "distance_km": 0.31,
-      "locality": "Park Street",
-      "name": "Koshe Kosha",
+      "name": "One Step Up",
       "outlet_type": "restaurant",
-      "slug": "koshe-kosha-park-street"
+      "slug": "one-step-up-park-street"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

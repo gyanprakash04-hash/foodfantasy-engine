@@ -1,0 +1,71 @@
+{
+  "address": "Shop No. 8, Sefa House, A Wing, 7, Pali Mala Road, Bandra West 400050",
+  "amenities": {
+    "outdoor_seating": "no",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "japanese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-5277423229",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.063081,
+  "lng": 72.824753,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Yugo Sushi",
+  "nearby": [
+    {
+      "distance_km": 0.29,
+      "locality": "Bandra West",
+      "name": "Blue Tokai Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-coffee-roasters-bandra-west"
+    },
+    {
+      "distance_km": 0.5,
+      "locality": "Bandra West",
+      "name": "Tea Shop",
+      "outlet_type": "cafe",
+      "slug": "tea-shop-bandra-west"
+    },
+    {
+      "distance_km": 0.65,
+      "locality": "Bandra West",
+      "name": "Sahibaan",
+      "outlet_type": "restaurant",
+      "slug": "sahibaan-bandra-west"
+    }
+  ],
+  "opening_hours": "Tu-Su 12:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": "+91 97692 53378",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "yugo-sushi-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/5277423229",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2020-03-16",
+  "website": "https://www.toku-enterprises.com/"
+}

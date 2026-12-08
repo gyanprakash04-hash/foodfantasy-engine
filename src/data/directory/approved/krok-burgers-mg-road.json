@@ -29,18 +29,18 @@
       "slug": "ferrara-mg-road"
     },
     {
-      "distance_km": 0.2,
+      "distance_km": 0.16,
       "locality": "MG Road",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-mg-road"
+      "name": "Cane City",
+      "outlet_type": "fast_food",
+      "slug": "cane-city-mg-road"
     },
     {
-      "distance_km": 0.28,
+      "distance_km": 0.18,
       "locality": "MG Road",
-      "name": "Green Onion",
-      "outlet_type": "restaurant",
-      "slug": "green-onion-mg-road"
+      "name": "Kwality Fresh Juice Bar",
+      "outlet_type": "fast_food",
+      "slug": "kwality-fresh-juice-bar-mg-road"
     }
   ],
   "opening_hours": "12:30-01:00",

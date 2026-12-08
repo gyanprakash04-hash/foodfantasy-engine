@@ -24,6 +24,13 @@
   "name": "Koshe Kosha",
   "nearby": [
     {
+      "distance_km": 0.1,
+      "locality": "Park Street",
+      "name": "Peter Hu?",
+      "outlet_type": "restaurant",
+      "slug": "peter-hu-park-street"
+    },
+    {
       "distance_km": 0.19,
       "locality": "Park Street",
       "name": "Barista",
@@ -36,13 +43,6 @@
       "name": "Wow! China Diner",
       "outlet_type": "fast_food",
       "slug": "wow-china-diner-park-street"
-    },
-    {
-      "distance_km": 0.31,
-      "locality": "Park Street",
-      "name": "Roll It Out",
-      "outlet_type": "fast_food",
-      "slug": "roll-it-out-park-street"
     }
   ],
   "opening_hours": "11:00-23:00",

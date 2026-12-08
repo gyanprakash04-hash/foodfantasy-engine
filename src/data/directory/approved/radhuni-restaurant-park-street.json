@@ -30,18 +30,18 @@
       "slug": "koshe-kosha-park-street"
     },
     {
+      "distance_km": 0.37,
+      "locality": "Park Street",
+      "name": "Peter Hu?",
+      "outlet_type": "restaurant",
+      "slug": "peter-hu-park-street"
+    },
+    {
       "distance_km": 0.47,
       "locality": "Park Street",
       "name": "Kulture - Specialty Coffee & Bistro",
       "outlet_type": "cafe",
       "slug": "kulture-specialty-coffee-and-bistro-park-street"
-    },
-    {
-      "distance_km": 0.49,
-      "locality": "Park Street",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-park-street"
     }
   ],
   "opening_hours": null,

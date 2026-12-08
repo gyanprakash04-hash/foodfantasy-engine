@@ -38,11 +38,11 @@
       "slug": "toffee-and-talk-jayanagar"
     },
     {
-      "distance_km": 0.44,
+      "distance_km": 0.39,
       "locality": "Jayanagar",
-      "name": "Firefly Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "firefly-coffee-roasters-jayanagar"
+      "name": "Bramha Cafe",
+      "outlet_type": "fast_food",
+      "slug": "bramha-cafe-jayanagar"
     }
   ],
   "opening_hours": "10:00-21:00",

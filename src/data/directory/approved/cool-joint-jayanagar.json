@@ -33,16 +33,16 @@
     {
       "distance_km": 0.49,
       "locality": "Jayanagar",
+      "name": "Beijing Bites",
+      "outlet_type": "restaurant",
+      "slug": "beijing-bites-jayanagar"
+    },
+    {
+      "distance_km": 0.49,
+      "locality": "Jayanagar",
       "name": "KAHALE - Filter kaapi bar",
       "outlet_type": "cafe",
       "slug": "kahale-filter-kaapi-bar-jayanagar"
-    },
-    {
-      "distance_km": 0.5,
-      "locality": "Jayanagar",
-      "name": "Katte Kulture",
-      "outlet_type": "cafe",
-      "slug": "katte-kulture-jayanagar"
     }
   ],
   "opening_hours": null,

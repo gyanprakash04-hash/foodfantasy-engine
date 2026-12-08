@@ -1,0 +1,70 @@
+{
+  "address": "7/25, Lajpat Nagar 4 Market 110024",
+  "amenities": {
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-871371885",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.563448,
+  "lng": 77.240751,
+  "locality": "Lajpat Nagar",
+  "locality_slug": "lajpat-nagar",
+  "must_try_dishes": [],
+  "name": "Nagpal chole bature",
+  "nearby": [
+    {
+      "distance_km": 0.29,
+      "locality": "Lajpat Nagar",
+      "name": "Woody's Pizzeria",
+      "outlet_type": "fast_food",
+      "slug": "woodys-pizzeria-lajpat-nagar"
+    },
+    {
+      "distance_km": 0.34,
+      "locality": "Lajpat Nagar",
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-lajpat-nagar"
+    },
+    {
+      "distance_km": 0.47,
+      "locality": "Lajpat Nagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-lajpat-nagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "nagpal-chole-bature-lajpat-nagar",
+  "source_reference": "https://www.openstreetmap.org/way/871371885",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2020-11-13",
+  "website": null
+}

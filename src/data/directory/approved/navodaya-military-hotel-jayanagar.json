@@ -1,0 +1,72 @@
+{
+  "address": "14th Cross Rd, Shastry Nagar Road 14th cross 560070",
+  "amenities": {
+    "delivery": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "chinese",
+    "american",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13109571372",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.929944,
+  "lng": 77.568745,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Navodaya Military Hotel",
+  "nearby": [
+    {
+      "distance_km": 1.51,
+      "locality": "Jayanagar",
+      "name": "Lassi Park",
+      "outlet_type": "cafe",
+      "slug": "lassi-park-jayanagar"
+    },
+    {
+      "distance_km": 1.87,
+      "locality": "Jayanagar",
+      "name": "Cool Joint",
+      "outlet_type": "fast_food",
+      "slug": "cool-joint-jayanagar"
+    },
+    {
+      "distance_km": 1.87,
+      "locality": "Jayanagar",
+      "name": "KAHALE - Filter kaapi bar",
+      "outlet_type": "cafe",
+      "slug": "kahale-filter-kaapi-bar-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+919731497318",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "navodaya-military-hotel-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/13109571372",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-08-31",
+  "website": "https://visitmysite.in/navodaya-military-hotel/"
+}

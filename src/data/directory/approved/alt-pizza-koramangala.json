@@ -32,18 +32,18 @@
       "slug": "brik-oven-koramangala"
     },
     {
+      "distance_km": 0.41,
+      "locality": "Koramangala",
+      "name": "The Hole In The Wall Cafe",
+      "outlet_type": "cafe",
+      "slug": "the-hole-in-the-wall-cafe-koramangala"
+    },
+    {
       "distance_km": 0.56,
       "locality": "Koramangala",
       "name": "Fast Coffee",
       "outlet_type": "cafe",
       "slug": "fast-coffee-koramangala"
-    },
-    {
-      "distance_km": 0.66,
-      "locality": "Koramangala",
-      "name": "Belgian Waffle",
-      "outlet_type": "cafe",
-      "slug": "belgian-waffle-koramangala"
     }
   ],
   "opening_hours": "12:30-22:30",

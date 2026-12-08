@@ -26,25 +26,25 @@
   "name": "Burger Singh",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Connaught Place",
+      "name": "Si Nonna's",
+      "outlet_type": "restaurant",
+      "slug": "si-nonnas-connaught-place"
+    },
+    {
+      "distance_km": 0.27,
+      "locality": "Connaught Place",
+      "name": "Hira Sweets",
+      "outlet_type": "restaurant",
+      "slug": "hira-sweets-connaught-place"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Connaught Place",
       "name": "Rajasthali",
       "outlet_type": "restaurant",
       "slug": "rajasthali-connaught-place"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Connaught Place",
-      "name": "Saravana Bhavan",
-      "outlet_type": "fast_food",
-      "slug": "saravana-bhavan-connaught-place"
-    },
-    {
-      "distance_km": 0.41,
-      "locality": "Connaught Place",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-connaught-place-new-delhi-2"
     }
   ],
   "opening_hours": null,

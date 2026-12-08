@@ -33,18 +33,18 @@
       "slug": "kulture-specialty-coffee-and-bistro-park-street"
     },
     {
+      "distance_km": 0.26,
+      "locality": "Park Street",
+      "name": "One Step Up",
+      "outlet_type": "restaurant",
+      "slug": "one-step-up-park-street"
+    },
+    {
       "distance_km": 0.3,
       "locality": "Park Street",
       "name": "Barista",
       "outlet_type": "cafe",
       "slug": "barista-park-street"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "Park Street",
-      "name": "Wow! China Diner",
-      "outlet_type": "fast_food",
-      "slug": "wow-china-diner-park-street"
     }
   ],
   "opening_hours": "Mo-Su 08:00-22:00",

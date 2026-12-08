@@ -29,18 +29,18 @@
       "slug": "hsr-fresh-cane-juice-hsr-layout"
     },
     {
+      "distance_km": 0.19,
+      "locality": "HSR Layout",
+      "name": "Just momo",
+      "outlet_type": "restaurant",
+      "slug": "just-momo-hsr-layout"
+    },
+    {
       "distance_km": 0.34,
       "locality": "HSR Layout",
       "name": "Tomatina",
       "outlet_type": "restaurant",
       "slug": "tomatina-hsr-layout"
-    },
-    {
-      "distance_km": 0.44,
-      "locality": "HSR Layout",
-      "name": "Brik Oven",
-      "outlet_type": "restaurant",
-      "slug": "brik-oven-hsr-layout"
     }
   ],
   "opening_hours": null,

@@ -25,6 +25,13 @@
   "name": "Ilish",
   "nearby": [
     {
+      "distance_km": 0.23,
+      "locality": "Park Street",
+      "name": "Papaya",
+      "outlet_type": "restaurant",
+      "slug": "papaya-park-street"
+    },
+    {
       "distance_km": 0.33,
       "locality": "Park Street",
       "name": "Roll It Out",
@@ -37,13 +44,6 @@
       "name": "Barista",
       "outlet_type": "cafe",
       "slug": "barista-park-street"
-    },
-    {
-      "distance_km": 0.39,
-      "locality": "Park Street",
-      "name": "Wow! China Diner",
-      "outlet_type": "fast_food",
-      "slug": "wow-china-diner-park-street"
     }
   ],
   "opening_hours": "12:00-23:00",

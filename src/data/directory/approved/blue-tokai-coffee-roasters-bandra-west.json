@@ -27,6 +27,13 @@
   "name": "Blue Tokai Coffee Roasters",
   "nearby": [
     {
+      "distance_km": 0.29,
+      "locality": "Bandra West",
+      "name": "Yugo Sushi",
+      "outlet_type": "restaurant",
+      "slug": "yugo-sushi-bandra-west"
+    },
+    {
       "distance_km": 0.55,
       "locality": "Bandra West",
       "name": "Sahibaan",
@@ -39,13 +46,6 @@
       "name": "MIRARI",
       "outlet_type": "restaurant",
       "slug": "mirari-bandra-west"
-    },
-    {
-      "distance_km": 0.61,
-      "locality": "Bandra West",
-      "name": "Tea Shop",
-      "outlet_type": "cafe",
-      "slug": "tea-shop-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 09:00-22:00",

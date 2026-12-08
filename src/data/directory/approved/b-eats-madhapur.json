@@ -38,11 +38,11 @@
       "slug": "pizza-hut-madhapur"
     },
     {
-      "distance_km": 0.38,
+      "distance_km": 0.32,
       "locality": "Madhapur",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-madhapur"
+      "name": "Eat Country Style",
+      "outlet_type": "restaurant",
+      "slug": "eat-country-style-madhapur"
     }
   ],
   "opening_hours": null,

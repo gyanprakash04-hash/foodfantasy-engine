@@ -30,6 +30,13 @@
   "name": "Toffee & Talk",
   "nearby": [
     {
+      "distance_km": 0.16,
+      "locality": "Jayanagar",
+      "name": "Bramha Cafe",
+      "outlet_type": "fast_food",
+      "slug": "bramha-cafe-jayanagar"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Jayanagar",
       "name": "Firefly Coffee Roasters",
@@ -42,13 +49,6 @@
       "name": "Katte Kulture",
       "outlet_type": "cafe",
       "slug": "katte-kulture-jayanagar"
-    },
-    {
-      "distance_km": 0.52,
-      "locality": "Jayanagar",
-      "name": "ibaco",
-      "outlet_type": "fast_food",
-      "slug": "ibaco-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

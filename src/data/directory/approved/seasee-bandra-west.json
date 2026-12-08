@@ -22,6 +22,13 @@
   "name": "Seasee",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Bandra West",
+      "name": "Kuuraku",
+      "outlet_type": "restaurant",
+      "slug": "kuuraku-bandra-west"
+    },
+    {
       "distance_km": 0.26,
       "locality": "Bandra West",
       "name": "Hakkasan",
@@ -34,13 +41,6 @@
       "name": "Eat Around the Corner",
       "outlet_type": "fast_food",
       "slug": "eat-around-the-corner-bandra-west"
-    },
-    {
-      "distance_km": 0.55,
-      "locality": "Bandra West",
-      "name": "Tossin Pizza",
-      "outlet_type": "fast_food",
-      "slug": "tossin-pizza-bandra-west"
     }
   ],
   "opening_hours": null,

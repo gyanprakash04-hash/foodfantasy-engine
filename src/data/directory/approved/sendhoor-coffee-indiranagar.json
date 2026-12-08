@@ -28,6 +28,13 @@
     {
       "distance_km": 0.06,
       "locality": "Indiranagar",
+      "name": "Sabari Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "sabari-juice-junction-indiranagar"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Indiranagar",
       "name": "Spicy Corner",
       "outlet_type": "fast_food",
       "slug": "spicy-corner-indiranagar"
@@ -38,13 +45,6 @@
       "name": "Beijing Bites",
       "outlet_type": "restaurant",
       "slug": "beijing-bites-indiranagar"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Indiranagar",
-      "name": "Mai Mai",
-      "outlet_type": "restaurant",
-      "slug": "mai-mai-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

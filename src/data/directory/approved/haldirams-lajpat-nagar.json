@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13069190912",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.565474,
+  "lng": 77.238182,
+  "locality": "Lajpat Nagar",
+  "locality_slug": "lajpat-nagar",
+  "must_try_dishes": [],
+  "name": "Haldiram's",
+  "nearby": [
+    {
+      "distance_km": 0.28,
+      "locality": "Lajpat Nagar",
+      "name": "Woody's Pizzeria",
+      "outlet_type": "fast_food",
+      "slug": "woodys-pizzeria-lajpat-nagar"
+    },
+    {
+      "distance_km": 0.34,
+      "locality": "Lajpat Nagar",
+      "name": "Nagpal chole bature",
+      "outlet_type": "restaurant",
+      "slug": "nagpal-chole-bature-lajpat-nagar"
+    },
+    {
+      "distance_km": 0.41,
+      "locality": "Lajpat Nagar",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-lajpat-nagar"
+    }
+  ],
+  "opening_hours": "Mo-Fr 11:00-22:30",
+  "outlet_type": "fast_food",
+  "phone": "+91 79 4252 9432",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-08T11:07:08Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "haldirams-lajpat-nagar",
+  "source_reference": "https://www.openstreetmap.org/node/13069190912",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-08-13",
+  "website": "https://stores.haldiram.com//lajpat-nagar-new-delhi/5382796694650880"
+}

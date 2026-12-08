@@ -31,18 +31,18 @@
       "slug": "wow-china-diner-park-street"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.05,
       "locality": "Park Street",
-      "name": "Roll It Out",
-      "outlet_type": "fast_food",
-      "slug": "roll-it-out-park-street"
+      "name": "One Step Up",
+      "outlet_type": "restaurant",
+      "slug": "one-step-up-park-street"
     },
     {
-      "distance_km": 0.19,
+      "distance_km": 0.12,
       "locality": "Park Street",
-      "name": "Koshe Kosha",
+      "name": "Peter Hu?",
       "outlet_type": "restaurant",
-      "slug": "koshe-kosha-park-street"
+      "slug": "peter-hu-park-street"
     }
   ],
   "opening_hours": null,

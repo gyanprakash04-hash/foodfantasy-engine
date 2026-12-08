@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Madhapur",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-madhapur"
+    },
+    {
       "distance_km": 0.38,
       "locality": "Madhapur",
       "name": "Sambal",
@@ -31,18 +38,11 @@
       "slug": "sambal-madhapur"
     },
     {
-      "distance_km": 0.95,
+      "distance_km": 0.39,
       "locality": "Madhapur",
-      "name": "B- Eats",
+      "name": "Forget Me Not Cafe",
       "outlet_type": "restaurant",
-      "slug": "b-eats-madhapur"
-    },
-    {
-      "distance_km": 0.95,
-      "locality": "Madhapur",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-madhapur-hyderabad"
+      "slug": "forget-me-not-cafe-madhapur"
     }
   ],
   "opening_hours": null,
