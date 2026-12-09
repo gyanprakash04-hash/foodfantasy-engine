@@ -31,18 +31,18 @@
       "slug": "fork-you-steakhouse-and-burger-bar-hauz-khas"
     },
     {
-      "distance_km": 0.85,
+      "distance_km": 0.82,
       "locality": "Hauz Khas",
-      "name": "Kidang",
-      "outlet_type": "restaurant",
-      "slug": "kidang-hauz-khas"
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-hauz-khas"
     },
     {
-      "distance_km": 0.85,
+      "distance_km": 0.84,
       "locality": "Hauz Khas",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-hauz-khas"
+      "name": "Costa",
+      "outlet_type": "cafe",
+      "slug": "costa-hauz-khas"
     }
   ],
   "opening_hours": null,

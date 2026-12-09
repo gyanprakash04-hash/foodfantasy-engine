@@ -33,18 +33,18 @@
       "slug": "the-veg-and-veg-indiranagar"
     },
     {
+      "distance_km": 0.21,
+      "locality": "Indiranagar",
+      "name": "Lucky Chan",
+      "outlet_type": "restaurant",
+      "slug": "lucky-chan-indiranagar"
+    },
+    {
       "distance_km": 0.24,
       "locality": "Indiranagar",
       "name": "Mai Mai",
       "outlet_type": "restaurant",
       "slug": "mai-mai-indiranagar"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "Indiranagar",
-      "name": "Ainmane",
-      "outlet_type": "cafe",
-      "slug": "ainmane-indiranagar"
     }
   ],
   "opening_hours": "Su-Th 12:00-23:00; Fr-Sa 12:00-23:45",

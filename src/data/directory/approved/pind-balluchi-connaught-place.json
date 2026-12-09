@@ -29,18 +29,18 @@
       "slug": "indian-coffee-house-connaught-place"
     },
     {
+      "distance_km": 0.23,
+      "locality": "Connaught Place",
+      "name": "Nando's",
+      "outlet_type": "restaurant",
+      "slug": "nandos-connaught-place"
+    },
+    {
       "distance_km": 0.24,
       "locality": "Connaught Place",
       "name": "Saravana Bhavan",
       "outlet_type": "fast_food",
       "slug": "saravana-bhavan-connaught-place"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Connaught Place",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-connaught-place-new-delhi"
     }
   ],
   "opening_hours": "Mo-Su 12:00-23:00",

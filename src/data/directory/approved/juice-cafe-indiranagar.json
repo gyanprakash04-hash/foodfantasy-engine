@@ -32,18 +32,18 @@
       "slug": "fruit-face-indiranagar"
     },
     {
+      "distance_km": 0.27,
+      "locality": "Indiranagar",
+      "name": "Izanagi",
+      "outlet_type": "restaurant",
+      "slug": "izanagi-indiranagar"
+    },
+    {
       "distance_km": 0.29,
       "locality": "Indiranagar",
       "name": "TEKA",
       "outlet_type": "cafe",
       "slug": "teka-indiranagar"
-    },
-    {
-      "distance_km": 0.29,
-      "locality": "Indiranagar",
-      "name": "The Rameshwaram Cafe",
-      "outlet_type": "fast_food",
-      "slug": "the-rameshwaram-cafe-indiranagar"
     }
   ],
   "opening_hours": null,

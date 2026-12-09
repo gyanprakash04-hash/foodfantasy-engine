@@ -22,25 +22,25 @@
   "name": "Lassi Park",
   "nearby": [
     {
+      "distance_km": 0.44,
+      "locality": "Jayanagar",
+      "name": "Juicy Bites",
+      "outlet_type": "fast_food",
+      "slug": "juicy-bites-jayanagar"
+    },
+    {
+      "distance_km": 0.48,
+      "locality": "Jayanagar",
+      "name": "Juice And Chats",
+      "outlet_type": "fast_food",
+      "slug": "juice-and-chats-jayanagar"
+    },
+    {
       "distance_km": 0.55,
       "locality": "Jayanagar",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-jayanagar-bengaluru"
-    },
-    {
-      "distance_km": 0.62,
-      "locality": "Jayanagar",
-      "name": "Cool Joint",
-      "outlet_type": "fast_food",
-      "slug": "cool-joint-jayanagar"
-    },
-    {
-      "distance_km": 0.8,
-      "locality": "Jayanagar",
-      "name": "Quattro Ristorante",
-      "outlet_type": "restaurant",
-      "slug": "quattro-ristorante-jayanagar"
     }
   ],
   "opening_hours": null,

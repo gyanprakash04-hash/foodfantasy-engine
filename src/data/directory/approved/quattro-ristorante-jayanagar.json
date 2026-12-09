@@ -37,18 +37,18 @@
       "slug": "dominos-jayanagar-bengaluru"
     },
     {
+      "distance_km": 0.49,
+      "locality": "Jayanagar",
+      "name": "Juicy Bites",
+      "outlet_type": "fast_food",
+      "slug": "juicy-bites-jayanagar"
+    },
+    {
       "distance_km": 0.8,
       "locality": "Jayanagar",
       "name": "Lassi Park",
       "outlet_type": "cafe",
       "slug": "lassi-park-jayanagar"
-    },
-    {
-      "distance_km": 1.21,
-      "locality": "Jayanagar",
-      "name": "Cool Joint",
-      "outlet_type": "fast_food",
-      "slug": "cool-joint-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-15:30,18:30-23:30",

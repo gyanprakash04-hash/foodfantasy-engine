@@ -31,18 +31,18 @@
       "slug": "dominos-madhapur-hyderabad"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Madhapur",
+      "name": "Chutneys",
+      "outlet_type": "restaurant",
+      "slug": "chutneys-madhapur"
+    },
+    {
       "distance_km": 0.36,
       "locality": "Madhapur",
       "name": "Sambal",
       "outlet_type": "restaurant",
       "slug": "sambal-madhapur"
-    },
-    {
-      "distance_km": 0.38,
-      "locality": "Madhapur",
-      "name": "Forget Me Not Cafe",
-      "outlet_type": "restaurant",
-      "slug": "forget-me-not-cafe-madhapur"
     }
   ],
   "opening_hours": null,

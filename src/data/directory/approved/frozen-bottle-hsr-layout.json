@@ -22,25 +22,25 @@
   "name": "Frozen Bottle",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "HSR Layout",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-hsr-layout"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "HSR Layout",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-hsr-layout"
+    },
+    {
       "distance_km": 0.08,
       "locality": "HSR Layout",
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-hsr-layout"
-    },
-    {
-      "distance_km": 0.29,
-      "locality": "HSR Layout",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-hsr-layout"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "HSR Layout",
-      "name": "Cinnamon",
-      "outlet_type": "restaurant",
-      "slug": "cinnamon-hsr-layout"
     }
   ],
   "opening_hours": null,

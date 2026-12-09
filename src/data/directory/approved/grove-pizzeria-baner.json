@@ -22,18 +22,25 @@
   "name": "Grove Pizzeria",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Baner",
+      "name": "Layers",
+      "outlet_type": "fast_food",
+      "slug": "layers-baner"
+    },
+    {
+      "distance_km": 0.7,
+      "locality": "Baner",
+      "name": "The Sandwich Bar",
+      "outlet_type": "fast_food",
+      "slug": "the-sandwich-bar-baner"
+    },
+    {
       "distance_km": 0.87,
       "locality": "Baner",
       "name": "Circle of Crust",
       "outlet_type": "restaurant",
       "slug": "circle-of-crust-baner"
-    },
-    {
-      "distance_km": 1.1,
-      "locality": "Baner",
-      "name": "Neighbourhud",
-      "outlet_type": "restaurant",
-      "slug": "neighbourhud-baner"
     }
   ],
   "opening_hours": null,

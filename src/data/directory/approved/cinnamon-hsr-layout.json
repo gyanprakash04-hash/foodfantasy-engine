@@ -39,11 +39,11 @@
       "slug": "pizza-hut-hsr-layout"
     },
     {
-      "distance_km": 0.46,
+      "distance_km": 0.37,
       "locality": "HSR Layout",
-      "name": "Si Nonna's",
-      "outlet_type": "restaurant",
-      "slug": "si-nonnas-hsr-layout"
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-hsr-layout"
     }
   ],
   "opening_hours": "12:00-15:30,19:00-23:00",

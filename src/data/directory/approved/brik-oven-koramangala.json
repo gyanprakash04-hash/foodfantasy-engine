@@ -32,18 +32,18 @@
       "slug": "alt-pizza-koramangala"
     },
     {
+      "distance_km": 0.16,
+      "locality": "Koramangala",
+      "name": "Pasta Street",
+      "outlet_type": "restaurant",
+      "slug": "pasta-street-koramangala"
+    },
+    {
       "distance_km": 0.5,
       "locality": "Koramangala",
       "name": "Belgian Waffle",
       "outlet_type": "cafe",
       "slug": "belgian-waffle-koramangala"
-    },
-    {
-      "distance_km": 0.53,
-      "locality": "Koramangala",
-      "name": "The Hole In The Wall Cafe",
-      "outlet_type": "cafe",
-      "slug": "the-hole-in-the-wall-cafe-koramangala"
     }
   ],
   "opening_hours": null,

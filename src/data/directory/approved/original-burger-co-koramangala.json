@@ -25,6 +25,13 @@
   "name": "Original Burger Co.",
   "nearby": [
     {
+      "distance_km": 0.11,
+      "locality": "Koramangala",
+      "name": "Roma Italian Deli",
+      "outlet_type": "restaurant",
+      "slug": "roma-italian-deli-koramangala"
+    },
+    {
       "distance_km": 0.36,
       "locality": "Koramangala",
       "name": "Momoz",
@@ -37,13 +44,6 @@
       "name": "Chung wah",
       "outlet_type": "restaurant",
       "slug": "chung-wah-koramangala"
-    },
-    {
-      "distance_km": 0.47,
-      "locality": "Koramangala",
-      "name": "Truffles",
-      "outlet_type": "fast_food",
-      "slug": "truffles-koramangala"
     }
   ],
   "opening_hours": null,

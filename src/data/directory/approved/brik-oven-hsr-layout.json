@@ -25,6 +25,13 @@
   "name": "Brik Oven",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "HSR Layout",
+      "name": "California Burrito",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-hsr-layout-bengaluru"
+    },
+    {
       "distance_km": 0.29,
       "locality": "HSR Layout",
       "name": "Silbatti",
@@ -32,18 +39,11 @@
       "slug": "silbatti-hsr-layout"
     },
     {
-      "distance_km": 0.43,
+      "distance_km": 0.41,
       "locality": "HSR Layout",
-      "name": "Just momo",
-      "outlet_type": "restaurant",
-      "slug": "just-momo-hsr-layout"
-    },
-    {
-      "distance_km": 0.44,
-      "locality": "HSR Layout",
-      "name": "Nagashree Juice",
+      "name": "Taco Bell",
       "outlet_type": "fast_food",
-      "slug": "nagashree-juice-hsr-layout"
+      "slug": "taco-bell-hsr-layout"
     }
   ],
   "opening_hours": null,

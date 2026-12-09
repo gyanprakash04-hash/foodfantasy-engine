@@ -33,18 +33,18 @@
       "slug": "si-nonnas-connaught-place"
     },
     {
+      "distance_km": 0.13,
+      "locality": "Connaught Place",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-connaught-place"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Connaught Place",
       "name": "Hira Sweets",
       "outlet_type": "restaurant",
       "slug": "hira-sweets-connaught-place"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Connaught Place",
-      "name": "Rajasthali",
-      "outlet_type": "restaurant",
-      "slug": "rajasthali-connaught-place"
     }
   ],
   "opening_hours": null,

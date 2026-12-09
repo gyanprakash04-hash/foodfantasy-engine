@@ -28,6 +28,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Ayda",
+      "outlet_type": "restaurant",
+      "slug": "ayda-mg-road"
+    },
+    {
       "distance_km": 0.2,
       "locality": "MG Road",
       "name": "Krok Burgers",
@@ -40,13 +47,6 @@
       "name": "Ferrara",
       "outlet_type": "restaurant",
       "slug": "ferrara-mg-road"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "MG Road",
-      "name": "Shiv Sagar",
-      "outlet_type": "restaurant",
-      "slug": "shiv-sagar-mg-road"
     }
   ],
   "opening_hours": "PH,Mo-Su 08:00-23:30",

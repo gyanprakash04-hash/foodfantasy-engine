@@ -27,7 +27,22 @@
   "locality_slug": "viman-nagar",
   "must_try_dishes": [],
   "name": "Backseat Brews",
-  "nearby": [],
+  "nearby": [
+    {
+      "distance_km": 0.13,
+      "locality": "Viman Nagar",
+      "name": "Brew Culture",
+      "outlet_type": "cafe",
+      "slug": "brew-culture-viman-nagar"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "Viman Nagar",
+      "name": "alag aasmaan",
+      "outlet_type": "cafe",
+      "slug": "alag-aasmaan-viman-nagar"
+    }
+  ],
   "opening_hours": "Mo-Su 09:00-23:00",
   "outlet_type": "cafe",
   "phone": "+918888437374",

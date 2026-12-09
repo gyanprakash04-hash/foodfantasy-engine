@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Pune",
+  "city_slug": "pune",
+  "cons": [],
+  "cuisines": [
+    "italian",
+    "chinese",
+    "asian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11274029562",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 18.539767,
+  "lng": 73.893772,
+  "locality": "Koregaon Park",
+  "locality_slug": "koregaon-park",
+  "must_try_dishes": [],
+  "name": "Prem's",
+  "nearby": [
+    {
+      "distance_km": 0.32,
+      "locality": "Koregaon Park",
+      "name": "Blue Tokai Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-coffee-roasters-koregaon-park"
+    },
+    {
+      "distance_km": 0.54,
+      "locality": "Koregaon Park",
+      "name": "Squisito - The Italian Ristorante",
+      "outlet_type": "restaurant",
+      "slug": "squisito-the-italian-ristorante-koregaon-park"
+    },
+    {
+      "distance_km": 0.75,
+      "locality": "Koregaon Park",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-koregaon-park"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-09T11:49:54Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "prems-koregaon-park",
+  "source_reference": "https://www.openstreetmap.org/node/11274029562",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-03-10",
+  "website": null
+}

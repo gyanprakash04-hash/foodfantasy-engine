@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "outdoor_seating": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-6150155406",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.5236,
+  "lng": 77.20718,
+  "locality": "Saket",
+  "locality_slug": "saket",
+  "must_try_dishes": [],
+  "name": "Southy",
+  "nearby": [
+    {
+      "distance_km": 1.26,
+      "locality": "Saket",
+      "name": "Carl's Jr.",
+      "outlet_type": "fast_food",
+      "slug": "carls-jr-saket"
+    },
+    {
+      "distance_km": 1.3,
+      "locality": "Saket",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-saket"
+    },
+    {
+      "distance_km": 1.3,
+      "locality": "Saket",
+      "name": "Tim Hortons",
+      "outlet_type": "cafe",
+      "slug": "tim-hortons-saket"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-09T11:49:54Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "southy-saket",
+  "source_reference": "https://www.openstreetmap.org/node/6150155406",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2019-08-23",
+  "website": null
+}

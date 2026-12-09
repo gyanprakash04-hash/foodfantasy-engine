@@ -27,6 +27,13 @@
   "name": "The Rameshwaram Cafe",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
+      "name": "Izanagi",
+      "outlet_type": "restaurant",
+      "slug": "izanagi-indiranagar"
+    },
+    {
       "distance_km": 0.29,
       "locality": "Indiranagar",
       "name": "Juice Cafe",
@@ -39,13 +46,6 @@
       "name": "TEKA",
       "outlet_type": "cafe",
       "slug": "teka-indiranagar"
-    },
-    {
-      "distance_km": 0.44,
-      "locality": "Indiranagar",
-      "name": "Onestà",
-      "outlet_type": "restaurant",
-      "slug": "onest-indiranagar"
     }
   ],
   "opening_hours": "05:00-01:00",

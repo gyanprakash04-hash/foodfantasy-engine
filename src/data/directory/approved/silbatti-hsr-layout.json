@@ -27,6 +27,13 @@
   "name": "Silbatti",
   "nearby": [
     {
+      "distance_km": 0.23,
+      "locality": "HSR Layout",
+      "name": "California Burrito",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-hsr-layout-bengaluru"
+    },
+    {
       "distance_km": 0.29,
       "locality": "HSR Layout",
       "name": "Brik Oven",
@@ -39,13 +46,6 @@
       "name": "Nagashree Juice",
       "outlet_type": "fast_food",
       "slug": "nagashree-juice-hsr-layout"
-    },
-    {
-      "distance_km": 0.63,
-      "locality": "HSR Layout",
-      "name": "Just momo",
-      "outlet_type": "restaurant",
-      "slug": "just-momo-hsr-layout"
     }
   ],
   "opening_hours": null,

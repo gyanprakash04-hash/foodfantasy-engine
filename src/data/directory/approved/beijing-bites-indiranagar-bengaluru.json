@@ -39,11 +39,11 @@
       "slug": "good-flippin-burgers-indiranagar"
     },
     {
-      "distance_km": 0.42,
+      "distance_km": 0.39,
       "locality": "Indiranagar",
-      "name": "Fruit Face",
-      "outlet_type": "cafe",
-      "slug": "fruit-face-indiranagar"
+      "name": "Izanagi",
+      "outlet_type": "restaurant",
+      "slug": "izanagi-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -22,25 +22,25 @@
   "name": "Manchow",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Park Street",
+      "name": "Wow! Momo",
+      "outlet_type": "fast_food",
+      "slug": "wow-momo-park-street"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Park Street",
+      "name": "Wow! Momo",
+      "outlet_type": "fast_food",
+      "slug": "wow-momo-park-street-kolkata-2"
+    },
+    {
       "distance_km": 0.5,
       "locality": "Park Street",
       "name": "Radhuni Restaurant",
       "outlet_type": "restaurant",
       "slug": "radhuni-restaurant-park-street"
-    },
-    {
-      "distance_km": 0.54,
-      "locality": "Park Street",
-      "name": "Kulture - Specialty Coffee & Bistro",
-      "outlet_type": "cafe",
-      "slug": "kulture-specialty-coffee-and-bistro-park-street"
-    },
-    {
-      "distance_km": 0.65,
-      "locality": "Park Street",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-park-street"
     }
   ],
   "opening_hours": null,

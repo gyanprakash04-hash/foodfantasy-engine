@@ -31,18 +31,18 @@
       "slug": "shenzhen-kitchen-mg-road"
     },
     {
+      "distance_km": 0.02,
+      "locality": "MG Road",
+      "name": "The Doner Company",
+      "outlet_type": "fast_food",
+      "slug": "the-doner-company-mg-road"
+    },
+    {
       "distance_km": 0.05,
       "locality": "MG Road",
       "name": "Maverick and Farmer Coffee",
       "outlet_type": "cafe",
       "slug": "maverick-and-farmer-coffee-mg-road"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "MG Road",
-      "name": "The Caffeine Baar",
-      "outlet_type": "cafe",
-      "slug": "the-caffeine-baar-mg-road"
     }
   ],
   "opening_hours": null,

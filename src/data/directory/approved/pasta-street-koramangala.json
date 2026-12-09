@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "italian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10924790334",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.932859,
+  "lng": 77.630986,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Pasta Street",
+  "nearby": [
+    {
+      "distance_km": 0.16,
+      "locality": "Koramangala",
+      "name": "Brik Oven",
+      "outlet_type": "restaurant",
+      "slug": "brik-oven-koramangala"
+    },
+    {
+      "distance_km": 0.32,
+      "locality": "Koramangala",
+      "name": "Alt Pizza",
+      "outlet_type": "restaurant",
+      "slug": "alt-pizza-koramangala"
+    },
+    {
+      "distance_km": 0.35,
+      "locality": "Koramangala",
+      "name": "Belgian Waffle",
+      "outlet_type": "cafe",
+      "slug": "belgian-waffle-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+91 9266844026",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-09T11:49:54Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "pasta-street-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/10924790334",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-12-29",
+  "website": "https://pastastreet.co.in/"
+}

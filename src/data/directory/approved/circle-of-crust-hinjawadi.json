@@ -31,6 +31,13 @@
     {
       "distance_km": 1.01,
       "locality": "Hinjawadi",
+      "name": "Jai Shri Ram Juice and Fruits Center",
+      "outlet_type": "fast_food",
+      "slug": "jai-shri-ram-juice-and-fruits-center-hinjawadi"
+    },
+    {
+      "distance_km": 1.01,
+      "locality": "Hinjawadi",
       "name": "Mojo Pizza",
       "outlet_type": "fast_food",
       "slug": "mojo-pizza-hinjawadi-pune"

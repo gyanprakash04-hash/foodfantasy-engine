@@ -25,6 +25,13 @@
   "name": "Barista",
   "nearby": [
     {
+      "distance_km": 0.22,
+      "locality": "Sector 18",
+      "name": "Metro Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "metro-dhaba-sector-18"
+    },
+    {
       "distance_km": 0.45,
       "locality": "Sector 18",
       "name": "Costa Coffee",
@@ -34,9 +41,9 @@
     {
       "distance_km": 0.45,
       "locality": "Sector 18",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-sector-18-noida"
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-sector-18"
     }
   ],
   "opening_hours": null,

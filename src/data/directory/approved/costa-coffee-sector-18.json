@@ -24,6 +24,13 @@
   "name": "Costa Coffee",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Sector 18",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-sector-18"
+    },
+    {
       "distance_km": 0.01,
       "locality": "Sector 18",
       "name": "Starbucks",
@@ -31,11 +38,11 @@
       "slug": "starbucks-sector-18-noida"
     },
     {
-      "distance_km": 0.45,
+      "distance_km": 0.03,
       "locality": "Sector 18",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-sector-18-noida"
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-sector-18"
     }
   ],
   "opening_hours": null,

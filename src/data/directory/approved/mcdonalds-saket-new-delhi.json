@@ -32,18 +32,18 @@
       "slug": "burger-king-saket-new-delhi"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Saket",
+      "name": "Saravanaa Bhavan",
+      "outlet_type": "fast_food",
+      "slug": "saravanaa-bhavan-saket"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Saket",
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-saket"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Saket",
-      "name": "Tim Hortons",
-      "outlet_type": "cafe",
-      "slug": "tim-hortons-saket"
     }
   ],
   "opening_hours": null,

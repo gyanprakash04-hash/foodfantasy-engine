@@ -38,16 +38,16 @@
     {
       "distance_km": 0.24,
       "locality": "MG Road",
+      "name": "Ayda",
+      "outlet_type": "restaurant",
+      "slug": "ayda-mg-road"
+    },
+    {
+      "distance_km": 0.24,
+      "locality": "MG Road",
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-mg-road"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "MG Road",
-      "name": "Ferrara",
-      "outlet_type": "restaurant",
-      "slug": "ferrara-mg-road"
     }
   ],
   "opening_hours": "09:00-23:00",

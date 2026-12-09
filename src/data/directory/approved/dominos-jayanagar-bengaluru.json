@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.21,
+      "locality": "Jayanagar",
+      "name": "Juicy Bites",
+      "outlet_type": "fast_food",
+      "slug": "juicy-bites-jayanagar"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Jayanagar",
       "name": "Quattro Ristorante",
@@ -36,13 +43,6 @@
       "name": "Lassi Park",
       "outlet_type": "cafe",
       "slug": "lassi-park-jayanagar"
-    },
-    {
-      "distance_km": 0.93,
-      "locality": "Jayanagar",
-      "name": "Cool Joint",
-      "outlet_type": "fast_food",
-      "slug": "cool-joint-jayanagar"
     }
   ],
   "opening_hours": null,

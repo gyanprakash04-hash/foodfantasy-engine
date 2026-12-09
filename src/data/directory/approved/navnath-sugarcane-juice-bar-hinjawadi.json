@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Pune",
+  "city_slug": "pune",
+  "cons": [],
+  "cuisines": [
+    "juices"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13852176782",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 18.588258,
+  "lng": 73.738605,
+  "locality": "Hinjawadi",
+  "locality_slug": "hinjawadi",
+  "must_try_dishes": [],
+  "name": "Navnath Sugarcane Juice Bar",
+  "nearby": [
+    {
+      "distance_km": 0.0,
+      "locality": "Hinjawadi",
+      "name": "Dilvar Juice Center",
+      "outlet_type": "fast_food",
+      "slug": "dilvar-juice-center-hinjawadi"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Hinjawadi",
+      "name": "Jai Shri Ram Juice and Fruits Center",
+      "outlet_type": "fast_food",
+      "slug": "jai-shri-ram-juice-and-fruits-center-hinjawadi"
+    },
+    {
+      "distance_km": 0.16,
+      "locality": "Hinjawadi",
+      "name": "Mojo Pizza",
+      "outlet_type": "fast_food",
+      "slug": "mojo-pizza-hinjawadi-pune"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-09T11:49:54Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "navnath-sugarcane-juice-bar-hinjawadi",
+  "source_reference": "https://www.openstreetmap.org/node/13852176782",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-05-20",
+  "website": null
+}

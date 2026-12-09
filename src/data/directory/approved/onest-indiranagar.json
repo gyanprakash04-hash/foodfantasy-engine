@@ -26,6 +26,13 @@
   "name": "Onestà",
   "nearby": [
     {
+      "distance_km": 0.43,
+      "locality": "Indiranagar",
+      "name": "Izanagi",
+      "outlet_type": "restaurant",
+      "slug": "izanagi-indiranagar"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Indiranagar",
       "name": "The Rameshwaram Cafe",
@@ -38,13 +45,6 @@
       "name": "Beijing Bites",
       "outlet_type": "fast_food",
       "slug": "beijing-bites-indiranagar-bengaluru"
-    },
-    {
-      "distance_km": 0.57,
-      "locality": "Indiranagar",
-      "name": "TEKA",
-      "outlet_type": "cafe",
-      "slug": "teka-indiranagar"
     }
   ],
   "opening_hours": "12:30-23:00",

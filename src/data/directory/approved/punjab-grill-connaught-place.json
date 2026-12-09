@@ -25,6 +25,13 @@
   "name": "Punjab Grill",
   "nearby": [
     {
+      "distance_km": 0.15,
+      "locality": "Connaught Place",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-connaught-place-new-delhi"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Connaught Place",
       "name": "Saravana Bhavan",
@@ -37,13 +44,6 @@
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Connaught Place",
-      "name": "The Art House Cafe",
-      "outlet_type": "restaurant",
-      "slug": "the-art-house-cafe-connaught-place"
     }
   ],
   "opening_hours": null,

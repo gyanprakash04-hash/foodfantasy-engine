@@ -24,6 +24,13 @@
     {
       "distance_km": 0.02,
       "locality": "MG Road",
+      "name": "Klava",
+      "outlet_type": "cafe",
+      "slug": "klava-mg-road"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "MG Road",
       "name": "Krok Burgers",
       "outlet_type": "restaurant",
       "slug": "krok-burgers-mg-road"
@@ -34,13 +41,6 @@
       "name": "Cane City",
       "outlet_type": "fast_food",
       "slug": "cane-city-mg-road"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "MG Road",
-      "name": "Kwality Fresh Juice Bar",
-      "outlet_type": "fast_food",
-      "slug": "kwality-fresh-juice-bar-mg-road"
     }
   ],
   "opening_hours": "12:30-02:00",

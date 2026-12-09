@@ -39,11 +39,11 @@
       "slug": "tea-shop-bandra-west"
     },
     {
-      "distance_km": 0.65,
+      "distance_km": 0.56,
       "locality": "Bandra West",
-      "name": "Sahibaan",
-      "outlet_type": "restaurant",
-      "slug": "sahibaan-bandra-west"
+      "name": "Sandwizzaa",
+      "outlet_type": "fast_food",
+      "slug": "sandwizzaa-bandra-west"
     }
   ],
   "opening_hours": "Tu-Su 12:00-23:00",

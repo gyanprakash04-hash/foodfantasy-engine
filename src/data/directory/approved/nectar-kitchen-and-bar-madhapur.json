@@ -33,6 +33,13 @@
   "name": "Nectar Kitchen & Bar",
   "nearby": [
     {
+      "distance_km": 0.14,
+      "locality": "Madhapur",
+      "name": "Kshatriya Foods",
+      "outlet_type": "restaurant",
+      "slug": "kshatriya-foods-madhapur"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Madhapur",
       "name": "Cara Cara Hyderabad",
@@ -45,13 +52,6 @@
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-madhapur-hyderabad-2"
-    },
-    {
-      "distance_km": 1.04,
-      "locality": "Madhapur",
-      "name": "Forget Me Not Cafe",
-      "outlet_type": "restaurant",
-      "slug": "forget-me-not-cafe-madhapur"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

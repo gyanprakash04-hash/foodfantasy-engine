@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Pune",
+  "city_slug": "pune",
+  "cons": [],
+  "cuisines": [
+    "sandwiches"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9148283235",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 18.560093,
+  "lng": 73.782648,
+  "locality": "Baner",
+  "locality_slug": "baner",
+  "must_try_dishes": [],
+  "name": "The Sandwich Bar",
+  "nearby": [
+    {
+      "distance_km": 0.32,
+      "locality": "Baner",
+      "name": "Circle of Crust",
+      "outlet_type": "restaurant",
+      "slug": "circle-of-crust-baner"
+    },
+    {
+      "distance_km": 0.69,
+      "locality": "Baner",
+      "name": "Layers",
+      "outlet_type": "fast_food",
+      "slug": "layers-baner"
+    },
+    {
+      "distance_km": 0.7,
+      "locality": "Baner",
+      "name": "Grove Pizzeria",
+      "outlet_type": "restaurant",
+      "slug": "grove-pizzeria-baner"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-09T11:49:54Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "the-sandwich-bar-baner",
+  "source_reference": "https://www.openstreetmap.org/node/9148283235",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2021-10-05",
+  "website": null
+}

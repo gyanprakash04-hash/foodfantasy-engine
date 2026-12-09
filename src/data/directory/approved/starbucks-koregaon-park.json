@@ -26,6 +26,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.75,
+      "locality": "Koregaon Park",
+      "name": "Prem's",
+      "outlet_type": "restaurant",
+      "slug": "prems-koregaon-park"
+    },
+    {
       "distance_km": 1.05,
       "locality": "Koregaon Park",
       "name": "Blue Tokai Coffee Roasters",
@@ -35,9 +42,9 @@
     {
       "distance_km": 1.17,
       "locality": "Koregaon Park",
-      "name": "Stories cafe",
-      "outlet_type": "cafe",
-      "slug": "stories-cafe-koregaon-park"
+      "name": "Squisito - The Italian Ristorante",
+      "outlet_type": "restaurant",
+      "slug": "squisito-the-italian-ristorante-koregaon-park"
     }
   ],
   "opening_hours": null,

@@ -42,11 +42,11 @@
       "slug": "saravana-bhavan-connaught-place"
     },
     {
-      "distance_km": 0.38,
+      "distance_km": 0.33,
       "locality": "Connaught Place",
-      "name": "Si Nonna's",
-      "outlet_type": "restaurant",
-      "slug": "si-nonnas-connaught-place"
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-connaught-place"
     }
   ],
   "opening_hours": "08:30-21:00",

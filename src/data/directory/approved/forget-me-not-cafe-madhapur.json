@@ -33,18 +33,18 @@
       "slug": "sambal-madhapur"
     },
     {
+      "distance_km": 0.36,
+      "locality": "Madhapur",
+      "name": "Chutneys",
+      "outlet_type": "restaurant",
+      "slug": "chutneys-madhapur"
+    },
+    {
       "distance_km": 0.38,
       "locality": "Madhapur",
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-madhapur"
-    },
-    {
-      "distance_km": 0.39,
-      "locality": "Madhapur",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-madhapur-hyderabad"
     }
   ],
   "opening_hours": "24/7",

@@ -40,11 +40,11 @@
       "slug": "mcdonalds-connaught-place-new-delhi"
     },
     {
-      "distance_km": 0.23,
+      "distance_km": 0.14,
       "locality": "Connaught Place",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-connaught-place-new-delhi"
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-connaught-place-new-delhi"
     }
   ],
   "opening_hours": "Mo-Su 10:00-01:00",

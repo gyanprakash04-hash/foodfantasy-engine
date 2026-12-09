@@ -1,0 +1,68 @@
+{
+  "address": "311, 100 Feet Road",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "japanese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12158796350",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.981168,
+  "lng": 77.640483,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Izanagi",
+  "nearby": [
+    {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
+      "name": "The Rameshwaram Cafe",
+      "outlet_type": "fast_food",
+      "slug": "the-rameshwaram-cafe-indiranagar"
+    },
+    {
+      "distance_km": 0.27,
+      "locality": "Indiranagar",
+      "name": "Juice Cafe",
+      "outlet_type": "fast_food",
+      "slug": "juice-cafe-indiranagar"
+    },
+    {
+      "distance_km": 0.27,
+      "locality": "Indiranagar",
+      "name": "TEKA",
+      "outlet_type": "cafe",
+      "slug": "teka-indiranagar"
+    }
+  ],
+  "opening_hours": "Mo-Su 11:00-22:30",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-09T11:49:54Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "izanagi-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/12158796350",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-11-01",
+  "website": null
+}

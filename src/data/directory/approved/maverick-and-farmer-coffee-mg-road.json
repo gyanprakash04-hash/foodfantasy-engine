@@ -26,6 +26,13 @@
   "name": "Maverick and Farmer Coffee",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "The Doner Company",
+      "outlet_type": "fast_food",
+      "slug": "the-doner-company-mg-road"
+    },
+    {
       "distance_km": 0.04,
       "locality": "MG Road",
       "name": "Shenzhen Kitchen",
@@ -38,13 +45,6 @@
       "name": "The Caffeine Baar",
       "outlet_type": "cafe",
       "slug": "the-caffeine-baar-mg-road"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "MG Road",
-      "name": "Wendy's",
-      "outlet_type": "fast_food",
-      "slug": "wendys-mg-road"
     }
   ],
   "opening_hours": null,

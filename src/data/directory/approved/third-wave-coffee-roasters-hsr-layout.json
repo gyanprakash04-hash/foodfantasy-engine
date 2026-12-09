@@ -28,25 +28,25 @@
   "name": "Third Wave Coffee Roasters",
   "nearby": [
     {
-      "distance_km": 0.25,
+      "distance_km": 0.07,
       "locality": "HSR Layout",
-      "name": "Pizza Hut",
+      "name": "California Burrito",
       "outlet_type": "restaurant",
-      "slug": "pizza-hut-hsr-layout"
+      "slug": "california-burrito-hsr-layout"
     },
     {
-      "distance_km": 0.29,
+      "distance_km": 0.22,
       "locality": "HSR Layout",
-      "name": "Frozen Bottle",
+      "name": "Burger King",
       "outlet_type": "fast_food",
-      "slug": "frozen-bottle-hsr-layout"
+      "slug": "burger-king-hsr-layout"
     },
     {
-      "distance_km": 0.56,
+      "distance_km": 0.24,
       "locality": "HSR Layout",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-hsr-layout-bengaluru"
+      "name": "Good Flippin' Burgers",
+      "outlet_type": "fast_food",
+      "slug": "good-flippin-burgers-hsr-layout"
     }
   ],
   "opening_hours": "Mo-Su 07:30-24:00",

@@ -37,11 +37,11 @@
       "slug": "peter-hu-park-street"
     },
     {
-      "distance_km": 0.47,
+      "distance_km": 0.45,
       "locality": "Park Street",
-      "name": "Kulture - Specialty Coffee & Bistro",
-      "outlet_type": "cafe",
-      "slug": "kulture-specialty-coffee-and-bistro-park-street"
+      "name": "Wow! Momo",
+      "outlet_type": "fast_food",
+      "slug": "wow-momo-park-street-kolkata-2"
     }
   ],
   "opening_hours": null,

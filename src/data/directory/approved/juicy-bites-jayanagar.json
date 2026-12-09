@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "juices"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13176265278",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.935227,
+  "lng": 77.585729,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Juicy Bites",
+  "nearby": [
+    {
+      "distance_km": 0.21,
+      "locality": "Jayanagar",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-jayanagar-bengaluru"
+    },
+    {
+      "distance_km": 0.44,
+      "locality": "Jayanagar",
+      "name": "Lassi Park",
+      "outlet_type": "cafe",
+      "slug": "lassi-park-jayanagar"
+    },
+    {
+      "distance_km": 0.49,
+      "locality": "Jayanagar",
+      "name": "Quattro Ristorante",
+      "outlet_type": "restaurant",
+      "slug": "quattro-ristorante-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-09T11:49:54Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "juicy-bites-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/13176265278",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-09-28",
+  "website": null
+}

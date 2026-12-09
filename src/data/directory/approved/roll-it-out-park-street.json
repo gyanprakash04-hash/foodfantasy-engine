@@ -32,18 +32,18 @@
       "slug": "papaya-park-street"
     },
     {
+      "distance_km": 0.14,
+      "locality": "Park Street",
+      "name": "Wow! Momo",
+      "outlet_type": "fast_food",
+      "slug": "wow-momo-park-street-kolkata"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Park Street",
       "name": "Barista",
       "outlet_type": "cafe",
       "slug": "barista-park-street"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Park Street",
-      "name": "One Step Up",
-      "outlet_type": "restaurant",
-      "slug": "one-step-up-park-street"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

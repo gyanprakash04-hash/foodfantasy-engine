@@ -24,6 +24,13 @@
   "name": "McDonald's",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Hauz Khas",
+      "name": "Costa",
+      "outlet_type": "cafe",
+      "slug": "costa-hauz-khas"
+    },
+    {
       "distance_km": 0.8,
       "locality": "Hauz Khas",
       "name": "Burger Bar",
@@ -36,13 +43,6 @@
       "name": "Golden China Hut",
       "outlet_type": "restaurant",
       "slug": "golden-china-hut-hauz-khas"
-    },
-    {
-      "distance_km": 0.84,
-      "locality": "Hauz Khas",
-      "name": "Jai Mata Di",
-      "outlet_type": "restaurant",
-      "slug": "jai-mata-di-hauz-khas"
     }
   ],
   "opening_hours": null,

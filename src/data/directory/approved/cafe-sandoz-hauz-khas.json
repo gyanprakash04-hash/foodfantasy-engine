@@ -29,25 +29,25 @@
   "name": "Cafe Sandoz",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Hauz Khas",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-hauz-khas"
+    },
+    {
+      "distance_km": 0.45,
+      "locality": "Hauz Khas",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-hauz-khas"
+    },
+    {
       "distance_km": 0.86,
       "locality": "Hauz Khas",
       "name": "Lama Kitchen Himalayan Cook House",
       "outlet_type": "restaurant",
       "slug": "lama-kitchen-himalayan-cook-house-hauz-khas"
-    },
-    {
-      "distance_km": 0.91,
-      "locality": "Hauz Khas",
-      "name": "Burger Bar",
-      "outlet_type": "fast_food",
-      "slug": "fork-you-steakhouse-and-burger-bar-hauz-khas"
-    },
-    {
-      "distance_km": 1.26,
-      "locality": "Hauz Khas",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-hauz-khas"
     }
   ],
   "opening_hours": null,

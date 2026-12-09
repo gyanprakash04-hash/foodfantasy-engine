@@ -31,18 +31,18 @@
       "slug": "ibaco-jayanagar"
     },
     {
+      "distance_km": 0.45,
+      "locality": "Jayanagar",
+      "name": "Juice And Chats",
+      "outlet_type": "fast_food",
+      "slug": "juice-and-chats-jayanagar"
+    },
+    {
       "distance_km": 0.49,
       "locality": "Jayanagar",
       "name": "Beijing Bites",
       "outlet_type": "restaurant",
       "slug": "beijing-bites-jayanagar"
-    },
-    {
-      "distance_km": 0.49,
-      "locality": "Jayanagar",
-      "name": "KAHALE - Filter kaapi bar",
-      "outlet_type": "cafe",
-      "slug": "kahale-filter-kaapi-bar-jayanagar"
     }
   ],
   "opening_hours": null,

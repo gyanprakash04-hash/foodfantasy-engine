@@ -34,18 +34,18 @@
       "slug": "yugo-sushi-bandra-west"
     },
     {
-      "distance_km": 0.55,
+      "distance_km": 0.49,
       "locality": "Bandra West",
-      "name": "Sahibaan",
-      "outlet_type": "restaurant",
-      "slug": "sahibaan-bandra-west"
+      "name": "Cafe Andora",
+      "outlet_type": "cafe",
+      "slug": "cafe-andora-bandra-west"
     },
     {
-      "distance_km": 0.6,
+      "distance_km": 0.54,
       "locality": "Bandra West",
-      "name": "MIRARI",
-      "outlet_type": "restaurant",
-      "slug": "mirari-bandra-west"
+      "name": "Sandwizzaa",
+      "outlet_type": "fast_food",
+      "slug": "sandwizzaa-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 09:00-22:00",

@@ -22,18 +22,25 @@
   "name": "Mojo Pizza",
   "nearby": [
     {
-      "distance_km": 1.01,
+      "distance_km": 0.12,
       "locality": "Hinjawadi",
-      "name": "Circle of Crust",
-      "outlet_type": "restaurant",
-      "slug": "circle-of-crust-hinjawadi"
+      "name": "Jai Shri Ram Juice and Fruits Center",
+      "outlet_type": "fast_food",
+      "slug": "jai-shri-ram-juice-and-fruits-center-hinjawadi"
     },
     {
-      "distance_km": 1.01,
+      "distance_km": 0.16,
       "locality": "Hinjawadi",
-      "name": "Domino's",
+      "name": "Navnath Sugarcane Juice Bar",
       "outlet_type": "fast_food",
-      "slug": "dominos-hinjawadi"
+      "slug": "navnath-sugarcane-juice-bar-hinjawadi"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Hinjawadi",
+      "name": "Dilvar Juice Center",
+      "outlet_type": "fast_food",
+      "slug": "dilvar-juice-center-hinjawadi"
     }
   ],
   "opening_hours": null,

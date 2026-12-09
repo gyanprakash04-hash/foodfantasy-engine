@@ -22,6 +22,13 @@
   "name": "Belgian Waffle",
   "nearby": [
     {
+      "distance_km": 0.35,
+      "locality": "Koramangala",
+      "name": "Pasta Street",
+      "outlet_type": "restaurant",
+      "slug": "pasta-street-koramangala"
+    },
+    {
       "distance_km": 0.5,
       "locality": "Koramangala",
       "name": "Brik Oven",
@@ -34,13 +41,6 @@
       "name": "Alt Pizza",
       "outlet_type": "restaurant",
       "slug": "alt-pizza-koramangala"
-    },
-    {
-      "distance_km": 0.93,
-      "locality": "Koramangala",
-      "name": "Fast Coffee",
-      "outlet_type": "cafe",
-      "slug": "fast-coffee-koramangala"
     }
   ],
   "opening_hours": null,

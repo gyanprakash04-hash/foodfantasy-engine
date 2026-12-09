@@ -24,18 +24,25 @@
   "name": "Stories cafe",
   "nearby": [
     {
+      "distance_km": 0.15,
+      "locality": "Koregaon Park",
+      "name": "Dhaba Shaba Indian Veg Bistro",
+      "outlet_type": "restaurant",
+      "slug": "dhaba-shaba-indian-veg-bistro-koregaon-park"
+    },
+    {
+      "distance_km": 0.43,
+      "locality": "Koregaon Park",
+      "name": "Squisito - The Italian Ristorante",
+      "outlet_type": "restaurant",
+      "slug": "squisito-the-italian-ristorante-koregaon-park"
+    },
+    {
       "distance_km": 0.68,
       "locality": "Koregaon Park",
       "name": "Blue Tokai Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "blue-tokai-coffee-roasters-koregaon-park"
-    },
-    {
-      "distance_km": 1.17,
-      "locality": "Koregaon Park",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-koregaon-park"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4483453597",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.546616,
+  "lng": 77.196718,
+  "locality": "Hauz Khas",
+  "locality_slug": "hauz-khas",
+  "must_try_dishes": [],
+  "name": "Barista",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Hauz Khas",
+      "name": "Cafe Sandoz",
+      "outlet_type": "restaurant",
+      "slug": "cafe-sandoz-hauz-khas"
+    },
+    {
+      "distance_km": 0.46,
+      "locality": "Hauz Khas",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-hauz-khas"
+    },
+    {
+      "distance_km": 0.82,
+      "locality": "Hauz Khas",
+      "name": "Lama Kitchen Himalayan Cook House",
+      "outlet_type": "restaurant",
+      "slug": "lama-kitchen-himalayan-cook-house-hauz-khas"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-09T11:49:54Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "barista-hauz-khas",
+  "source_reference": "https://www.openstreetmap.org/node/4483453597",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-06-11",
+  "website": null
+}

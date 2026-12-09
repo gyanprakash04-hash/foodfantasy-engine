@@ -52,11 +52,11 @@
       "slug": "eating-love-jayanagar"
     },
     {
-      "distance_km": 0.89,
+      "distance_km": 0.44,
       "locality": "Jayanagar",
-      "name": "KAHALE - Filter kaapi bar",
-      "outlet_type": "cafe",
-      "slug": "kahale-filter-kaapi-bar-jayanagar"
+      "name": "Sri Vinayaka Juice",
+      "outlet_type": "fast_food",
+      "slug": "sri-vinayaka-juice-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-23:00",

@@ -1,0 +1,71 @@
+{
+  "address": "57, Park Street 700016",
+  "amenities": {
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Kolkata",
+  "city_slug": "kolkata",
+  "cons": [],
+  "cuisines": [
+    "momos"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-5600097022",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 22.552851,
+  "lng": 88.352857,
+  "locality": "Park Street",
+  "locality_slug": "park-street",
+  "must_try_dishes": [],
+  "name": "Wow! Momo",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Park Street",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-park-street"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Park Street",
+      "name": "Wow! China Diner",
+      "outlet_type": "fast_food",
+      "slug": "wow-china-diner-park-street"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Park Street",
+      "name": "One Step Up",
+      "outlet_type": "restaurant",
+      "slug": "one-step-up-park-street"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": "+91-33-4602-4764",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-09T11:49:54Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "wow-momo-park-street-kolkata",
+  "source_reference": "https://www.openstreetmap.org/node/5600097022",
+  "state": "West Bengal",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-11-09",
+  "website": null
+}

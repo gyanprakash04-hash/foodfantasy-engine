@@ -25,18 +25,25 @@
   "name": "Blue Tokai Coffee Roasters",
   "nearby": [
     {
-      "distance_km": 0.68,
+      "distance_km": 0.29,
       "locality": "Koregaon Park",
-      "name": "Stories cafe",
-      "outlet_type": "cafe",
-      "slug": "stories-cafe-koregaon-park"
+      "name": "Squisito - The Italian Ristorante",
+      "outlet_type": "restaurant",
+      "slug": "squisito-the-italian-ristorante-koregaon-park"
     },
     {
-      "distance_km": 1.05,
+      "distance_km": 0.32,
       "locality": "Koregaon Park",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-koregaon-park"
+      "name": "Prem's",
+      "outlet_type": "restaurant",
+      "slug": "prems-koregaon-park"
+    },
+    {
+      "distance_km": 0.68,
+      "locality": "Koregaon Park",
+      "name": "Dhaba Shaba Indian Veg Bistro",
+      "outlet_type": "restaurant",
+      "slug": "dhaba-shaba-indian-veg-bistro-koregaon-park"
     }
   ],
   "opening_hours": null,

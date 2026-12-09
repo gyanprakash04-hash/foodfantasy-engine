@@ -29,18 +29,18 @@
       "slug": "roll-it-out-park-street"
     },
     {
+      "distance_km": 0.2,
+      "locality": "Park Street",
+      "name": "Wow! Momo",
+      "outlet_type": "fast_food",
+      "slug": "wow-momo-park-street-kolkata"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Park Street",
       "name": "Barista",
       "outlet_type": "cafe",
       "slug": "barista-park-street"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Park Street",
-      "name": "Wow! China Diner",
-      "outlet_type": "fast_food",
-      "slug": "wow-china-diner-park-street"
     }
   ],
   "opening_hours": null,

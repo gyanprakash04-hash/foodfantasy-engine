@@ -22,25 +22,25 @@
   "name": "Ainmane",
   "nearby": [
     {
+      "distance_km": 0.18,
+      "locality": "Indiranagar",
+      "name": "Lucky Chan",
+      "outlet_type": "restaurant",
+      "slug": "lucky-chan-indiranagar"
+    },
+    {
+      "distance_km": 0.24,
+      "locality": "Indiranagar",
+      "name": "Los Cavos",
+      "outlet_type": "restaurant",
+      "slug": "los-cavos-indiranagar"
+    },
+    {
       "distance_km": 0.36,
       "locality": "Indiranagar",
       "name": "Smash Guys",
       "outlet_type": "restaurant",
       "slug": "smash-guys-indiranagar"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "Indiranagar",
-      "name": "The Pizza Bakery",
-      "outlet_type": "restaurant",
-      "slug": "the-pizza-bakery-indiranagar"
-    },
-    {
-      "distance_km": 0.4,
-      "locality": "Indiranagar",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -24,6 +24,13 @@
   "name": "Eat Around the Corner",
   "nearby": [
     {
+      "distance_km": 0.25,
+      "locality": "Bandra West",
+      "name": "The Family Table By Joseph's",
+      "outlet_type": "fast_food",
+      "slug": "the-family-table-by-josephs-bandra-west"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Bandra West",
       "name": "Hakkasan",
@@ -36,13 +43,6 @@
       "name": "Tea Shop",
       "outlet_type": "cafe",
       "slug": "tea-shop-bandra-west"
-    },
-    {
-      "distance_km": 0.39,
-      "locality": "Bandra West",
-      "name": "Vietnom Mumbai",
-      "outlet_type": "restaurant",
-      "slug": "vietnom-mumbai-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

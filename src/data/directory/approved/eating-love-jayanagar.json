@@ -35,18 +35,18 @@
       "slug": "garden-by-su-jayanagar"
     },
     {
+      "distance_km": 0.32,
+      "locality": "Jayanagar",
+      "name": "Sri Vinayaka Juice",
+      "outlet_type": "fast_food",
+      "slug": "sri-vinayaka-juice-jayanagar"
+    },
+    {
       "distance_km": 0.35,
       "locality": "Jayanagar",
       "name": "Mojo Pizza",
       "outlet_type": "fast_food",
       "slug": "mojo-pizza-jayanagar"
-    },
-    {
-      "distance_km": 0.58,
-      "locality": "Jayanagar",
-      "name": "KAHALE - Filter kaapi bar",
-      "outlet_type": "cafe",
-      "slug": "kahale-filter-kaapi-bar-jayanagar"
     }
   ],
   "opening_hours": null,

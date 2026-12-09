@@ -1,0 +1,72 @@
+{
+  "address": "A",
+  "amenities": {
+    "diet_vegan": "yes",
+    "diet_vegetarian": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "chicken"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2327524039",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.633115,
+  "lng": 77.217978,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "KFC",
+  "nearby": [
+    {
+      "distance_km": 0.11,
+      "locality": "Connaught Place",
+      "name": "Si Nonna's",
+      "outlet_type": "restaurant",
+      "slug": "si-nonnas-connaught-place"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Connaught Place",
+      "name": "Burger Singh",
+      "outlet_type": "fast_food",
+      "slug": "burger-singh-connaught-place"
+    },
+    {
+      "distance_km": 0.2,
+      "locality": "Connaught Place",
+      "name": "Saravana Bhavan",
+      "outlet_type": "fast_food",
+      "slug": "saravana-bhavan-connaught-place"
+    }
+  ],
+  "opening_hours": "Mo-Su 11:00-23:00",
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-09T11:49:54Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "kfc-connaught-place",
+  "source_reference": "https://www.openstreetmap.org/node/2327524039",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-07-03",
+  "website": null
+}

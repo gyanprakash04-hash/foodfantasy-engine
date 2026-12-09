@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "chicken"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4502144089",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.629731,
+  "lng": 77.220137,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "KFC",
+  "nearby": [
+    {
+      "distance_km": 0.07,
+      "locality": "Connaught Place",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-connaught-place-new-delhi"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Connaught Place",
+      "name": "Nando's",
+      "outlet_type": "restaurant",
+      "slug": "nandos-connaught-place"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Connaught Place",
+      "name": "The Art House Cafe",
+      "outlet_type": "restaurant",
+      "slug": "the-art-house-cafe-connaught-place"
+    }
+  ],
+  "opening_hours": "Mo-Su 09:00-12:00",
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-09T11:49:54Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "kfc-connaught-place-new-delhi",
+  "source_reference": "https://www.openstreetmap.org/node/4502144089",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-08-09",
+  "website": null
+}

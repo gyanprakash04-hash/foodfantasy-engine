@@ -32,18 +32,18 @@
       "slug": "third-wave-coffee-roasters-hsr-layout"
     },
     {
+      "distance_km": 0.58,
+      "locality": "HSR Layout",
+      "name": "California Burrito",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-hsr-layout"
+    },
+    {
       "distance_km": 0.62,
       "locality": "HSR Layout",
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-hsr-layout"
-    },
-    {
-      "distance_km": 0.68,
-      "locality": "HSR Layout",
-      "name": "Si Nonna's",
-      "outlet_type": "restaurant",
-      "slug": "si-nonnas-hsr-layout"
     }
   ],
   "opening_hours": "Mo-Su 07:30-23:00",
