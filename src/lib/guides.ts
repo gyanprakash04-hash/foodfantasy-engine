@@ -28,9 +28,9 @@ export const GUIDES: Guide[] = [
   {
     slug: 'roti-vs-rice-calories',
     title: 'Roti vs Rice: Exact Calorie and Macro Breakdown by Weight',
-    description: 'Chapati, paratha, naan and cooked white, brown and parboiled rice compared per 100 g and per equal-calorie portion, using USDA FoodData Central values.',
+    description: 'Chapati, paratha, naan, puri and cooked white, brown and parboiled rice compared per 100 g and per equal-calorie portion, using USDA FoodData Central values.',
     published: '2026-12-02',
-    updated: '2026-12-02',
+    updated: '2026-12-10',
   },
   {
     slug: 'mcdonalds-india-menu-calories',
@@ -168,6 +168,30 @@ export const GUIDES: Guide[] = [
     description: "Every pan pizza on Pizza Hut India's nutrition booklet in personal, medium and large, per pizza and per slice, plus garlic breads, fries, pastas and wings.",
     published: '2026-12-02',
     updated: '2026-12-02',
+    minWords: 1200,
+  },
+  {
+    slug: 'subway-india-menu-calories',
+    title: 'Subway India Menu Calories: Lowest-Calorie Subs, Salads & Wraps Ranked',
+    description: "Every 6-inch sub, salad, wrap, rice bowl and bread on Subway India's August 2026 nutrition chart, ranked by calories, with protein, fat and sodium per serving.",
+    published: '2026-12-10',
+    updated: '2026-12-10',
+    minWords: 1200,
+  },
+  {
+    slug: 'indian-tea-and-coffee-calories',
+    title: 'Indian Tea & Coffee Calories: Chai with Milk & Sugar vs Black Coffee',
+    description: 'How many calories milk and sugar add to a cup of chai or coffee, built from verified milk and sugar data, plus café cold coffee, cappuccino and plant-milk swaps.',
+    published: '2026-12-10',
+    updated: '2026-12-10',
+    minWords: 1200,
+  },
+  {
+    slug: 'fast-food-burger-vs-sub-calories-india',
+    title: "Burger or Sub? McDonald's, KFC & Subway India Calories Compared",
+    description: "Veg and chicken burgers from McDonald's India and KFC India against Subway India's 6-inch subs: calories, protein per calorie, sodium and weight, from each chain's own chart.",
+    published: '2026-12-10',
+    updated: '2026-12-10',
     minWords: 1200,
   },
 ];

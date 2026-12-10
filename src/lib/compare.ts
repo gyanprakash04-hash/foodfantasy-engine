@@ -220,6 +220,29 @@ export const EXTRA_PAIRS: Array<[string, string]> = [
   ['peach-raw-usda', 'mango-raw-usda'],
   ['jujube-raw-usda', 'dates-medjool-usda'],
   ['sugar-apple-sitaphal-raw-usda', 'mango-raw-usda'],
+  // Subway India (official chart, Aug 2026): subs against the nearest McDonald's / KFC burger,
+  // wraps and rice bowls against their counterparts, and the sub-or-salad swap for one filling.
+  ['subway-india-veggie-delight-sub-6-inch', 'mcdonalds-india-mcveggie-burger'],
+  ['subway-india-aloo-patty-sub-6-inch', 'mcdonalds-india-mcaloo-tikki-burger'],
+  ['subway-india-paneer-tikka-sub-6-inch', 'mcdonalds-india-mcspicy-paneer-burger'],
+  ['subway-india-paneer-tikka-sub-6-inch', 'kfc-india-paneer-zinger'],
+  ['subway-india-roast-chicken-sub-6-inch', 'mcdonalds-india-mcchicken-burger'],
+  ['subway-india-tandoori-chicken-sub-6-inch', 'kfc-india-classic-zinger-burger'],
+  ['subway-india-chicken-teriyaki-sub-6-inch', 'mcdonalds-india-mcspicy-chicken-burger'],
+  ['subway-india-double-egg-n-cheese-omelette-sub-6-inch', 'mcdonalds-india-mcegg-burger'],
+  ['subway-india-paneer-tikka-wrap', 'mcdonalds-india-spicy-paneer-wrap'],
+  ['subway-india-tandoori-chicken-wrap', 'mcdonalds-india-spicy-chicken-wrap'],
+  ['subway-india-veggie-delight-wrap', 'kfc-india-veg-roll'],
+  ['subway-india-roast-chicken-strips-wrap', 'kfc-india-chicken-roll'],
+  ['subway-india-veggie-delight-rice-bowl', 'kfc-india-veg-rice-bowl'],
+  ['subway-india-tandoori-chicken-rice-bowl', 'kfc-india-smoky-chicken-rice-bowl'],
+  ['subway-india-classic-aloo-tikki-hashbrown', 'mcdonalds-india-hash-brown'],
+  ['subway-india-veggie-delight-sub-6-inch', 'subway-india-veggie-delight-salad'],
+  ['subway-india-paneer-tikka-sub-6-inch', 'subway-india-paneer-tikka-salad'],
+  ['subway-india-roast-chicken-sub-6-inch', 'subway-india-roast-chicken-salad'],
+  ['subway-india-tandoori-chicken-sub-6-inch', 'subway-india-tandoori-chicken-salad'],
+  ['subway-india-chicken-teriyaki-sub-6-inch', 'subway-india-chicken-teriyaki-salad'],
+  ['subway-india-multigrain-bread', 'subway-india-white-italian-bread'],
 ];
 
 const TYPES = ['hot cake', 'burger', 'wrap', 'fries', 'nuggets', 'wings', 'fried chicken', 'mcflurry', 'sundae', 'soft serve', 'shake', 'cake', 'sauce', 'dip', 'biscuit', 'chips', 'namkeen', 'milk chocolate', 'milk cheese', 'milk', 'chocolate',
@@ -227,8 +250,20 @@ const TYPES = ['hot cake', 'burger', 'wrap', 'fries', 'nuggets', 'wings', 'fried
   'noodles', 'muesli', 'corn flakes', 'chocos', 'granola', 'pazzta', 'cheese', 'rice bowl', 'roll', 'mayo', 'strips', 'krisper',
   // Batch 7 (Aashirvaad + MTR). Appended so earlier items keep their type.
   'atta', 'dal', 'paratha', 'naan', 'rice', 'vermicelli', 'rava', 'paneer'];
+// Subway India names carry their menu type at the end ("… Sub (6-inch)", "… Salad", "… Wrap").
+const SUBWAY_TYPES: Array<[RegExp, string]> = [
+  [/\(plain\)$|bread$/, 'bread'],
+  [/mexican rice$/, 'rice'],
+  [/\bsub\b/, 'sub'],
+  [/salad$/, 'salad'],
+  [/wrap$/, 'wrap'],
+  [/rice bowl$/, 'rice bowl'],
+  [/cookie/, 'cookie'],
+  [/cappuccino|coffee|smoothie/, 'drink'],
+];
 const itemType = (p: Product) => {
   const name = p.productName.toLowerCase();
+  if (p.brand === 'Subway India') return SUBWAY_TYPES.find(([re]) => re.test(name))?.[1] ?? 'side';
   return TYPES.find((t) => name.includes(t)) ?? null;
 };
 
@@ -257,7 +292,7 @@ export function getComparePairs(): Pair[] {
     const k = `${a.slug}|${b.slug}`;
     if (a.slug === b.slug || keys.has(k) || !isMeaningfulPair(a, b)) return;
     // Sized items (Regular/Medium/Small/Large) are only compared like-for-like.
-    const size = (p: Product) => p.productName.match(/\((Small|Regular|Medium|Large)\)$/)?.[1];
+    const size = (p: Product) => p.productName.match(/\((Small|Regular|Medium|Large|\d+-inch)\)$/)?.[1];
     if (size(a) && size(b) && size(a) !== size(b)) return;
     keys.add(k);
     // Shorter URL when both items share a brand prefix.

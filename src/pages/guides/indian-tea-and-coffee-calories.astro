@@ -1,0 +1,200 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k, guidePath, type Food } from '../../lib/guides';
+import { toolPath } from '../../lib/tools';
+
+const chai = food('tea-with-milk-and-sugar-usda');
+const blackTea = food('black-tea-brewed-no-milk-usda');
+const greenTea = food('green-tea-brewed-usda');
+const blackCoffee = food('black-coffee-brewed-usda');
+const milkyCoffee = food('coffee-with-milk-and-sugar-cafe-con-leche-usda');
+const cocoa = food('hot-chocolate-cocoa-usda');
+const wholeMilk = food('whole-milk-3-25-percent-fat-usda');
+const lowFatMilk = food('milk-reduced-fat-2-percent-usda');
+const soyMilk = food('soy-milk-unfortified-usda');
+const almondMilk = food('almond-milk-unsweetened-usda');
+const sugar = food('sugar-granulated-usda');
+const honey = food('honey-usda');
+const swCappuccino = food('subway-india-cappuccino');
+const swColdCoffee = food('subway-india-classic-cold-coffee');
+
+const serve = (f: Food) => f.at(f.servingG);
+type Build = { label: string; milk: Food; milkG: number; sugarG: number };
+// A cup brewed at home: the tea or coffee itself adds almost nothing (see the black tea row), so
+// the total is the milk plus the sugar, each from its own verified record.
+const build = (b: Build) => {
+  const m = b.milk.at(b.milkG), s = sugar.at(b.sugarG), base = blackTea.at(blackTea.servingG);
+  return { kcal: m.kcal + s.kcal + base.kcal, sugars: (m.sugars ?? 0) + (s.sugars ?? 0), protein: m.protein, fat: m.fat };
+};
+const builds: Build[] = [
+  { label: 'Strong chai: 50 g whole milk, no sugar', milk: wholeMilk, milkG: 50, sugarG: 0 },
+  { label: '50 g whole milk + 5 g sugar', milk: wholeMilk, milkG: 50, sugarG: 5 },
+  { label: '50 g whole milk + 10 g sugar', milk: wholeMilk, milkG: 50, sugarG: 10 },
+  { label: '100 g whole milk + 10 g sugar', milk: wholeMilk, milkG: 100, sugarG: 10 },
+  { label: '100 g reduced-fat (2%) milk + 10 g sugar', milk: lowFatMilk, milkG: 100, sugarG: 10 },
+  { label: '150 g whole milk + 15 g sugar (milky, sweet)', milk: wholeMilk, milkG: 150, sugarG: 15 },
+];
+const rows = builds.map((b) => ({ ...b, v: build(b) }));
+const plain = rows[0].v, sweetest = rows[rows.length - 1].v;
+const fiveSugar = sugar.at(5);
+const chaiCup = serve(chai);
+const glass = chai.at(80), mug = chai.at(chai.servingG);
+const threeCups = (kcal: number) => kcal * 3;
+const swaps = [wholeMilk, lowFatMilk, soyMilk, almondMilk].map((m) => ({ m, v: m.at(100) }));
+
+const claim = (ok: boolean, what: string) => { if (!ok) throw new Error(`tea/coffee guide: claim no longer true: ${what}`); };
+claim(serve(blackTea).kcal < 5 && serve(blackCoffee).kcal < 5 && serve(greenTea).kcal < 5, 'plain tea and coffee are under 5 kcal a cup');
+claim(serve(swColdCoffee).kcal > 2 * serve(swCappuccino).kcal, 'cold coffee is more than twice a cappuccino');
+claim(almondMilk.at(100).kcal < soyMilk.at(100).kcal && soyMilk.at(100).protein > almondMilk.at(100).protein * 4, 'almond milk lighter, soy far more protein');
+---
+<GuideLayout
+  slug="indian-tea-and-coffee-calories"
+  sources={[
+    { label: 'U.S. Department of Agriculture, FoodData Central: Tea, hot, with milk and sugar; Tea, brewed; Green tea, brewed; Coffee, brewed; Coffee with milk and sugar (café con leche); Hot chocolate / cocoa (Survey FNDDS 2021-2023).', url: chai.p.sourceUrl },
+    { label: 'U.S. Department of Agriculture, FoodData Central SR Legacy: Milk, whole 3.25%; Milk, reduced fat 2%; Soymilk, unfortified; Almond milk, unsweetened; Sugars, granulated; Honey.', url: wholeMilk.p.sourceUrl },
+    { label: 'Subway India, Nutritional & Allergen Information (August 2026): Cappuccino and Classic Cold Coffee.', url: swCappuccino.p.sourceUrl },
+  ]}
+>
+  <p>
+    Most of us never count the chai. It arrives in a small glass at work, a cup at home after lunch, another with
+    biscuits in the evening, and it feels too small to matter. Taken one cup at a time it usually is small. Taken three
+    or four times a day, with milk and two spoons of sugar each time, it becomes one of the steadiest sources of sugar in
+    an ordinary Indian diet.
+  </p>
+  <p>
+    The good news is that the tea leaves and the coffee are not the problem. A cup of plain brewed black tea is
+    {' '}{g1(serve(blackTea).kcal)} kcal, green tea {g1(serve(greenTea).kcal)} kcal and black coffee
+    {' '}{g1(serve(blackCoffee).kcal)} kcal, according to USDA FoodData Central. Every calorie in your cup comes from what
+    you add to it: milk and sugar, and occasionally cream or chocolate. That makes this one of the easiest things in the
+    kitchen to adjust, because you can see exactly where the numbers come from.
+  </p>
+
+  <h2>A standard cup of chai with milk and sugar</h2>
+  <p>
+    USDA's survey database has a ready-made entry for hot tea with milk and sugar. For a {k(chai.servingG)} g cup it
+    lists {k(chaiCup.kcal)} kcal, {g1(chaiCup.sugars)} g of sugars, {g1(chaiCup.protein)} g of protein and
+    {' '}{g1(chaiCup.fat)} g of fat. That is a large mug by Indian standards, closer to a full coffee mug than a cutting
+    chai glass, so halve it in your head for a small office cup.
+  </p>
+  <p>
+    The trouble with a ready-made figure is that nobody's chai is standard. Some homes boil tea in almost all milk,
+    others add a splash; some add one spoon of sugar, others three. So below we built the cup from its parts instead,
+    using the verified records for milk and sugar. Weights are in grams because that is how the source data is given. A
+    kitchen scale and one measured cup will tell you how much your usual pour and your usual spoon weigh.
+  </p>
+
+  <h2>Build your own cup: what the milk and sugar add</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Cup (tea brewed in water, then)</th><th class="num">kcal</th><th class="num">Sugars</th><th class="num">Protein</th><th class="num">Fat</th></tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr><td>{r.label}</td><td class="num">{k(r.v.kcal)}</td><td class="num">{g1(r.v.sugars)} g</td><td class="num">{g1(r.v.protein)} g</td><td class="num">{g1(r.v.fat)} g</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">
+    Sum of <a href={wholeMilk.url}>whole milk</a> or <a href={lowFatMilk.url}>reduced-fat milk</a>,
+    {' '}<a href={sugar.url}>granulated sugar</a> and a cup of <a href={blackTea.url}>brewed black tea</a>, each per
+    USDA FoodData Central. Sugars include the milk's own lactose.
+  </p>
+  <p>
+    Two things stand out. First, the gap between the lightest and the heaviest cup is large: {k(plain.kcal)} kcal for a
+    strong, unsweetened chai with a little milk against {k(sweetest.kcal)} kcal for a milky, sweet one. Second, sugar
+    moves the number faster than milk. Every 5 g of sugar you stir in adds {k(fiveSugar.kcal)} kcal and
+    {' '}{g1(fiveSugar.sugars)} g of sugar, and it brings nothing else with it. Milk at least adds protein and calcium.
+  </p>
+  <p>
+    If you drink three cups a day like the "100 g whole milk + 10 g sugar" row, that is about
+    {' '}{k(threeCups(rows[3].v.kcal))} kcal and {k(rows[3].v.sugars * 3)} g of sugars from tea alone, before a single
+    biscuit. Cutting the sugar in each of those cups from 10 g to 5 g saves around {k(threeCups(sugar.at(5).kcal))} kcal
+    a day. Over a month that is a meaningful change, and most people stop noticing the difference in taste within a
+    couple of weeks.
+  </p>
+
+  <h2>Cup size matters as much as the recipe</h2>
+  <p>
+    The size of the glass changes the answer as much as what goes into it. Scaling the same USDA milk-and-sugar tea to
+    an 80 g serving, about the size of a small cutting chai glass, gives {k(glass.kcal)} kcal and
+    {' '}{g1(glass.sugars)} g of sugars. The full {k(chai.servingG)} g mug is {k(mug.kcal)} kcal. A roadside cutting
+    chai is often sweeter and more concentrated than this average recipe, so treat the small-glass figure as a floor.
+    Office vending machines are a separate case: many use a premix powder that already contains sugar and milk solids,
+    and the only reliable number is the one on the premix pack.
+  </p>
+
+  <h2>Coffee: filter, instant and café drinks</h2>
+  <p>
+    Coffee follows the same rule. Black, it is close to zero. USDA's entry for coffee with milk and sugar, the café con
+    leche style that is close to a homemade milky coffee, is {k(serve(milkyCoffee).kcal)} kcal for a
+    {' '}{k(milkyCoffee.servingG)} g cup, with {g1(serve(milkyCoffee).sugars)} g of sugars. South Indian filter coffee is
+    usually made with a lot of hot milk and sugar, so treat it like the milky rows in the chai table above: the decoction
+    adds very little and the milk and sugar add the rest.
+  </p>
+  <p>
+    Café drinks are where the numbers jump, mainly because of size, sweet syrups and cream. Subway India is one of the
+    few chains here that publishes gram weights for its drinks. Its <a href={swCappuccino.url}>Cappuccino</a> is
+    {' '}{k(serve(swCappuccino).kcal)} kcal for {k(swCappuccino.servingG)} g, with no added sugar on the chart. Its
+    {' '}<a href={swColdCoffee.url}>Classic Cold Coffee</a>, the same {k(swColdCoffee.servingG)} g, is
+    {' '}{k(serve(swColdCoffee).kcal)} kcal with {g1(serve(swColdCoffee).sugars)} g of sugars, which is more than
+    twice the cappuccino. Cold coffee in most cafés is a sweetened milkshake with coffee in it, and it is worth
+    counting as a snack rather than a drink.
+  </p>
+  <p>
+    Hot chocolate sits higher still. USDA lists a {k(cocoa.servingG)} g cup of cocoa made with milk at
+    {' '}{k(serve(cocoa).kcal)} kcal and {g1(serve(cocoa).sugars)} g of sugars.
+  </p>
+
+  <h2>Changing the milk</h2>
+  <p>
+    Swapping the milk is the other lever, and it trades calories against protein. Per 100 g:
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Milk (per 100 g)</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fat</th><th class="num">Sugars</th></tr></thead>
+      <tbody>
+        {swaps.map(({ m, v }) => (
+          <tr><td><a href={m.url}>{m.name}</a></td><td class="num">{k(v.kcal)}</td><td class="num">{g1(v.protein)} g</td><td class="num">{g1(v.fat)} g</td><td class="num">{g1(v.sugars)} g</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Reduced-fat milk takes a little off the calories and keeps nearly all the protein. Unsweetened almond milk is by far
+    the lightest, but it carries very little protein, so a cup made with it is closer to black tea than to chai in what it
+    gives you. Unsweetened soy milk lands close to dairy on both counts. Whichever you pick, check the label for added
+    sugar: sweetened plant milks can undo the saving before you reach for the sugar bowl. Our guide to
+    {' '}<a href={guidePath('how-to-read-indian-nutrition-labels-fssai')}>reading Indian nutrition labels</a> explains
+    where that shows up on the pack.
+  </p>
+
+  <h2>Is honey or jaggery a better sweetener?</h2>
+  <p>
+    Per gram, honey is slightly lower in calories than white sugar: {k(honey.at(5).kcal)} kcal for 5 g of honey against
+    {' '}{k(sugar.at(5).kcal)} kcal for 5 g of sugar, because honey contains some water. But a spoon of honey is heavier
+    than a spoon of sugar, and honey is still almost entirely sugar, so swapping one spoon for another does not cut much.
+    We do not yet have a verified record for jaggery, so we are not giving it a number here; like honey, it is a sugar,
+    and the amount you use matters more than which one it is.
+  </p>
+
+  <h2>Practical ways to keep tea and coffee light</h2>
+  <ul>
+    <li>Brew stronger and add less milk. Flavour comes from the tea or coffee, not the milk.</li>
+    <li>Cut the sugar in steps: from two spoons to one and a half for a week, then one.</li>
+    <li>Use reduced-fat milk if you drink several cups a day; you keep almost all the protein.</li>
+    <li>Count café cold coffees, frappés and hot chocolates as snacks. A cappuccino without syrup is the lighter café order.</li>
+    <li>Watch what comes with the tea. Two biscuits can match the cup; our <a href={guidePath('low-calorie-indian-snacks-under-200-kcal')}>snacks under 200 kcal guide</a> has lighter pairings.</li>
+  </ul>
+  <p>
+    If you want to see how your tea and coffee fit into a whole day, the
+    {' '}<a href={toolPath('indian-meal-calorie-calculator')}>Indian meal calorie calculator</a> lets you add them to
+    your meals.
+  </p>
+
+  <h2>About this data</h2>
+  <p>
+    The tea, coffee, milk and sweetener figures are USDA FoodData Central values; Indian milk varies by type (full-cream,
+    toned, double-toned), so use the label on your own packet when you can. The café drinks are Subway India's own
+    published figures. We do not give caffeine numbers, because none of our verified records include them.
+  </p>
+</GuideLayout>

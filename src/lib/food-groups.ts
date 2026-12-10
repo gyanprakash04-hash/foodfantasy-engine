@@ -82,10 +82,15 @@ const RULES: Rule[] = [
 
 // QSR items across chains meet their real counterpart: a KFC Krisper or Zinger is a burger, a
 // KFC roll is a wrap, Popcorn Chicken meets McNuggets.
+// Burgers and Subway subs are both handheld sandwich mains, so they may meet across chains;
+// a Subway sub and the salad with the same filling are the menu's own swap.
 const QSR_RULES: Rule[] = [
   [w('rice-bowl'), ['qsr:rice-bowl']],
-  [w('burger|krisper|zinger'), ['qsr:burger']],
+  [w('burger|krisper|zinger'), ['qsr:burger', 'qsr:sandwich']],
   [w('wrap|roll'), ['qsr:wrap']],
+  [w('sub'), ['qsr:sub', 'qsr:sandwich', 'qsr:sub-or-salad']],
+  [w('salad'), ['qsr:salad', 'qsr:sub-or-salad']],
+  [w('hash-brown|hashbrown'), ['qsr:hash-brown']],
   [w('nuggets|mcnuggets|popcorn-chicken|strips'), ['qsr:chicken-bites']],
   [w('fried-chicken|hot-and-crispy-chicken|wings'), ['qsr:fried-chicken']],
 ];

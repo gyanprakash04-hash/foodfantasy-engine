@@ -7,6 +7,9 @@ const roti = food('chapati-roti-plain-commercial-usda');
 const rotiWW = food('chapati-roti-whole-wheat-frozen-usda');
 const paratha = food('paratha-whole-wheat-frozen-usda');
 const naan = food('naan-whole-wheat-refrigerated-usda');
+const puri = food('puri-usda');
+const onePuri = puri.at(puri.servingG);
+const rotiSameKcal = roti.gramsFor(onePuri.kcal);
 const white = food('white-rice-long-grain-cooked-usda');
 const brown = food('brown-rice-long-grain-cooked-usda');
 const parb = food('parboiled-rice-long-grain-cooked-usda');
@@ -103,6 +106,16 @@ const yieldWhite = rawRice.kcal / white.kcal; // how much heavier rice gets on c
     fat in the plain chapati. That gap is the layered fat folded into the dough. Naan sits close to chapati in calories
     at {k(naan.kcal)} kcal, but it is the saltiest of the four breads at {k(naan.sodium!)} mg of sodium per
     100 g. Restaurant naans are usually much bigger than a home roti, so weigh or estimate the whole piece.
+  </p>
+
+  <h2>Where puri fits</h2>
+  <p>
+    Puri is the bread that changes the picture most, because it is deep-fried rather than cooked on a dry tawa. USDA's
+    entry for puri lists {k(puri.kcal)} kcal and {g1(puri.fat)} g of fat per 100 g, more fat than the paratha and over
+    three times the plain chapati's. One {k(puri.servingG)} g puri works out to {k(onePuri.kcal)} kcal, which is the
+    same energy as about {k(rotiSameKcal)} g of plain chapati. Puris are small, so the count adds up quickly: four
+    puris with a bowl of aloo sabzi is a heavier plate than most people would guess from the size of each one. Puri also
+    has a <a href={puri.url}>page of its own</a> with the full nutrient panel.
   </p>
 
   <h2>The ghee question</h2>
