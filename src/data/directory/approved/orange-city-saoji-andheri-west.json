@@ -18,21 +18,21 @@
   "is_pure_veg": false,
   "lat": 19.116209,
   "lng": 72.829217,
-  "locality": "Andheri West",
-  "locality_slug": "andheri-west",
+  "locality": "Juhu",
+  "locality_slug": "juhu",
   "must_try_dishes": [],
   "name": "Orange City Saoji",
   "nearby": [
     {
       "distance_km": 0.27,
-      "locality": "Andheri West",
+      "locality": "Juhu",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-andheri-west-mumbai"
     },
     {
       "distance_km": 0.52,
-      "locality": "Andheri West",
+      "locality": "Juhu",
       "name": "Dakshinayan",
       "outlet_type": "restaurant",
       "slug": "dakshinayan-andheri-west"
@@ -53,7 +53,7 @@
   "published_at": "2026-12-06T07:57:53Z",
   "rating": null,
   "rating_source": "none",
-  "retrieved_at": "2026-12-02",
+  "retrieved_at": "2026-12-10",
   "review_count": 0,
   "slug": "orange-city-saoji-andheri-west",
   "source_reference": "https://www.openstreetmap.org/node/11383288463",
