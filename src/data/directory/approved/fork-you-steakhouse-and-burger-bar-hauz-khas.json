@@ -24,6 +24,13 @@
   "name": "Burger Bar",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Hauz Khas",
+      "name": "Mr K Korean Ramyun",
+      "outlet_type": "fast_food",
+      "slug": "mr-k-korean-ramyun-hauz-khas"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Hauz Khas",
       "name": "Lama Kitchen Himalayan Cook House",
@@ -31,18 +38,11 @@
       "slug": "lama-kitchen-himalayan-cook-house-hauz-khas"
     },
     {
-      "distance_km": 0.79,
+      "distance_km": 0.65,
       "locality": "Hauz Khas",
-      "name": "Kidang",
-      "outlet_type": "restaurant",
-      "slug": "kidang-hauz-khas"
-    },
-    {
-      "distance_km": 0.8,
-      "locality": "Hauz Khas",
-      "name": "Chak-Khum",
-      "outlet_type": "restaurant",
-      "slug": "chak-khum-hauz-khas"
+      "name": "Cafe Doma",
+      "outlet_type": "cafe",
+      "slug": "cafe-doma-hauz-khas"
     }
   ],
   "opening_hours": null,

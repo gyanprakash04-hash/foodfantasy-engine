@@ -24,25 +24,25 @@
   "name": "Southy",
   "nearby": [
     {
-      "distance_km": 1.26,
+      "distance_km": 0.43,
       "locality": "Saket",
-      "name": "Carl's Jr.",
+      "name": "Bikaner Sweets",
       "outlet_type": "fast_food",
-      "slug": "carls-jr-saket"
+      "slug": "bikaner-sweets-saket"
     },
     {
-      "distance_km": 1.3,
+      "distance_km": 1.03,
       "locality": "Saket",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-saket"
+      "name": "Mahabelly",
+      "outlet_type": "restaurant",
+      "slug": "mahabelly-saket"
     },
     {
-      "distance_km": 1.3,
+      "distance_km": 1.24,
       "locality": "Saket",
-      "name": "Tim Hortons",
-      "outlet_type": "cafe",
-      "slug": "tim-hortons-saket"
+      "name": "Gulati Spice Market",
+      "outlet_type": "restaurant",
+      "slug": "gulati-spice-market-saket"
     }
   ],
   "opening_hours": null,

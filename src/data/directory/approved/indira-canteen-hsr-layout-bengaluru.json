@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-14211195556",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.904999,
+  "lng": 77.642448,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Indira Canteen",
+  "nearby": [
+    {
+      "distance_km": 0.64,
+      "locality": "HSR Layout",
+      "name": "Mara Coffee & Roasters",
+      "outlet_type": "cafe",
+      "slug": "mara-coffee-and-roasters-hsr-layout"
+    },
+    {
+      "distance_km": 0.69,
+      "locality": "HSR Layout",
+      "name": "Coffee Makers",
+      "outlet_type": "cafe",
+      "slug": "coffee-makers-hsr-layout"
+    },
+    {
+      "distance_km": 0.74,
+      "locality": "HSR Layout",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "indira-canteen-hsr-layout-bengaluru",
+  "source_reference": "https://www.openstreetmap.org/node/14211195556",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-09-24",
+  "website": null
+}

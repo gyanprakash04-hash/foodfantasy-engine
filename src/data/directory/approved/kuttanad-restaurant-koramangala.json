@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12164866909",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.937036,
+  "lng": 77.619649,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Kuttanad Restaurant",
+  "nearby": [
+    {
+      "distance_km": 0.11,
+      "locality": "Koramangala",
+      "name": "Chung wah",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-koramangala"
+    },
+    {
+      "distance_km": 0.24,
+      "locality": "Koramangala",
+      "name": "Thar - Rajasthani Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "thar-rajasthani-restaurant-koramangala"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "Koramangala",
+      "name": "Amritsari",
+      "outlet_type": "restaurant",
+      "slug": "amritsari-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "kuttanad-restaurant-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/12164866909",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-09-09",
+  "website": null
+}

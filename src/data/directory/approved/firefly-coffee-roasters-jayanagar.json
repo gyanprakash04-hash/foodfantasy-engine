@@ -24,6 +24,13 @@
   "name": "Firefly Coffee Roasters",
   "nearby": [
     {
+      "distance_km": 0.1,
+      "locality": "Jayanagar",
+      "name": "Eshanya",
+      "outlet_type": "restaurant",
+      "slug": "eshanya-jayanagar"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Jayanagar",
       "name": "Toffee & Talk",
@@ -36,13 +43,6 @@
       "name": "Bramha Cafe",
       "outlet_type": "fast_food",
       "slug": "bramha-cafe-jayanagar"
-    },
-    {
-      "distance_km": 0.44,
-      "locality": "Jayanagar",
-      "name": "Katte Kulture",
-      "outlet_type": "cafe",
-      "slug": "katte-kulture-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 09:00-21:00",

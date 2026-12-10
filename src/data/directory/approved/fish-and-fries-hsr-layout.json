@@ -26,6 +26,13 @@
   "name": "Fish & Fries",
   "nearby": [
     {
+      "distance_km": 0.43,
+      "locality": "HSR Layout",
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-hsr-layout"
+    },
+    {
       "distance_km": 0.44,
       "locality": "HSR Layout",
       "name": "Mara Coffee & Roasters",
@@ -38,13 +45,6 @@
       "name": "HSR Fresh Cane Juice",
       "outlet_type": "fast_food",
       "slug": "hsr-fresh-cane-juice-hsr-layout"
-    },
-    {
-      "distance_km": 0.51,
-      "locality": "HSR Layout",
-      "name": "Just momo",
-      "outlet_type": "restaurant",
-      "slug": "just-momo-hsr-layout"
     }
   ],
   "opening_hours": "12:00-22:35",

@@ -23,6 +23,13 @@
   "name": "The Tower Of Pizza",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Koramangala",
+      "name": "The Filter Coffee",
+      "outlet_type": "restaurant",
+      "slug": "the-filter-coffee-koramangala"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Koramangala",
       "name": "Fast Coffee",
@@ -35,13 +42,6 @@
       "name": "Just Loaf",
       "outlet_type": "restaurant",
       "slug": "just-loaf-koramangala"
-    },
-    {
-      "distance_km": 0.32,
-      "locality": "Koramangala",
-      "name": "The Hole In The Wall Cafe",
-      "outlet_type": "cafe",
-      "slug": "the-hole-in-the-wall-cafe-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:30-03:30",

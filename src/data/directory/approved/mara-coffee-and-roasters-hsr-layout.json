@@ -36,11 +36,11 @@
       "slug": "just-momo-hsr-layout"
     },
     {
-      "distance_km": 0.5,
+      "distance_km": 0.49,
       "locality": "HSR Layout",
-      "name": "HSR Fresh Cane Juice",
-      "outlet_type": "fast_food",
-      "slug": "hsr-fresh-cane-juice-hsr-layout"
+      "name": "Coffee Makers",
+      "outlet_type": "cafe",
+      "slug": "coffee-makers-hsr-layout"
     }
   ],
   "opening_hours": null,

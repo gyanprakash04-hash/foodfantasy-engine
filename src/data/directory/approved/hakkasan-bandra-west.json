@@ -22,6 +22,13 @@
   "name": "Hakkasan",
   "nearby": [
     {
+      "distance_km": 0.16,
+      "locality": "Bandra West",
+      "name": "GOH JIA TING",
+      "outlet_type": "restaurant",
+      "slug": "goh-jia-ting-bandra-west"
+    },
+    {
       "distance_km": 0.26,
       "locality": "Bandra West",
       "name": "Kuuraku",
@@ -34,13 +41,6 @@
       "name": "Seasee",
       "outlet_type": "restaurant",
       "slug": "seasee-bandra-west"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Bandra West",
-      "name": "Eat Around the Corner",
-      "outlet_type": "fast_food",
-      "slug": "eat-around-the-corner-bandra-west"
     }
   ],
   "opening_hours": null,

@@ -39,11 +39,11 @@
       "slug": "nagashree-juice-hsr-layout"
     },
     {
-      "distance_km": 0.5,
+      "distance_km": 0.41,
       "locality": "HSR Layout",
-      "name": "HSR Fresh Cane Juice",
-      "outlet_type": "fast_food",
-      "slug": "hsr-fresh-cane-juice-hsr-layout"
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-hsr-layout"
     }
   ],
   "opening_hours": null,

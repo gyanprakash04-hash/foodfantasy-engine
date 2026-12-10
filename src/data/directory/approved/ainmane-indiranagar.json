@@ -29,18 +29,18 @@
       "slug": "lucky-chan-indiranagar"
     },
     {
+      "distance_km": 0.21,
+      "locality": "Indiranagar",
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-indiranagar"
+    },
+    {
       "distance_km": 0.24,
       "locality": "Indiranagar",
       "name": "Los Cavos",
       "outlet_type": "restaurant",
       "slug": "los-cavos-indiranagar"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "Indiranagar",
-      "name": "Smash Guys",
-      "outlet_type": "restaurant",
-      "slug": "smash-guys-indiranagar"
     }
   ],
   "opening_hours": null,

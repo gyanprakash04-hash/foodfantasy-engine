@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13415110878",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.920451,
+  "lng": 77.638292,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Indira Canteen",
+  "nearby": [
+    {
+      "distance_km": 0.59,
+      "locality": "HSR Layout",
+      "name": "Cinnamon",
+      "outlet_type": "restaurant",
+      "slug": "cinnamon-hsr-layout"
+    },
+    {
+      "distance_km": 0.69,
+      "locality": "HSR Layout",
+      "name": "Anjappar Chettinad Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "anjappar-chettinad-restaurant-hsr-layout"
+    },
+    {
+      "distance_km": 0.83,
+      "locality": "HSR Layout",
+      "name": "Si Nonna's",
+      "outlet_type": "restaurant",
+      "slug": "si-nonnas-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "indira-canteen-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/13415110878",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-12-29",
+  "website": null
+}

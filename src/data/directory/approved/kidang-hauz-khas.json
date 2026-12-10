@@ -29,18 +29,18 @@
       "slug": "oh-assam-hauz-khas"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Hauz Khas",
+      "name": "Dine Estee",
+      "outlet_type": "restaurant",
+      "slug": "dine-estee-hauz-khas"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Hauz Khas",
       "name": "Chak-Khum",
       "outlet_type": "restaurant",
       "slug": "chak-khum-hauz-khas"
-    },
-    {
-      "distance_km": 0.32,
-      "locality": "Hauz Khas",
-      "name": "Golden China Hut",
-      "outlet_type": "restaurant",
-      "slug": "golden-china-hut-hauz-khas"
     }
   ],
   "opening_hours": "We-Mo 13:00-22:30",

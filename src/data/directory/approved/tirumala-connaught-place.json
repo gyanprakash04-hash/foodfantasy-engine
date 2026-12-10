@@ -1,0 +1,69 @@
+{
+  "address": "Block N 33/8, Middle Circle",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "chinese",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12422394301",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.630718,
+  "lng": 77.220438,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "Tirumala",
+  "nearby": [
+    {
+      "distance_km": 0.05,
+      "locality": "Connaught Place",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-connaught-place-new-delhi"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Connaught Place",
+      "name": "Nando's",
+      "outlet_type": "restaurant",
+      "slug": "nandos-connaught-place"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Connaught Place",
+      "name": "The Art House Cafe",
+      "outlet_type": "restaurant",
+      "slug": "the-art-house-cafe-connaught-place"
+    }
+  ],
+  "opening_hours": "Mo-Su 11:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": "+91 93540 95653",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "tirumala-connaught-place",
+  "source_reference": "https://www.openstreetmap.org/node/12422394301",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-07-04",
+  "website": null
+}

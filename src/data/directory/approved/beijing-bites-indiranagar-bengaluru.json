@@ -25,6 +25,13 @@
   "name": "Beijing Bites",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-indiranagar"
+    },
+    {
       "distance_km": 0.2,
       "locality": "Indiranagar",
       "name": "TEKA",
@@ -37,13 +44,6 @@
       "name": "Good Flippin' Burgers",
       "outlet_type": "fast_food",
       "slug": "good-flippin-burgers-indiranagar"
-    },
-    {
-      "distance_km": 0.39,
-      "locality": "Indiranagar",
-      "name": "Izanagi",
-      "outlet_type": "restaurant",
-      "slug": "izanagi-indiranagar"
     }
   ],
   "opening_hours": null,

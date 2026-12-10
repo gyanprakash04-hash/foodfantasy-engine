@@ -39,11 +39,11 @@
       "slug": "kopitiam-lah-indiranagar"
     },
     {
-      "distance_km": 0.21,
+      "distance_km": 0.19,
       "locality": "Indiranagar",
-      "name": "Burgerman",
-      "outlet_type": "restaurant",
-      "slug": "burgerman-indiranagar"
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-indiranagar"
     }
   ],
   "opening_hours": null,

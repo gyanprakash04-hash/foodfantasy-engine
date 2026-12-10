@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Noida",
+  "city_slug": "noida",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12277891978",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.567277,
+  "lng": 77.321245,
+  "locality": "Sector 18",
+  "locality_slug": "sector-18",
+  "must_try_dishes": [],
+  "name": "Burger King",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Sector 18",
+      "name": "Costa Coffee",
+      "outlet_type": "cafe",
+      "slug": "costa-coffee-sector-18"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Sector 18",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-sector-18"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Sector 18",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-sector-18-noida"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "burger-king-sector-18",
+  "source_reference": "https://www.openstreetmap.org/node/12277891978",
+  "state": "Uttar Pradesh",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-06-14",
+  "website": null
+}

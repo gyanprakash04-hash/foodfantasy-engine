@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4602142609",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.923699,
+  "lng": 77.573459,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Aaradhya Food Line",
+  "nearby": [
+    {
+      "distance_km": 0.86,
+      "locality": "Jayanagar",
+      "name": "Navodaya Military Hotel",
+      "outlet_type": "restaurant",
+      "slug": "navodaya-military-hotel-jayanagar"
+    },
+    {
+      "distance_km": 0.92,
+      "locality": "Jayanagar",
+      "name": "Sri Vinayaka Juice",
+      "outlet_type": "fast_food",
+      "slug": "sri-vinayaka-juice-jayanagar"
+    },
+    {
+      "distance_km": 1.06,
+      "locality": "Jayanagar",
+      "name": "Juice And Chats",
+      "outlet_type": "fast_food",
+      "slug": "juice-and-chats-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "aaradhya-food-line-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/4602142609",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-08-31",
+  "website": null
+}

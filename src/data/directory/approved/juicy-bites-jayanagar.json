@@ -38,9 +38,9 @@
     {
       "distance_km": 0.49,
       "locality": "Jayanagar",
-      "name": "Quattro Ristorante",
-      "outlet_type": "restaurant",
-      "slug": "quattro-ristorante-jayanagar"
+      "name": "Bengaluru Cafe",
+      "outlet_type": "fast_food",
+      "slug": "bengaluru-cafe-jayanagar"
     }
   ],
   "opening_hours": null,

@@ -32,18 +32,18 @@
       "slug": "original-burger-co-koramangala"
     },
     {
+      "distance_km": 0.16,
+      "locality": "Koramangala",
+      "name": "Nagarjuna",
+      "outlet_type": "restaurant",
+      "slug": "nagarjuna-koramangala"
+    },
+    {
       "distance_km": 0.3,
       "locality": "Koramangala",
       "name": "Chung wah",
       "outlet_type": "restaurant",
       "slug": "chung-wah-koramangala"
-    },
-    {
-      "distance_km": 0.38,
-      "locality": "Koramangala",
-      "name": "The Tower Of Pizza",
-      "outlet_type": "restaurant",
-      "slug": "the-tower-of-pizza-koramangala"
     }
   ],
   "opening_hours": null,

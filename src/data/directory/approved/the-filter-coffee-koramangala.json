@@ -1,0 +1,73 @@
+{
+  "address": "Koramangala",
+  "amenities": {
+    "delivery": "yes",
+    "diet_vegetarian": "yes",
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12155310940",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.933784,
+  "lng": 77.62248,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "The Filter Coffee",
+  "nearby": [
+    {
+      "distance_km": 0.09,
+      "locality": "Koramangala",
+      "name": "The Tower Of Pizza",
+      "outlet_type": "restaurant",
+      "slug": "the-tower-of-pizza-koramangala"
+    },
+    {
+      "distance_km": 0.15,
+      "locality": "Koramangala",
+      "name": "Nagarjuna",
+      "outlet_type": "restaurant",
+      "slug": "nagarjuna-koramangala"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "Koramangala",
+      "name": "Ferrara",
+      "outlet_type": "restaurant",
+      "slug": "ferrara-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "the-filter-coffee-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/12155310940",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-09-04",
+  "website": null
+}

@@ -38,11 +38,11 @@
       "slug": "carls-jr-saket"
     },
     {
-      "distance_km": 0.07,
+      "distance_km": 0.06,
       "locality": "Saket",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-saket"
+      "name": "Gulati Spice Market",
+      "outlet_type": "restaurant",
+      "slug": "gulati-spice-market-saket"
     }
   ],
   "opening_hours": null,

@@ -31,18 +31,18 @@
       "slug": "mcdonalds-connaught-place-new-delhi"
     },
     {
+      "distance_km": 0.07,
+      "locality": "Connaught Place",
+      "name": "Tirumala",
+      "outlet_type": "restaurant",
+      "slug": "tirumala-connaught-place"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Connaught Place",
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Connaught Place",
-      "name": "The Art House Cafe",
-      "outlet_type": "restaurant",
-      "slug": "the-art-house-cafe-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 11:30-00:30",

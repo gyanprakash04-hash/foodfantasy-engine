@@ -25,6 +25,13 @@
   "name": "Cinnamon",
   "nearby": [
     {
+      "distance_km": 0.12,
+      "locality": "HSR Layout",
+      "name": "Anjappar Chettinad Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "anjappar-chettinad-restaurant-hsr-layout"
+    },
+    {
       "distance_km": 0.36,
       "locality": "HSR Layout",
       "name": "Frozen Bottle",
@@ -37,13 +44,6 @@
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-hsr-layout"
-    },
-    {
-      "distance_km": 0.37,
-      "locality": "HSR Layout",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-hsr-layout"
     }
   ],
   "opening_hours": "12:00-15:30,19:00-23:00",

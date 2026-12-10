@@ -24,6 +24,13 @@
   "name": "Prem's",
   "nearby": [
     {
+      "distance_km": 0.27,
+      "locality": "Koregaon Park",
+      "name": "Buddha Paradise",
+      "outlet_type": "restaurant",
+      "slug": "buddha-paradise-koregaon-park"
+    },
+    {
       "distance_km": 0.32,
       "locality": "Koregaon Park",
       "name": "Blue Tokai Coffee Roasters",
@@ -36,13 +43,6 @@
       "name": "Squisito - The Italian Ristorante",
       "outlet_type": "restaurant",
       "slug": "squisito-the-italian-ristorante-koregaon-park"
-    },
-    {
-      "distance_km": 0.75,
-      "locality": "Koregaon Park",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-koregaon-park"
     }
   ],
   "opening_hours": null,

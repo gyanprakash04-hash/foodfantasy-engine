@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "korean"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10983635390",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.554182,
+  "lng": 77.194472,
+  "locality": "Hauz Khas",
+  "locality_slug": "hauz-khas",
+  "must_try_dishes": [],
+  "name": "Mr K Korean Ramyun",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Hauz Khas",
+      "name": "Burger Bar",
+      "outlet_type": "fast_food",
+      "slug": "fork-you-steakhouse-and-burger-bar-hauz-khas"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Hauz Khas",
+      "name": "Lama Kitchen Himalayan Cook House",
+      "outlet_type": "restaurant",
+      "slug": "lama-kitchen-himalayan-cook-house-hauz-khas"
+    },
+    {
+      "distance_km": 0.65,
+      "locality": "Hauz Khas",
+      "name": "Cafe Doma",
+      "outlet_type": "cafe",
+      "slug": "cafe-doma-hauz-khas"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "mr-k-korean-ramyun-hauz-khas",
+  "source_reference": "https://www.openstreetmap.org/node/10983635390",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-08-10",
+  "website": null
+}

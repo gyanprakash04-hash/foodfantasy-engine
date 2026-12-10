@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "outdoor_seating": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "tea",
+    "juices"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11233733246",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.903618,
+  "lng": 77.648695,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Coffee Makers",
+  "nearby": [
+    {
+      "distance_km": 0.49,
+      "locality": "HSR Layout",
+      "name": "Mara Coffee & Roasters",
+      "outlet_type": "cafe",
+      "slug": "mara-coffee-and-roasters-hsr-layout"
+    },
+    {
+      "distance_km": 0.62,
+      "locality": "HSR Layout",
+      "name": "Fish & Fries",
+      "outlet_type": "restaurant",
+      "slug": "fish-and-fries-hsr-layout"
+    },
+    {
+      "distance_km": 0.69,
+      "locality": "HSR Layout",
+      "name": "Indira Canteen",
+      "outlet_type": "fast_food",
+      "slug": "indira-canteen-hsr-layout-bengaluru"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "coffee-makers-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/11233733246",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-10-02",
+  "website": null
+}

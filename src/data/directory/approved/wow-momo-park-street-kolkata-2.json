@@ -33,16 +33,16 @@
     {
       "distance_km": 0.07,
       "locality": "Park Street",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-park-street"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Park Street",
       "name": "Wow! Momo",
       "outlet_type": "fast_food",
       "slug": "wow-momo-park-street"
-    },
-    {
-      "distance_km": 0.45,
-      "locality": "Park Street",
-      "name": "Radhuni Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "radhuni-restaurant-park-street"
     }
   ],
   "opening_hours": null,

@@ -32,18 +32,18 @@
       "slug": "burger-singh-connaught-place"
     },
     {
+      "distance_km": 0.07,
+      "locality": "Connaught Place",
+      "name": "Flavours Of China",
+      "outlet_type": "restaurant",
+      "slug": "flavours-of-china-connaught-place"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Connaught Place",
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-connaught-place"
-    },
-    {
-      "distance_km": 0.22,
-      "locality": "Connaught Place",
-      "name": "Saravana Bhavan",
-      "outlet_type": "fast_food",
-      "slug": "saravana-bhavan-connaught-place"
     }
   ],
   "opening_hours": null,

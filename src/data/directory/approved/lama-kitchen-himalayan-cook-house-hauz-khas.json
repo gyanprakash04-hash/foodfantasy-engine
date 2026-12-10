@@ -31,18 +31,18 @@
       "slug": "fork-you-steakhouse-and-burger-bar-hauz-khas"
     },
     {
-      "distance_km": 0.82,
+      "distance_km": 0.07,
       "locality": "Hauz Khas",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-hauz-khas"
+      "name": "Mr K Korean Ramyun",
+      "outlet_type": "fast_food",
+      "slug": "mr-k-korean-ramyun-hauz-khas"
     },
     {
-      "distance_km": 0.84,
+      "distance_km": 0.72,
       "locality": "Hauz Khas",
-      "name": "Costa",
+      "name": "Cafe Doma",
       "outlet_type": "cafe",
-      "slug": "costa-hauz-khas"
+      "slug": "cafe-doma-hauz-khas"
     }
   ],
   "opening_hours": null,

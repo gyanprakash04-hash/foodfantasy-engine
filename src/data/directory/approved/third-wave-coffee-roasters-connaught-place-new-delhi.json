@@ -43,11 +43,11 @@
       "slug": "andhra-canteen-connaught-place"
     },
     {
-      "distance_km": 0.18,
+      "distance_km": 0.15,
       "locality": "Connaught Place",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-connaught-place"
+      "name": "Kalsang",
+      "outlet_type": "restaurant",
+      "slug": "kalsang-connaught-place"
     }
   ],
   "opening_hours": null,

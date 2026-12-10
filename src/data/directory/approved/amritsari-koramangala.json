@@ -29,18 +29,18 @@
       "slug": "thar-rajasthani-restaurant-koramangala"
     },
     {
+      "distance_km": 0.28,
+      "locality": "Koramangala",
+      "name": "Kuttanad Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "kuttanad-restaurant-koramangala"
+    },
+    {
       "distance_km": 0.38,
       "locality": "Koramangala",
       "name": "Chung wah",
       "outlet_type": "restaurant",
       "slug": "chung-wah-koramangala"
-    },
-    {
-      "distance_km": 0.39,
-      "locality": "Koramangala",
-      "name": "Momoz",
-      "outlet_type": "restaurant",
-      "slug": "momoz-koramangala"
     }
   ],
   "opening_hours": null,

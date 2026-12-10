@@ -25,6 +25,13 @@
   "name": "Roll It Out",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Park Street",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-park-street"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Park Street",
       "name": "Papaya",
@@ -37,13 +44,6 @@
       "name": "Wow! Momo",
       "outlet_type": "fast_food",
       "slug": "wow-momo-park-street-kolkata"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Park Street",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-park-street"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

@@ -36,11 +36,11 @@
       "slug": "the-sandwich-bar-baner"
     },
     {
-      "distance_km": 0.87,
+      "distance_km": 0.71,
       "locality": "Baner",
-      "name": "Circle of Crust",
+      "name": "Do Say Idlicious",
       "outlet_type": "restaurant",
-      "slug": "circle-of-crust-baner"
+      "slug": "do-say-idlicious-baner"
     }
   ],
   "opening_hours": null,

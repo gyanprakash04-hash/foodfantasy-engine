@@ -31,18 +31,18 @@
       "slug": "mokai-bandra-west"
     },
     {
+      "distance_km": 0.26,
+      "locality": "Bandra West",
+      "name": "Ferry Wharf",
+      "outlet_type": "restaurant",
+      "slug": "ferry-wharf-bandra-west"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Bandra West",
       "name": "Yam Sai",
       "outlet_type": "restaurant",
       "slug": "yam-sai-bandra-west"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "Bandra West",
-      "name": "Four Chopsticks",
-      "outlet_type": "restaurant",
-      "slug": "four-chopsticks-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

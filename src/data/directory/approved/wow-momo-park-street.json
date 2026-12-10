@@ -24,6 +24,13 @@
   "name": "Wow! Momo",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Park Street",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-park-street"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Park Street",
       "name": "Manchow",
@@ -36,13 +43,6 @@
       "name": "Wow! Momo",
       "outlet_type": "fast_food",
       "slug": "wow-momo-park-street-kolkata-2"
-    },
-    {
-      "distance_km": 0.52,
-      "locality": "Park Street",
-      "name": "Radhuni Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "radhuni-restaurant-park-street"
     }
   ],
   "opening_hours": null,

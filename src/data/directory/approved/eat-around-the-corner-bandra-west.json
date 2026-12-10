@@ -24,6 +24,13 @@
   "name": "Eat Around the Corner",
   "nearby": [
     {
+      "distance_km": 0.16,
+      "locality": "Bandra West",
+      "name": "GOH JIA TING",
+      "outlet_type": "restaurant",
+      "slug": "goh-jia-ting-bandra-west"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Bandra West",
       "name": "The Family Table By Joseph's",
@@ -36,13 +43,6 @@
       "name": "Hakkasan",
       "outlet_type": "restaurant",
       "slug": "hakkasan-bandra-west"
-    },
-    {
-      "distance_km": 0.35,
-      "locality": "Bandra West",
-      "name": "Tea Shop",
-      "outlet_type": "cafe",
-      "slug": "tea-shop-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

@@ -26,6 +26,13 @@
   "name": "Navodaya Military Hotel",
   "nearby": [
     {
+      "distance_km": 0.86,
+      "locality": "Jayanagar",
+      "name": "Aaradhya Food Line",
+      "outlet_type": "restaurant",
+      "slug": "aaradhya-food-line-jayanagar"
+    },
+    {
       "distance_km": 1.41,
       "locality": "Jayanagar",
       "name": "Juice And Chats",
@@ -38,13 +45,6 @@
       "name": "Lassi Park",
       "outlet_type": "cafe",
       "slug": "lassi-park-jayanagar"
-    },
-    {
-      "distance_km": 1.74,
-      "locality": "Jayanagar",
-      "name": "Sri Vinayaka Juice",
-      "outlet_type": "fast_food",
-      "slug": "sri-vinayaka-juice-jayanagar"
     }
   ],
   "opening_hours": null,

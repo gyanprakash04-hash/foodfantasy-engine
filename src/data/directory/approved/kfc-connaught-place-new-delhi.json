@@ -31,18 +31,18 @@
       "slug": "mcdonalds-connaught-place-new-delhi"
     },
     {
+      "distance_km": 0.11,
+      "locality": "Connaught Place",
+      "name": "Tirumala",
+      "outlet_type": "restaurant",
+      "slug": "tirumala-connaught-place"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Connaught Place",
       "name": "Nando's",
       "outlet_type": "restaurant",
       "slug": "nandos-connaught-place"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Connaught Place",
-      "name": "The Art House Cafe",
-      "outlet_type": "restaurant",
-      "slug": "the-art-house-cafe-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 09:00-12:00",

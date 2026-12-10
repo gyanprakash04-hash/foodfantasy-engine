@@ -36,11 +36,11 @@
       "slug": "tea-shop-bandra-west"
     },
     {
-      "distance_km": 0.25,
+      "distance_km": 0.2,
       "locality": "Bandra West",
-      "name": "Eat Around the Corner",
-      "outlet_type": "fast_food",
-      "slug": "eat-around-the-corner-bandra-west"
+      "name": "Jaihind Lunch Home",
+      "outlet_type": "restaurant",
+      "slug": "jaihind-lunch-home-bandra-west"
     }
   ],
   "opening_hours": null,

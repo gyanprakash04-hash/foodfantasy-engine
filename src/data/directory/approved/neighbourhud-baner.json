@@ -39,18 +39,18 @@
       "slug": "the-sandwich-bar-baner"
     },
     {
-      "distance_km": 1.08,
+      "distance_km": 0.99,
       "locality": "Baner",
-      "name": "Circle of Crust",
+      "name": "Do Say Idlicious",
       "outlet_type": "restaurant",
-      "slug": "circle-of-crust-baner"
+      "slug": "do-say-idlicious-baner"
     },
     {
-      "distance_km": 1.08,
+      "distance_km": 1.06,
       "locality": "Baner",
-      "name": "Layers",
+      "name": "Mathurawala",
       "outlet_type": "fast_food",
-      "slug": "layers-baner"
+      "slug": "mathurawala-baner"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,71 @@
+{
+  "address": "Saint Mark's Road",
+  "amenities": {
+    "diet_vegetarian": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "american"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-428845624",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.976182,
+  "lng": 77.601592,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Hard Rock Cafe",
+  "nearby": [
+    {
+      "distance_km": 0.09,
+      "locality": "MG Road",
+      "name": "Shenzhen Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "shenzhen-kitchen-mg-road"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "MG Road",
+      "name": "Wendy's",
+      "outlet_type": "fast_food",
+      "slug": "wendys-mg-road"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "MG Road",
+      "name": "The Caffeine Baar",
+      "outlet_type": "cafe",
+      "slug": "the-caffeine-baar-mg-road"
+    }
+  ],
+  "opening_hours": "Mo-Su 12:00-01:00",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "hard-rock-cafe-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/428845624",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-09-25",
+  "website": null
+}

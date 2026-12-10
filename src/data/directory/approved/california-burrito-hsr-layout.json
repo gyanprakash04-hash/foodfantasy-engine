@@ -34,18 +34,18 @@
       "slug": "third-wave-coffee-roasters-hsr-layout"
     },
     {
+      "distance_km": 0.09,
+      "locality": "HSR Layout",
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-hsr-layout-bengaluru"
+    },
+    {
       "distance_km": 0.15,
       "locality": "HSR Layout",
       "name": "Burger King",
       "outlet_type": "fast_food",
       "slug": "burger-king-hsr-layout"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "HSR Layout",
-      "name": "Good Flippin' Burgers",
-      "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-hsr-layout"
     }
   ],
   "opening_hours": null,

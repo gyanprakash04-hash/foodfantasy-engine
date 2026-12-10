@@ -38,11 +38,11 @@
       "slug": "pizza-hut-sector-18"
     },
     {
-      "distance_km": 0.04,
+      "distance_km": 0.02,
       "locality": "Sector 18",
-      "name": "Domino's",
+      "name": "Burger King",
       "outlet_type": "fast_food",
-      "slug": "dominos-sector-18"
+      "slug": "burger-king-sector-18"
     }
   ],
   "opening_hours": null,

@@ -25,6 +25,13 @@
   "name": "Good Flippin' Burgers",
   "nearby": [
     {
+      "distance_km": 0.25,
+      "locality": "Indiranagar",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-indiranagar"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Indiranagar",
       "name": "Beijing Bites",
@@ -37,13 +44,6 @@
       "name": "TEKA",
       "outlet_type": "cafe",
       "slug": "teka-indiranagar"
-    },
-    {
-      "distance_km": 0.31,
-      "locality": "Indiranagar",
-      "name": "Fruit Face",
-      "outlet_type": "cafe",
-      "slug": "fruit-face-indiranagar"
     }
   ],
   "opening_hours": null,

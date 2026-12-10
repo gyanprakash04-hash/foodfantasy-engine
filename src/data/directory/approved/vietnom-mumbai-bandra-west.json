@@ -38,11 +38,11 @@
       "slug": "eat-around-the-corner-bandra-west"
     },
     {
-      "distance_km": 0.51,
+      "distance_km": 0.43,
       "locality": "Bandra West",
-      "name": "Tea Shop",
-      "outlet_type": "cafe",
-      "slug": "tea-shop-bandra-west"
+      "name": "GOH JIA TING",
+      "outlet_type": "restaurant",
+      "slug": "goh-jia-ting-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 12:00-24:00",

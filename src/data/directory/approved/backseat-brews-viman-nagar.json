@@ -41,6 +41,13 @@
       "name": "alag aasmaan",
       "outlet_type": "cafe",
       "slug": "alag-aasmaan-viman-nagar"
+    },
+    {
+      "distance_km": 2.92,
+      "locality": "Koregaon Park",
+      "name": "Reddys Restaurant Kalyani Nagar",
+      "outlet_type": "restaurant",
+      "slug": "reddys-restaurant-kalyani-nagar-koregaon-park"
     }
   ],
   "opening_hours": "Mo-Su 09:00-23:00",

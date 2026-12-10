@@ -32,18 +32,18 @@
       "slug": "blue-tokai-coffee-roasters-bandra-west"
     },
     {
+      "distance_km": 0.47,
+      "locality": "Bandra West",
+      "name": "Jaihind Lunch Home",
+      "outlet_type": "restaurant",
+      "slug": "jaihind-lunch-home-bandra-west"
+    },
+    {
       "distance_km": 0.5,
       "locality": "Bandra West",
       "name": "Tea Shop",
       "outlet_type": "cafe",
       "slug": "tea-shop-bandra-west"
-    },
-    {
-      "distance_km": 0.56,
-      "locality": "Bandra West",
-      "name": "Sandwizzaa",
-      "outlet_type": "fast_food",
-      "slug": "sandwizzaa-bandra-west"
     }
   ],
   "opening_hours": "Tu-Su 12:00-23:00",

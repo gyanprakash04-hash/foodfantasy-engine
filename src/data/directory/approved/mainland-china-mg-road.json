@@ -24,6 +24,13 @@
     {
       "distance_km": 0.11,
       "locality": "MG Road",
+      "name": "Church Street Social",
+      "outlet_type": "restaurant",
+      "slug": "church-street-social-mg-road"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "MG Road",
       "name": "Maverick and Farmer Coffee",
       "outlet_type": "cafe",
       "slug": "maverick-and-farmer-coffee-mg-road"
@@ -34,13 +41,6 @@
       "name": "The Caffeine Baar",
       "outlet_type": "cafe",
       "slug": "the-caffeine-baar-mg-road"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "MG Road",
-      "name": "The Doner Company",
-      "outlet_type": "fast_food",
-      "slug": "the-doner-company-mg-road"
     }
   ],
   "opening_hours": null,

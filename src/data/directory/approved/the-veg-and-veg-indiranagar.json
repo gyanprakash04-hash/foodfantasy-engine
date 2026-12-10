@@ -36,11 +36,11 @@
       "slug": "mai-mai-indiranagar"
     },
     {
-      "distance_km": 0.28,
+      "distance_km": 0.2,
       "locality": "Indiranagar",
-      "name": "Lucky Chan",
-      "outlet_type": "restaurant",
-      "slug": "lucky-chan-indiranagar"
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-indiranagar-bengaluru"
     }
   ],
   "opening_hours": null,

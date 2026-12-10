@@ -36,11 +36,11 @@
       "slug": "hakkasan-bandra-west"
     },
     {
-      "distance_km": 0.47,
+      "distance_km": 0.31,
       "locality": "Bandra West",
-      "name": "Eat Around the Corner",
-      "outlet_type": "fast_food",
-      "slug": "eat-around-the-corner-bandra-west"
+      "name": "GOH JIA TING",
+      "outlet_type": "restaurant",
+      "slug": "goh-jia-ting-bandra-west"
     }
   ],
   "opening_hours": null,

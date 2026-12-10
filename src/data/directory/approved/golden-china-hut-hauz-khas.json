@@ -30,18 +30,18 @@
       "slug": "jai-mata-di-hauz-khas"
     },
     {
+      "distance_km": 0.21,
+      "locality": "Hauz Khas",
+      "name": "Cafe Doma",
+      "outlet_type": "cafe",
+      "slug": "cafe-doma-hauz-khas"
+    },
+    {
       "distance_km": 0.23,
       "locality": "Hauz Khas",
       "name": "Chak-Khum",
       "outlet_type": "restaurant",
       "slug": "chak-khum-hauz-khas"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Hauz Khas",
-      "name": "Oh! Assam",
-      "outlet_type": "restaurant",
-      "slug": "oh-assam-hauz-khas"
     }
   ],
   "opening_hours": null,

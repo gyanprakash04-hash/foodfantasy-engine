@@ -32,18 +32,18 @@
       "slug": "lou-han-hsr-layout"
     },
     {
+      "distance_km": 0.33,
+      "locality": "HSR Layout",
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-hsr-layout"
+    },
+    {
       "distance_km": 0.34,
       "locality": "HSR Layout",
       "name": "Nagashree Juice",
       "outlet_type": "fast_food",
       "slug": "nagashree-juice-hsr-layout"
-    },
-    {
-      "distance_km": 0.46,
-      "locality": "HSR Layout",
-      "name": "HSR Fresh Cane Juice",
-      "outlet_type": "fast_food",
-      "slug": "hsr-fresh-cane-juice-hsr-layout"
     }
   ],
   "opening_hours": "10:36 to 15:36 ,19:00 to 220:45",

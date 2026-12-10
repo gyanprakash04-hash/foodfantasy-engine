@@ -24,6 +24,13 @@
   "name": "Green Onion",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "MG Road",
+      "name": "Downtown Diner",
+      "outlet_type": "restaurant",
+      "slug": "downtown-diner-mg-road"
+    },
+    {
       "distance_km": 0.12,
       "locality": "MG Road",
       "name": "Shiv Sagar",
@@ -36,13 +43,6 @@
       "name": "Ayda",
       "outlet_type": "restaurant",
       "slug": "ayda-mg-road"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "MG Road",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-mg-road"
     }
   ],
   "opening_hours": null,

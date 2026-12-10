@@ -1,0 +1,73 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "no",
+    "diet_vegetarian": "yes",
+    "outdoor_seating": "no",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9417473954",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.939212,
+  "lng": 77.583898,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Bengaluru Cafe",
+  "nearby": [
+    {
+      "distance_km": 0.17,
+      "locality": "Jayanagar",
+      "name": "Quattro Ristorante",
+      "outlet_type": "restaurant",
+      "slug": "quattro-ristorante-jayanagar"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Jayanagar",
+      "name": "SpiceKlub - Jayanagar",
+      "outlet_type": "restaurant",
+      "slug": "spiceklub-jayanagar-jayanagar"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "Jayanagar",
+      "name": "Namma SLN",
+      "outlet_type": "fast_food",
+      "slug": "namma-sln-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "bengaluru-cafe-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/9417473954",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-09-29",
+  "website": null
+}

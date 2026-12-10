@@ -34,16 +34,16 @@
     {
       "distance_km": 0.07,
       "locality": "HSR Layout",
-      "name": "Frozen Bottle",
-      "outlet_type": "fast_food",
-      "slug": "frozen-bottle-hsr-layout"
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-hsr-layout-bengaluru"
     },
     {
       "distance_km": 0.07,
       "locality": "HSR Layout",
-      "name": "Good Flippin' Burgers",
+      "name": "Frozen Bottle",
       "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-hsr-layout"
+      "slug": "frozen-bottle-hsr-layout"
     }
   ],
   "opening_hours": null,

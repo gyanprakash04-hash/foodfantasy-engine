@@ -43,9 +43,9 @@
     {
       "distance_km": 0.21,
       "locality": "Indiranagar",
-      "name": "The Pizza Bakery",
-      "outlet_type": "restaurant",
-      "slug": "the-pizza-bakery-indiranagar"
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-indiranagar"
     }
   ],
   "opening_hours": null,

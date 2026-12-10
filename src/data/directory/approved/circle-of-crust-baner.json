@@ -22,25 +22,25 @@
   "name": "Circle of Crust",
   "nearby": [
     {
-      "distance_km": 0.32,
+      "distance_km": 0.15,
       "locality": "Baner",
-      "name": "The Sandwich Bar",
-      "outlet_type": "fast_food",
-      "slug": "the-sandwich-bar-baner"
-    },
-    {
-      "distance_km": 0.87,
-      "locality": "Baner",
-      "name": "Grove Pizzeria",
+      "name": "Hyderabadi Laziz",
       "outlet_type": "restaurant",
-      "slug": "grove-pizzeria-baner"
+      "slug": "hyderabadi-laziz-baner"
     },
     {
-      "distance_km": 0.87,
+      "distance_km": 0.15,
       "locality": "Baner",
-      "name": "Layers",
+      "name": "Mathurawala",
       "outlet_type": "fast_food",
-      "slug": "layers-baner"
+      "slug": "mathurawala-baner"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Baner",
+      "name": "Do Say Idlicious",
+      "outlet_type": "restaurant",
+      "slug": "do-say-idlicious-baner"
     }
   ],
   "opening_hours": null,

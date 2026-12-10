@@ -35,18 +35,18 @@
       "slug": "california-burrito-hsr-layout"
     },
     {
+      "distance_km": 0.16,
+      "locality": "HSR Layout",
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-hsr-layout-bengaluru"
+    },
+    {
       "distance_km": 0.22,
       "locality": "HSR Layout",
       "name": "Burger King",
       "outlet_type": "fast_food",
       "slug": "burger-king-hsr-layout"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "HSR Layout",
-      "name": "Good Flippin' Burgers",
-      "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-hsr-layout"
     }
   ],
   "opening_hours": "Mo-Su 07:30-24:00",

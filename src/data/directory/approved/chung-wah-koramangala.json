@@ -22,6 +22,13 @@
   "name": "Chung wah",
   "nearby": [
     {
+      "distance_km": 0.11,
+      "locality": "Koramangala",
+      "name": "Kuttanad Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "kuttanad-restaurant-koramangala"
+    },
+    {
       "distance_km": 0.23,
       "locality": "Koramangala",
       "name": "Ferrara",
@@ -34,13 +41,6 @@
       "name": "Roma Italian Deli",
       "outlet_type": "restaurant",
       "slug": "roma-italian-deli-koramangala"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "Koramangala",
-      "name": "Thar - Rajasthani Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "thar-rajasthani-restaurant-koramangala"
     }
   ],
   "opening_hours": null,

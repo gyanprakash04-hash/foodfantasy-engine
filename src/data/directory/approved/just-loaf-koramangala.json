@@ -38,11 +38,11 @@
       "slug": "the-tower-of-pizza-koramangala"
     },
     {
-      "distance_km": 0.44,
+      "distance_km": 0.29,
       "locality": "Koramangala",
-      "name": "The Hole In The Wall Cafe",
-      "outlet_type": "cafe",
-      "slug": "the-hole-in-the-wall-cafe-koramangala"
+      "name": "The Filter Coffee",
+      "outlet_type": "restaurant",
+      "slug": "the-filter-coffee-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

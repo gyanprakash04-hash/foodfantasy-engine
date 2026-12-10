@@ -22,6 +22,13 @@
   "name": "Classic Sandwich",
   "nearby": [
     {
+      "distance_km": 0.76,
+      "locality": "Baner",
+      "name": "Hyderabadi Laziz",
+      "outlet_type": "restaurant",
+      "slug": "hyderabadi-laziz-baner"
+    },
+    {
       "distance_km": 0.91,
       "locality": "Baner",
       "name": "Circle of Crust",
@@ -29,18 +36,11 @@
       "slug": "circle-of-crust-baner"
     },
     {
-      "distance_km": 1.09,
+      "distance_km": 1.06,
       "locality": "Baner",
-      "name": "The Sandwich Bar",
-      "outlet_type": "fast_food",
-      "slug": "the-sandwich-bar-baner"
-    },
-    {
-      "distance_km": 1.48,
-      "locality": "Baner",
-      "name": "Neighbourhud",
+      "name": "Do Say Idlicious",
       "outlet_type": "restaurant",
-      "slug": "neighbourhud-baner"
+      "slug": "do-say-idlicious-baner"
     }
   ],
   "opening_hours": null,

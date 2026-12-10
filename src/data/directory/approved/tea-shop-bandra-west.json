@@ -24,6 +24,13 @@
   "name": "Tea Shop",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Bandra West",
+      "name": "Jaihind Lunch Home",
+      "outlet_type": "restaurant",
+      "slug": "jaihind-lunch-home-bandra-west"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Bandra West",
       "name": "The Family Table By Joseph's",
@@ -36,13 +43,6 @@
       "name": "Sandwizzaa",
       "outlet_type": "fast_food",
       "slug": "sandwizzaa-bandra-west"
-    },
-    {
-      "distance_km": 0.35,
-      "locality": "Bandra West",
-      "name": "Eat Around the Corner",
-      "outlet_type": "fast_food",
-      "slug": "eat-around-the-corner-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 08:00-22:00",

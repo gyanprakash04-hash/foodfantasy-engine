@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Noida",
+  "city_slug": "noida",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13028340141",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.569102,
+  "lng": 77.324513,
+  "locality": "Sector 18",
+  "locality_slug": "sector-18",
+  "must_try_dishes": [],
+  "name": "McDonald's",
+  "nearby": [
+    {
+      "distance_km": 0.21,
+      "locality": "Sector 18",
+      "name": "Metro Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "metro-dhaba-sector-18"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "Sector 18",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-sector-18-noida"
+    },
+    {
+      "distance_km": 0.35,
+      "locality": "Sector 18",
+      "name": "Carl's Jr.",
+      "outlet_type": "fast_food",
+      "slug": "carls-jr-sector-18"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "mcdonalds-sector-18",
+  "source_reference": "https://www.openstreetmap.org/node/13028340141",
+  "state": "Uttar Pradesh",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-07-28",
+  "website": null
+}

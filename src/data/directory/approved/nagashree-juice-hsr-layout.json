@@ -36,11 +36,11 @@
       "slug": "just-momo-hsr-layout"
     },
     {
-      "distance_km": 0.34,
+      "distance_km": 0.33,
       "locality": "HSR Layout",
-      "name": "Tomatina",
-      "outlet_type": "restaurant",
-      "slug": "tomatina-hsr-layout"
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-hsr-layout"
     }
   ],
   "opening_hours": null,

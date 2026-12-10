@@ -24,6 +24,13 @@
   "name": "Oh! Assam",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Hauz Khas",
+      "name": "Dine Estee",
+      "outlet_type": "restaurant",
+      "slug": "dine-estee-hauz-khas"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Hauz Khas",
       "name": "Chak-Khum",
@@ -36,13 +43,6 @@
       "name": "Kidang",
       "outlet_type": "restaurant",
       "slug": "kidang-hauz-khas"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Hauz Khas",
-      "name": "Golden China Hut",
-      "outlet_type": "restaurant",
-      "slug": "golden-china-hut-hauz-khas"
     }
   ],
   "opening_hours": "Mo-Su 13:00-23:00",

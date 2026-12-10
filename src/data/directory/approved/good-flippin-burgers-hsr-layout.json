@@ -39,11 +39,11 @@
       "slug": "frozen-bottle-hsr-layout"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.1,
       "locality": "HSR Layout",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-hsr-layout"
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-hsr-layout-bengaluru"
     }
   ],
   "opening_hours": null,

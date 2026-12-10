@@ -28,6 +28,13 @@
   "name": "Carl's Jr.",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Saket",
+      "name": "Gulati Spice Market",
+      "outlet_type": "restaurant",
+      "slug": "gulati-spice-market-saket"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Saket",
       "name": "Starbucks",
@@ -40,13 +47,6 @@
       "name": "Tim Hortons",
       "outlet_type": "cafe",
       "slug": "tim-hortons-saket"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Saket",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-saket"
     }
   ],
   "opening_hours": "Mo-Su 10:00-01:00",

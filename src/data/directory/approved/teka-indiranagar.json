@@ -24,6 +24,13 @@
   "name": "TEKA",
   "nearby": [
     {
+      "distance_km": 0.19,
+      "locality": "Indiranagar",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-indiranagar"
+    },
+    {
       "distance_km": 0.2,
       "locality": "Indiranagar",
       "name": "Beijing Bites",
@@ -36,13 +43,6 @@
       "name": "Fruit Face",
       "outlet_type": "cafe",
       "slug": "fruit-face-indiranagar"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Indiranagar",
-      "name": "Izanagi",
-      "outlet_type": "restaurant",
-      "slug": "izanagi-indiranagar"
     }
   ],
   "opening_hours": null,

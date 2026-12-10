@@ -26,6 +26,13 @@
   "name": "Burger Singh",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Connaught Place",
+      "name": "Flavours Of China",
+      "outlet_type": "restaurant",
+      "slug": "flavours-of-china-connaught-place"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Connaught Place",
       "name": "Si Nonna's",
@@ -38,13 +45,6 @@
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-connaught-place"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Connaught Place",
-      "name": "Hira Sweets",
-      "outlet_type": "restaurant",
-      "slug": "hira-sweets-connaught-place"
     }
   ],
   "opening_hours": null,

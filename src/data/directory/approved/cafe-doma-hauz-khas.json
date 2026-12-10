@@ -1,0 +1,68 @@
+{
+  "address": "136 110029",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "korean"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-14019449901",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.560061,
+  "lng": 77.194788,
+  "locality": "Hauz Khas",
+  "locality_slug": "hauz-khas",
+  "must_try_dishes": [],
+  "name": "Cafe Doma",
+  "nearby": [
+    {
+      "distance_km": 0.18,
+      "locality": "Hauz Khas",
+      "name": "Chak-Khum",
+      "outlet_type": "restaurant",
+      "slug": "chak-khum-hauz-khas"
+    },
+    {
+      "distance_km": 0.18,
+      "locality": "Hauz Khas",
+      "name": "Dine Estee",
+      "outlet_type": "restaurant",
+      "slug": "dine-estee-hauz-khas"
+    },
+    {
+      "distance_km": 0.21,
+      "locality": "Hauz Khas",
+      "name": "Golden China Hut",
+      "outlet_type": "restaurant",
+      "slug": "golden-china-hut-hauz-khas"
+    }
+  ],
+  "opening_hours": "Mo-Su 12:00-22:30",
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "cafe-doma-hauz-khas",
+  "source_reference": "https://www.openstreetmap.org/node/14019449901",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-07-16",
+  "website": null
+}

@@ -40,11 +40,11 @@
       "slug": "burger-singh-connaught-place"
     },
     {
-      "distance_km": 0.2,
+      "distance_km": 0.16,
       "locality": "Connaught Place",
-      "name": "Saravana Bhavan",
-      "outlet_type": "fast_food",
-      "slug": "saravana-bhavan-connaught-place"
+      "name": "Flavours Of China",
+      "outlet_type": "restaurant",
+      "slug": "flavours-of-china-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

@@ -33,16 +33,16 @@
     {
       "distance_km": 0.28,
       "locality": "Jayanagar",
+      "name": "Bengaluru Cafe",
+      "outlet_type": "fast_food",
+      "slug": "bengaluru-cafe-jayanagar"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "Jayanagar",
       "name": "Quattro Ristorante",
       "outlet_type": "restaurant",
       "slug": "quattro-ristorante-jayanagar"
-    },
-    {
-      "distance_km": 0.55,
-      "locality": "Jayanagar",
-      "name": "Lassi Park",
-      "outlet_type": "cafe",
-      "slug": "lassi-park-jayanagar"
     }
   ],
   "opening_hours": null,

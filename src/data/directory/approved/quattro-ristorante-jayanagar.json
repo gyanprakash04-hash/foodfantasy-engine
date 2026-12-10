@@ -30,25 +30,25 @@
   "name": "Quattro Ristorante",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Jayanagar",
+      "name": "SpiceKlub - Jayanagar",
+      "outlet_type": "restaurant",
+      "slug": "spiceklub-jayanagar-jayanagar"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Jayanagar",
+      "name": "Bengaluru Cafe",
+      "outlet_type": "fast_food",
+      "slug": "bengaluru-cafe-jayanagar"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Jayanagar",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-jayanagar-bengaluru"
-    },
-    {
-      "distance_km": 0.49,
-      "locality": "Jayanagar",
-      "name": "Juicy Bites",
-      "outlet_type": "fast_food",
-      "slug": "juicy-bites-jayanagar"
-    },
-    {
-      "distance_km": 0.8,
-      "locality": "Jayanagar",
-      "name": "Lassi Park",
-      "outlet_type": "cafe",
-      "slug": "lassi-park-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-15:30,18:30-23:30",

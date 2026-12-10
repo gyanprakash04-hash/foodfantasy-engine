@@ -36,11 +36,11 @@
       "slug": "carls-jr-saket"
     },
     {
-      "distance_km": 0.64,
+      "distance_km": 0.63,
       "locality": "Saket",
-      "name": "Tim Hortons",
-      "outlet_type": "cafe",
-      "slug": "tim-hortons-saket"
+      "name": "Gulati Spice Market",
+      "outlet_type": "restaurant",
+      "slug": "gulati-spice-market-saket"
     }
   ],
   "opening_hours": null,

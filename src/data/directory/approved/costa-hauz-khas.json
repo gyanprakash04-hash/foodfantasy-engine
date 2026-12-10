@@ -38,11 +38,11 @@
       "slug": "fork-you-steakhouse-and-burger-bar-hauz-khas"
     },
     {
-      "distance_km": 0.83,
+      "distance_km": 0.8,
       "locality": "Hauz Khas",
-      "name": "Golden China Hut",
-      "outlet_type": "restaurant",
-      "slug": "golden-china-hut-hauz-khas"
+      "name": "Mr K Korean Ramyun",
+      "outlet_type": "fast_food",
+      "slug": "mr-k-korean-ramyun-hauz-khas"
     }
   ],
   "opening_hours": null,

@@ -29,18 +29,18 @@
       "slug": "amritsari-koramangala"
     },
     {
+      "distance_km": 0.24,
+      "locality": "Koramangala",
+      "name": "Kuttanad Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "kuttanad-restaurant-koramangala"
+    },
+    {
       "distance_km": 0.3,
       "locality": "Koramangala",
       "name": "Momoz",
       "outlet_type": "restaurant",
       "slug": "momoz-koramangala"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "Koramangala",
-      "name": "Chung wah",
-      "outlet_type": "restaurant",
-      "slug": "chung-wah-koramangala"
     }
   ],
   "opening_hours": null,

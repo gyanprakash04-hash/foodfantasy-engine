@@ -28,6 +28,13 @@
   "name": "Turtle Matcha",
   "nearby": [
     {
+      "distance_km": 0.18,
+      "locality": "Indiranagar",
+      "name": "Five Star Chicken",
+      "outlet_type": "fast_food",
+      "slug": "five-star-chicken-indiranagar"
+    },
+    {
       "distance_km": 0.32,
       "locality": "Indiranagar",
       "name": "Good Flippin' Burgers",
@@ -35,18 +42,11 @@
       "slug": "good-flippin-burgers-indiranagar"
     },
     {
-      "distance_km": 0.43,
+      "distance_km": 0.42,
       "locality": "Indiranagar",
-      "name": "Beijing Bites",
+      "name": "KFC",
       "outlet_type": "fast_food",
-      "slug": "beijing-bites-indiranagar-bengaluru"
-    },
-    {
-      "distance_km": 0.56,
-      "locality": "Indiranagar",
-      "name": "TEKA",
-      "outlet_type": "cafe",
-      "slug": "teka-indiranagar"
+      "slug": "kfc-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-22:00",

@@ -37,18 +37,18 @@
       "slug": "blue-tokai-coffee-roasters-park-street"
     },
     {
+      "distance_km": 0.18,
+      "locality": "Park Street",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-park-street-kolkata"
+    },
+    {
       "distance_km": 0.37,
       "locality": "Park Street",
       "name": "One Step Up",
       "outlet_type": "restaurant",
       "slug": "one-step-up-park-street"
-    },
-    {
-      "distance_km": 0.38,
-      "locality": "Park Street",
-      "name": "Peter Hu?",
-      "outlet_type": "restaurant",
-      "slug": "peter-hu-park-street"
     }
   ],
   "opening_hours": "Mo-Su 09:00-22:00",

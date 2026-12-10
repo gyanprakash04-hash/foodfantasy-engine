@@ -36,11 +36,11 @@
       "slug": "nagashree-juice-hsr-layout"
     },
     {
-      "distance_km": 0.43,
+      "distance_km": 0.34,
       "locality": "HSR Layout",
-      "name": "Brik Oven",
-      "outlet_type": "restaurant",
-      "slug": "brik-oven-hsr-layout"
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-hsr-layout"
     }
   ],
   "opening_hours": null,

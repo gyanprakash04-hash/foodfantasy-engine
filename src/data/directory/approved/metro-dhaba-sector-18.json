@@ -29,6 +29,13 @@
   "name": "Metro Dhaba",
   "nearby": [
     {
+      "distance_km": 0.21,
+      "locality": "Sector 18",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-sector-18"
+    },
+    {
       "distance_km": 0.22,
       "locality": "Sector 18",
       "name": "Barista",
@@ -36,18 +43,11 @@
       "slug": "barista-sector-18-noida"
     },
     {
-      "distance_km": 0.56,
+      "distance_km": 0.55,
       "locality": "Sector 18",
-      "name": "Costa Coffee",
-      "outlet_type": "cafe",
-      "slug": "costa-coffee-sector-18"
-    },
-    {
-      "distance_km": 0.56,
-      "locality": "Sector 18",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-sector-18"
+      "name": "Carl's Jr.",
+      "outlet_type": "fast_food",
+      "slug": "carls-jr-sector-18"
     }
   ],
   "opening_hours": "10:00-12:00",

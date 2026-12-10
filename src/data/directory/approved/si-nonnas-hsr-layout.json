@@ -32,18 +32,18 @@
       "slug": "cinnamon-hsr-layout"
     },
     {
+      "distance_km": 0.53,
+      "locality": "HSR Layout",
+      "name": "Anjappar Chettinad Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "anjappar-chettinad-restaurant-hsr-layout"
+    },
+    {
       "distance_km": 0.68,
       "locality": "HSR Layout",
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-hsr-layout"
-    },
-    {
-      "distance_km": 0.68,
-      "locality": "HSR Layout",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-hsr-layout-bengaluru"
     }
   ],
   "opening_hours": null,

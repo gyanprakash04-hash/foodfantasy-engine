@@ -44,11 +44,11 @@
       "slug": "firefly-coffee-roasters-jayanagar"
     },
     {
-      "distance_km": 0.33,
+      "distance_km": 0.28,
       "locality": "Jayanagar",
-      "name": "Katte Kulture",
-      "outlet_type": "cafe",
-      "slug": "katte-kulture-jayanagar"
+      "name": "Eshanya",
+      "outlet_type": "restaurant",
+      "slug": "eshanya-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

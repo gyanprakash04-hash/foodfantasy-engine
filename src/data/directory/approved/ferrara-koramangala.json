@@ -29,18 +29,18 @@
       "slug": "chung-wah-koramangala"
     },
     {
-      "distance_km": 0.35,
+      "distance_km": 0.28,
       "locality": "Koramangala",
-      "name": "The Tower Of Pizza",
+      "name": "The Filter Coffee",
       "outlet_type": "restaurant",
-      "slug": "the-tower-of-pizza-koramangala"
+      "slug": "the-filter-coffee-koramangala"
     },
     {
-      "distance_km": 0.36,
+      "distance_km": 0.31,
       "locality": "Koramangala",
-      "name": "The Hole In The Wall Cafe",
-      "outlet_type": "cafe",
-      "slug": "the-hole-in-the-wall-cafe-koramangala"
+      "name": "Nagarjuna",
+      "outlet_type": "restaurant",
+      "slug": "nagarjuna-koramangala"
     }
   ],
   "opening_hours": null,

@@ -36,18 +36,18 @@
       "slug": "green-onion-mg-road"
     },
     {
+      "distance_km": 0.19,
+      "locality": "MG Road",
+      "name": "Downtown Diner",
+      "outlet_type": "restaurant",
+      "slug": "downtown-diner-mg-road"
+    },
+    {
       "distance_km": 0.24,
       "locality": "MG Road",
       "name": "Ayda",
       "outlet_type": "restaurant",
       "slug": "ayda-mg-road"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "MG Road",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-mg-road"
     }
   ],
   "opening_hours": "09:00-23:00",

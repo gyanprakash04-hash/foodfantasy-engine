@@ -1,0 +1,72 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "tea"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9689539843",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.970361,
+  "lng": 77.640816,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Chaayos",
+  "nearby": [
+    {
+      "distance_km": 0.05,
+      "locality": "Indiranagar",
+      "name": "Los Cavos",
+      "outlet_type": "restaurant",
+      "slug": "los-cavos-indiranagar"
+    },
+    {
+      "distance_km": 0.19,
+      "locality": "Indiranagar",
+      "name": "Smash Guys",
+      "outlet_type": "restaurant",
+      "slug": "smash-guys-indiranagar"
+    },
+    {
+      "distance_km": 0.21,
+      "locality": "Indiranagar",
+      "name": "Ainmane",
+      "outlet_type": "cafe",
+      "slug": "ainmane-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "chaayos-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/9689539843",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-09-17",
+  "website": null
+}

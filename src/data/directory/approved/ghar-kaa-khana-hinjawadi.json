@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Pune",
+  "city_slug": "pune",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2646072235",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 18.594146,
+  "lng": 73.733377,
+  "locality": "Hinjawadi",
+  "locality_slug": "hinjawadi",
+  "must_try_dishes": [],
+  "name": "Ghar Kaa Khana",
+  "nearby": [
+    {
+      "distance_km": 0.49,
+      "locality": "Hinjawadi",
+      "name": "Kolhapuri Khanaval Tambda Pandhra Rassa",
+      "outlet_type": "restaurant",
+      "slug": "kolhapuri-khanaval-tambda-pandhra-rassa-hinjawadi"
+    },
+    {
+      "distance_km": 0.49,
+      "locality": "Hinjawadi",
+      "name": "SRK Hyderabadi Dum Biryani Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "srk-hyderabadi-dum-biryani-restaurant-hinjawadi"
+    },
+    {
+      "distance_km": 0.74,
+      "locality": "Hinjawadi",
+      "name": "Mojo Pizza",
+      "outlet_type": "fast_food",
+      "slug": "mojo-pizza-hinjawadi-pune"
+    }
+  ],
+  "opening_hours": "10:00-23:30",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-10T14:43:21Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "ghar-kaa-khana-hinjawadi",
+  "source_reference": "https://www.openstreetmap.org/node/2646072235",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2014-03-04",
+  "website": null
+}

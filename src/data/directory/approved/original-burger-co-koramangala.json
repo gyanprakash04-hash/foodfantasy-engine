@@ -32,18 +32,18 @@
       "slug": "roma-italian-deli-koramangala"
     },
     {
+      "distance_km": 0.26,
+      "locality": "Koramangala",
+      "name": "Nagarjuna",
+      "outlet_type": "restaurant",
+      "slug": "nagarjuna-koramangala"
+    },
+    {
       "distance_km": 0.36,
       "locality": "Koramangala",
       "name": "Momoz",
       "outlet_type": "restaurant",
       "slug": "momoz-koramangala"
-    },
-    {
-      "distance_km": 0.37,
-      "locality": "Koramangala",
-      "name": "Chung wah",
-      "outlet_type": "restaurant",
-      "slug": "chung-wah-koramangala"
     }
   ],
   "opening_hours": null,
