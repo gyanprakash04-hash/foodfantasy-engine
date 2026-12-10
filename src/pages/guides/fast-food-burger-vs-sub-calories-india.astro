@@ -1,0 +1,236 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { food, g1, k, guidePath, type Food } from '../../lib/guides';
+import { getComparePairs } from '../../lib/compare';
+
+const comparePath = (a: string, b: string) => {
+  const pair = getComparePairs().find((x) => (x.a.slug === a && x.b.slug === b) || (x.a.slug === b && x.b.slug === a));
+  if (!pair) throw new Error(`burger vs sub guide: no comparison page for ${a} / ${b}`);
+  return `/compare/${pair.slug}/`;
+};
+
+// Per item as each chain serves it: every QSR record is declared per the chain's own serving.
+const s = (f: Food) => f.at(f.servingG);
+type Item = { f: Food; chain: string; short: string };
+const item = (slug: string, chain: string, short: string): Item => ({ f: food(slug), chain, short });
+
+// Hand-picked so each chain is represented by its everyday veg and chicken sandwiches.
+const veg: Item[] = [
+  item('mcdonalds-india-mcaloo-tikki-burger', "McDonald's", 'McAloo Tikki'),
+  item('mcdonalds-india-mcveggie-burger', "McDonald's", 'McVeggie'),
+  item('mcdonalds-india-mcspicy-paneer-burger', "McDonald's", 'McSpicy Paneer'),
+  item('mcdonalds-india-veg-maharaja-mac', "McDonald's", 'Veg Maharaja Mac'),
+  item('kfc-india-chatpta-channa-burger', 'KFC', 'Chatpata Channa Burger'),
+  item('kfc-india-classic-veg-krisper', 'KFC', 'Classic Veg Krisper'),
+  item('kfc-india-veg-zinger-burger', 'KFC', 'Veg Zinger'),
+  item('kfc-india-paneer-zinger', 'KFC', 'Paneer Zinger'),
+  item('subway-india-veggie-delight-sub-6-inch', 'Subway', 'Veggie Delight (6-inch)'),
+  item('subway-india-aloo-patty-sub-6-inch', 'Subway', 'Aloo Patty (6-inch)'),
+  item('subway-india-corn-and-peas-sub-6-inch', 'Subway', 'Corn & Peas (6-inch)'),
+  item('subway-india-paneer-tikka-sub-6-inch', 'Subway', 'Paneer Tikka (6-inch)'),
+];
+const chicken: Item[] = [
+  item('mcdonalds-india-chicken-surprise-burger', "McDonald's", 'Chicken Surprise'),
+  item('mcdonalds-india-mcchicken-burger', "McDonald's", 'McChicken'),
+  item('mcdonalds-india-mcspicy-chicken-burger', "McDonald's", 'McSpicy Chicken'),
+  item('mcdonalds-india-chicken-maharaja-mac', "McDonald's", 'Chicken Maharaja Mac'),
+  item('kfc-india-spicy-chicken-krisper', 'KFC', 'Spicy Chicken Krisper'),
+  item('kfc-india-classic-chicken-krisper', 'KFC', 'Classic Chicken Krisper'),
+  item('kfc-india-classic-zinger-burger', 'KFC', 'Classic Zinger'),
+  item('kfc-india-double-down', 'KFC', 'Double Down'),
+  item('subway-india-chicken-slice-sub-6-inch', 'Subway', 'Chicken Slice (6-inch)'),
+  item('subway-india-roast-chicken-sub-6-inch', 'Subway', 'Roast Chicken (6-inch)'),
+  item('subway-india-tandoori-chicken-sub-6-inch', 'Subway', 'Tandoori Chicken (6-inch)'),
+  item('subway-india-chicken-teriyaki-sub-6-inch', 'Subway', 'Chicken Teriyaki (6-inch)'),
+];
+const byKcal = (a: Item, b: Item) => s(a.f).kcal - s(b.f).kcal;
+const vegSorted = [...veg].sort(byKcal), chickenSorted = [...chicken].sort(byKcal);
+const per100kcal = (i: Item) => (s(i.f).protein / s(i.f).kcal) * 100;
+const all = [...veg, ...chicken];
+const bestProtein = [...chicken].sort((a, b) => per100kcal(b) - per100kcal(a)).slice(0, 3);
+const bySlug = (slug: string) => all.find((i) => i.f.p.slug === slug)!;
+const aloo = bySlug('mcdonalds-india-mcaloo-tikki-burger'), alooSub = bySlug('subway-india-aloo-patty-sub-6-inch');
+const veggieD = bySlug('subway-india-veggie-delight-sub-6-inch'), mcveggie = bySlug('mcdonalds-india-mcveggie-burger');
+const paneerSub = bySlug('subway-india-paneer-tikka-sub-6-inch'), mcPaneer = bySlug('mcdonalds-india-mcspicy-paneer-burger'), kPaneer = bySlug('kfc-india-paneer-zinger');
+const roast = bySlug('subway-india-roast-chicken-sub-6-inch'), mcChicken = bySlug('mcdonalds-india-mcchicken-burger');
+const avg = (xs: Item[], f: (i: Item) => number) => xs.reduce((a, i) => a + f(i), 0) / xs.length;
+const chainAvgSodium = (chain: string) => avg(all.filter((i) => i.chain === chain), (i) => s(i.f).sodium ?? 0);
+const gramsPer100kcal = (i: Item) => (i.f.servingG / s(i.f).kcal) * 100;
+const subwayAvgWeight = avg(all.filter((i) => i.chain === 'Subway'), (i) => i.f.servingG);
+const burgerAvgWeight = avg(all.filter((i) => i.chain !== 'Subway'), (i) => i.f.servingG);
+
+const claim = (ok: boolean, what: string) => { if (!ok) throw new Error(`burger vs sub guide: claim no longer true: ${what}`); };
+claim(s(alooSub.f).kcal > s(aloo.f).kcal, 'Aloo Patty sub is heavier than McAloo Tikki');
+claim(s(veggieD.f).kcal < s(mcveggie.f).kcal + 10 && s(veggieD.f).kcal > s(mcveggie.f).kcal - 60, 'Veggie Delight and McVeggie are close');
+claim(s(paneerSub.f).kcal < s(mcPaneer.f).kcal && s(paneerSub.f).kcal < s(kPaneer.f).kcal, 'Paneer Tikka sub is lighter than both paneer burgers');
+claim(chainAvgSodium('Subway') > chainAvgSodium("McDonald's") && chainAvgSodium('Subway') > chainAvgSodium('KFC'), 'Subway subs carry more sodium on average');
+claim(chicken.filter((i) => i.chain === 'Subway').every((i) => s(i.f).protein < s(food('kfc-india-double-down')).protein), 'Double Down has more protein than every chicken sub listed');
+claim(subwayAvgWeight > burgerAvgWeight, 'subs weigh more than burgers on average');
+claim(bestProtein.some((i) => i.chain === 'Subway'), 'a Subway sub is among the best protein per calorie');
+
+const bread = food('subway-india-multigrain-bread');
+const breadShare = (s(bread).kcal / s(veggieD.f).kcal) * 100;
+const mcveggieDouble = food('mcdonalds-india-mcveggie-double-patty-burger');
+const mcchickenDouble = food('mcdonalds-india-mcchicken-double-patty-burger');
+claim(breadShare > 50, 'bread is over half of a Veggie Delight sub');
+const table = (xs: Item[]) => xs.map((i) => ({ i, v: s(i.f) }));
+const pairs = [
+  ['subway-india-veggie-delight-sub-6-inch', 'mcdonalds-india-mcveggie-burger'],
+  ['subway-india-paneer-tikka-sub-6-inch', 'mcdonalds-india-mcspicy-paneer-burger'],
+  ['subway-india-roast-chicken-sub-6-inch', 'mcdonalds-india-mcchicken-burger'],
+  ['subway-india-tandoori-chicken-sub-6-inch', 'kfc-india-classic-zinger-burger'],
+] as const;
+---
+<GuideLayout
+  slug="fast-food-burger-vs-sub-calories-india"
+  sources={[
+    { label: "McDonald's India, Nutrition Information (West & South), 2024 (PDF).", url: aloo.f.p.sourceUrl },
+    { label: 'KFC India, Nutrition & allergen information (PDF), linked from online.kfc.co.in.', url: bySlug('kfc-india-classic-zinger-burger').f.p.sourceUrl },
+    { label: 'Subway India, Nutritional & Allergen Information, updated August 2026 (PDF), linked from subway.in.', url: veggieD.f.p.sourceUrl },
+  ]}
+>
+  <p>
+    When the choice is between a burger and a sub, most people go with a gut feeling: the sub is the "fresh" one with
+    vegetables, the burger is the "junk" one. We put that feeling against the published numbers from McDonald's India,
+    KFC India and Subway India, all three of which print calories, macros and the weight of each item. The answer is
+    less tidy than the advertising suggests, and the item you pick inside each menu matters far more than the logo on
+    the bag.
+  </p>
+  <p>
+    A note on fairness before the tables. A burger and a 6-inch sub are not the same amount of food. The subs on these
+    lists average about {k(subwayAvgWeight)} g, while the burgers average about {k(burgerAvgWeight)} g, because a sub
+    carries a long bread roll and a pile of salad vegetables. So we show the weight of each item next to its calories
+    and look at protein per calorie as well as the totals.
+  </p>
+
+  <h2>Vegetarian burgers and subs, ranked</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Item</th><th>Chain</th><th class="num">Weight</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fat</th><th class="num">Sodium</th></tr></thead>
+      <tbody>
+        {table(vegSorted).map(({ i, v }) => (
+          <tr><td><a href={i.f.url}>{i.short}</a></td><td>{i.chain}</td><td class="num">{k(i.f.servingG)} g</td><td class="num">{k(v.kcal)}</td><td class="num">{g1(v.protein)} g</td><td class="num">{g1(v.fat)} g</td><td class="num">{k(v.sodium ?? 0)} mg</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Each chain's own published figures, per item as served. Subway subs are the standard 6-inch builds with recommended sauce.</p>
+  <p>
+    The lightest vegetarian item here is the {vegSorted[0].chain} {vegSorted[0].short} at
+    {' '}{k(s(vegSorted[0].f).kcal)} kcal, and the heaviest is the {vegSorted[vegSorted.length - 1].chain}
+    {' '}{vegSorted[vegSorted.length - 1].short} at {k(s(vegSorted[vegSorted.length - 1].f).kcal)} kcal. In between,
+    the chains overlap almost completely.
+  </p>
+  <p>
+    Some direct matches are revealing. The {alooSub.short.replace(' (6-inch)', '')} sub, Subway's answer to a potato
+    patty, is {k(s(alooSub.f).kcal)} kcal, well above McDonald's McAloo Tikki at {k(s(aloo.f).kcal)} kcal. The sub is
+    a bigger item, but it is not the lighter way to eat a potato patty. The Veggie Delight, with no patty at all, comes
+    in at {k(s(veggieD.f).kcal)} kcal, in the same range as a McVeggie ({k(s(mcveggie.f).kcal)} kcal).
+  </p>
+  <p>
+    Paneer is where the sub does better. Subway's Paneer Tikka sub is {k(s(paneerSub.f).kcal)} kcal, against
+    {' '}{k(s(mcPaneer.f).kcal)} kcal for the McSpicy Paneer and {k(s(kPaneer.f).kcal)} kcal for KFC's Paneer Zinger.
+    Most of that gap is fat: the sub has {g1(s(paneerSub.f).fat)} g, against {g1(s(mcPaneer.f).fat)} g and
+    {' '}{g1(s(kPaneer.f).fat)} g in the two burgers. Crispy patties, double patties and cheese are the common thread
+    at the top of the vegetarian table, whichever chain they come from.
+  </p>
+
+  <h2>Chicken burgers and subs, ranked</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Item</th><th>Chain</th><th class="num">Weight</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fat</th><th class="num">Sodium</th></tr></thead>
+      <tbody>
+        {table(chickenSorted).map(({ i, v }) => (
+          <tr><td><a href={i.f.url}>{i.short}</a></td><td>{i.chain}</td><td class="num">{k(i.f.servingG)} g</td><td class="num">{k(v.kcal)}</td><td class="num">{g1(v.protein)} g</td><td class="num">{g1(v.fat)} g</td><td class="num">{k(v.sodium ?? 0)} mg</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    With chicken the pattern flips slightly. The grilled or roasted fillings in Subway's subs carry a lot of protein
+    without much fat, so they look good per calorie. The Roast Chicken sub gives {g1(s(roast.f).protein)} g of protein
+    for {k(s(roast.f).kcal)} kcal, while the McChicken gives {g1(s(mcChicken.f).protein)} g for
+    {' '}{k(s(mcChicken.f).kcal)} kcal. The bigger fried chicken items close the gap with sheer size: KFC's Double Down has
+    {' '}{g1(s(bySlug('kfc-india-double-down').f).protein)} g of protein, more than any sub in this table.
+  </p>
+  <p>
+    Ranked by protein per 100 kcal, the three most efficient chicken items in this set are
+    {' '}{bestProtein.map((i) => `the ${i.chain} ${i.short} (${g1(per100kcal(i))} g per 100 kcal)`).join(', ')}. If you
+    are eating out after training, that is the more useful number than calories alone.
+  </p>
+
+  <h2>Sodium: the sub's weak spot</h2>
+  <p>
+    Here the "fresh" image does not hold up. Across the items in these two tables, the Subway subs average about
+    {' '}{k(chainAvgSodium('Subway'))} mg of sodium each, against about {k(chainAvgSodium("McDonald's"))} mg for the
+    McDonald's burgers and {k(chainAvgSodium('KFC'))} mg for the KFC ones. Part of that is size, since a sub is the
+    larger item, but the processed fillings and sauces add salt too. Subway India's own chart uses 2,000 mg as the daily
+    reference for sodium, and several 6-inch subs reach more than three quarters of it. A Footlong, which Subway says is
+    roughly double, would pass it.
+  </p>
+  <p>
+    Per gram of food, the sub is often the lighter item: a 6-inch sub gives you about
+    {' '}{k(gramsPer100kcal(veggieD))} g of food per 100 kcal in the Veggie Delight's case, against
+    {' '}{k(gramsPer100kcal(mcveggie))} g for the McVeggie, because so much of it is lettuce, tomato and cucumber. That
+    volume is what makes subs feel lighter even when the calorie count is similar.
+  </p>
+
+  <h2>Where the calories sit inside each item</h2>
+  <p>
+    Subway is the only one of the three chains that lists its bread on its own, which shows how much of a sub is simply
+    the roll. The 6-inch <a href={bread.url}>Multigrain Bread</a> is {k(s(bread).kcal)} kcal by itself, so in a Veggie
+    Delight sub the bread accounts for about {k(breadShare)}% of the total. The vegetables add very little; the rest is
+    sauce and, in other subs, the filling. That is why a sub with a modest filling still lands in the same range as a
+    burger: you are eating a fair amount of bread.
+  </p>
+  <p>
+    Burgers put their calories in different places. A single patty in a soft bun is a smaller item, but frying and
+    cheese pile energy into a small space, which is why a compact burger can match a much heavier sub. When you compare
+    the two, ask what is fried, what is cheesy and how much bread there is, rather than which one has more lettuce.
+  </p>
+
+  <h2>Upsizing: Footlongs and double patties</h2>
+  <p>
+    Both kinds of chain make it easy to double up, and the numbers double with it. Subway says a Footlong is roughly
+    twice the 6-inch values, so a Veggie Delight Footlong is about {k(s(veggieD.f).kcal * 2)} kcal and a Paneer Tikka
+    Footlong about {k(s(paneerSub.f).kcal * 2)} kcal, with sodium doubling too. At McDonald's, going from a McVeggie to
+    the <a href={mcveggieDouble.url}>McVeggie double patty</a> takes you from {k(s(mcveggie.f).kcal)} to
+    {' '}{k(s(mcveggieDouble).kcal)} kcal, and the <a href={mcchickenDouble.url}>McChicken double patty</a> is
+    {' '}{k(s(mcchickenDouble).kcal)} kcal against {k(s(mcChicken.f).kcal)} for the single. If you are hungry enough to
+    want the bigger size, a single item with a side salad or a plain drink usually comes out lighter than the upsized
+    version with fries.
+  </p>
+
+  <h2>Head to head</h2>
+  <p>
+    We have side-by-side pages for the closest matches, with every nutrient per serving and per 100 g:
+  </p>
+  <ul>
+    {pairs.map(([a, b]) => {
+      const x = bySlug(a), y = bySlug(b);
+      return <li><a href={comparePath(a, b)}>{x.chain} {x.short} vs {y.chain} {y.short}</a>: {k(s(x.f).kcal)} vs {k(s(y.f).kcal)} kcal</li>;
+    })}
+  </ul>
+
+  <h2>How to order lighter at either counter</h2>
+  <ul>
+    <li>At a burger chain, avoid "double", "deluxe", "Maharaja" and cheese-loaded versions; a single-patty burger is the lighter order on every menu here.</li>
+    <li>At Subway, choose a 6-inch, a grilled or roasted filling and a non-creamy sauce, and skip the extra cheese.</li>
+    <li>Fried coatings cost more than the choice between chicken and paneer. A grilled chicken or paneer tikka filling beats a crumbed one.</li>
+    <li>The side often matters more than the main. Fries, cookies and sweet drinks can match the burger or sub.</li>
+    <li>If salt is a concern for you, the smaller burgers are the safer pick; the subs and wraps carry more sodium.</li>
+  </ul>
+  <p>
+    For complete meals at McDonald's and KFC, our <a href={guidePath('low-calorie-fast-food-orders-india')}>lower-calorie
+    fast-food orders guide</a> builds whole orders with sides. For the full Subway menu, including salads, wraps and
+    rice bowls, see the <a href={guidePath('subway-india-menu-calories')}>Subway India menu calories guide</a>.
+  </p>
+
+  <h2>About this data</h2>
+  <p>
+    Each chain publishes its own figures, measured or calculated in its own way, for its standard recipe. Real items
+    vary between outlets and with customisation. McDonald's India's chart is its West &amp; South menu; KFC India's is
+    its national nutrition sheet; Subway India's is the August 2026 chart and calculates every sub with its recommended
+    sauce. None of the three charts in this guide gives fibre for these items, so we leave it out.
+  </p>
+</GuideLayout>

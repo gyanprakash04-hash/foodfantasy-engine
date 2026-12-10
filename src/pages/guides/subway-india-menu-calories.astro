@@ -1,0 +1,254 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { getApprovedProducts, productPath, type Product } from '../../lib/approved-data';
+import { g1, k, guidePath } from '../../lib/guides';
+
+// Every row is Subway India's own figure for one serving as built (see the source chart).
+const all = getApprovedProducts().filter((p) => p.brand === 'Subway India');
+const v = (p: Product) => {
+  const n = p.nutritionPer100g, g = p.servingSizeG;
+  return { kcal: (n.energyKcal * g) / 100, protein: (n.proteinG * g) / 100, carbs: (n.carbohydrateG * g) / 100, fat: (n.totalFatG * g) / 100, sugars: ((n.sugarsG ?? 0) * g) / 100, sodium: ((n.sodiumMg ?? 0) * g) / 100 };
+};
+type Row = { p: Product; name: string; url: string; veg: boolean; grams: number; v: ReturnType<typeof v> };
+const row = (p: Product): Row => ({ p, name: p.productName, url: productPath(p), veg: p.isVegetarian === true, grams: p.servingSizeG, v: v(p) });
+const byKcal = (a: Row, b: Row) => a.v.kcal - b.v.kcal;
+const pick = (re: RegExp) => all.filter((p) => re.test(p.productName)).map(row).sort(byKcal);
+
+const subs = pick(/ Sub \(6-inch\)$/).filter((r) => !/Breakfast/.test(r.name));
+const salads = pick(/ Salad$/);
+const wraps = pick(/ Wrap$/);
+const bowls = pick(/ Rice Bowl$/);
+const cravers = pick(/^Sub Cravers /);
+const breads = pick(/Bread$|\(Plain\)$/);
+const bySlug = (slug: string) => {
+  const p = all.find((x) => x.slug === slug);
+  if (!p) throw new Error(`subway guide: missing ${slug}`);
+  return row(p);
+};
+const fill = (name: string, wrapName = name) => ({
+  sub: bySlug(`subway-india-${name}-sub-6-inch`),
+  salad: bySlug(`subway-india-${name}-salad`),
+  wrap: bySlug(`subway-india-${wrapName}-wrap`),
+});
+
+// The prose below states these facts; the build stops if a new chart makes one untrue.
+const claim = (ok: boolean, what: string) => { if (!ok) throw new Error(`subway guide: claim no longer true: ${what}`); };
+const lightestSub = subs[0], heaviestSub = subs[subs.length - 1];
+const paneer = fill('paneer-tikka'), veggie = fill('veggie-delight'), tandoori = fill('tandoori-chicken');
+claim(paneer.wrap.v.kcal > paneer.sub.v.kcal && tandoori.wrap.v.kcal > tandoori.sub.v.kcal, 'wraps carry more than the 6-inch sub of the same filling');
+const leanSalads = salads.filter((r) => r.v.protein >= 12 && r.v.kcal < 250);
+claim(leanSalads.length >= 1, 'at least one salad under 250 kcal with 12 g+ protein');
+claim(veggie.salad.v.protein < 5, 'Veggie Delight salad has under 5 g protein');
+const saladSodiumMin = Math.min(...salads.map((r) => r.v.sodium));
+const subSodium = subs.map((r) => r.v.sodium);
+const bowlsOver2000 = bowls.filter((r) => r.v.sodium >= 2000);
+claim(bowlsOver2000.length > bowls.length / 2, 'most rice bowls reach 2,000 mg sodium');
+const white = bySlug('subway-india-white-italian-bread'), multi = bySlug('subway-india-multigrain-bread');
+const garlic = bySlug('subway-india-roasted-garlic-bread'), oats = bySlug('subway-india-multigrain-honey-oats-bread');
+claim(multi.v.kcal >= white.v.kcal, 'multigrain bread is not lower in calories than white Italian');
+claim(garlic.v.sodium > 4 * white.v.sodium, 'roasted garlic bread has over four times the sodium of white Italian');
+const teriyakiSub = bySlug('subway-india-chicken-teriyaki-sub-6-inch'), teriyakiSalad = bySlug('subway-india-chicken-teriyaki-salad');
+const coldCoffee = bySlug('subway-india-classic-cold-coffee'), cappuccino = bySlug('subway-india-cappuccino');
+const cookies = all.filter((p) => /Cookie/.test(p.productName)).map(row);
+const roastSub = bySlug('subway-india-roast-chicken-sub-6-inch');
+const proteinPer100kcal = (r: Row) => (r.v.protein / r.v.kcal) * 100;
+const bestProteinSub = [...subs].sort((a, b) => proteinPer100kcal(b) - proteinPer100kcal(a))[0];
+const vegSubs = subs.filter((r) => r.veg);
+const sourceUrl = all[0].sourceUrl;
+---
+<GuideLayout
+  slug="subway-india-menu-calories"
+  sources={[
+    { label: 'Subway India, Subway Product Nutritional & Allergen Information, updated August 2026 (PDF), linked as "Nutrition Information" in the footer of subway.in. Values are per serving as built, with the serving weight in grams.', url: sourceUrl },
+  ]}
+>
+  <p>
+    Subway has a reputation as the "healthy" fast-food stop, and plenty of people walk in assuming anything with lettuce
+    in it must be light. The chain's own India chart tells a more mixed story. A 6-inch sub on Subway India's menu runs
+    from {k(lightestSub.v.kcal)} to {k(heaviestSub.v.kcal)} kcal, a salad can carry more fat than the sub it replaces, and
+    the wraps are bigger meals than most people expect.
+  </p>
+  <p>
+    Every figure on this page comes from the Nutritional &amp; Allergen Information chart that Subway India updated in
+    August 2026. Unlike many chains, Subway prints the serving weight in grams for each item, so you can see how much
+    food you are actually getting. Subway calculates each item as a fixed build: the bread or base, the standard
+    vegetables, the sauce it recommends and the protein portion. If you change the sauce or add cheese, your numbers
+    change too.
+  </p>
+
+  <h2>6-inch subs, lightest to heaviest</h2>
+  <p>
+    These are the regular subs on 6-inch multigrain bread, plus the Hot &amp; Cheesy builds, which Subway lists in the
+    same 6-inch format.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Sub (6-inch)</th><th>Type</th><th class="num">Weight</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fat</th><th class="num">Sodium</th></tr></thead>
+      <tbody>
+        {subs.map((r) => (
+          <tr><td><a href={r.url}>{r.name.replace(' Sub (6-inch)', '')}</a></td><td>{r.veg ? 'Veg' : 'Non-veg'}</td><td class="num">{k(r.grams)} g</td><td class="num">{k(r.v.kcal)}</td><td class="num">{g1(r.v.protein)} g</td><td class="num">{g1(r.v.fat)} g</td><td class="num">{k(r.v.sodium)} mg</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">Subway India chart, August 2026. A Footlong is roughly double, as Subway itself notes.</p>
+  <p>
+    The {lightestSub.name.replace(' (6-inch)', '')} sits at the bottom at {k(lightestSub.v.kcal)} kcal, which is what you
+    would guess: bread, salad vegetables and sauce, no patty. At the top is the {heaviestSub.name.replace(' (6-inch)', '')}
+    at {k(heaviestSub.v.kcal)} kcal. The "cheesy" and "melt" builds dominate the upper end of the list, and that is the
+    pattern worth remembering. It is the cheese and the creamy sauces, more than the choice of chicken or paneer, that
+    push a sub up.
+  </p>
+  <p>
+    Vegetarians do not automatically get the lighter option either. The veg subs run from
+    {' '}{k(vegSubs[0].v.kcal)} kcal to {k(vegSubs[vegSubs.length - 1].v.kcal)} kcal. Fried or spiced patties such as the
+    Chilli Bean Patty and Aloo Patty land in the middle of the table alongside the chicken subs. A plain Roast Chicken
+    sub ({k(roastSub.v.kcal)} kcal) comes in below most of the paneer and patty options.
+  </p>
+  <p>
+    If protein is what you are after, look at protein per calorie rather than protein alone. On that measure the
+    {' '}{bestProteinSub.name.replace(' (6-inch)', '')} leads the 6-inch list with {g1(bestProteinSub.v.protein)} g of
+    protein in {k(bestProteinSub.v.kcal)} kcal. The veggie and patty subs mostly give 11 to 17 g.
+  </p>
+
+  <h2>Salads: lighter, but read the fat and salt</h2>
+  <p>
+    Subway's salads use the same fillings as the subs, on a bed of salad vegetables instead of bread, with the
+    recommended sauce. Dropping the bread takes a big bite out of the carbohydrate, so the calorie count usually falls.
+    It does not always fall as far as people think, because the sauce stays.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Salad</th><th>Type</th><th class="num">Weight</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Fat</th><th class="num">Sodium</th></tr></thead>
+      <tbody>
+        {salads.map((r) => (
+          <tr><td><a href={r.url}>{r.name.replace(' Salad', '')}</a></td><td>{r.veg ? 'Veg' : 'Non-veg'}</td><td class="num">{k(r.grams)} g</td><td class="num">{k(r.v.kcal)}</td><td class="num">{g1(r.v.protein)} g</td><td class="num">{g1(r.v.fat)} g</td><td class="num">{k(r.v.sodium)} mg</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    The Veggie Delight Salad is a good example of the trap. It is {k(veggie.salad.v.kcal)} kcal, but
+    {' '}{g1(veggie.salad.v.fat)} g of that is fat and it has only {g1(veggie.salad.v.protein)} g of protein, so it is
+    mostly dressing on leaves and will not keep you full for long. Compare that with
+    {' '}{leanSalads.map((r) => `${r.name} (${k(r.v.kcal)} kcal, ${g1(r.v.protein)} g protein)`).join(' or ')}, which
+    give far more protein for a similar calorie count.
+  </p>
+  <p>
+    The other number to watch is sodium. Even the least salty salad on the chart has {k(saladSodiumMin)} mg, and many
+    are above 1,500 mg. Subway India's own chart uses 2,000 mg as the daily reference for sodium, so one salad can use
+    up most of a day's allowance. Removing the bread does not remove the salt; much of it sits in the filling and the
+    sauce.
+  </p>
+  <p>
+    The Chicken Teriyaki is worth a separate mention. The salad version has {g1(teriyakiSalad.v.sugars)} g of sugar
+    because the teriyaki glaze is sweet, more than the {g1(teriyakiSub.v.sugars)} g in the 6-inch sub. If you are
+    watching sugar rather than calories, that one is better as a sub.
+  </p>
+
+  <h2>Wraps are not a smaller sub</h2>
+  <p>
+    This is the part of the menu that catches people out. Subway India builds its wraps on a multigrain wrap with the
+    protein portion it uses for a 12-inch sub, which is double the 6-inch portion. So the same filling comes out heavier
+    as a wrap than as a 6-inch sub.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Filling</th><th class="num">6-inch sub</th><th class="num">Salad</th><th class="num">Wrap</th></tr></thead>
+      <tbody>
+        {[paneer, veggie, tandoori, fill('roast-chicken', 'roast-chicken-strips')].map((f) => (
+          <tr><td>{f.sub.name.replace(' Sub (6-inch)', '')}</td><td class="num"><a href={f.sub.url}>{k(f.sub.v.kcal)} kcal</a></td><td class="num"><a href={f.salad.url}>{k(f.salad.v.kcal)} kcal</a></td><td class="num"><a href={f.wrap.url}>{k(f.wrap.v.kcal)} kcal</a></td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="caption">In the wrap range Roast Chicken is sold as Roast Chicken Strips; that is the wrap shown on the Roast Chicken row.</p>
+  <p>
+    The Paneer Tikka is {k(paneer.sub.v.kcal)} kcal as a 6-inch sub and {k(paneer.wrap.v.kcal)} kcal as a wrap. The
+    Tandoori Chicken goes from {k(tandoori.sub.v.kcal)} to {k(tandoori.wrap.v.kcal)} kcal. You do get more protein in
+    the wrap as well, so it is not a bad meal, just a larger one. Treat a Subway wrap as comparable to a Footlong-sized
+    filling in a thinner carrier, not as the lighter choice.
+  </p>
+  <p>
+    The full wrap range runs from {k(wraps[0].v.kcal)} kcal ({wraps[0].name}) to {k(wraps[wraps.length - 1].v.kcal)}
+    kcal ({wraps[wraps.length - 1].name}). Several wraps cross 2,000 mg of sodium.
+  </p>
+
+  <h2>Rice bowls: the saltiest part of the menu</h2>
+  <p>
+    The rice bowls combine basmati rice, mixed beans, vegetables, sauce and a protein. They are filling, between
+    {' '}{k(bowls[0].v.kcal)} and {k(bowls[bowls.length - 1].v.kcal)} kcal, and they are where sodium peaks. Of the
+    {' '}{bowls.length} bowls on the chart, {bowlsOver2000.length} carry 2,000 mg of sodium or more, which is the full
+    daily reference Subway prints on its own chart. If you order one, drink water with it and keep the rest of the
+    day's meals plain.
+  </p>
+
+  <h2>Sub Cravers: the 4-inch option</h2>
+  <p>
+    Subway India's Sub Cravers range uses 4-inch bread. These are the smallest complete items on the menu, from
+    {' '}{k(cravers[0].v.kcal)} to {k(cravers[cravers.length - 1].v.kcal)} kcal, and the chicken ones carry 12 to 14 g of
+    protein. For a snack or a light lunch they are the most controlled portion Subway sells. The veggie Sub Cravers are,
+    a little surprisingly, the heavier ones in that range.
+  </p>
+  <ul>
+    {cravers.map((r) => <li><a href={r.url}>{r.name}</a>: {k(r.v.kcal)} kcal, {g1(r.v.protein)} g protein, {k(r.v.sodium)} mg sodium ({k(r.grams)} g)</li>)}
+  </ul>
+
+  <h2>Which bread?</h2>
+  <p>
+    Subway lists its breads and wraps on their own, which makes it possible to see what the choice of carrier is worth.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Bread or wrap (6-inch / one wrap)</th><th class="num">Weight</th><th class="num">kcal</th><th class="num">Protein</th><th class="num">Sugars</th><th class="num">Sodium</th></tr></thead>
+      <tbody>
+        {breads.map((r) => (
+          <tr><td><a href={r.url}>{r.name}</a></td><td class="num">{k(r.grams)} g</td><td class="num">{k(r.v.kcal)}</td><td class="num">{g1(r.v.protein)} g</td><td class="num">{g1(r.v.sugars)} g</td><td class="num">{k(r.v.sodium)} mg</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Multigrain does not mean fewer calories here. The Multigrain Bread is {k(multi.v.kcal)} kcal against
+    {' '}{k(white.v.kcal)} kcal for the White Italian, partly because the multigrain portion is a little heavier. It does
+    have slightly more protein. The Multigrain Honey Oats bread has the most sugar of the group at
+    {' '}{g1(oats.v.sugars)} g. The bread that really stands out is the Roasted Garlic, with {k(garlic.v.sodium)} mg of
+    sodium before anything goes inside it, more than four times the White Italian's {k(white.v.sodium)} mg. Pick
+    breads for taste and fibre if you like, but if salt matters to you, skip the garlic and the parmesan oregano.
+  </p>
+
+  <h2>Drinks, cookies and sides</h2>
+  <p>
+    The extras add up faster than the sub itself. Each of Subway India's cookies is
+    {' '}{cookies.map((r) => k(r.v.kcal)).join(', ')} kcal for a 45 g cookie, about half a Veggie Delight sub. A
+    Classic Cold Coffee is {k(coldCoffee.v.kcal)} kcal with {g1(coldCoffee.v.sugars)} g of sugar, while a Cappuccino
+    is {k(cappuccino.v.kcal)} kcal. A Veggie Delight sub with a cookie and a cold coffee comes to
+    {' '}{k(veggie.sub.v.kcal + cookies[0].v.kcal + coldCoffee.v.kcal)} kcal, which is more than the heaviest 6-inch sub
+    on its own.
+  </p>
+
+  <h2>Putting an order together</h2>
+  <ul>
+    <li>For the lowest calories with real protein, a chicken salad or a chicken sub without extra cheese is the most efficient choice on this chart.</li>
+    <li>For a vegetarian meal, Corn &amp; Peas or Veggie Delight are the lightest subs, though both are low in protein. Paneer Tikka gives more protein at a higher calorie cost.</li>
+    <li>Treat wraps and rice bowls as large meals. They are not the light option.</li>
+    <li>Choose your sauce deliberately. Subway calculates these items with its recommended sauce; creamy sauces add fat, sweet ones add sugar.</li>
+    <li>Skip the cookie and the cold coffee if you are counting. Together they can match the sub.</li>
+  </ul>
+  <p>
+    To see how Subway's subs sit next to burgers from other chains, read our
+    {' '}<a href={guidePath('fast-food-burger-vs-sub-calories-india')}>burger vs sub guide</a>. The
+    {' '}<a href={guidePath('mcdonalds-india-menu-calories')}>McDonald's India</a> and
+    {' '}<a href={guidePath('pizza-hut-india-menu-calories')}>Pizza Hut India</a> menu guides rank those menus the same way.
+  </p>
+
+  <h2>About this data</h2>
+  <p>
+    Subway India says its figures come from tests at accredited labs, published resources, approved manufacturers and
+    the USDA nutrient database, and that real items vary with season, supplier, region and how a sub is assembled. Treat
+    them as the chain's standard build. The chart does not list fibre, so we do not show it. We left out the Cheese Pull
+    subs (the same subs with added mozzarella), the "New Salads" block, which repeats the salad names for different
+    builds without saying what changed, and two items whose calories did not match their own macros. The Peri Peri
+    Chicken salad and wrap are held back until Subway corrects them.
+  </p>
+</GuideLayout>
