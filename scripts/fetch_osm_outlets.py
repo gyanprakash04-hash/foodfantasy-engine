@@ -7,6 +7,7 @@
     python3 scripts/fetch_osm_outlets.py --batch metro-batch2 --from-snapshot pipeline/sources/osm/osm-metro-batch2.snapshot.json
     python3 scripts/fetch_osm_outlets.py --batch metro-batch3 --from-snapshot pipeline/sources/osm/osm-metro-batch3.snapshot.json
     python3 scripts/fetch_osm_outlets.py --batch metro-batch4 --from-snapshot pipeline/sources/osm/osm-metro-batch4.snapshot.json
+    python3 scripts/fetch_osm_outlets.py --batch metro-batch6 --snapshot-out pipeline/sources/osm/osm-metro-batch6.snapshot.json  (Overpass, run on a machine that can reach it)
 
 Then: python3 scripts/pseo_food_pipeline.py --ingest pipeline/raw/directory/osm-metro-batch1.csv --publish-limit 30 --export
 
@@ -238,7 +239,44 @@ LOCALITIES_BATCH5: list[dict[str, Any]] = [
      "match": ["saheed nagar", "shaheed nagar", "sahid nagar", "satya nagar", "janpath"]},
 ]
 
-BATCHES: dict[str, list[dict[str, Any]]] = {"metro-batch1": LOCALITIES, "metro-batch2": LOCALITIES_BATCH2, "metro-batch3": LOCALITIES_BATCH3, "metro-batch4": LOCALITIES_BATCH4, "metro-batch5": LOCALITIES_BATCH5}
+# Batch 6 (2026-12-10): 15 high-density metro localities. Centres from Nominatim on the OSM element
+# named per row. Delhi localities without a place node use their admin boundary's centroid. Juhu
+# replaces Bandra (Bandra West is in batch 1); Malleshwaram replaces Indiranagar/Koramangala
+# (both in batch 1); Vasant Kunj stands for "Karama/Vasant Kunj" (Karama is not a Delhi locality).
+LOCALITIES_BATCH6: list[dict[str, Any]] = [
+    {"key": "dwarka", "locality": "Dwarka", "city": "New Delhi", "state": "Delhi",
+     "osm": "relation/2816412", "lat": 28.5778130, "lon": 77.0582406, "radius_km": 1.5, "match": ["dwarka"]},
+    {"key": "rohini", "locality": "Rohini", "city": "New Delhi", "state": "Delhi",
+     "osm": "relation/3512861", "lat": 28.7023192, "lon": 77.1168821, "radius_km": 1.5, "match": ["rohini"]},
+    {"key": "janakpuri", "locality": "Janakpuri", "city": "New Delhi", "state": "Delhi",
+     "osm": "relation/3448436", "lat": 28.6219272, "lon": 77.0874757, "radius_km": 1.3, "match": ["janakpuri", "janak puri"]},
+    {"key": "vasant-kunj", "locality": "Vasant Kunj", "city": "New Delhi", "state": "Delhi",
+     "osm": "relation/3562238", "lat": 28.5292495, "lon": 77.1541335, "radius_km": 1.3, "match": ["vasant kunj"]},
+    {"key": "sector-50-noida", "locality": "Sector 50", "city": "Noida", "state": "Uttar Pradesh",
+     "osm": "way/67091339", "lat": 28.5711552, "lon": 77.3674862, "radius_km": 1.0, "match": ["sector 50", "sector-50"]},
+    {"key": "malleshwaram", "locality": "Malleshwaram", "city": "Bengaluru", "state": "Karnataka",
+     "osm": "node/427595936", "lat": 13.0027353, "lon": 77.5703253, "radius_km": 1.2, "match": ["malleshwaram", "malleswaram"]},
+    {"key": "electronic-city", "locality": "Electronic City", "city": "Bengaluru", "state": "Karnataka",
+     "osm": "node/459501900", "lat": 12.8496783, "lon": 77.6649749, "radius_km": 1.5, "match": ["electronic city", "electronics city", "hosur road"]},
+    {"key": "juhu", "locality": "Juhu", "city": "Mumbai", "state": "Maharashtra",
+     "osm": "node/1640244289", "lat": 19.1070215, "lon": 72.8275275, "radius_km": 1.2, "match": ["juhu"]},
+    {"key": "thane-west", "locality": "Thane West", "city": "Thane", "state": "Maharashtra",
+     "osm": "relation/7120000", "lat": 19.1943294, "lon": 72.9701779, "radius_km": 1.5, "match": ["thane"]},
+    {"key": "vashi", "locality": "Vashi", "city": "Navi Mumbai", "state": "Maharashtra",
+     "osm": "node/619090921", "lat": 19.0757840, "lon": 72.9952364, "radius_km": 1.2, "match": ["vashi"]},
+    {"key": "kukatpally", "locality": "Kukatpally", "city": "Hyderabad", "state": "Telangana",
+     "osm": "node/1184187429", "lat": 17.4930841, "lon": 78.4054408, "radius_km": 1.2, "match": ["kukatpally", "kukkatpally", "kphb"]},
+    {"key": "ameerpet", "locality": "Ameerpet", "city": "Hyderabad", "state": "Telangana",
+     "osm": "node/2461447803", "lat": 17.4375012, "lon": 78.4482505, "radius_km": 1.0, "match": ["ameerpet"]},
+    {"key": "tollygunge", "locality": "Tollygunge", "city": "Kolkata", "state": "West Bengal",
+     "osm": "node/1350661689", "lat": 22.4986360, "lon": 88.3453908, "radius_km": 1.2, "match": ["tollygunge"]},
+    {"key": "ballygunge", "locality": "Ballygunge", "city": "Kolkata", "state": "West Bengal",
+     "osm": "node/10676698127", "lat": 22.5280337, "lon": 88.3659084, "radius_km": 1.2, "match": ["ballygunge"]},
+    {"key": "alkapuri-vadodara", "locality": "Alkapuri", "city": "Vadodara", "state": "Gujarat",
+     "osm": "node/2022818566", "lat": 22.3101726, "lon": 73.1756893, "radius_km": 1.2, "match": ["alkapuri", "race course", "racecourse"]},
+]
+
+BATCHES: dict[str, list[dict[str, Any]]] = {"metro-batch1": LOCALITIES, "metro-batch2": LOCALITIES_BATCH2, "metro-batch3": LOCALITIES_BATCH3, "metro-batch4": LOCALITIES_BATCH4, "metro-batch5": LOCALITIES_BATCH5, "metro-batch6": LOCALITIES_BATCH6}
 
 AMENITY_TYPE = {"restaurant": "restaurant", "cafe": "cafe", "fast_food": "fast_food"}
 CLOSED_KEYS = ("disused", "abandoned", "was:amenity", "disused:amenity", "demolished", "razed", "end_date")
