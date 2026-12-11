@@ -26,6 +26,13 @@
   "name": "McDonald's",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "HSR Layout",
+      "name": "Dindigul Thalapakkatti",
+      "outlet_type": "restaurant",
+      "slug": "dindigul-thalapakkatti-hsr-layout"
+    },
+    {
       "distance_km": 0.03,
       "locality": "HSR Layout",
       "name": "Pizza Hut",
@@ -38,13 +45,6 @@
       "name": "Burger King",
       "outlet_type": "fast_food",
       "slug": "burger-king-hsr-layout"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "HSR Layout",
-      "name": "Frozen Bottle",
-      "outlet_type": "fast_food",
-      "slug": "frozen-bottle-hsr-layout"
     }
   ],
   "opening_hours": null,

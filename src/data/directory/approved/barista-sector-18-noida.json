@@ -25,25 +25,25 @@
   "name": "Barista",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "Sector 18",
+      "name": "The Dakshiini Cafe",
+      "outlet_type": "fast_food",
+      "slug": "the-dakshiini-cafe-sector-18"
+    },
+    {
+      "distance_km": 0.21,
+      "locality": "Sector 18",
+      "name": "Sagar Ratna",
+      "outlet_type": "fast_food",
+      "slug": "sagar-ratna-sector-18"
+    },
+    {
       "distance_km": 0.22,
       "locality": "Sector 18",
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-sector-18"
-    },
-    {
-      "distance_km": 0.22,
-      "locality": "Sector 18",
-      "name": "Metro Dhaba",
-      "outlet_type": "restaurant",
-      "slug": "metro-dhaba-sector-18"
-    },
-    {
-      "distance_km": 0.43,
-      "locality": "Sector 18",
-      "name": "Carl's Jr.",
-      "outlet_type": "fast_food",
-      "slug": "carls-jr-sector-18"
     }
   ],
   "opening_hours": null,

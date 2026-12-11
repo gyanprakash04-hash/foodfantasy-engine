@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "desserts",
+    "korean",
+    "japanese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13959537901",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.97495,
+  "lng": 77.636263,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "BUNGEO",
+  "nearby": [
+    {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
+      "name": "Turtle Matcha",
+      "outlet_type": "restaurant",
+      "slug": "turtle-matcha-indiranagar"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Indiranagar",
+      "name": "Five Star Chicken",
+      "outlet_type": "fast_food",
+      "slug": "five-star-chicken-indiranagar"
+    },
+    {
+      "distance_km": 0.38,
+      "locality": "Indiranagar",
+      "name": "Good Flippin' Burgers",
+      "outlet_type": "fast_food",
+      "slug": "good-flippin-burgers-indiranagar"
+    }
+  ],
+  "opening_hours": "Mo-Su 12:00-22:00",
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "bungeo-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/13959537901",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-06-23",
+  "website": null
+}

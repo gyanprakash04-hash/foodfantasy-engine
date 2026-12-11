@@ -1,0 +1,70 @@
+{
+  "address": "390, Ground Floor, Fortuna Urbanscape, 13th Cross Sadashivanagar 560080",
+  "amenities": {
+    "air_conditioning": "yes",
+    "delivery": "yes",
+    "diet_vegan": "yes",
+    "diet_vegetarian": "yes",
+    "takeaway": "yes",
+    "wheelchair": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee",
+    "italian",
+    "mexican"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12412376090",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 13.007551,
+  "lng": 77.579372,
+  "locality": "Malleshwaram",
+  "locality_slug": "malleshwaram",
+  "must_try_dishes": [],
+  "name": "Quattro Bistro",
+  "nearby": [
+    {
+      "distance_km": 0.96,
+      "locality": "Malleshwaram",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-malleshwaram"
+    },
+    {
+      "distance_km": 1.72,
+      "locality": "Malleshwaram",
+      "name": "Harmakki Coffee Company",
+      "outlet_type": "cafe",
+      "slug": "harmakki-coffee-company-malleshwaram"
+    }
+  ],
+  "opening_hours": "Mo-Su 11:00-00:30",
+  "outlet_type": "cafe",
+  "phone": "+91 948 042 2365",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "quattro-bistro-malleshwaram",
+  "source_reference": "https://www.openstreetmap.org/node/12412376090",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-12-11",
+  "website": null
+}

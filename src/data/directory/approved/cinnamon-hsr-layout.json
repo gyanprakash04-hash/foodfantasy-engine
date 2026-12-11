@@ -32,18 +32,18 @@
       "slug": "anjappar-chettinad-restaurant-hsr-layout"
     },
     {
+      "distance_km": 0.28,
+      "locality": "HSR Layout",
+      "name": "Aromas of Biryani",
+      "outlet_type": "restaurant",
+      "slug": "aromas-of-biryani-hsr-layout"
+    },
+    {
       "distance_km": 0.36,
       "locality": "HSR Layout",
       "name": "Frozen Bottle",
       "outlet_type": "fast_food",
       "slug": "frozen-bottle-hsr-layout"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "HSR Layout",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-hsr-layout"
     }
   ],
   "opening_hours": "12:00-15:30,19:00-23:00",

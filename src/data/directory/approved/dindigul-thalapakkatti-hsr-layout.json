@@ -1,0 +1,72 @@
+{
+  "address": "1, 17th Cross Road",
+  "amenities": {
+    "air_conditioning": "yes",
+    "diet_vegetarian": "yes",
+    "outdoor_seating": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-6959716598",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.912108,
+  "lng": 77.637973,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Dindigul Thalapakkatti",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "HSR Layout",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-hsr-layout"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "HSR Layout",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-hsr-layout"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "HSR Layout",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+91 80 4378 1500",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "dindigul-thalapakkatti-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/6959716598",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-05-22",
+  "website": null
+}

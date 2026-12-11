@@ -1,0 +1,63 @@
+{
+  "address": "Block B3, Janak Puri 110058",
+  "amenities": {
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-14053128517",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.628132,
+  "lng": 77.09163,
+  "locality": "Janakpuri",
+  "locality_slug": "janakpuri",
+  "must_try_dishes": [],
+  "name": "Aggarwal Sweets Centre",
+  "nearby": [
+    {
+      "distance_km": 0.16,
+      "locality": "Janakpuri",
+      "name": "Raju Chur Chur Naan",
+      "outlet_type": "restaurant",
+      "slug": "raju-chur-chur-naan-janakpuri"
+    },
+    {
+      "distance_km": 1.44,
+      "locality": "Janakpuri",
+      "name": "Khan Chacha",
+      "outlet_type": "restaurant",
+      "slug": "khan-chacha-janakpuri"
+    }
+  ],
+  "opening_hours": "Mo-Su 08:30-22:30",
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "aggarwal-sweets-centre-janakpuri",
+  "source_reference": "https://www.openstreetmap.org/node/14053128517",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-07-27",
+  "website": null
+}

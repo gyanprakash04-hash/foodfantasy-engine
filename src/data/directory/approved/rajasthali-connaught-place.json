@@ -35,18 +35,18 @@
       "slug": "hira-sweets-connaught-place"
     },
     {
+      "distance_km": 0.18,
+      "locality": "Connaught Place",
+      "name": "Chai 24/7",
+      "outlet_type": "cafe",
+      "slug": "chai-24-7-connaught-place"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Connaught Place",
       "name": "Andhra Canteen",
       "outlet_type": "restaurant",
       "slug": "andhra-canteen-connaught-place"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Connaught Place",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-connaught-place-new-delhi-2"
     }
   ],
   "opening_hours": "Mo-Su 12:00-16:00 \"lunch\", 19:00-23:00 \"dinner\"",

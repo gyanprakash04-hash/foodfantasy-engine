@@ -26,23 +26,23 @@
     {
       "distance_km": 0.01,
       "locality": "Hauz Khas",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-hauz-khas"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Hauz Khas",
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-hauz-khas"
     },
     {
-      "distance_km": 0.8,
+      "distance_km": 0.79,
       "locality": "Hauz Khas",
-      "name": "Burger Bar",
+      "name": "Chicago Pizza",
       "outlet_type": "fast_food",
-      "slug": "fork-you-steakhouse-and-burger-bar-hauz-khas"
-    },
-    {
-      "distance_km": 0.8,
-      "locality": "Hauz Khas",
-      "name": "Mr K Korean Ramyun",
-      "outlet_type": "fast_food",
-      "slug": "mr-k-korean-ramyun-hauz-khas"
+      "slug": "chicago-pizza-hauz-khas"
     }
   ],
   "opening_hours": null,

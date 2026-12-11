@@ -1,0 +1,72 @@
+{
+  "address": "123, East West Road No 1 400056",
+  "amenities": {
+    "air_conditioning": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "coffee",
+    "pizza",
+    "desserts"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13371527651",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.105011,
+  "lng": 72.834485,
+  "locality": "Juhu",
+  "locality_slug": "juhu",
+  "must_try_dishes": [],
+  "name": "LOYKA",
+  "nearby": [
+    {
+      "distance_km": 0.55,
+      "locality": "Juhu",
+      "name": "Amar Juice Centre",
+      "outlet_type": "restaurant",
+      "slug": "amar-juice-centre-andheri-west"
+    },
+    {
+      "distance_km": 0.88,
+      "locality": "Juhu",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-juhu"
+    },
+    {
+      "distance_km": 1.09,
+      "locality": "Andheri West",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-andheri-west"
+    }
+  ],
+  "opening_hours": "Mo-Su 10:00-22:00",
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "loyka-juhu",
+  "source_reference": "https://www.openstreetmap.org/node/13371527651",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-12-12",
+  "website": null
+}

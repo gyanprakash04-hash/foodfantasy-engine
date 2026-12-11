@@ -36,11 +36,11 @@
       "slug": "ferrara-mg-road"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.05,
       "locality": "MG Road",
-      "name": "Cane City",
-      "outlet_type": "fast_food",
-      "slug": "cane-city-mg-road"
+      "name": "Foo",
+      "outlet_type": "restaurant",
+      "slug": "foo-mg-road"
     }
   ],
   "opening_hours": null,

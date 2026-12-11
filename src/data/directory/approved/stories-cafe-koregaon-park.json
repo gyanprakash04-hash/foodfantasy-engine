@@ -38,11 +38,11 @@
       "slug": "squisito-the-italian-ristorante-koregaon-park"
     },
     {
-      "distance_km": 0.68,
+      "distance_km": 0.63,
       "locality": "Koregaon Park",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-koregaon-park"
+      "name": "The Burger Barn Cafe",
+      "outlet_type": "fast_food",
+      "slug": "the-burger-barn-cafe-koregaon-park"
     }
   ],
   "opening_hours": null,

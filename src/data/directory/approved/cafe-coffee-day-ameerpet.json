@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2612239214",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.441802,
+  "lng": 78.446907,
+  "locality": "Ameerpet",
+  "locality_slug": "ameerpet",
+  "must_try_dishes": [],
+  "name": "Cafe Coffee Day",
+  "nearby": [
+    {
+      "distance_km": 0.65,
+      "locality": "Ameerpet",
+      "name": "Sai Darshini",
+      "outlet_type": "restaurant",
+      "slug": "sai-darshini-ameerpet"
+    },
+    {
+      "distance_km": 0.73,
+      "locality": "Ameerpet",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-ameerpet-hyderabad"
+    },
+    {
+      "distance_km": 2.5,
+      "locality": "Banjara Hills",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-banjara-hills"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "cafe-coffee-day-ameerpet",
+  "source_reference": "https://www.openstreetmap.org/node/2612239214",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-02-17",
+  "website": null
+}

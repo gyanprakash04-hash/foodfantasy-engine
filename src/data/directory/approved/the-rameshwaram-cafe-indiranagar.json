@@ -41,11 +41,11 @@
       "slug": "juice-cafe-indiranagar"
     },
     {
-      "distance_km": 0.35,
+      "distance_km": 0.3,
       "locality": "Indiranagar",
-      "name": "TEKA",
+      "name": "Glen's Bakehouse",
       "outlet_type": "cafe",
-      "slug": "teka-indiranagar"
+      "slug": "glens-bakehouse-indiranagar"
     }
   ],
   "opening_hours": "05:00-01:00",

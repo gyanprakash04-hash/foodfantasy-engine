@@ -38,11 +38,11 @@
       "slug": "beijing-bites-indiranagar-bengaluru"
     },
     {
-      "distance_km": 0.25,
+      "distance_km": 0.24,
       "locality": "Indiranagar",
-      "name": "Fruit Face",
+      "name": "Glen's Bakehouse",
       "outlet_type": "cafe",
-      "slug": "fruit-face-indiranagar"
+      "slug": "glens-bakehouse-indiranagar"
     }
   ],
   "opening_hours": null,

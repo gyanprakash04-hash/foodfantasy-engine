@@ -42,9 +42,9 @@
     {
       "distance_km": 0.12,
       "locality": "Connaught Place",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-connaught-place-new-delhi"
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 10:00-01:00",

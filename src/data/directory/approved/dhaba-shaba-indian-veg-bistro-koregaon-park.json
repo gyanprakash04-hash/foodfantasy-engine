@@ -37,11 +37,11 @@
       "slug": "squisito-the-italian-ristorante-koregaon-park"
     },
     {
-      "distance_km": 0.6,
+      "distance_km": 0.54,
       "locality": "Koregaon Park",
-      "name": "Uncle's Chinese",
-      "outlet_type": "restaurant",
-      "slug": "uncles-chinese-koregaon-park"
+      "name": "The Burger House",
+      "outlet_type": "fast_food",
+      "slug": "the-burger-house-koregaon-park"
     }
   ],
   "opening_hours": null,

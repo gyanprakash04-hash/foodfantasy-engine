@@ -25,6 +25,13 @@
   "name": "Burger King",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Sector 18",
+      "name": "Vaango!",
+      "outlet_type": "fast_food",
+      "slug": "vaango-sector-18"
+    },
+    {
       "distance_km": 0.02,
       "locality": "Sector 18",
       "name": "Costa Coffee",
@@ -37,13 +44,6 @@
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-sector-18"
-    },
-    {
-      "distance_km": 0.02,
-      "locality": "Sector 18",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-sector-18-noida"
     }
   ],
   "opening_hours": null,

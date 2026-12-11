@@ -1,0 +1,68 @@
+{
+  "address": "84, Mahatma Gandhi Road 560001",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "asian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-6795544734",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.975465,
+  "lng": 77.605062,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "ASEAN - On The Edge",
+  "nearby": [
+    {
+      "distance_km": 0.18,
+      "locality": "MG Road",
+      "name": "Mainland China",
+      "outlet_type": "restaurant",
+      "slug": "mainland-china-mg-road"
+    },
+    {
+      "distance_km": 0.27,
+      "locality": "MG Road",
+      "name": "Ayda",
+      "outlet_type": "restaurant",
+      "slug": "ayda-mg-road"
+    },
+    {
+      "distance_km": 0.27,
+      "locality": "MG Road",
+      "name": "Church Street Social",
+      "outlet_type": "restaurant",
+      "slug": "church-street-social-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+91 8025136611",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "asean-on-the-edge-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/6795544734",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-01-12",
+  "website": null
+}

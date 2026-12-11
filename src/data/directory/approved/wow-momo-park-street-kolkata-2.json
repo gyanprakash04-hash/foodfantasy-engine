@@ -26,6 +26,13 @@
     {
       "distance_km": 0.05,
       "locality": "Park Street",
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-park-street"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Park Street",
       "name": "Manchow",
       "outlet_type": "fast_food",
       "slug": "manchow-park-street"
@@ -36,13 +43,6 @@
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-park-street"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Park Street",
-      "name": "Wow! Momo",
-      "outlet_type": "fast_food",
-      "slug": "wow-momo-park-street"
     }
   ],
   "opening_hours": null,

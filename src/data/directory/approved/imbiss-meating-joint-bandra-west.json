@@ -23,6 +23,13 @@
   "name": "Imbiss Meating Joint",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Bandra West",
+      "name": "Perfect Juice Centre & Snacks",
+      "outlet_type": "fast_food",
+      "slug": "perfect-juice-centre-and-snacks-bandra-west"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Bandra West",
       "name": "Four Chopsticks",
@@ -35,13 +42,6 @@
       "name": "Ray's Cafe & Pizzeria",
       "outlet_type": "restaurant",
       "slug": "rays-cafe-and-pizzeria-bandra-west"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Bandra West",
-      "name": "Mokai",
-      "outlet_type": "cafe",
-      "slug": "mokai-bandra-west"
     }
   ],
   "opening_hours": "Tu-Su 11:30-15:00,18:00-23:00",

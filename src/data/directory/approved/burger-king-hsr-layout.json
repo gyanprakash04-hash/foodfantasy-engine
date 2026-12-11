@@ -25,6 +25,13 @@
   "name": "Burger King",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "HSR Layout",
+      "name": "Dindigul Thalapakkatti",
+      "outlet_type": "restaurant",
+      "slug": "dindigul-thalapakkatti-hsr-layout"
+    },
+    {
       "distance_km": 0.05,
       "locality": "HSR Layout",
       "name": "McDonald's",
@@ -37,13 +44,6 @@
       "name": "Chaayos",
       "outlet_type": "cafe",
       "slug": "chaayos-hsr-layout-bengaluru"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "HSR Layout",
-      "name": "Frozen Bottle",
-      "outlet_type": "fast_food",
-      "slug": "frozen-bottle-hsr-layout"
     }
   ],
   "opening_hours": null,

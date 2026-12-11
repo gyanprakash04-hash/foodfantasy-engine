@@ -22,25 +22,25 @@
   "name": "Uncle's Chinese",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Koregaon Park",
+      "name": "The Burger House",
+      "outlet_type": "fast_food",
+      "slug": "the-burger-house-koregaon-park"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Koregaon Park",
+      "name": "The Burger Barn Cafe",
+      "outlet_type": "fast_food",
+      "slug": "the-burger-barn-cafe-koregaon-park"
+    },
+    {
       "distance_km": 0.29,
       "locality": "Koregaon Park",
       "name": "Squisito - The Italian Ristorante",
       "outlet_type": "restaurant",
       "slug": "squisito-the-italian-ristorante-koregaon-park"
-    },
-    {
-      "distance_km": 0.38,
-      "locality": "Koregaon Park",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-koregaon-park"
-    },
-    {
-      "distance_km": 0.6,
-      "locality": "Koregaon Park",
-      "name": "Dhaba Shaba Indian Veg Bistro",
-      "outlet_type": "restaurant",
-      "slug": "dhaba-shaba-indian-veg-bistro-koregaon-park"
     }
   ],
   "opening_hours": null,

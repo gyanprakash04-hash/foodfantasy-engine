@@ -28,6 +28,13 @@
   "name": "Blue Tokai Coffee Roasters",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "Connaught Place",
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-connaught-place-new-delhi"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Connaught Place",
       "name": "The Art House Cafe",
@@ -37,16 +44,9 @@
     {
       "distance_km": 0.14,
       "locality": "Connaught Place",
-      "name": "Tirumala",
-      "outlet_type": "restaurant",
-      "slug": "tirumala-connaught-place"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Connaught Place",
-      "name": "Third Wave Coffee Roasters",
+      "name": "Chaayos",
       "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-connaught-place-new-delhi"
+      "slug": "chaayos-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 07:30-23:00",

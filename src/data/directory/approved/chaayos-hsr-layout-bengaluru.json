@@ -40,11 +40,11 @@
       "slug": "california-burrito-hsr-layout"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.09,
       "locality": "HSR Layout",
-      "name": "Good Flippin' Burgers",
-      "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-hsr-layout"
+      "name": "Dindigul Thalapakkatti",
+      "outlet_type": "restaurant",
+      "slug": "dindigul-thalapakkatti-hsr-layout"
     }
   ],
   "opening_hours": null,

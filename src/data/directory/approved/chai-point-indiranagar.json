@@ -41,11 +41,11 @@
       "slug": "onest-indiranagar"
     },
     {
-      "distance_km": 0.37,
+      "distance_km": 0.25,
       "locality": "Indiranagar",
-      "name": "Izanagi",
-      "outlet_type": "restaurant",
-      "slug": "izanagi-indiranagar"
+      "name": "Glen's Bakehouse",
+      "outlet_type": "cafe",
+      "slug": "glens-bakehouse-indiranagar"
     }
   ],
   "opening_hours": null,

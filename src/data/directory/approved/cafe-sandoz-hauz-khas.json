@@ -43,11 +43,11 @@
       "slug": "cafe-coffee-day-hauz-khas"
     },
     {
-      "distance_km": 0.86,
+      "distance_km": 0.84,
       "locality": "Hauz Khas",
-      "name": "Lama Kitchen Himalayan Cook House",
-      "outlet_type": "restaurant",
-      "slug": "lama-kitchen-himalayan-cook-house-hauz-khas"
+      "name": "Gangsta Pizzeria",
+      "outlet_type": "fast_food",
+      "slug": "gangsta-pizzeria-hauz-khas"
     }
   ],
   "opening_hours": null,

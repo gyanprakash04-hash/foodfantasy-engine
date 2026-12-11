@@ -36,16 +36,16 @@
     {
       "distance_km": 0.15,
       "locality": "Koramangala",
+      "name": "Maffei Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "maffei-kitchen-koramangala"
+    },
+    {
+      "distance_km": 0.15,
+      "locality": "Koramangala",
       "name": "Nagarjuna",
       "outlet_type": "restaurant",
       "slug": "nagarjuna-koramangala"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Koramangala",
-      "name": "Ferrara",
-      "outlet_type": "restaurant",
-      "slug": "ferrara-koramangala"
     }
   ],
   "opening_hours": null,

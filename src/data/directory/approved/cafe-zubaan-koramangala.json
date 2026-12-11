@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "middle-eastern"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12078376833",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.940805,
+  "lng": 77.624177,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Cafe Zubaan",
+  "nearby": [
+    {
+      "distance_km": 0.44,
+      "locality": "Koramangala",
+      "name": "Devi Sri Juice and Condiments",
+      "outlet_type": "restaurant",
+      "slug": "devi-sri-juice-and-condiments-koramangala"
+    },
+    {
+      "distance_km": 0.53,
+      "locality": "Koramangala",
+      "name": "Ferrara",
+      "outlet_type": "restaurant",
+      "slug": "ferrara-koramangala"
+    },
+    {
+      "distance_km": 0.55,
+      "locality": "Koramangala",
+      "name": "Kebapci",
+      "outlet_type": "restaurant",
+      "slug": "kebapci-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "cafe-zubaan-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/12078376833",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-05-30",
+  "website": null
+}

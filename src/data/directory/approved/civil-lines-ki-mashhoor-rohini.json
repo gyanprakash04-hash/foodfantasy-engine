@@ -1,0 +1,66 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "outdoor_seating": "yes",
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12828296787",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.70729,
+  "lng": 77.123441,
+  "locality": "Rohini",
+  "locality_slug": "rohini",
+  "must_try_dishes": [],
+  "name": "Civil Lines ki Mashhoor",
+  "nearby": [
+    {
+      "distance_km": 0.0,
+      "locality": "Rohini",
+      "name": "Patel Nagar ki Special",
+      "outlet_type": "fast_food",
+      "slug": "patel-nagar-ki-special-rohini"
+    },
+    {
+      "distance_km": 0.87,
+      "locality": "Rohini",
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-rohini"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "civil-lines-ki-mashhoor-rohini",
+  "source_reference": "https://www.openstreetmap.org/node/12828296787",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-05-29",
+  "website": null
+}

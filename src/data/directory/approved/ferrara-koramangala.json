@@ -22,25 +22,25 @@
   "name": "Ferrara",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Koramangala",
+      "name": "Kebapci",
+      "outlet_type": "restaurant",
+      "slug": "kebapci-koramangala"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Koramangala",
+      "name": "Maffei Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "maffei-kitchen-koramangala"
+    },
+    {
       "distance_km": 0.23,
       "locality": "Koramangala",
       "name": "Chung wah",
       "outlet_type": "restaurant",
       "slug": "chung-wah-koramangala"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Koramangala",
-      "name": "The Filter Coffee",
-      "outlet_type": "restaurant",
-      "slug": "the-filter-coffee-koramangala"
-    },
-    {
-      "distance_km": 0.31,
-      "locality": "Koramangala",
-      "name": "Nagarjuna",
-      "outlet_type": "restaurant",
-      "slug": "nagarjuna-koramangala"
     }
   ],
   "opening_hours": null,

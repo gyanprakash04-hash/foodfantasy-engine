@@ -34,18 +34,18 @@
       "slug": "blue-tokai-coffee-roasters-park-street"
     },
     {
+      "distance_km": 0.13,
+      "locality": "Park Street",
+      "name": "Rajdhani",
+      "outlet_type": "restaurant",
+      "slug": "rajdhani-park-street"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Park Street",
       "name": "Kulture - Specialty Coffee & Bistro",
       "outlet_type": "cafe",
       "slug": "kulture-specialty-coffee-and-bistro-park-street"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Park Street",
-      "name": "One Step Up",
-      "outlet_type": "restaurant",
-      "slug": "one-step-up-park-street"
     }
   ],
   "opening_hours": null,

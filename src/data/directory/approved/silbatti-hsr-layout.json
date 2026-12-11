@@ -41,11 +41,11 @@
       "slug": "brik-oven-hsr-layout"
     },
     {
-      "distance_km": 0.55,
+      "distance_km": 0.54,
       "locality": "HSR Layout",
-      "name": "Nagashree Juice",
-      "outlet_type": "fast_food",
-      "slug": "nagashree-juice-hsr-layout"
+      "name": "Mast Marathi",
+      "outlet_type": "restaurant",
+      "slug": "mast-marathi-hsr-layout"
     }
   ],
   "opening_hours": null,

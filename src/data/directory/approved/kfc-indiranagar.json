@@ -42,11 +42,11 @@
       "slug": "teka-indiranagar"
     },
     {
-      "distance_km": 0.25,
+      "distance_km": 0.24,
       "locality": "Indiranagar",
-      "name": "Good Flippin' Burgers",
-      "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-indiranagar"
+      "name": "Glen's Bakehouse",
+      "outlet_type": "cafe",
+      "slug": "glens-bakehouse-indiranagar"
     }
   ],
   "opening_hours": null,

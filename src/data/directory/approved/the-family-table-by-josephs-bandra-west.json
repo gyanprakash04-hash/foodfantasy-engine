@@ -29,18 +29,18 @@
       "slug": "sandwizzaa-bandra-west"
     },
     {
+      "distance_km": 0.14,
+      "locality": "Bandra West",
+      "name": "The Fresh Press",
+      "outlet_type": "fast_food",
+      "slug": "the-fresh-press-bandra-west"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Bandra West",
       "name": "Tea Shop",
       "outlet_type": "cafe",
       "slug": "tea-shop-bandra-west"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Bandra West",
-      "name": "Jaihind Lunch Home",
-      "outlet_type": "restaurant",
-      "slug": "jaihind-lunch-home-bandra-west"
     }
   ],
   "opening_hours": null,

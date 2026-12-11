@@ -29,18 +29,18 @@
       "slug": "the-rameshwaram-cafe-indiranagar"
     },
     {
+      "distance_km": 0.22,
+      "locality": "Indiranagar",
+      "name": "Glen's Bakehouse",
+      "outlet_type": "cafe",
+      "slug": "glens-bakehouse-indiranagar"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Indiranagar",
       "name": "Juice Cafe",
       "outlet_type": "fast_food",
       "slug": "juice-cafe-indiranagar"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Indiranagar",
-      "name": "TEKA",
-      "outlet_type": "cafe",
-      "slug": "teka-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 11:00-22:30",

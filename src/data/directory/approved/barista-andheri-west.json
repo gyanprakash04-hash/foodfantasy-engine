@@ -38,11 +38,11 @@
       "slug": "amar-juice-centre-andheri-west"
     },
     {
-      "distance_km": 1.34,
+      "distance_km": 1.24,
       "locality": "Juhu",
-      "name": "Orange City Saoji",
-      "outlet_type": "restaurant",
-      "slug": "orange-city-saoji-andheri-west"
+      "name": "LOYKA",
+      "outlet_type": "cafe",
+      "slug": "loyka-juhu"
     }
   ],
   "opening_hours": null,

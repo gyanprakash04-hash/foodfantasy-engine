@@ -1,0 +1,71 @@
+{
+  "address": "No.219, Ground and First Floor, 9th Main, 15th A Cross, Sector 6,  HRS Layout, Bengaluru 560102",
+  "amenities": {
+    "outdoor_seating": "no",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11259899018",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.913358,
+  "lng": 77.635162,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Aromas of Biryani",
+  "nearby": [
+    {
+      "distance_km": 0.25,
+      "locality": "HSR Layout",
+      "name": "Anjappar Chettinad Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "anjappar-chettinad-restaurant-hsr-layout"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "HSR Layout",
+      "name": "Cinnamon",
+      "outlet_type": "restaurant",
+      "slug": "cinnamon-hsr-layout"
+    },
+    {
+      "distance_km": 0.3,
+      "locality": "HSR Layout",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "aromas-of-biryani-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/11259899018",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-04-15",
+  "website": "https://aromasofbiryani.com"
+}

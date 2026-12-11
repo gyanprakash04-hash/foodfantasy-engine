@@ -29,18 +29,18 @@
       "slug": "fast-coffee-koramangala"
     },
     {
+      "distance_km": 0.31,
+      "locality": "Koramangala",
+      "name": "Maffei Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "maffei-kitchen-koramangala"
+    },
+    {
       "distance_km": 0.32,
       "locality": "Koramangala",
       "name": "The Tower Of Pizza",
       "outlet_type": "restaurant",
       "slug": "the-tower-of-pizza-koramangala"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "Koramangala",
-      "name": "The Filter Coffee",
-      "outlet_type": "restaurant",
-      "slug": "the-filter-coffee-koramangala"
     }
   ],
   "opening_hours": "Tu-Su 08:00-21:00",

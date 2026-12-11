@@ -22,6 +22,13 @@
   "name": "Squisito - The Italian Ristorante",
   "nearby": [
     {
+      "distance_km": 0.21,
+      "locality": "Koregaon Park",
+      "name": "The Burger Barn Cafe",
+      "outlet_type": "fast_food",
+      "slug": "the-burger-barn-cafe-koregaon-park"
+    },
+    {
       "distance_km": 0.29,
       "locality": "Koregaon Park",
       "name": "Blue Tokai Coffee Roasters",
@@ -31,16 +38,9 @@
     {
       "distance_km": 0.29,
       "locality": "Koregaon Park",
-      "name": "Uncle's Chinese",
-      "outlet_type": "restaurant",
-      "slug": "uncles-chinese-koregaon-park"
-    },
-    {
-      "distance_km": 0.4,
-      "locality": "Koregaon Park",
-      "name": "Dhaba Shaba Indian Veg Bistro",
-      "outlet_type": "restaurant",
-      "slug": "dhaba-shaba-indian-veg-bistro-koregaon-park"
+      "name": "The Burger House",
+      "outlet_type": "fast_food",
+      "slug": "the-burger-house-koregaon-park"
     }
   ],
   "opening_hours": null,

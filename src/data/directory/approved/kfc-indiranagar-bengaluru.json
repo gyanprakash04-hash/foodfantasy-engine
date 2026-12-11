@@ -33,18 +33,18 @@
       "slug": "mai-mai-indiranagar"
     },
     {
+      "distance_km": 0.06,
+      "locality": "Indiranagar",
+      "name": "Siri's Camille's Ice Cream Bar",
+      "outlet_type": "cafe",
+      "slug": "siris-camilles-ice-cream-bar-indiranagar"
+    },
+    {
       "distance_km": 0.19,
       "locality": "Indiranagar",
       "name": "Beijing Bites",
       "outlet_type": "restaurant",
       "slug": "beijing-bites-indiranagar"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Indiranagar",
-      "name": "The Veg & Veg",
-      "outlet_type": "restaurant",
-      "slug": "the-veg-and-veg-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,68 @@
+{
+  "address": "74, 17th E Main Road 560095",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "middle-eastern"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12550773109",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.936162,
+  "lng": 77.622471,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Kebapci",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Koramangala",
+      "name": "Ferrara",
+      "outlet_type": "restaurant",
+      "slug": "ferrara-koramangala"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Koramangala",
+      "name": "Maffei Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "maffei-kitchen-koramangala"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "Koramangala",
+      "name": "Chung wah",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "kebapci-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/12550773109",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-02-02",
+  "website": null
+}

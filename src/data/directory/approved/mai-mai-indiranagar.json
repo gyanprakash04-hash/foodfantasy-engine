@@ -29,18 +29,18 @@
       "slug": "kfc-indiranagar-bengaluru"
     },
     {
+      "distance_km": 0.1,
+      "locality": "Indiranagar",
+      "name": "Siri's Camille's Ice Cream Bar",
+      "outlet_type": "cafe",
+      "slug": "siris-camilles-ice-cream-bar-indiranagar"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Indiranagar",
       "name": "The Veg & Veg",
       "outlet_type": "restaurant",
       "slug": "the-veg-and-veg-indiranagar"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Indiranagar",
-      "name": "Beijing Bites",
-      "outlet_type": "restaurant",
-      "slug": "beijing-bites-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -32,18 +32,18 @@
       "slug": "california-burrito-hsr-layout-bengaluru"
     },
     {
+      "distance_km": 0.26,
+      "locality": "HSR Layout",
+      "name": "Mast Marathi",
+      "outlet_type": "restaurant",
+      "slug": "mast-marathi-hsr-layout"
+    },
+    {
       "distance_km": 0.29,
       "locality": "HSR Layout",
       "name": "Silbatti",
       "outlet_type": "restaurant",
       "slug": "silbatti-hsr-layout"
-    },
-    {
-      "distance_km": 0.41,
-      "locality": "HSR Layout",
-      "name": "Taco Bell",
-      "outlet_type": "fast_food",
-      "slug": "taco-bell-hsr-layout"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "asian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13366201891",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.973316,
+  "lng": 77.601705,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Yazu",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "MG Road",
+      "name": "Si Nonna's",
+      "outlet_type": "restaurant",
+      "slug": "si-nonnas-mg-road"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "MG Road",
+      "name": "Beyondburg Inc.",
+      "outlet_type": "restaurant",
+      "slug": "beyondburg-inc-mg-road"
+    },
+    {
+      "distance_km": 0.24,
+      "locality": "MG Road",
+      "name": "Maverick and Farmer Coffee",
+      "outlet_type": "cafe",
+      "slug": "maverick-and-farmer-coffee-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "yazu-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/13366201891",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-12-10",
+  "website": null
+}

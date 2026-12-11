@@ -29,18 +29,18 @@
       "slug": "dominos-park-street"
     },
     {
+      "distance_km": 0.02,
+      "locality": "Park Street",
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-park-street"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Park Street",
       "name": "Wow! Momo",
       "outlet_type": "fast_food",
       "slug": "wow-momo-park-street"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Park Street",
-      "name": "Wow! Momo",
-      "outlet_type": "fast_food",
-      "slug": "wow-momo-park-street-kolkata-2"
     }
   ],
   "opening_hours": null,

@@ -25,6 +25,13 @@
   "name": "Eshanya",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Jayanagar",
+      "name": "Taaza Thindi",
+      "outlet_type": "fast_food",
+      "slug": "taaza-thindi-jayanagar"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Jayanagar",
       "name": "Firefly Coffee Roasters",
@@ -37,13 +44,6 @@
       "name": "Toffee & Talk",
       "outlet_type": "restaurant",
       "slug": "toffee-and-talk-jayanagar"
-    },
-    {
-      "distance_km": 0.42,
-      "locality": "Jayanagar",
-      "name": "Bramha Cafe",
-      "outlet_type": "fast_food",
-      "slug": "bramha-cafe-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-15:30,19:00-22:30",

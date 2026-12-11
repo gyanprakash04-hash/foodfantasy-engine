@@ -41,18 +41,18 @@
       "slug": "rajasthali-connaught-place"
     },
     {
+      "distance_km": 0.17,
+      "locality": "Connaught Place",
+      "name": "Chai 24/7",
+      "outlet_type": "cafe",
+      "slug": "chai-24-7-connaught-place"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Connaught Place",
       "name": "Burger Singh",
       "outlet_type": "fast_food",
       "slug": "burger-singh-connaught-place"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Connaught Place",
-      "name": "Flavours Of China",
-      "outlet_type": "restaurant",
-      "slug": "flavours-of-china-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

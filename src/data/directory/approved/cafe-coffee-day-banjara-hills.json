@@ -36,6 +36,13 @@
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-banjara-hills"
+    },
+    {
+      "distance_km": 2.45,
+      "locality": "Ameerpet",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-ameerpet-hyderabad"
     }
   ],
   "opening_hours": null,

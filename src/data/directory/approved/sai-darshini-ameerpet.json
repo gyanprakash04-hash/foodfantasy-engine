@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "coffee",
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-8107751448",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.442097,
+  "lng": 78.440827,
+  "locality": "Ameerpet",
+  "locality_slug": "ameerpet",
+  "must_try_dishes": [],
+  "name": "Sai Darshini",
+  "nearby": [
+    {
+      "distance_km": 0.52,
+      "locality": "Ameerpet",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-ameerpet-hyderabad"
+    },
+    {
+      "distance_km": 0.65,
+      "locality": "Ameerpet",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-ameerpet"
+    },
+    {
+      "distance_km": 2.65,
+      "locality": "Banjara Hills",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-banjara-hills"
+    }
+  ],
+  "opening_hours": "Mo-Su 09:00-21:00",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "sai-darshini-ameerpet",
+  "source_reference": "https://www.openstreetmap.org/node/8107751448",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-08-20",
+  "website": null
+}

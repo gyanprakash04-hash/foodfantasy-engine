@@ -36,11 +36,11 @@
       "slug": "si-nonnas-connaught-place"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.1,
       "locality": "Connaught Place",
-      "name": "KFC",
-      "outlet_type": "fast_food",
-      "slug": "kfc-connaught-place"
+      "name": "Chai 24/7",
+      "outlet_type": "cafe",
+      "slug": "chai-24-7-connaught-place"
     }
   ],
   "opening_hours": null,

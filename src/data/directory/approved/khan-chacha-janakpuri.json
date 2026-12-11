@@ -1,0 +1,61 @@
+{
+  "address": "710, Shivaji Road 110058",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4470999592",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.629042,
+  "lng": 77.076916,
+  "locality": "Janakpuri",
+  "locality_slug": "janakpuri",
+  "must_try_dishes": [],
+  "name": "Khan Chacha",
+  "nearby": [
+    {
+      "distance_km": 1.42,
+      "locality": "Janakpuri",
+      "name": "Raju Chur Chur Naan",
+      "outlet_type": "restaurant",
+      "slug": "raju-chur-chur-naan-janakpuri"
+    },
+    {
+      "distance_km": 1.44,
+      "locality": "Janakpuri",
+      "name": "Aggarwal Sweets Centre",
+      "outlet_type": "fast_food",
+      "slug": "aggarwal-sweets-centre-janakpuri"
+    }
+  ],
+  "opening_hours": "Mo-Su 11:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "khan-chacha-janakpuri",
+  "source_reference": "https://www.openstreetmap.org/node/4470999592",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-10-14",
+  "website": "https://www.khanchacha.in/"
+}

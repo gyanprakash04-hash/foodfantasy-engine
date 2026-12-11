@@ -36,11 +36,11 @@
       "slug": "four-chopsticks-bandra-west"
     },
     {
-      "distance_km": 0.27,
+      "distance_km": 0.26,
       "locality": "Bandra West",
-      "name": "Cafe Andora",
-      "outlet_type": "cafe",
-      "slug": "cafe-andora-bandra-west"
+      "name": "Perfect Juice Centre & Snacks",
+      "outlet_type": "fast_food",
+      "slug": "perfect-juice-centre-and-snacks-bandra-west"
     }
   ],
   "opening_hours": null,

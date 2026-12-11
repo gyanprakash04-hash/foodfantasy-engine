@@ -36,6 +36,13 @@
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-banjara-hills-hyderabad"
+    },
+    {
+      "distance_km": 2.14,
+      "locality": "Ameerpet",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-ameerpet-hyderabad"
     }
   ],
   "opening_hours": null,

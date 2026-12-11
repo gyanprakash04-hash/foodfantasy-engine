@@ -25,6 +25,13 @@
   "name": "Si Nonna's",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "MG Road",
+      "name": "Yazu",
+      "outlet_type": "restaurant",
+      "slug": "yazu-mg-road"
+    },
+    {
       "distance_km": 0.23,
       "locality": "MG Road",
       "name": "Beyondburg Inc.",
@@ -37,13 +44,6 @@
       "name": "Maverick and Farmer Coffee",
       "outlet_type": "cafe",
       "slug": "maverick-and-farmer-coffee-mg-road"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "MG Road",
-      "name": "Shenzhen Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "shenzhen-kitchen-mg-road"
     }
   ],
   "opening_hours": null,

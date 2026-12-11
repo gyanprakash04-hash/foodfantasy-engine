@@ -33,18 +33,18 @@
       "slug": "blue-tokai-coffee-roasters-koregaon-park"
     },
     {
+      "distance_km": 0.67,
+      "locality": "Koregaon Park",
+      "name": "The Burger Barn Cafe",
+      "outlet_type": "fast_food",
+      "slug": "the-burger-barn-cafe-koregaon-park"
+    },
+    {
       "distance_km": 0.7,
       "locality": "Koregaon Park",
       "name": "Prem's",
       "outlet_type": "restaurant",
       "slug": "prems-koregaon-park"
-    },
-    {
-      "distance_km": 0.7,
-      "locality": "Koregaon Park",
-      "name": "Uncle's Chinese",
-      "outlet_type": "restaurant",
-      "slug": "uncles-chinese-koregaon-park"
     }
   ],
   "opening_hours": "Mo-Su 12:00-22:00",

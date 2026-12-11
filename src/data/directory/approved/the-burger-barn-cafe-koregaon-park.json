@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Pune",
+  "city_slug": "pune",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11733843877",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 18.53762,
+  "lng": 73.898815,
+  "locality": "Koregaon Park",
+  "locality_slug": "koregaon-park",
+  "must_try_dishes": [],
+  "name": "The Burger Barn Cafe",
+  "nearby": [
+    {
+      "distance_km": 0.12,
+      "locality": "Koregaon Park",
+      "name": "Uncle's Chinese",
+      "outlet_type": "restaurant",
+      "slug": "uncles-chinese-koregaon-park"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Koregaon Park",
+      "name": "The Burger House",
+      "outlet_type": "fast_food",
+      "slug": "the-burger-house-koregaon-park"
+    },
+    {
+      "distance_km": 0.21,
+      "locality": "Koregaon Park",
+      "name": "Squisito - The Italian Ristorante",
+      "outlet_type": "restaurant",
+      "slug": "squisito-the-italian-ristorante-koregaon-park"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "the-burger-barn-cafe-koregaon-park",
+  "source_reference": "https://www.openstreetmap.org/node/11733843877",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-03-13",
+  "website": null
+}

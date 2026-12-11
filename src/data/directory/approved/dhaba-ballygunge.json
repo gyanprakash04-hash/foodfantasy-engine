@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Kolkata",
+  "city_slug": "kolkata",
+  "cons": [],
+  "cuisines": [
+    "burgers",
+    "pizza",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1783122342",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 22.528216,
+  "lng": 88.365789,
+  "locality": "Ballygunge",
+  "locality_slug": "ballygunge",
+  "must_try_dishes": [],
+  "name": "Dhaba",
+  "nearby": [
+    {
+      "distance_km": 0.34,
+      "locality": "Ballygunge",
+      "name": "Bohemian",
+      "outlet_type": "restaurant",
+      "slug": "bohemian-ballygunge"
+    },
+    {
+      "distance_km": 0.37,
+      "locality": "Ballygunge",
+      "name": "7th Mandeville Multi Cuisine Restro",
+      "outlet_type": "restaurant",
+      "slug": "7th-mandeville-multi-cuisine-restro-ballygunge"
+    },
+    {
+      "distance_km": 2.67,
+      "locality": "Park Street",
+      "name": "Ilish",
+      "outlet_type": "restaurant",
+      "slug": "ilish-park-street"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-11T15:33:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "dhaba-ballygunge",
+  "source_reference": "https://www.openstreetmap.org/node/1783122342",
+  "state": "West Bengal",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-12-16",
+  "website": null
+}
