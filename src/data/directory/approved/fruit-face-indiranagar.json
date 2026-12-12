@@ -24,25 +24,25 @@
   "name": "Fruit Face",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Sharief Bhai",
+      "outlet_type": "restaurant",
+      "slug": "sharief-bhai-indiranagar"
+    },
+    {
+      "distance_km": 0.15,
+      "locality": "Indiranagar",
+      "name": "Spettacolare",
+      "outlet_type": "restaurant",
+      "slug": "spettacolare-indiranagar"
+    },
+    {
       "distance_km": 0.23,
       "locality": "Indiranagar",
       "name": "Juice Cafe",
       "outlet_type": "fast_food",
       "slug": "juice-cafe-indiranagar"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Indiranagar",
-      "name": "TEKA",
-      "outlet_type": "cafe",
-      "slug": "teka-indiranagar"
-    },
-    {
-      "distance_km": 0.31,
-      "locality": "Indiranagar",
-      "name": "Good Flippin' Burgers",
-      "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 10:00-23:00",

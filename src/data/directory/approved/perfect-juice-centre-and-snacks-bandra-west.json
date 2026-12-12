@@ -36,11 +36,11 @@
       "slug": "four-chopsticks-bandra-west"
     },
     {
-      "distance_km": 0.26,
+      "distance_km": 0.16,
       "locality": "Bandra West",
-      "name": "Mokai",
-      "outlet_type": "cafe",
-      "slug": "mokai-bandra-west"
+      "name": "Shawarma House",
+      "outlet_type": "fast_food",
+      "slug": "shawarma-house-bandra-west"
     }
   ],
   "opening_hours": null,

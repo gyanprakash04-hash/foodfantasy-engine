@@ -24,23 +24,23 @@
     {
       "distance_km": 0.01,
       "locality": "MG Road",
+      "name": "Ebisu",
+      "outlet_type": "restaurant",
+      "slug": "ebisu-mg-road"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "MG Road",
       "name": "Krok Burgers",
       "outlet_type": "restaurant",
       "slug": "krok-burgers-mg-road"
     },
     {
-      "distance_km": 0.02,
+      "distance_km": 0.01,
       "locality": "MG Road",
-      "name": "Ferrara",
+      "name": "Kuuraku",
       "outlet_type": "restaurant",
-      "slug": "ferrara-mg-road"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "MG Road",
-      "name": "Foo",
-      "outlet_type": "restaurant",
-      "slug": "foo-mg-road"
+      "slug": "kuuraku-mg-road"
     }
   ],
   "opening_hours": null,

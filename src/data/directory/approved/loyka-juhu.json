@@ -40,11 +40,11 @@
       "slug": "starbucks-juhu"
     },
     {
-      "distance_km": 1.09,
-      "locality": "Andheri West",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-andheri-west"
+      "distance_km": 0.94,
+      "locality": "Juhu",
+      "name": "Smokin' Joe's",
+      "outlet_type": "fast_food",
+      "slug": "smokin-joes-andheri-west"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

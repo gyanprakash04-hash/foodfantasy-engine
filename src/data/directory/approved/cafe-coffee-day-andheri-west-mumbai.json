@@ -38,11 +38,11 @@
       "slug": "orange-city-saoji-andheri-west"
     },
     {
-      "distance_km": 0.95,
-      "locality": "Andheri West",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-andheri-west"
+      "distance_km": 0.4,
+      "locality": "Juhu",
+      "name": "Aglio Pizzeria & Deli",
+      "outlet_type": "fast_food",
+      "slug": "aglio-pizzeria-and-deli-andheri-west"
     }
   ],
   "opening_hours": null,

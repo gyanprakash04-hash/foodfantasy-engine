@@ -30,18 +30,18 @@
       "slug": "the-filter-coffee-koramangala"
     },
     {
+      "distance_km": 0.1,
+      "locality": "Koramangala",
+      "name": "Casinova",
+      "outlet_type": "restaurant",
+      "slug": "casinova-koramangala"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Koramangala",
       "name": "Fast Coffee",
       "outlet_type": "cafe",
       "slug": "fast-coffee-koramangala"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Koramangala",
-      "name": "Just Loaf",
-      "outlet_type": "restaurant",
-      "slug": "just-loaf-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:30-03:30",

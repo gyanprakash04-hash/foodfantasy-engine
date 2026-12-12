@@ -1,0 +1,71 @@
+{
+  "address": "1085, 12th Main, Indiranagar 560008",
+  "amenities": {
+    "outdoor_seating": "no",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "italian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12075133356",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.969792,
+  "lng": 77.638397,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "La Gioia",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Kopitiam Lah",
+      "outlet_type": "cafe",
+      "slug": "kopitiam-lah-indiranagar"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Indiranagar",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-indiranagar"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
+      "name": "Smash Guys",
+      "outlet_type": "restaurant",
+      "slug": "smash-guys-indiranagar"
+    }
+  ],
+  "opening_hours": "12:00-23:30",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-12T14:59:29Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "la-gioia-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/12075133356",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-06-15",
+  "website": null
+}

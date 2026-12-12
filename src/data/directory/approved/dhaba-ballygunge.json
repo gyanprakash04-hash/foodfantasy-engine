@@ -24,6 +24,13 @@
   "name": "Dhaba",
   "nearby": [
     {
+      "distance_km": 0.33,
+      "locality": "Ballygunge",
+      "name": "Kolkata Tram World",
+      "outlet_type": "cafe",
+      "slug": "kolkata-tram-world-ballygunge"
+    },
+    {
       "distance_km": 0.34,
       "locality": "Ballygunge",
       "name": "Bohemian",
@@ -36,13 +43,6 @@
       "name": "7th Mandeville Multi Cuisine Restro",
       "outlet_type": "restaurant",
       "slug": "7th-mandeville-multi-cuisine-restro-ballygunge"
-    },
-    {
-      "distance_km": 2.67,
-      "locality": "Park Street",
-      "name": "Ilish",
-      "outlet_type": "restaurant",
-      "slug": "ilish-park-street"
     }
   ],
   "opening_hours": null,

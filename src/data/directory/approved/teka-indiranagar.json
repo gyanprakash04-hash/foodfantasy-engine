@@ -24,6 +24,13 @@
   "name": "TEKA",
   "nearby": [
     {
+      "distance_km": 0.18,
+      "locality": "Indiranagar",
+      "name": "Spettacolare",
+      "outlet_type": "restaurant",
+      "slug": "spettacolare-indiranagar"
+    },
+    {
       "distance_km": 0.19,
       "locality": "Indiranagar",
       "name": "KFC",
@@ -36,13 +43,6 @@
       "name": "Beijing Bites",
       "outlet_type": "fast_food",
       "slug": "beijing-bites-indiranagar-bengaluru"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Indiranagar",
-      "name": "Glen's Bakehouse",
-      "outlet_type": "cafe",
-      "slug": "glens-bakehouse-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -27,6 +27,13 @@
   "name": "The Filter Coffee",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Koramangala",
+      "name": "Casinova",
+      "outlet_type": "restaurant",
+      "slug": "casinova-koramangala"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Koramangala",
       "name": "The Tower Of Pizza",
@@ -39,13 +46,6 @@
       "name": "Maffei Kitchen",
       "outlet_type": "restaurant",
       "slug": "maffei-kitchen-koramangala"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Koramangala",
-      "name": "Nagarjuna",
-      "outlet_type": "restaurant",
-      "slug": "nagarjuna-koramangala"
     }
   ],
   "opening_hours": null,

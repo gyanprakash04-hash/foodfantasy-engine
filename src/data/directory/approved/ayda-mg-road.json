@@ -30,18 +30,18 @@
       "slug": "starbucks-mg-road"
     },
     {
-      "distance_km": 0.17,
+      "distance_km": 0.16,
       "locality": "MG Road",
-      "name": "Krok Burgers",
-      "outlet_type": "restaurant",
-      "slug": "krok-burgers-mg-road"
+      "name": "Pachu’s Rolls",
+      "outlet_type": "fast_food",
+      "slug": "pachus-rolls-mg-road"
     },
     {
-      "distance_km": 0.18,
+      "distance_km": 0.17,
       "locality": "MG Road",
-      "name": "Ferrara",
+      "name": "Ebisu",
       "outlet_type": "restaurant",
-      "slug": "ferrara-mg-road"
+      "slug": "ebisu-mg-road"
     }
   ],
   "opening_hours": null,

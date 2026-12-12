@@ -25,6 +25,13 @@
   "name": "Juice Cafe",
   "nearby": [
     {
+      "distance_km": 0.21,
+      "locality": "Indiranagar",
+      "name": "Sharief Bhai",
+      "outlet_type": "restaurant",
+      "slug": "sharief-bhai-indiranagar"
+    },
+    {
       "distance_km": 0.23,
       "locality": "Indiranagar",
       "name": "Fruit Face",
@@ -37,13 +44,6 @@
       "name": "Izanagi",
       "outlet_type": "restaurant",
       "slug": "izanagi-indiranagar"
-    },
-    {
-      "distance_km": 0.29,
-      "locality": "Indiranagar",
-      "name": "TEKA",
-      "outlet_type": "cafe",
-      "slug": "teka-indiranagar"
     }
   ],
   "opening_hours": null,

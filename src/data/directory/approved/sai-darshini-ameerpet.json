@@ -25,25 +25,25 @@
   "name": "Sai Darshini",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Ameerpet",
+      "name": "Universal Kababs & Biryani",
+      "outlet_type": "restaurant",
+      "slug": "universal-kababs-and-biryani-ameerpet"
+    },
+    {
+      "distance_km": 0.19,
+      "locality": "Ameerpet",
+      "name": "Amaravathi Tiffens",
+      "outlet_type": "restaurant",
+      "slug": "amaravathi-tiffens-ameerpet"
+    },
+    {
       "distance_km": 0.52,
       "locality": "Ameerpet",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-ameerpet-hyderabad"
-    },
-    {
-      "distance_km": 0.65,
-      "locality": "Ameerpet",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-ameerpet"
-    },
-    {
-      "distance_km": 2.65,
-      "locality": "Banjara Hills",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-banjara-hills"
     }
   ],
   "opening_hours": "Mo-Su 09:00-21:00",

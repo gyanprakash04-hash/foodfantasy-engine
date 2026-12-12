@@ -28,18 +28,25 @@
   "name": "Harmakki Coffee Company",
   "nearby": [
     {
-      "distance_km": 0.93,
+      "distance_km": 0.03,
       "locality": "Malleshwaram",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-malleshwaram"
+      "name": "Sri Rama Veg",
+      "outlet_type": "fast_food",
+      "slug": "sri-rama-veg-malleshwaram"
     },
     {
-      "distance_km": 1.72,
+      "distance_km": 0.08,
       "locality": "Malleshwaram",
-      "name": "Quattro Bistro",
-      "outlet_type": "cafe",
-      "slug": "quattro-bistro-malleshwaram"
+      "name": "Bhramins Thate Idly Shop",
+      "outlet_type": "restaurant",
+      "slug": "bhramins-thate-idly-shop-malleshwaram"
+    },
+    {
+      "distance_km": 0.3,
+      "locality": "Malleshwaram",
+      "name": "La Pino'z Pizza",
+      "outlet_type": "fast_food",
+      "slug": "la-pinoz-pizza-malleshwaram"
     }
   ],
   "opening_hours": "10:00-21:00",

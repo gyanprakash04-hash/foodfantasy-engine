@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "italian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10570234009",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.625477,
+  "lng": 77.218438,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "San Gimignano",
+  "nearby": [
+    {
+      "distance_km": 0.21,
+      "locality": "Connaught Place",
+      "name": "Saravana Bhavan",
+      "outlet_type": "fast_food",
+      "slug": "saravana-bhavan-connaught-place-new-delhi"
+    },
+    {
+      "distance_km": 0.36,
+      "locality": "Connaught Place",
+      "name": "Punjab Grill",
+      "outlet_type": "restaurant",
+      "slug": "punjab-grill-connaught-place"
+    },
+    {
+      "distance_km": 0.5,
+      "locality": "Connaught Place",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-connaught-place-new-delhi"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-12T14:59:29Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "san-gimignano-connaught-place",
+  "source_reference": "https://www.openstreetmap.org/node/10570234009",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-03-20",
+  "website": null
+}

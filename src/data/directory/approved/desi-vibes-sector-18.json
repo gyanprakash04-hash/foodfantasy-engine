@@ -1,0 +1,68 @@
+{
+  "address": "47, Block G",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Noida",
+  "city_slug": "noida",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13021565901",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.569361,
+  "lng": 77.32413,
+  "locality": "Sector 18",
+  "locality_slug": "sector-18",
+  "must_try_dishes": [],
+  "name": "Desi Vibes",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Sector 18",
+      "name": "Dhaba At Atta",
+      "outlet_type": "restaurant",
+      "slug": "dhaba-at-atta-sector-18"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Sector 18",
+      "name": "Nazeër Foods",
+      "outlet_type": "restaurant",
+      "slug": "naze-r-foods-sector-18"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Sector 18",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-sector-18"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-12T14:59:29Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "desi-vibes-sector-18",
+  "source_reference": "https://www.openstreetmap.org/node/13028334912",
+  "state": "Uttar Pradesh",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-07-27",
+  "website": null
+}

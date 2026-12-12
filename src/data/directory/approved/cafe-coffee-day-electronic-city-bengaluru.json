@@ -24,18 +24,25 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
-      "distance_km": 0.86,
+      "distance_km": 0.54,
       "locality": "Electronic City",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-electronic-city-bengaluru-2"
+      "name": "Beijing Bites",
+      "outlet_type": "fast_food",
+      "slug": "beijing-bites-electronic-city"
     },
     {
-      "distance_km": 1.1,
+      "distance_km": 0.54,
       "locality": "Electronic City",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-electronic-city"
+      "name": "U.S. Pizza",
+      "outlet_type": "fast_food",
+      "slug": "u-s-pizza-electronic-city"
+    },
+    {
+      "distance_km": 0.65,
+      "locality": "Electronic City",
+      "name": "Golden Forks",
+      "outlet_type": "restaurant",
+      "slug": "golden-forks-electronic-city"
     }
   ],
   "opening_hours": null,

@@ -38,9 +38,9 @@
     {
       "distance_km": 0.06,
       "locality": "MG Road",
-      "name": "The Doner Company",
-      "outlet_type": "fast_food",
-      "slug": "the-doner-company-mg-road"
+      "name": "Kazan Japanese Ramen",
+      "outlet_type": "restaurant",
+      "slug": "kazan-japanese-ramen-mg-road"
     }
   ],
   "opening_hours": null,

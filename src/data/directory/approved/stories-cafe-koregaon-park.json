@@ -38,11 +38,11 @@
       "slug": "squisito-the-italian-ristorante-koregaon-park"
     },
     {
-      "distance_km": 0.63,
+      "distance_km": 0.45,
       "locality": "Koregaon Park",
-      "name": "The Burger Barn Cafe",
-      "outlet_type": "fast_food",
-      "slug": "the-burger-barn-cafe-koregaon-park"
+      "name": "The Daily All Day",
+      "outlet_type": "restaurant",
+      "slug": "the-daily-all-day-koregaon-park"
     }
   ],
   "opening_hours": null,

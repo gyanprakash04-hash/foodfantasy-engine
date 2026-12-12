@@ -34,16 +34,16 @@
     {
       "distance_km": 0.1,
       "locality": "Connaught Place",
+      "name": "Caffè Tonino",
+      "outlet_type": "restaurant",
+      "slug": "caff-tonino-connaught-place"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Connaught Place",
       "name": "Flavours Of China",
       "outlet_type": "restaurant",
       "slug": "flavours-of-china-connaught-place"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Connaught Place",
-      "name": "Si Nonna's",
-      "outlet_type": "restaurant",
-      "slug": "si-nonnas-connaught-place"
     }
   ],
   "opening_hours": null,

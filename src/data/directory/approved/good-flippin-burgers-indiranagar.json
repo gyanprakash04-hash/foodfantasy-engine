@@ -25,6 +25,13 @@
   "name": "Good Flippin' Burgers",
   "nearby": [
     {
+      "distance_km": 0.17,
+      "locality": "Indiranagar",
+      "name": "Spettacolare",
+      "outlet_type": "restaurant",
+      "slug": "spettacolare-indiranagar"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Indiranagar",
       "name": "KFC",
@@ -37,13 +44,6 @@
       "name": "Beijing Bites",
       "outlet_type": "fast_food",
       "slug": "beijing-bites-indiranagar-bengaluru"
-    },
-    {
-      "distance_km": 0.29,
-      "locality": "Indiranagar",
-      "name": "TEKA",
-      "outlet_type": "cafe",
-      "slug": "teka-indiranagar"
     }
   ],
   "opening_hours": null,

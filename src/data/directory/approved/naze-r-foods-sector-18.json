@@ -1,0 +1,70 @@
+{
+  "address": "G-47, G Block, Pocket G, Sector 18, Noida, Uttar Pradesh",
+  "amenities": {
+    "air_conditioning": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Noida",
+  "city_slug": "noida",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13021552351",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.569021,
+  "lng": 77.323934,
+  "locality": "Sector 18",
+  "locality_slug": "sector-18",
+  "must_try_dishes": [],
+  "name": "Nazeër Foods",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Sector 18",
+      "name": "Dhaba At Atta",
+      "outlet_type": "restaurant",
+      "slug": "dhaba-at-atta-sector-18"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Sector 18",
+      "name": "Desi Vibes",
+      "outlet_type": "restaurant",
+      "slug": "desi-vibes-sector-18"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Sector 18",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-sector-18"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+91-99995-93888",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-12T14:59:29Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "naze-r-foods-sector-18",
+  "source_reference": "https://www.openstreetmap.org/node/13021552351",
+  "state": "Uttar Pradesh",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-07-27",
+  "website": "https://nazeerfoods.com"
+}

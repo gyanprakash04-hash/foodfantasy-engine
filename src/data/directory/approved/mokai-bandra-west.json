@@ -31,18 +31,18 @@
       "slug": "four-chopsticks-bandra-west"
     },
     {
+      "distance_km": 0.11,
+      "locality": "Bandra West",
+      "name": "Shawarma House",
+      "outlet_type": "fast_food",
+      "slug": "shawarma-house-bandra-west"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Bandra West",
       "name": "Imbiss Meating Joint",
       "outlet_type": "restaurant",
       "slug": "imbiss-meating-joint-bandra-west"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Bandra West",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 09:00-21:00",

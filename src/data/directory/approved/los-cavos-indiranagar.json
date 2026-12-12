@@ -31,18 +31,18 @@
       "slug": "chaayos-indiranagar"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Indiranagar",
+      "name": "Kebapci",
+      "outlet_type": "restaurant",
+      "slug": "kebapci-indiranagar"
+    },
+    {
       "distance_km": 0.2,
       "locality": "Indiranagar",
       "name": "Lucky Chan",
       "outlet_type": "restaurant",
       "slug": "lucky-chan-indiranagar"
-    },
-    {
-      "distance_km": 0.22,
-      "locality": "Indiranagar",
-      "name": "Smash Guys",
-      "outlet_type": "restaurant",
-      "slug": "smash-guys-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 18:00-00:00",

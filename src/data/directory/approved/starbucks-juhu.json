@@ -24,6 +24,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.19,
+      "locality": "Juhu",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-juhu"
+    },
+    {
       "distance_km": 0.88,
       "locality": "Juhu",
       "name": "LOYKA",
@@ -31,18 +38,11 @@
       "slug": "loyka-juhu"
     },
     {
-      "distance_km": 1.39,
+      "distance_km": 0.95,
       "locality": "Juhu",
-      "name": "Amar Juice Centre",
-      "outlet_type": "restaurant",
-      "slug": "amar-juice-centre-andheri-west"
-    },
-    {
-      "distance_km": 1.39,
-      "locality": "Juhu",
-      "name": "Dakshinayan",
-      "outlet_type": "restaurant",
-      "slug": "dakshinayan-andheri-west"
+      "name": "Smokin' Joe's",
+      "outlet_type": "fast_food",
+      "slug": "smokin-joes-andheri-west"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

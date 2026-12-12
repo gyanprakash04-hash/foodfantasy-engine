@@ -1,0 +1,72 @@
+{
+  "address": "8th Main Road",
+  "amenities": {
+    "diet_vegetarian": "only",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "south-indian",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-348827303",
+  "is_claimed": false,
+  "is_pure_veg": true,
+  "lat": 13.007975,
+  "lng": 77.564026,
+  "locality": "Malleshwaram",
+  "locality_slug": "malleshwaram",
+  "must_try_dishes": [],
+  "name": "Bhramins Thate Idly Shop",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "Malleshwaram",
+      "name": "Harmakki Coffee Company",
+      "outlet_type": "cafe",
+      "slug": "harmakki-coffee-company-malleshwaram"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Malleshwaram",
+      "name": "Sri Rama Veg",
+      "outlet_type": "fast_food",
+      "slug": "sri-rama-veg-malleshwaram"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "Malleshwaram",
+      "name": "La Pino'z Pizza",
+      "outlet_type": "fast_food",
+      "slug": "la-pinoz-pizza-malleshwaram"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-12T14:59:29Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "bhramins-thate-idly-shop-malleshwaram",
+  "source_reference": "https://www.openstreetmap.org/way/348827303",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-08-21",
+  "website": null
+}

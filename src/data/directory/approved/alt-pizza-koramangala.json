@@ -39,11 +39,11 @@
       "slug": "pasta-street-koramangala"
     },
     {
-      "distance_km": 0.41,
+      "distance_km": 0.38,
       "locality": "Koramangala",
-      "name": "The Hole In The Wall Cafe",
-      "outlet_type": "cafe",
-      "slug": "the-hole-in-the-wall-cafe-koramangala"
+      "name": "Champaran Handiwale",
+      "outlet_type": "restaurant",
+      "slug": "champaran-handiwale-koramangala"
     }
   ],
   "opening_hours": "12:30-22:30",

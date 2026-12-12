@@ -35,18 +35,18 @@
       "slug": "ayda-mg-road"
     },
     {
+      "distance_km": 0.16,
+      "locality": "MG Road",
+      "name": "Pachu’s Rolls",
+      "outlet_type": "fast_food",
+      "slug": "pachus-rolls-mg-road"
+    },
+    {
       "distance_km": 0.2,
       "locality": "MG Road",
       "name": "Krok Burgers",
       "outlet_type": "restaurant",
       "slug": "krok-burgers-mg-road"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "MG Road",
-      "name": "Ferrara",
-      "outlet_type": "restaurant",
-      "slug": "ferrara-mg-road"
     }
   ],
   "opening_hours": "PH,Mo-Su 08:00-23:30",

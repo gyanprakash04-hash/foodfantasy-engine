@@ -32,18 +32,18 @@
       "slug": "devi-sri-juice-and-condiments-koramangala"
     },
     {
+      "distance_km": 0.44,
+      "locality": "Koramangala",
+      "name": "Naati oota",
+      "outlet_type": "restaurant",
+      "slug": "naati-oota-koramangala"
+    },
+    {
       "distance_km": 0.53,
       "locality": "Koramangala",
       "name": "Ferrara",
       "outlet_type": "restaurant",
       "slug": "ferrara-koramangala"
-    },
-    {
-      "distance_km": 0.55,
-      "locality": "Koramangala",
-      "name": "Kebapci",
-      "outlet_type": "restaurant",
-      "slug": "kebapci-koramangala"
     }
   ],
   "opening_hours": null,

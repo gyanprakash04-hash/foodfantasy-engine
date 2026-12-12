@@ -22,6 +22,13 @@
   "name": "Four Chopsticks",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Bandra West",
+      "name": "Shawarma House",
+      "outlet_type": "fast_food",
+      "slug": "shawarma-house-bandra-west"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Bandra West",
       "name": "Mokai",
@@ -34,13 +41,6 @@
       "name": "Imbiss Meating Joint",
       "outlet_type": "restaurant",
       "slug": "imbiss-meating-joint-bandra-west"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Bandra West",
-      "name": "Perfect Juice Centre & Snacks",
-      "outlet_type": "fast_food",
-      "slug": "perfect-juice-centre-and-snacks-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 12:00-15:30,19:00-23:30",

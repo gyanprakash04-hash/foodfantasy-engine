@@ -32,18 +32,18 @@
       "slug": "vietnom-mumbai-bandra-west"
     },
     {
+      "distance_km": 0.26,
+      "locality": "Bandra West",
+      "name": "Doner Shack",
+      "outlet_type": "fast_food",
+      "slug": "doner-shack-bandra-west"
+    },
+    {
       "distance_km": 0.42,
       "locality": "Bandra West",
       "name": "Eat Around the Corner",
       "outlet_type": "fast_food",
       "slug": "eat-around-the-corner-bandra-west"
-    },
-    {
-      "distance_km": 0.42,
-      "locality": "Bandra West",
-      "name": "GOH JIA TING",
-      "outlet_type": "restaurant",
-      "slug": "goh-jia-ting-bandra-west"
     }
   ],
   "opening_hours": null,

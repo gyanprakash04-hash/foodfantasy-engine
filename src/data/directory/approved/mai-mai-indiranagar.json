@@ -31,16 +31,16 @@
     {
       "distance_km": 0.1,
       "locality": "Indiranagar",
+      "name": "Empire Juice & Dosa Chicken",
+      "outlet_type": "fast_food",
+      "slug": "empire-indiranagar"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Indiranagar",
       "name": "Siri's Camille's Ice Cream Bar",
       "outlet_type": "cafe",
       "slug": "siris-camilles-ice-cream-bar-indiranagar"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Indiranagar",
-      "name": "The Veg & Veg",
-      "outlet_type": "restaurant",
-      "slug": "the-veg-and-veg-indiranagar"
     }
   ],
   "opening_hours": null,

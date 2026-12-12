@@ -1,0 +1,68 @@
+{
+  "address": "8, 16th Main Road 560034",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13536791401",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.934586,
+  "lng": 77.62577,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Champaran Handiwale",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Koramangala",
+      "name": "The Hole In The Wall Cafe",
+      "outlet_type": "cafe",
+      "slug": "the-hole-in-the-wall-cafe-koramangala"
+    },
+    {
+      "distance_km": 0.27,
+      "locality": "Koramangala",
+      "name": "Fast Coffee",
+      "outlet_type": "cafe",
+      "slug": "fast-coffee-koramangala"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "Koramangala",
+      "name": "Naati oota",
+      "outlet_type": "restaurant",
+      "slug": "naati-oota-koramangala"
+    }
+  ],
+  "opening_hours": "Mo-Su 09:00-22:30",
+  "outlet_type": "restaurant",
+  "phone": "+91 94732 27777",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-12T14:59:29Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "champaran-handiwale-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/13536791401",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-02-09",
+  "website": "http://www.handiwale.com"
+}

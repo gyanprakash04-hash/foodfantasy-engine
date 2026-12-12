@@ -39,11 +39,11 @@
       "slug": "pasta-street-koramangala"
     },
     {
-      "distance_km": 0.5,
+      "distance_km": 0.49,
       "locality": "Koramangala",
-      "name": "Belgian Waffle",
-      "outlet_type": "cafe",
-      "slug": "belgian-waffle-koramangala"
+      "name": "Champaran Handiwale",
+      "outlet_type": "restaurant",
+      "slug": "champaran-handiwale-koramangala"
     }
   ],
   "opening_hours": null,

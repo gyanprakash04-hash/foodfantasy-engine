@@ -36,11 +36,11 @@
       "slug": "hakkasan-bandra-west"
     },
     {
-      "distance_km": 0.31,
+      "distance_km": 0.17,
       "locality": "Bandra West",
-      "name": "Kuuraku",
-      "outlet_type": "restaurant",
-      "slug": "kuuraku-bandra-west"
+      "name": "Doner Shack",
+      "outlet_type": "fast_food",
+      "slug": "doner-shack-bandra-west"
     }
   ],
   "opening_hours": null,

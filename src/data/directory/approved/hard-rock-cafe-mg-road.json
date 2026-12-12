@@ -25,6 +25,13 @@
   "name": "Hard Rock Cafe",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "MG Road",
+      "name": "Kazan Japanese Ramen",
+      "outlet_type": "restaurant",
+      "slug": "kazan-japanese-ramen-mg-road"
+    },
+    {
       "distance_km": 0.09,
       "locality": "MG Road",
       "name": "Shenzhen Kitchen",
@@ -37,13 +44,6 @@
       "name": "Wendy's",
       "outlet_type": "fast_food",
       "slug": "wendys-mg-road"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "MG Road",
-      "name": "The Caffeine Baar",
-      "outlet_type": "cafe",
-      "slug": "the-caffeine-baar-mg-road"
     }
   ],
   "opening_hours": "Mo-Su 12:00-01:00",

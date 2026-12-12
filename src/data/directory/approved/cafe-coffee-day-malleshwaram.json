@@ -24,18 +24,25 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
-      "distance_km": 0.93,
+      "distance_km": 0.01,
       "locality": "Malleshwaram",
-      "name": "Harmakki Coffee Company",
-      "outlet_type": "cafe",
-      "slug": "harmakki-coffee-company-malleshwaram"
+      "name": "Papa John's",
+      "outlet_type": "fast_food",
+      "slug": "papa-johns-malleshwaram"
     },
     {
-      "distance_km": 0.96,
+      "distance_km": 0.4,
       "locality": "Malleshwaram",
-      "name": "Quattro Bistro",
-      "outlet_type": "cafe",
-      "slug": "quattro-bistro-malleshwaram"
+      "name": "Pizza stop",
+      "outlet_type": "restaurant",
+      "slug": "pizza-stop-malleshwaram"
+    },
+    {
+      "distance_km": 0.71,
+      "locality": "Malleshwaram",
+      "name": "La Pino'z Pizza",
+      "outlet_type": "fast_food",
+      "slug": "la-pinoz-pizza-malleshwaram"
     }
   ],
   "opening_hours": null,

@@ -24,18 +24,25 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
-      "distance_km": 0.86,
+      "distance_km": 0.02,
       "locality": "Electronic City",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-electronic-city-bengaluru"
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-electronic-city"
     },
     {
-      "distance_km": 0.86,
+      "distance_km": 0.05,
       "locality": "Electronic City",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-electronic-city"
+      "name": "Chung Wah",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-electronic-city"
+    },
+    {
+      "distance_km": 0.85,
+      "locality": "Electronic City",
+      "name": "Papa John's",
+      "outlet_type": "fast_food",
+      "slug": "papa-johns-electronic-city"
     }
   ],
   "opening_hours": null,

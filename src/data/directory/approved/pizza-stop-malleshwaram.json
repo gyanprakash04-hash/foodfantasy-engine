@@ -1,0 +1,68 @@
+{
+  "address": "268, Near 18th Cross, Sampige Road, Malleshwaram 560003",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4446606617",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 13.008186,
+  "lng": 77.570985,
+  "locality": "Malleshwaram",
+  "locality_slug": "malleshwaram",
+  "must_try_dishes": [],
+  "name": "Pizza stop",
+  "nearby": [
+    {
+      "distance_km": 0.4,
+      "locality": "Malleshwaram",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-malleshwaram"
+    },
+    {
+      "distance_km": 0.4,
+      "locality": "Malleshwaram",
+      "name": "Papa John's",
+      "outlet_type": "fast_food",
+      "slug": "papa-johns-malleshwaram"
+    },
+    {
+      "distance_km": 0.47,
+      "locality": "Malleshwaram",
+      "name": "Indira Canteen",
+      "outlet_type": "fast_food",
+      "slug": "indira-canteen-malleshwaram-bengaluru"
+    }
+  ],
+  "opening_hours": "11:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": "+91 7760830320",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-12T14:59:29Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "pizza-stop-malleshwaram",
+  "source_reference": "https://www.openstreetmap.org/node/4446606617",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2021-12-18",
+  "website": null
+}

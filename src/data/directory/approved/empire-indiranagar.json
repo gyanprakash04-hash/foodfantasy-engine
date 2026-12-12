@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "middle-eastern"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-945711483",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.969925,
+  "lng": 77.647424,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Empire Juice & Dosa Chicken",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
+      "name": "Siri's Camille's Ice Cream Bar",
+      "outlet_type": "cafe",
+      "slug": "siris-camilles-ice-cream-bar-indiranagar"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Indiranagar",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-indiranagar-bengaluru"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Indiranagar",
+      "name": "Mai Mai",
+      "outlet_type": "restaurant",
+      "slug": "mai-mai-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-12T14:59:29Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "empire-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/4571188289",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-10-08",
+  "website": null
+}

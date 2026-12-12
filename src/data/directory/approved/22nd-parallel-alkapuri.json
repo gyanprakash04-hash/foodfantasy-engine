@@ -1,0 +1,61 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Vadodara",
+  "city_slug": "vadodara",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-14005748676",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 22.308239,
+  "lng": 73.16794,
+  "locality": "Alkapuri",
+  "locality_slug": "alkapuri",
+  "must_try_dishes": [],
+  "name": "22nd Parallel",
+  "nearby": [
+    {
+      "distance_km": 0.34,
+      "locality": "Alkapuri",
+      "name": "Delhi Express",
+      "outlet_type": "restaurant",
+      "slug": "delhi-express-alkapuri"
+    },
+    {
+      "distance_km": 0.57,
+      "locality": "Alkapuri",
+      "name": "The House of Makeba",
+      "outlet_type": "restaurant",
+      "slug": "the-house-of-makeba-alkapuri"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-12T14:59:29Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "22nd-parallel-alkapuri",
+  "source_reference": "https://www.openstreetmap.org/node/14005748676",
+  "state": "Gujarat",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-10-05",
+  "website": null
+}

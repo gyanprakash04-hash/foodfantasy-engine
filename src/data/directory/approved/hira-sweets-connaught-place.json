@@ -34,6 +34,13 @@
   "name": "Hira Sweets",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Connaught Place",
+      "name": "Caffè Tonino",
+      "outlet_type": "restaurant",
+      "slug": "caff-tonino-connaught-place"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Connaught Place",
       "name": "Rajasthali",
@@ -46,13 +53,6 @@
       "name": "Chai 24/7",
       "outlet_type": "cafe",
       "slug": "chai-24-7-connaught-place"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Connaught Place",
-      "name": "Burger Singh",
-      "outlet_type": "fast_food",
-      "slug": "burger-singh-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

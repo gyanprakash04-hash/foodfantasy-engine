@@ -26,6 +26,13 @@
   "name": "KFC",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Connaught Place",
+      "name": "Diggin",
+      "outlet_type": "restaurant",
+      "slug": "diggin-connaught-place"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Connaught Place",
       "name": "Si Nonna's",
@@ -38,13 +45,6 @@
       "name": "Burger Singh",
       "outlet_type": "fast_food",
       "slug": "burger-singh-connaught-place"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Connaught Place",
-      "name": "Flavours Of China",
-      "outlet_type": "restaurant",
-      "slug": "flavours-of-china-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

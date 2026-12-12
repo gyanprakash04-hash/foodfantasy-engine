@@ -44,9 +44,9 @@
     {
       "distance_km": 0.33,
       "locality": "Connaught Place",
-      "name": "KFC",
-      "outlet_type": "fast_food",
-      "slug": "kfc-connaught-place"
+      "name": "Diggin",
+      "outlet_type": "restaurant",
+      "slug": "diggin-connaught-place"
     }
   ],
   "opening_hours": "08:30-21:00",

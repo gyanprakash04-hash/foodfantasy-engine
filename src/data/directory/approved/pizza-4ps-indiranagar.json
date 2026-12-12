@@ -38,11 +38,11 @@
       "slug": "kopitiam-lah-indiranagar"
     },
     {
-      "distance_km": 0.28,
+      "distance_km": 0.25,
       "locality": "Indiranagar",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-indiranagar"
+      "name": "La Gioia",
+      "outlet_type": "restaurant",
+      "slug": "la-gioia-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,71 @@
+{
+  "address": "504, Sampige Road 560003",
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-576960339",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 13.004552,
+  "lng": 77.571196,
+  "locality": "Malleshwaram",
+  "locality_slug": "malleshwaram",
+  "must_try_dishes": [],
+  "name": "Papa John's",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Malleshwaram",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-malleshwaram"
+    },
+    {
+      "distance_km": 0.4,
+      "locality": "Malleshwaram",
+      "name": "Pizza stop",
+      "outlet_type": "restaurant",
+      "slug": "pizza-stop-malleshwaram"
+    },
+    {
+      "distance_km": 0.72,
+      "locality": "Malleshwaram",
+      "name": "La Pino'z Pizza",
+      "outlet_type": "fast_food",
+      "slug": "la-pinoz-pizza-malleshwaram"
+    }
+  ],
+  "opening_hours": "11:00 - 23:00",
+  "outlet_type": "fast_food",
+  "phone": "080 41280614",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-12T14:59:29Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "papa-johns-malleshwaram",
+  "source_reference": "https://www.openstreetmap.org/node/576960339",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2021-02-20",
+  "website": "https://www.papajohnspizza.in"
+}

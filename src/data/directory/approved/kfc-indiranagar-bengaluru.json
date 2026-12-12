@@ -40,11 +40,11 @@
       "slug": "siris-camilles-ice-cream-bar-indiranagar"
     },
     {
-      "distance_km": 0.19,
+      "distance_km": 0.08,
       "locality": "Indiranagar",
-      "name": "Beijing Bites",
-      "outlet_type": "restaurant",
-      "slug": "beijing-bites-indiranagar"
+      "name": "Empire Juice & Dosa Chicken",
+      "outlet_type": "fast_food",
+      "slug": "empire-indiranagar"
     }
   ],
   "opening_hours": null,

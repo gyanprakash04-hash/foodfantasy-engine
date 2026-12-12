@@ -41,9 +41,9 @@
     {
       "distance_km": 0.11,
       "locality": "Indiranagar",
-      "name": "Sendhoor Coffee",
-      "outlet_type": "restaurant",
-      "slug": "sendhoor-coffee-indiranagar"
+      "name": "Empire Juice & Dosa Chicken",
+      "outlet_type": "fast_food",
+      "slug": "empire-indiranagar"
     }
   ],
   "opening_hours": null,

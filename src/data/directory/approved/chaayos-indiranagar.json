@@ -26,6 +26,13 @@
   "name": "Chaayos",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
+      "name": "Kebapci",
+      "outlet_type": "restaurant",
+      "slug": "kebapci-indiranagar"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Indiranagar",
       "name": "Los Cavos",
@@ -33,18 +40,11 @@
       "slug": "los-cavos-indiranagar"
     },
     {
-      "distance_km": 0.19,
+      "distance_km": 0.18,
       "locality": "Indiranagar",
-      "name": "Smash Guys",
+      "name": "Bologna",
       "outlet_type": "restaurant",
-      "slug": "smash-guys-indiranagar"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Indiranagar",
-      "name": "Ainmane",
-      "outlet_type": "cafe",
-      "slug": "ainmane-indiranagar"
+      "slug": "bologna-indiranagar"
     }
   ],
   "opening_hours": null,

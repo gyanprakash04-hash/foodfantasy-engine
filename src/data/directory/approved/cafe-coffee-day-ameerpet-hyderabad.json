@@ -25,25 +25,25 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.34,
+      "locality": "Ameerpet",
+      "name": "Amaravathi Tiffens",
+      "outlet_type": "restaurant",
+      "slug": "amaravathi-tiffens-ameerpet"
+    },
+    {
+      "distance_km": 0.49,
+      "locality": "Ameerpet",
+      "name": "Universal Kababs & Biryani",
+      "outlet_type": "restaurant",
+      "slug": "universal-kababs-and-biryani-ameerpet"
+    },
+    {
       "distance_km": 0.52,
       "locality": "Ameerpet",
       "name": "Sai Darshini",
       "outlet_type": "restaurant",
       "slug": "sai-darshini-ameerpet"
-    },
-    {
-      "distance_km": 0.73,
-      "locality": "Ameerpet",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-ameerpet"
-    },
-    {
-      "distance_km": 2.14,
-      "locality": "Banjara Hills",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-banjara-hills"
     }
   ],
   "opening_hours": "10:00-22:00",

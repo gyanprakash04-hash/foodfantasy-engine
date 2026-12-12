@@ -25,18 +25,25 @@
   "name": "7th Mandeville Multi Cuisine Restro",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Ballygunge",
+      "name": "Tasty Corner",
+      "outlet_type": "restaurant",
+      "slug": "tasty-corner-ballygunge"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Ballygunge",
+      "name": "Kolkata Tram World",
+      "outlet_type": "cafe",
+      "slug": "kolkata-tram-world-ballygunge"
+    },
+    {
       "distance_km": 0.37,
       "locality": "Ballygunge",
       "name": "Dhaba",
       "outlet_type": "restaurant",
       "slug": "dhaba-ballygunge"
-    },
-    {
-      "distance_km": 0.57,
-      "locality": "Ballygunge",
-      "name": "Bohemian",
-      "outlet_type": "restaurant",
-      "slug": "bohemian-ballygunge"
     }
   ],
   "opening_hours": null,

@@ -39,11 +39,11 @@
       "slug": "7th-mandeville-multi-cuisine-restro-ballygunge"
     },
     {
-      "distance_km": 2.69,
-      "locality": "Park Street",
-      "name": "Ilish",
-      "outlet_type": "restaurant",
-      "slug": "ilish-park-street"
+      "distance_km": 0.58,
+      "locality": "Ballygunge",
+      "name": "Kolkata Tram World",
+      "outlet_type": "cafe",
+      "slug": "kolkata-tram-world-ballygunge"
     }
   ],
   "opening_hours": null,
