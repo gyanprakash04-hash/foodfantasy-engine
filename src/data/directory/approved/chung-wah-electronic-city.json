@@ -36,11 +36,11 @@
       "slug": "cafe-coffee-day-electronic-city-bengaluru-2"
     },
     {
-      "distance_km": 0.86,
+      "distance_km": 0.54,
       "locality": "Electronic City",
-      "name": "Papa John's",
-      "outlet_type": "fast_food",
-      "slug": "papa-johns-electronic-city"
+      "name": "Punjabi restaurant",
+      "outlet_type": "restaurant",
+      "slug": "punjabi-restaurant-electronic-city"
     }
   ],
   "opening_hours": null,

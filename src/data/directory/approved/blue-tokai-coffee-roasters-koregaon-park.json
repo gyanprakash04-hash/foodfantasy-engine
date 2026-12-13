@@ -25,6 +25,13 @@
   "name": "Blue Tokai Coffee Roasters",
   "nearby": [
     {
+      "distance_km": 0.21,
+      "locality": "Koregaon Park",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-koregaon-park"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Koregaon Park",
       "name": "The Burger Barn Cafe",
@@ -32,18 +39,11 @@
       "slug": "the-burger-barn-cafe-koregaon-park"
     },
     {
-      "distance_km": 0.29,
+      "distance_km": 0.28,
       "locality": "Koregaon Park",
-      "name": "Squisito - The Italian Ristorante",
+      "name": "Mia Cuccina",
       "outlet_type": "restaurant",
-      "slug": "squisito-the-italian-ristorante-koregaon-park"
-    },
-    {
-      "distance_km": 0.32,
-      "locality": "Koregaon Park",
-      "name": "Prem's",
-      "outlet_type": "restaurant",
-      "slug": "prems-koregaon-park"
+      "slug": "mia-cuccina-koregaon-park"
     }
   ],
   "opening_hours": null,

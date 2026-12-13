@@ -25,6 +25,13 @@
   "name": "Five Star Chicken",
   "nearby": [
     {
+      "distance_km": 0.1,
+      "locality": "Indiranagar",
+      "name": "New Roll Centre",
+      "outlet_type": "fast_food",
+      "slug": "new-roll-centre-indiranagar"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Indiranagar",
       "name": "BUNGEO",
@@ -37,13 +44,6 @@
       "name": "Turtle Matcha",
       "outlet_type": "restaurant",
       "slug": "turtle-matcha-indiranagar"
-    },
-    {
-      "distance_km": 0.43,
-      "locality": "Indiranagar",
-      "name": "Pizza 4P's",
-      "outlet_type": "restaurant",
-      "slug": "pizza-4ps-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-23:00",

@@ -25,6 +25,13 @@
   "name": "Beijing Bites",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "California Burrito",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-indiranagar"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Indiranagar",
       "name": "Sabari Juice Junction",
@@ -37,13 +44,6 @@
       "name": "Spicy Corner",
       "outlet_type": "fast_food",
       "slug": "spicy-corner-indiranagar"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Indiranagar",
-      "name": "Empire Juice & Dosa Chicken",
-      "outlet_type": "fast_food",
-      "slug": "empire-indiranagar"
     }
   ],
   "opening_hours": null,

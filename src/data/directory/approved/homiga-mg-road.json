@@ -1,0 +1,68 @@
+{
+  "address": "Forum Rex Walk, 202, Brigade Road, Ashok Nagar 560001",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "korean"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13718542920",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.973051,
+  "lng": 77.606152,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Homiga",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Foo",
+      "outlet_type": "restaurant",
+      "slug": "foo-mg-road"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "MG Road",
+      "name": "Ebisu",
+      "outlet_type": "restaurant",
+      "slug": "ebisu-mg-road"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "MG Road",
+      "name": "Kuuraku",
+      "outlet_type": "restaurant",
+      "slug": "kuuraku-mg-road"
+    }
+  ],
+  "opening_hours": "Mo-Fr 12:00-16:00,18:00-00:00; Sa-Su 12:00-24:00",
+  "outlet_type": "restaurant",
+  "phone": "+91 96113 39046",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-13T13:43:20Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "homiga-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/13718542920",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-04-09",
+  "website": "https://homiga.in/"
+}

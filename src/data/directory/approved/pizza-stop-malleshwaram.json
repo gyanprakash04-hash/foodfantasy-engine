@@ -22,25 +22,25 @@
   "name": "Pizza stop",
   "nearby": [
     {
+      "distance_km": 0.26,
+      "locality": "Malleshwaram",
+      "name": "Chung's",
+      "outlet_type": "restaurant",
+      "slug": "chungs-malleshwaram"
+    },
+    {
+      "distance_km": 0.35,
+      "locality": "Malleshwaram",
+      "name": "1947 Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "1947-restaurant-malleshwaram"
+    },
+    {
       "distance_km": 0.4,
       "locality": "Malleshwaram",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-malleshwaram"
-    },
-    {
-      "distance_km": 0.4,
-      "locality": "Malleshwaram",
-      "name": "Papa John's",
-      "outlet_type": "fast_food",
-      "slug": "papa-johns-malleshwaram"
-    },
-    {
-      "distance_km": 0.47,
-      "locality": "Malleshwaram",
-      "name": "Indira Canteen",
-      "outlet_type": "fast_food",
-      "slug": "indira-canteen-malleshwaram-bengaluru"
     }
   ],
   "opening_hours": "11:00-23:00",

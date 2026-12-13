@@ -25,6 +25,13 @@
   "name": "Pachu’s Rolls",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "MG Road",
+      "name": "Paris Panini",
+      "outlet_type": "restaurant",
+      "slug": "paris-panini-mg-road"
+    },
+    {
       "distance_km": 0.12,
       "locality": "MG Road",
       "name": "ASEAN - On The Edge",
@@ -37,13 +44,6 @@
       "name": "Ayda",
       "outlet_type": "restaurant",
       "slug": "ayda-mg-road"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "MG Road",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-mg-road"
     }
   ],
   "opening_hours": null,

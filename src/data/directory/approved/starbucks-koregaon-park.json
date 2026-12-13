@@ -26,25 +26,25 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Koregaon Park",
+      "name": "Savya Rasa",
+      "outlet_type": "restaurant",
+      "slug": "savya-rasa-koregaon-park"
+    },
+    {
+      "distance_km": 0.43,
+      "locality": "Koregaon Park",
+      "name": "KP Veg",
+      "outlet_type": "restaurant",
+      "slug": "kp-veg-koregaon-park"
+    },
+    {
       "distance_km": 0.49,
       "locality": "Koregaon Park",
       "name": "Buddha Paradise",
       "outlet_type": "restaurant",
       "slug": "buddha-paradise-koregaon-park"
-    },
-    {
-      "distance_km": 0.75,
-      "locality": "Koregaon Park",
-      "name": "Prem's",
-      "outlet_type": "restaurant",
-      "slug": "prems-koregaon-park"
-    },
-    {
-      "distance_km": 1.05,
-      "locality": "Koregaon Park",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-koregaon-park"
     }
   ],
   "opening_hours": null,

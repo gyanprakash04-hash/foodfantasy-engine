@@ -22,6 +22,13 @@
   "name": "ASEAN - On The Edge",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "MG Road",
+      "name": "Paris Panini",
+      "outlet_type": "restaurant",
+      "slug": "paris-panini-mg-road"
+    },
+    {
       "distance_km": 0.12,
       "locality": "MG Road",
       "name": "Pachu’s Rolls",
@@ -34,13 +41,6 @@
       "name": "Mainland China",
       "outlet_type": "restaurant",
       "slug": "mainland-china-mg-road"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "MG Road",
-      "name": "Ayda",
-      "outlet_type": "restaurant",
-      "slug": "ayda-mg-road"
     }
   ],
   "opening_hours": null,

@@ -29,18 +29,18 @@
       "slug": "kwality-fresh-juice-bar-mg-road"
     },
     {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "KoMaama",
+      "outlet_type": "restaurant",
+      "slug": "komaama-mg-road"
+    },
+    {
       "distance_km": 0.1,
       "locality": "MG Road",
       "name": "Snacks Corner",
       "outlet_type": "fast_food",
       "slug": "snacks-corner-mg-road"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "MG Road",
-      "name": "Ferrara",
-      "outlet_type": "restaurant",
-      "slug": "ferrara-mg-road"
     }
   ],
   "opening_hours": null,

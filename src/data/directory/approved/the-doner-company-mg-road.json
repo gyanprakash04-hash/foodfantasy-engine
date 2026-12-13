@@ -29,18 +29,18 @@
       "slug": "shenzhen-kitchen-mg-road"
     },
     {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-mg-road-bengaluru"
+    },
+    {
       "distance_km": 0.02,
       "locality": "MG Road",
       "name": "Wendy's",
       "outlet_type": "fast_food",
       "slug": "wendys-mg-road"
-    },
-    {
-      "distance_km": 0.03,
-      "locality": "MG Road",
-      "name": "Maverick and Farmer Coffee",
-      "outlet_type": "cafe",
-      "slug": "maverick-and-farmer-coffee-mg-road"
     }
   ],
   "opening_hours": null,

@@ -39,11 +39,11 @@
       "slug": "sendhoor-coffee-indiranagar"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.07,
       "locality": "Indiranagar",
-      "name": "Beijing Bites",
+      "name": "California Burrito",
       "outlet_type": "restaurant",
-      "slug": "beijing-bites-indiranagar"
+      "slug": "california-burrito-indiranagar"
     }
   ],
   "opening_hours": null,

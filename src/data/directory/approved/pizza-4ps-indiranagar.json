@@ -24,6 +24,13 @@
   "name": "Pizza 4P's",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Indiranagar",
+      "name": "Pathaan Sir",
+      "outlet_type": "fast_food",
+      "slug": "pathaan-sir-indiranagar"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Indiranagar",
       "name": "Burgerman",
@@ -36,13 +43,6 @@
       "name": "Kopitiam Lah",
       "outlet_type": "cafe",
       "slug": "kopitiam-lah-indiranagar"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Indiranagar",
-      "name": "La Gioia",
-      "outlet_type": "restaurant",
-      "slug": "la-gioia-indiranagar"
     }
   ],
   "opening_hours": null,

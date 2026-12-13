@@ -22,6 +22,13 @@
   "name": "Golden Forks",
   "nearby": [
     {
+      "distance_km": 0.24,
+      "locality": "Electronic City",
+      "name": "KaatiZone",
+      "outlet_type": "fast_food",
+      "slug": "kaatizone-electronic-city"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Electronic City",
       "name": "U.S. Pizza",
@@ -34,13 +41,6 @@
       "name": "Beijing Bites",
       "outlet_type": "fast_food",
       "slug": "beijing-bites-electronic-city"
-    },
-    {
-      "distance_km": 0.65,
-      "locality": "Electronic City",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-electronic-city-bengaluru"
     }
   ],
   "opening_hours": null,

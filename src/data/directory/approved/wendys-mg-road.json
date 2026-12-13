@@ -38,11 +38,11 @@
       "slug": "the-doner-company-mg-road"
     },
     {
-      "distance_km": 0.04,
+      "distance_km": 0.03,
       "locality": "MG Road",
-      "name": "Kazan Japanese Ramen",
-      "outlet_type": "restaurant",
-      "slug": "kazan-japanese-ramen-mg-road"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-mg-road-bengaluru"
     }
   ],
   "opening_hours": null,

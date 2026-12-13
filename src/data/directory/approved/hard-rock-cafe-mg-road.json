@@ -32,18 +32,18 @@
       "slug": "kazan-japanese-ramen-mg-road"
     },
     {
+      "distance_km": 0.07,
+      "locality": "MG Road",
+      "name": "Koriken",
+      "outlet_type": "fast_food",
+      "slug": "koriken-mg-road"
+    },
+    {
       "distance_km": 0.09,
       "locality": "MG Road",
       "name": "Shenzhen Kitchen",
       "outlet_type": "restaurant",
       "slug": "shenzhen-kitchen-mg-road"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "MG Road",
-      "name": "Wendy's",
-      "outlet_type": "fast_food",
-      "slug": "wendys-mg-road"
     }
   ],
   "opening_hours": "Mo-Su 12:00-01:00",

@@ -26,6 +26,13 @@
   "name": "Reddys Restaurant Kalyani Nagar",
   "nearby": [
     {
+      "distance_km": 0.5,
+      "locality": "Koregaon Park",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-koregaon-park"
+    },
+    {
       "distance_km": 0.59,
       "locality": "Koregaon Park",
       "name": "Blue Tokai Coffee Roasters",
@@ -33,18 +40,11 @@
       "slug": "blue-tokai-coffee-roasters-koregaon-park"
     },
     {
-      "distance_km": 0.67,
+      "distance_km": 0.66,
       "locality": "Koregaon Park",
-      "name": "The Burger Barn Cafe",
-      "outlet_type": "fast_food",
-      "slug": "the-burger-barn-cafe-koregaon-park"
-    },
-    {
-      "distance_km": 0.7,
-      "locality": "Koregaon Park",
-      "name": "Prem's",
+      "name": "Mia Cuccina",
       "outlet_type": "restaurant",
-      "slug": "prems-koregaon-park"
+      "slug": "mia-cuccina-koregaon-park"
     }
   ],
   "opening_hours": "Mo-Su 12:00-22:00",

@@ -28,25 +28,25 @@
   "name": "Rajasthali",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "Shake Square",
+      "outlet_type": "restaurant",
+      "slug": "shake-square-connaught-place"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Connaught Place",
+      "name": "Sagar Ratna",
+      "outlet_type": "restaurant",
+      "slug": "sagar-ratna-connaught-place"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Connaught Place",
       "name": "Hira Sweets",
       "outlet_type": "restaurant",
       "slug": "hira-sweets-connaught-place"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Connaught Place",
-      "name": "Caffè Tonino",
-      "outlet_type": "restaurant",
-      "slug": "caff-tonino-connaught-place"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Connaught Place",
-      "name": "Chai 24/7",
-      "outlet_type": "cafe",
-      "slug": "chai-24-7-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 12:00-16:00 \"lunch\", 19:00-23:00 \"dinner\"",

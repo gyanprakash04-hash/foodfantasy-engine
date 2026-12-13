@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "juices"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13927682252",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.635099,
+  "lng": 77.22189,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "Frullato",
+  "nearby": [
+    {
+      "distance_km": 0.11,
+      "locality": "Connaught Place",
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-connaught-place"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Connaught Place",
+      "name": "Shake Square",
+      "outlet_type": "restaurant",
+      "slug": "shake-square-connaught-place"
+    },
+    {
+      "distance_km": 0.15,
+      "locality": "Connaught Place",
+      "name": "Rajasthali",
+      "outlet_type": "restaurant",
+      "slug": "rajasthali-connaught-place"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-13T13:43:20Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "frullato-connaught-place",
+  "source_reference": "https://www.openstreetmap.org/node/13927682252",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-06-11",
+  "website": null
+}

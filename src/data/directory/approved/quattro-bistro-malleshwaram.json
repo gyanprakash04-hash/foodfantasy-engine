@@ -31,25 +31,25 @@
   "name": "Quattro Bistro",
   "nearby": [
     {
+      "distance_km": 0.36,
+      "locality": "Malleshwaram",
+      "name": "Chung Wah",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-malleshwaram"
+    },
+    {
+      "distance_km": 0.64,
+      "locality": "Malleshwaram",
+      "name": "Hotel Ayodhya Upahar",
+      "outlet_type": "restaurant",
+      "slug": "hotel-ayodhya-upahar-malleshwaram"
+    },
+    {
       "distance_km": 0.91,
       "locality": "Malleshwaram",
       "name": "Pizza stop",
       "outlet_type": "restaurant",
       "slug": "pizza-stop-malleshwaram"
-    },
-    {
-      "distance_km": 0.95,
-      "locality": "Malleshwaram",
-      "name": "Papa John's",
-      "outlet_type": "fast_food",
-      "slug": "papa-johns-malleshwaram"
-    },
-    {
-      "distance_km": 0.96,
-      "locality": "Malleshwaram",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-malleshwaram"
     }
   ],
   "opening_hours": "Mo-Su 11:00-00:30",

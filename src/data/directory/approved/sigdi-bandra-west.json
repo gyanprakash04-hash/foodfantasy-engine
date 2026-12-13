@@ -1,0 +1,70 @@
+{
+  "address": "29th Road 400050",
+  "amenities": {
+    "delivery": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4340814165",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.061586,
+  "lng": 72.833379,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Sigdi",
+  "nearby": [
+    {
+      "distance_km": 0.11,
+      "locality": "Bandra West",
+      "name": "Eat Around the Corner",
+      "outlet_type": "fast_food",
+      "slug": "eat-around-the-corner-bandra-west"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Bandra West",
+      "name": "GOH JIA TING",
+      "outlet_type": "restaurant",
+      "slug": "goh-jia-ting-bandra-west"
+    },
+    {
+      "distance_km": 0.16,
+      "locality": "Bandra West",
+      "name": "Hakkasan",
+      "outlet_type": "restaurant",
+      "slug": "hakkasan-bandra-west"
+    }
+  ],
+  "opening_hours": "11:00-01:00",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-13T13:43:20Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "sigdi-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/4340814165",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2019-08-17",
+  "website": null
+}

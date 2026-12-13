@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "outdoor_seating": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "middle-eastern"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11296371127",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.059887,
+  "lng": 72.834083,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Arbab",
+  "nearby": [
+    {
+      "distance_km": 0.1,
+      "locality": "Bandra West",
+      "name": "Hakkasan",
+      "outlet_type": "restaurant",
+      "slug": "hakkasan-bandra-west"
+    },
+    {
+      "distance_km": 0.2,
+      "locality": "Bandra West",
+      "name": "Sigdi",
+      "outlet_type": "restaurant",
+      "slug": "sigdi-bandra-west"
+    },
+    {
+      "distance_km": 0.24,
+      "locality": "Bandra West",
+      "name": "GOH JIA TING",
+      "outlet_type": "restaurant",
+      "slug": "goh-jia-ting-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-13T13:43:20Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "arbab-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/11296371127",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-03-27",
+  "website": null
+}

@@ -31,16 +31,16 @@
     {
       "distance_km": 0.17,
       "locality": "Koregaon Park",
+      "name": "Mia Cuccina",
+      "outlet_type": "restaurant",
+      "slug": "mia-cuccina-koregaon-park"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Koregaon Park",
       "name": "The Burger Barn Cafe",
       "outlet_type": "fast_food",
       "slug": "the-burger-barn-cafe-koregaon-park"
-    },
-    {
-      "distance_km": 0.29,
-      "locality": "Koregaon Park",
-      "name": "Squisito - The Italian Ristorante",
-      "outlet_type": "restaurant",
-      "slug": "squisito-the-italian-ristorante-koregaon-park"
     }
   ],
   "opening_hours": null,

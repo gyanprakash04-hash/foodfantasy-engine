@@ -1,0 +1,70 @@
+{
+  "address": "59, 3rd Temple Road 560003",
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4444125315",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.997296,
+  "lng": 77.571834,
+  "locality": "Malleshwaram",
+  "locality_slug": "malleshwaram",
+  "must_try_dishes": [],
+  "name": "New Fishland",
+  "nearby": [
+    {
+      "distance_km": 0.81,
+      "locality": "Malleshwaram",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-malleshwaram"
+    },
+    {
+      "distance_km": 0.81,
+      "locality": "Malleshwaram",
+      "name": "Papa John's",
+      "outlet_type": "fast_food",
+      "slug": "papa-johns-malleshwaram"
+    },
+    {
+      "distance_km": 0.88,
+      "locality": "Malleshwaram",
+      "name": "Hotel Ayodhya Upahar",
+      "outlet_type": "restaurant",
+      "slug": "hotel-ayodhya-upahar-malleshwaram"
+    }
+  ],
+  "opening_hours": "11:30-23:00",
+  "outlet_type": "restaurant",
+  "phone": "+91 8553464945",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-13T13:43:20Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "new-fishland-malleshwaram",
+  "source_reference": "https://www.openstreetmap.org/node/4444125315",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2016-10-12",
+  "website": null
+}

@@ -29,18 +29,18 @@
       "slug": "tossin-pizza-bandra-west"
     },
     {
+      "distance_km": 0.41,
+      "locality": "Bandra West",
+      "name": "Arbab",
+      "outlet_type": "restaurant",
+      "slug": "arbab-bandra-west"
+    },
+    {
       "distance_km": 0.48,
       "locality": "Bandra West",
       "name": "Perfect Juice Centre & Snacks",
       "outlet_type": "fast_food",
       "slug": "perfect-juice-centre-and-snacks-bandra-west"
-    },
-    {
-      "distance_km": 0.49,
-      "locality": "Bandra West",
-      "name": "Hakkasan",
-      "outlet_type": "restaurant",
-      "slug": "hakkasan-bandra-west"
     }
   ],
   "opening_hours": null,

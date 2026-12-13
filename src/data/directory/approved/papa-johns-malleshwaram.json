@@ -32,18 +32,18 @@
       "slug": "cafe-coffee-day-malleshwaram"
     },
     {
-      "distance_km": 0.4,
+      "distance_km": 0.26,
       "locality": "Malleshwaram",
-      "name": "Pizza stop",
+      "name": "1947 Restaurant",
       "outlet_type": "restaurant",
-      "slug": "pizza-stop-malleshwaram"
+      "slug": "1947-restaurant-malleshwaram"
     },
     {
-      "distance_km": 0.72,
+      "distance_km": 0.3,
       "locality": "Malleshwaram",
-      "name": "La Pino'z Pizza",
-      "outlet_type": "fast_food",
-      "slug": "la-pinoz-pizza-malleshwaram"
+      "name": "Chung's",
+      "outlet_type": "restaurant",
+      "slug": "chungs-malleshwaram"
     }
   ],
   "opening_hours": "11:00 - 23:00",

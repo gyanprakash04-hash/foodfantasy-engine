@@ -32,18 +32,18 @@
       "slug": "kfc-connaught-place"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Connaught Place",
+      "name": "Keventer's Milkshake",
+      "outlet_type": "fast_food",
+      "slug": "keventers-milkshake-connaught-place"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Connaught Place",
       "name": "Si Nonna's",
       "outlet_type": "restaurant",
       "slug": "si-nonnas-connaught-place"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Connaught Place",
-      "name": "Burger Singh",
-      "outlet_type": "fast_food",
-      "slug": "burger-singh-connaught-place"
     }
   ],
   "opening_hours": null,

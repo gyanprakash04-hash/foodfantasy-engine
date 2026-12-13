@@ -41,11 +41,11 @@
       "slug": "rajasthali-connaught-place"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.09,
       "locality": "Connaught Place",
-      "name": "Chai 24/7",
-      "outlet_type": "cafe",
-      "slug": "chai-24-7-connaught-place"
+      "name": "Sagar Ratna",
+      "outlet_type": "restaurant",
+      "slug": "sagar-ratna-connaught-place"
     }
   ],
   "opening_hours": null,

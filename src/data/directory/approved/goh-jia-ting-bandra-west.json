@@ -22,6 +22,13 @@
   "name": "GOH JIA TING",
   "nearby": [
     {
+      "distance_km": 0.11,
+      "locality": "Bandra West",
+      "name": "Sigdi",
+      "outlet_type": "restaurant",
+      "slug": "sigdi-bandra-west"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Bandra West",
       "name": "Eat Around the Corner",
@@ -34,13 +41,6 @@
       "name": "Hakkasan",
       "outlet_type": "restaurant",
       "slug": "hakkasan-bandra-west"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Bandra West",
-      "name": "Doner Shack",
-      "outlet_type": "fast_food",
-      "slug": "doner-shack-bandra-west"
     }
   ],
   "opening_hours": null,

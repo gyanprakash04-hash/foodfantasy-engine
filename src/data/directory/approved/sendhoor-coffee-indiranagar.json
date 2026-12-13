@@ -40,11 +40,11 @@
       "slug": "spicy-corner-indiranagar"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.08,
       "locality": "Indiranagar",
-      "name": "Beijing Bites",
+      "name": "California Burrito",
       "outlet_type": "restaurant",
-      "slug": "beijing-bites-indiranagar"
+      "slug": "california-burrito-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

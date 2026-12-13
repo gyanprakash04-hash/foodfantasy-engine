@@ -22,6 +22,13 @@
   "name": "La Pino'z Pizza",
   "nearby": [
     {
+      "distance_km": 0.18,
+      "locality": "Malleshwaram",
+      "name": "Srushti Coffee",
+      "outlet_type": "restaurant",
+      "slug": "srushti-coffee-malleshwaram"
+    },
+    {
       "distance_km": 0.22,
       "locality": "Malleshwaram",
       "name": "Bhramins Thate Idly Shop",
@@ -34,13 +41,6 @@
       "name": "Harmakki Coffee Company",
       "outlet_type": "cafe",
       "slug": "harmakki-coffee-company-malleshwaram"
-    },
-    {
-      "distance_km": 0.33,
-      "locality": "Malleshwaram",
-      "name": "Sri Rama Veg",
-      "outlet_type": "fast_food",
-      "slug": "sri-rama-veg-malleshwaram"
     }
   ],
   "opening_hours": null,

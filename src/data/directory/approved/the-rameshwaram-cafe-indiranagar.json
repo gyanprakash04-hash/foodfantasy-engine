@@ -27,6 +27,13 @@
   "name": "The Rameshwaram Cafe",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Indiranagar",
+      "name": "Punjabi Rasoi",
+      "outlet_type": "restaurant",
+      "slug": "punjabi-rasoi-indiranagar"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Indiranagar",
       "name": "Izanagi",
@@ -39,13 +46,6 @@
       "name": "Juice Cafe",
       "outlet_type": "fast_food",
       "slug": "juice-cafe-indiranagar"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "Indiranagar",
-      "name": "Glen's Bakehouse",
-      "outlet_type": "cafe",
-      "slug": "glens-bakehouse-indiranagar"
     }
   ],
   "opening_hours": "05:00-01:00",

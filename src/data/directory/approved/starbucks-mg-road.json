@@ -28,6 +28,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "MG Road",
+      "name": "Pachu’s Rolls",
+      "outlet_type": "fast_food",
+      "slug": "pachus-rolls-mg-road-bengaluru"
+    },
+    {
       "distance_km": 0.03,
       "locality": "MG Road",
       "name": "Ayda",
@@ -35,18 +42,11 @@
       "slug": "ayda-mg-road"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.13,
       "locality": "MG Road",
       "name": "Pachu’s Rolls",
       "outlet_type": "fast_food",
-      "slug": "pachus-rolls-mg-road"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "MG Road",
-      "name": "Krok Burgers",
-      "outlet_type": "restaurant",
-      "slug": "krok-burgers-mg-road"
+      "slug": "pachus-rolls-mg-road-bengaluru-2"
     }
   ],
   "opening_hours": "PH,Mo-Su 08:00-23:30",

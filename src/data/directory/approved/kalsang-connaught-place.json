@@ -36,18 +36,18 @@
       "slug": "andhra-canteen-connaught-place"
     },
     {
+      "distance_km": 0.07,
+      "locality": "Connaught Place",
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-connaught-place"
+    },
+    {
       "distance_km": 0.13,
       "locality": "Connaught Place",
       "name": "Burger King",
       "outlet_type": "fast_food",
       "slug": "burger-king-connaught-place-new-delhi-2"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Connaught Place",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-connaught-place-new-delhi"
     }
   ],
   "opening_hours": null,

@@ -24,6 +24,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Bandra West",
+      "name": "Marrakesh",
+      "outlet_type": "restaurant",
+      "slug": "marrakesh-bandra-west"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Bandra West",
       "name": "Mokai",
@@ -36,13 +43,6 @@
       "name": "Ferry Wharf",
       "outlet_type": "restaurant",
       "slug": "ferry-wharf-bandra-west"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Bandra West",
-      "name": "Yam Sai",
-      "outlet_type": "restaurant",
-      "slug": "yam-sai-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

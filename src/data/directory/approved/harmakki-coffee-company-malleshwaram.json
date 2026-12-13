@@ -42,11 +42,11 @@
       "slug": "bhramins-thate-idly-shop-malleshwaram"
     },
     {
-      "distance_km": 0.3,
+      "distance_km": 0.11,
       "locality": "Malleshwaram",
-      "name": "La Pino'z Pizza",
-      "outlet_type": "fast_food",
-      "slug": "la-pinoz-pizza-malleshwaram"
+      "name": "Srushti Coffee",
+      "outlet_type": "restaurant",
+      "slug": "srushti-coffee-malleshwaram"
     }
   ],
   "opening_hours": "10:00-21:00",

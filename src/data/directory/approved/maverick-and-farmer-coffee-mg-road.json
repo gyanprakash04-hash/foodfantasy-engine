@@ -26,6 +26,13 @@
   "name": "Maverick and Farmer Coffee",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "MG Road",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-mg-road-bengaluru"
+    },
+    {
       "distance_km": 0.03,
       "locality": "MG Road",
       "name": "The Doner Company",
@@ -38,13 +45,6 @@
       "name": "Shenzhen Kitchen",
       "outlet_type": "restaurant",
       "slug": "shenzhen-kitchen-mg-road"
-    },
-    {
-      "distance_km": 0.04,
-      "locality": "MG Road",
-      "name": "The Caffeine Baar",
-      "outlet_type": "cafe",
-      "slug": "the-caffeine-baar-mg-road"
     }
   ],
   "opening_hours": null,

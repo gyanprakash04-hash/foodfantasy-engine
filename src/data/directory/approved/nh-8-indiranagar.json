@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "north-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4457282879",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.973296,
+  "lng": 77.64682,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "NH 8",
+  "nearby": [
+    {
+      "distance_km": 0.07,
+      "locality": "Indiranagar",
+      "name": "Ghar Ki Thali",
+      "outlet_type": "restaurant",
+      "slug": "ghar-ki-thali-indiranagar"
+    },
+    {
+      "distance_km": 0.3,
+      "locality": "Indiranagar",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-indiranagar-bengaluru"
+    },
+    {
+      "distance_km": 0.3,
+      "locality": "Indiranagar",
+      "name": "Mai Mai",
+      "outlet_type": "restaurant",
+      "slug": "mai-mai-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-13T13:43:20Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "nh-8-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/4457282879",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2017-04-29",
+  "website": null
+}

@@ -29,18 +29,18 @@
       "slug": "green-onion-mg-road"
     },
     {
-      "distance_km": 0.19,
+      "distance_km": 0.11,
       "locality": "MG Road",
-      "name": "Ferrara",
-      "outlet_type": "restaurant",
-      "slug": "ferrara-mg-road"
+      "name": "Pachu’s Rolls",
+      "outlet_type": "fast_food",
+      "slug": "pachus-rolls-mg-road-bengaluru-2"
     },
     {
-      "distance_km": 0.19,
+      "distance_km": 0.14,
       "locality": "MG Road",
-      "name": "Shiv Sagar",
-      "outlet_type": "restaurant",
-      "slug": "shiv-sagar-mg-road"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-mg-road"
     }
   ],
   "opening_hours": null,

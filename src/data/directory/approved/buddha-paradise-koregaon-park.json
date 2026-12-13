@@ -28,6 +28,13 @@
   "name": "Buddha Paradise",
   "nearby": [
     {
+      "distance_km": 0.18,
+      "locality": "Koregaon Park",
+      "name": "KP Veg",
+      "outlet_type": "restaurant",
+      "slug": "kp-veg-koregaon-park"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Koregaon Park",
       "name": "Prem's",
@@ -40,13 +47,6 @@
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-koregaon-park"
-    },
-    {
-      "distance_km": 0.59,
-      "locality": "Koregaon Park",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-koregaon-park"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

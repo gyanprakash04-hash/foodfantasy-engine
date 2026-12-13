@@ -34,18 +34,18 @@
       "slug": "church-street-social-mg-road"
     },
     {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Koriken",
+      "outlet_type": "fast_food",
+      "slug": "koriken-mg-road"
+    },
+    {
       "distance_km": 0.04,
       "locality": "MG Road",
       "name": "Kazan Japanese Ramen",
       "outlet_type": "restaurant",
       "slug": "kazan-japanese-ramen-mg-road"
-    },
-    {
-      "distance_km": 0.04,
-      "locality": "MG Road",
-      "name": "Maverick and Farmer Coffee",
-      "outlet_type": "cafe",
-      "slug": "maverick-and-farmer-coffee-mg-road"
     }
   ],
   "opening_hours": "08:00-23:00",

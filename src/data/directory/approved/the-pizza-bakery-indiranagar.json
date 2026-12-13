@@ -26,25 +26,25 @@
   "name": "The Pizza Bakery",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "Paris Panini",
+      "outlet_type": "restaurant",
+      "slug": "paris-panini-indiranagar"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Indiranagar",
+      "name": "Maiz Mexican Kitchen",
+      "outlet_type": "fast_food",
+      "slug": "maiz-mexican-kitchen-indiranagar"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Indiranagar",
       "name": "The Veg & Veg",
       "outlet_type": "restaurant",
       "slug": "the-veg-and-veg-indiranagar"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Indiranagar",
-      "name": "Lucky Chan",
-      "outlet_type": "restaurant",
-      "slug": "lucky-chan-indiranagar"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Indiranagar",
-      "name": "Mai Mai",
-      "outlet_type": "restaurant",
-      "slug": "mai-mai-indiranagar"
     }
   ],
   "opening_hours": "Su-Th 12:00-23:00; Fr-Sa 12:00-23:45",

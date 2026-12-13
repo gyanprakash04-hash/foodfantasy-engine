@@ -31,18 +31,18 @@
       "slug": "pizza-stop-malleshwaram"
     },
     {
+      "distance_km": 0.59,
+      "locality": "Malleshwaram",
+      "name": "Chung's",
+      "outlet_type": "restaurant",
+      "slug": "chungs-malleshwaram"
+    },
+    {
       "distance_km": 0.66,
       "locality": "Malleshwaram",
       "name": "Bhramins Thate Idly Shop",
       "outlet_type": "restaurant",
       "slug": "bhramins-thate-idly-shop-malleshwaram"
-    },
-    {
-      "distance_km": 0.66,
-      "locality": "Malleshwaram",
-      "name": "Harmakki Coffee Company",
-      "outlet_type": "cafe",
-      "slug": "harmakki-coffee-company-malleshwaram"
     }
   ],
   "opening_hours": null,

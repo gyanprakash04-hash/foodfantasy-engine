@@ -1,0 +1,73 @@
+{
+  "address": "A",
+  "amenities": {
+    "air_conditioning": "no",
+    "diet_vegan": "yes",
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "juices",
+    "sandwiches"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-5537049539",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.633485,
+  "lng": 77.218129,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "Keventer's Milkshake",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Connaught Place",
+      "name": "Diggin",
+      "outlet_type": "restaurant",
+      "slug": "diggin-connaught-place"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Connaught Place",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-connaught-place"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Connaught Place",
+      "name": "Burger Singh",
+      "outlet_type": "fast_food",
+      "slug": "burger-singh-connaught-place"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-13T13:43:20Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "keventers-milkshake-connaught-place",
+  "source_reference": "https://www.openstreetmap.org/node/5537049539",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-09-11",
+  "website": "https://keventers.com/"
+}

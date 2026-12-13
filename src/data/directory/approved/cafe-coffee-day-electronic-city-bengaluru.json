@@ -24,6 +24,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.52,
+      "locality": "Electronic City",
+      "name": "Punjabi restaurant",
+      "outlet_type": "restaurant",
+      "slug": "punjabi-restaurant-electronic-city"
+    },
+    {
       "distance_km": 0.54,
       "locality": "Electronic City",
       "name": "Beijing Bites",
@@ -33,16 +40,9 @@
     {
       "distance_km": 0.54,
       "locality": "Electronic City",
-      "name": "U.S. Pizza",
+      "name": "KaatiZone",
       "outlet_type": "fast_food",
-      "slug": "u-s-pizza-electronic-city"
-    },
-    {
-      "distance_km": 0.65,
-      "locality": "Electronic City",
-      "name": "Golden Forks",
-      "outlet_type": "restaurant",
-      "slug": "golden-forks-electronic-city"
+      "slug": "kaatizone-electronic-city"
     }
   ],
   "opening_hours": null,

@@ -22,6 +22,13 @@
   "name": "Hakkasan",
   "nearby": [
     {
+      "distance_km": 0.1,
+      "locality": "Bandra West",
+      "name": "Arbab",
+      "outlet_type": "restaurant",
+      "slug": "arbab-bandra-west"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Bandra West",
       "name": "GOH JIA TING",
@@ -29,18 +36,11 @@
       "slug": "goh-jia-ting-bandra-west"
     },
     {
-      "distance_km": 0.26,
+      "distance_km": 0.16,
       "locality": "Bandra West",
-      "name": "Kuuraku",
+      "name": "Sigdi",
       "outlet_type": "restaurant",
-      "slug": "kuuraku-bandra-west"
-    },
-    {
-      "distance_km": 0.26,
-      "locality": "Bandra West",
-      "name": "Seasee",
-      "outlet_type": "restaurant",
-      "slug": "seasee-bandra-west"
+      "slug": "sigdi-bandra-west"
     }
   ],
   "opening_hours": null,

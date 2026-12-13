@@ -38,11 +38,11 @@
       "slug": "shawarma-house-bandra-west"
     },
     {
-      "distance_km": 0.21,
+      "distance_km": 0.17,
       "locality": "Bandra West",
-      "name": "Imbiss Meating Joint",
+      "name": "Marrakesh",
       "outlet_type": "restaurant",
-      "slug": "imbiss-meating-joint-bandra-west"
+      "slug": "marrakesh-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 09:00-21:00",

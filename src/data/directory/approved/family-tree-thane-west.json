@@ -27,18 +27,25 @@
   "name": "Family Tree",
   "nearby": [
     {
-      "distance_km": 1.12,
+      "distance_km": 0.04,
       "locality": "Thane West",
-      "name": "Shiv Sagar Veg. Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "shiv-sagar-veg-restaurant-thane-west"
+      "name": "Prashant Corner",
+      "outlet_type": "fast_food",
+      "slug": "prashant-corner-thane-west"
     },
     {
-      "distance_km": 1.2,
+      "distance_km": 0.46,
       "locality": "Thane West",
-      "name": "canteen",
+      "name": "Achija",
       "outlet_type": "restaurant",
-      "slug": "canteen-thane-west"
+      "slug": "achija-thane-west"
+    },
+    {
+      "distance_km": 0.46,
+      "locality": "Thane West",
+      "name": "Gajanan Vada Pav",
+      "outlet_type": "fast_food",
+      "slug": "gajanan-vada-pav-thane-west"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

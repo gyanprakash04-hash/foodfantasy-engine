@@ -31,18 +31,18 @@
       "slug": "starbucks-electronic-city"
     },
     {
+      "distance_km": 0.25,
+      "locality": "Electronic City",
+      "name": "Punjabi Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "punjabi-dhaba-electronic-city"
+    },
+    {
       "distance_km": 0.84,
       "locality": "Electronic City",
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-electronic-city"
-    },
-    {
-      "distance_km": 0.85,
-      "locality": "Electronic City",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-electronic-city-bengaluru-2"
     }
   ],
   "opening_hours": null,

@@ -38,11 +38,11 @@
       "slug": "shiv-sagar-mg-road"
     },
     {
-      "distance_km": 0.24,
+      "distance_km": 0.16,
       "locality": "MG Road",
-      "name": "Ayda",
-      "outlet_type": "restaurant",
-      "slug": "ayda-mg-road"
+      "name": "Pachu’s Rolls",
+      "outlet_type": "fast_food",
+      "slug": "pachus-rolls-mg-road-bengaluru-2"
     }
   ],
   "opening_hours": null,

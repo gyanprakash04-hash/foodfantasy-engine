@@ -36,18 +36,18 @@
       "slug": "kalsang-connaught-place"
     },
     {
+      "distance_km": 0.06,
+      "locality": "Connaught Place",
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-connaught-place"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Connaught Place",
       "name": "Burger King",
       "outlet_type": "fast_food",
       "slug": "burger-king-connaught-place-new-delhi-2"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Connaught Place",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-connaught-place-new-delhi"
     }
   ],
   "opening_hours": "10:00-22:30",

@@ -30,18 +30,18 @@
       "slug": "starbucks-mg-road"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.04,
       "locality": "MG Road",
       "name": "Pachu’s Rolls",
       "outlet_type": "fast_food",
-      "slug": "pachus-rolls-mg-road"
+      "slug": "pachus-rolls-mg-road-bengaluru"
     },
     {
-      "distance_km": 0.17,
+      "distance_km": 0.11,
       "locality": "MG Road",
-      "name": "Ebisu",
-      "outlet_type": "restaurant",
-      "slug": "ebisu-mg-road"
+      "name": "Pachu’s Rolls",
+      "outlet_type": "fast_food",
+      "slug": "pachus-rolls-mg-road-bengaluru-2"
     }
   ],
   "opening_hours": null,

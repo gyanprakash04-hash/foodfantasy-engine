@@ -22,25 +22,25 @@
   "name": "The Veg & Veg",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Indiranagar",
+      "name": "Maiz Mexican Kitchen",
+      "outlet_type": "fast_food",
+      "slug": "maiz-mexican-kitchen-indiranagar"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
+      "name": "Paris Panini",
+      "outlet_type": "restaurant",
+      "slug": "paris-panini-indiranagar"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Indiranagar",
       "name": "The Pizza Bakery",
       "outlet_type": "restaurant",
       "slug": "the-pizza-bakery-indiranagar"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Indiranagar",
-      "name": "Mai Mai",
-      "outlet_type": "restaurant",
-      "slug": "mai-mai-indiranagar"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Indiranagar",
-      "name": "KFC",
-      "outlet_type": "fast_food",
-      "slug": "kfc-indiranagar-bengaluru"
     }
   ],
   "opening_hours": null,

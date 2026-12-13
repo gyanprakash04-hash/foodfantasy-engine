@@ -25,6 +25,13 @@
   "name": "Punjab Grill",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Connaught Place",
+      "name": "Pind Balluchi",
+      "outlet_type": "restaurant",
+      "slug": "pind-balluchi-connaught-place-new-delhi"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Connaught Place",
       "name": "KFC",
@@ -37,13 +44,6 @@
       "name": "Saravana Bhavan",
       "outlet_type": "fast_food",
       "slug": "saravana-bhavan-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.22,
-      "locality": "Connaught Place",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-connaught-place-new-delhi"
     }
   ],
   "opening_hours": null,

@@ -32,18 +32,18 @@
       "slug": "vietnom-mumbai-bandra-west"
     },
     {
+      "distance_km": 0.23,
+      "locality": "Bandra West",
+      "name": "Café Mommy Joon",
+      "outlet_type": "restaurant",
+      "slug": "caf-mommy-joon-bandra-west"
+    },
+    {
       "distance_km": 0.26,
       "locality": "Bandra West",
       "name": "Doner Shack",
       "outlet_type": "fast_food",
       "slug": "doner-shack-bandra-west"
-    },
-    {
-      "distance_km": 0.42,
-      "locality": "Bandra West",
-      "name": "Eat Around the Corner",
-      "outlet_type": "fast_food",
-      "slug": "eat-around-the-corner-bandra-west"
     }
   ],
   "opening_hours": null,

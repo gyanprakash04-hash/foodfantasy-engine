@@ -40,11 +40,11 @@
       "slug": "san-gimignano-connaught-place"
     },
     {
-      "distance_km": 0.31,
+      "distance_km": 0.25,
       "locality": "Connaught Place",
-      "name": "KFC",
-      "outlet_type": "fast_food",
-      "slug": "kfc-connaught-place-new-delhi"
+      "name": "Pind Balluchi",
+      "outlet_type": "restaurant",
+      "slug": "pind-balluchi-connaught-place-new-delhi"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

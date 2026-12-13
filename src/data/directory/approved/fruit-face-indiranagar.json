@@ -31,18 +31,18 @@
       "slug": "sharief-bhai-indiranagar"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.05,
       "locality": "Indiranagar",
-      "name": "Spettacolare",
+      "name": "Candice's Gourmet Sandwiches",
       "outlet_type": "restaurant",
-      "slug": "spettacolare-indiranagar"
+      "slug": "candices-gourmet-sandwiches-indiranagar"
     },
     {
-      "distance_km": 0.23,
+      "distance_km": 0.05,
       "locality": "Indiranagar",
-      "name": "Juice Cafe",
-      "outlet_type": "fast_food",
-      "slug": "juice-cafe-indiranagar"
+      "name": "Chinita",
+      "outlet_type": "restaurant",
+      "slug": "chinita-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 10:00-23:00",

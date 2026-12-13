@@ -39,11 +39,11 @@
       "slug": "flavours-of-china-connaught-place"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.1,
       "locality": "Connaught Place",
-      "name": "Diggin",
-      "outlet_type": "restaurant",
-      "slug": "diggin-connaught-place"
+      "name": "Keventer's Milkshake",
+      "outlet_type": "fast_food",
+      "slug": "keventers-milkshake-connaught-place"
     }
   ],
   "opening_hours": null,
