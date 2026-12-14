@@ -22,6 +22,13 @@
   "name": "Circle of Crust",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Baner",
+      "name": "Trimurti Wadewale",
+      "outlet_type": "fast_food",
+      "slug": "trimurti-wadewale-baner"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Baner",
       "name": "Hyderabadi Laziz",
@@ -34,13 +41,6 @@
       "name": "Mathurawala",
       "outlet_type": "fast_food",
       "slug": "mathurawala-baner"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Baner",
-      "name": "Do Say Idlicious",
-      "outlet_type": "restaurant",
-      "slug": "do-say-idlicious-baner"
     }
   ],
   "opening_hours": null,

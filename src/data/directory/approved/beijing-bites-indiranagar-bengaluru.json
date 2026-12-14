@@ -25,25 +25,25 @@
   "name": "Beijing Bites",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-indiranagar-bengaluru"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "Tadka Singh",
+      "outlet_type": "restaurant",
+      "slug": "tadka-singh-indiranagar"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Indiranagar",
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-indiranagar"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Indiranagar",
-      "name": "TEKA",
-      "outlet_type": "cafe",
-      "slug": "teka-indiranagar"
-    },
-    {
-      "distance_km": 0.22,
-      "locality": "Indiranagar",
-      "name": "Glen's Bakehouse",
-      "outlet_type": "cafe",
-      "slug": "glens-bakehouse-indiranagar"
     }
   ],
   "opening_hours": null,

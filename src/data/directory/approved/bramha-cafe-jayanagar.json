@@ -27,6 +27,13 @@
   "name": "Bramha Cafe",
   "nearby": [
     {
+      "distance_km": 0.14,
+      "locality": "Jayanagar",
+      "name": "Chats Adda",
+      "outlet_type": "fast_food",
+      "slug": "chats-adda-jayanagar"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Jayanagar",
       "name": "Toffee & Talk",
@@ -39,13 +46,6 @@
       "name": "Firefly Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "firefly-coffee-roasters-jayanagar"
-    },
-    {
-      "distance_km": 0.39,
-      "locality": "Jayanagar",
-      "name": "Katte Kulture",
-      "outlet_type": "cafe",
-      "slug": "katte-kulture-jayanagar"
     }
   ],
   "opening_hours": null,

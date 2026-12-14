@@ -32,18 +32,18 @@
       "slug": "aromas-of-biryani-hsr-layout"
     },
     {
+      "distance_km": 0.44,
+      "locality": "HSR Layout",
+      "name": "Juicy Fresh",
+      "outlet_type": "fast_food",
+      "slug": "juicy-fresh-hsr-layout"
+    },
+    {
       "distance_km": 0.46,
       "locality": "HSR Layout",
       "name": "Cinnamon",
       "outlet_type": "restaurant",
       "slug": "cinnamon-hsr-layout"
-    },
-    {
-      "distance_km": 0.53,
-      "locality": "HSR Layout",
-      "name": "Anjappar Chettinad Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "anjappar-chettinad-restaurant-hsr-layout"
     }
   ],
   "opening_hours": null,

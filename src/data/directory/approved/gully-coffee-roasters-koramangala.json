@@ -31,18 +31,18 @@
       "slug": "truffles-koramangala"
     },
     {
+      "distance_km": 0.15,
+      "locality": "Koramangala",
+      "name": "Zheng",
+      "outlet_type": "restaurant",
+      "slug": "zheng-koramangala"
+    },
+    {
       "distance_km": 0.23,
       "locality": "Koramangala",
       "name": "Krispy Kreme",
       "outlet_type": "fast_food",
       "slug": "krispy-kreme-koramangala"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Koramangala",
-      "name": "Boss Burger",
-      "outlet_type": "fast_food",
-      "slug": "boss-burger-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

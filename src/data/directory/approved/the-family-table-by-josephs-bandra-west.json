@@ -36,11 +36,11 @@
       "slug": "the-fresh-press-bandra-west"
     },
     {
-      "distance_km": 0.18,
+      "distance_km": 0.16,
       "locality": "Bandra West",
-      "name": "Tea Shop",
-      "outlet_type": "cafe",
-      "slug": "tea-shop-bandra-west"
+      "name": "Punjab Sweet House",
+      "outlet_type": "fast_food",
+      "slug": "punjab-sweet-house-bandra-west"
     }
   ],
   "opening_hours": null,

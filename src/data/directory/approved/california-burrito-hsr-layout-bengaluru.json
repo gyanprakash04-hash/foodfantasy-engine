@@ -38,11 +38,11 @@
       "slug": "silbatti-hsr-layout"
     },
     {
-      "distance_km": 0.31,
+      "distance_km": 0.26,
       "locality": "HSR Layout",
-      "name": "Mast Marathi",
+      "name": "Hotel Tanish",
       "outlet_type": "restaurant",
-      "slug": "mast-marathi-hsr-layout"
+      "slug": "hotel-tanish-hsr-layout"
     }
   ],
   "opening_hours": null,

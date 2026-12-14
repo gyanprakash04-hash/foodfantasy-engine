@@ -31,6 +31,13 @@
   "name": "The Chocolate Room",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Koramangala",
+      "name": "Si Nonna's",
+      "outlet_type": "restaurant",
+      "slug": "si-nonnas-koramangala"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Koramangala",
       "name": "Momoz",
@@ -43,13 +50,6 @@
       "name": "Boss Burger",
       "outlet_type": "fast_food",
       "slug": "boss-burger-koramangala"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Koramangala",
-      "name": "Krispy Kreme",
-      "outlet_type": "fast_food",
-      "slug": "krispy-kreme-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

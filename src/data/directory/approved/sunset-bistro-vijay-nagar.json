@@ -36,6 +36,13 @@
       "slug": "chaiketly-vijay-nagar"
     },
     {
+      "distance_km": 0.61,
+      "locality": "Vijay Nagar",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-vijay-nagar-indore"
+    },
+    {
       "distance_km": 0.75,
       "locality": "Vijay Nagar",
       "name": "Domino's",

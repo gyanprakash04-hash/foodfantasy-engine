@@ -26,6 +26,13 @@
   "name": "The Art House Cafe",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "Connaught Place",
+      "name": "Mughlai Junction",
+      "outlet_type": "restaurant",
+      "slug": "mughlai-junction-connaught-place"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Connaught Place",
       "name": "Blue Tokai Coffee Roasters",
@@ -38,13 +45,6 @@
       "name": "Tirumala",
       "outlet_type": "restaurant",
       "slug": "tirumala-connaught-place"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Connaught Place",
-      "name": "Chaayos",
-      "outlet_type": "cafe",
-      "slug": "chaayos-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 10:00-01:00",

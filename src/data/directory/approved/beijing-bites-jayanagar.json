@@ -36,11 +36,11 @@
       "slug": "ibaco-jayanagar"
     },
     {
-      "distance_km": 0.42,
+      "distance_km": 0.36,
       "locality": "Jayanagar",
-      "name": "Katte Kulture",
-      "outlet_type": "cafe",
-      "slug": "katte-kulture-jayanagar"
+      "name": "Chats Adda",
+      "outlet_type": "fast_food",
+      "slug": "chats-adda-jayanagar"
     }
   ],
   "opening_hours": null,

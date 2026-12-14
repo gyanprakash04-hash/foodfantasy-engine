@@ -29,18 +29,18 @@
       "slug": "si-nonnas-mg-road"
     },
     {
-      "distance_km": 0.22,
+      "distance_km": 0.14,
       "locality": "MG Road",
-      "name": "Beyondburg Inc.",
+      "name": "Chutney Chang",
       "outlet_type": "restaurant",
-      "slug": "beyondburg-inc-mg-road"
+      "slug": "chutney-chang-mg-road"
     },
     {
-      "distance_km": 0.24,
+      "distance_km": 0.15,
       "locality": "MG Road",
-      "name": "Maverick and Farmer Coffee",
-      "outlet_type": "cafe",
-      "slug": "maverick-and-farmer-coffee-mg-road"
+      "name": "Mavalli Tiffin Rooms",
+      "outlet_type": "restaurant",
+      "slug": "mavalli-tiffin-rooms-mg-road"
     }
   ],
   "opening_hours": null,

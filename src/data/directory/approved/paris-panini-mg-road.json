@@ -27,6 +27,13 @@
   "name": "Paris Panini",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "MG Road",
+      "name": "Ebony",
+      "outlet_type": "restaurant",
+      "slug": "ebony-mg-road"
+    },
+    {
       "distance_km": 0.08,
       "locality": "MG Road",
       "name": "ASEAN - On The Edge",
@@ -39,13 +46,6 @@
       "name": "Pachu’s Rolls",
       "outlet_type": "fast_food",
       "slug": "pachus-rolls-mg-road"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "MG Road",
-      "name": "Mainland China",
-      "outlet_type": "restaurant",
-      "slug": "mainland-china-mg-road"
     }
   ],
   "opening_hours": null,

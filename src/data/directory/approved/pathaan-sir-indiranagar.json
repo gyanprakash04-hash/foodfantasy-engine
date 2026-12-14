@@ -38,11 +38,11 @@
       "slug": "burgerman-indiranagar"
     },
     {
-      "distance_km": 0.26,
+      "distance_km": 0.22,
       "locality": "Indiranagar",
-      "name": "Kopitiam Lah",
-      "outlet_type": "cafe",
-      "slug": "kopitiam-lah-indiranagar"
+      "name": "Baan Phad Thai",
+      "outlet_type": "restaurant",
+      "slug": "baan-phad-thai-indiranagar"
     }
   ],
   "opening_hours": null,

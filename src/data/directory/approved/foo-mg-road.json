@@ -24,6 +24,13 @@
   "name": "Foo",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Punjab Grill",
+      "outlet_type": "restaurant",
+      "slug": "punjab-grill-mg-road"
+    },
+    {
       "distance_km": 0.03,
       "locality": "MG Road",
       "name": "Ebisu",
@@ -36,13 +43,6 @@
       "name": "Homiga",
       "outlet_type": "restaurant",
       "slug": "homiga-mg-road"
-    },
-    {
-      "distance_km": 0.04,
-      "locality": "MG Road",
-      "name": "Kuuraku",
-      "outlet_type": "restaurant",
-      "slug": "kuuraku-mg-road"
     }
   ],
   "opening_hours": null,

@@ -22,25 +22,25 @@
   "name": "Chung wah",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Willy Vanilli",
+      "outlet_type": "restaurant",
+      "slug": "willy-vanilli-koramangala"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Koramangala",
+      "name": "Nandhana Grand",
+      "outlet_type": "restaurant",
+      "slug": "nandhana-grand-koramangala"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Koramangala",
       "name": "Kuttanad Restaurant",
       "outlet_type": "restaurant",
       "slug": "kuttanad-restaurant-koramangala"
-    },
-    {
-      "distance_km": 0.22,
-      "locality": "Koramangala",
-      "name": "Kebapci",
-      "outlet_type": "restaurant",
-      "slug": "kebapci-koramangala"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "Koramangala",
-      "name": "Ferrara",
-      "outlet_type": "restaurant",
-      "slug": "ferrara-koramangala"
     }
   ],
   "opening_hours": null,

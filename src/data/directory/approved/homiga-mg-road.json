@@ -29,18 +29,18 @@
       "slug": "foo-mg-road"
     },
     {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Punjab Grill",
+      "outlet_type": "restaurant",
+      "slug": "punjab-grill-mg-road"
+    },
+    {
       "distance_km": 0.06,
       "locality": "MG Road",
       "name": "Ebisu",
       "outlet_type": "restaurant",
       "slug": "ebisu-mg-road"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "MG Road",
-      "name": "Kuuraku",
-      "outlet_type": "restaurant",
-      "slug": "kuuraku-mg-road"
     }
   ],
   "opening_hours": "Mo-Fr 12:00-16:00,18:00-00:00; Sa-Su 12:00-24:00",

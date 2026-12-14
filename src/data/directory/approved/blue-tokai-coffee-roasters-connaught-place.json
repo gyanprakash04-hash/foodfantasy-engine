@@ -42,11 +42,11 @@
       "slug": "the-art-house-cafe-connaught-place"
     },
     {
-      "distance_km": 0.14,
+      "distance_km": 0.13,
       "locality": "Connaught Place",
-      "name": "Chaayos",
-      "outlet_type": "cafe",
-      "slug": "chaayos-connaught-place"
+      "name": "Mughlai Junction",
+      "outlet_type": "restaurant",
+      "slug": "mughlai-junction-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 07:30-23:00",

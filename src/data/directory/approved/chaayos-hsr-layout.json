@@ -24,6 +24,13 @@
   "name": "Chaayos",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "HSR Layout",
+      "name": "Go Pizza",
+      "outlet_type": "fast_food",
+      "slug": "go-pizza-hsr-layout"
+    },
+    {
       "distance_km": 0.3,
       "locality": "HSR Layout",
       "name": "HSR Fresh Cane Juice",
@@ -36,13 +43,6 @@
       "name": "Nagashree Juice",
       "outlet_type": "fast_food",
       "slug": "nagashree-juice-hsr-layout"
-    },
-    {
-      "distance_km": 0.33,
-      "locality": "HSR Layout",
-      "name": "Tomatina",
-      "outlet_type": "restaurant",
-      "slug": "tomatina-hsr-layout"
     }
   ],
   "opening_hours": null,

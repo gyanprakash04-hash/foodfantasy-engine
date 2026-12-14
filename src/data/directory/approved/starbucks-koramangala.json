@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2647774013",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.935185,
+  "lng": 77.61353,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Starbucks",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Koramangala",
+      "name": "Krispy Kreme",
+      "outlet_type": "fast_food",
+      "slug": "krispy-kreme-koramangala"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Koramangala",
+      "name": "Boss Burger",
+      "outlet_type": "fast_food",
+      "slug": "boss-burger-koramangala"
+    },
+    {
+      "distance_km": 0.19,
+      "locality": "Koramangala",
+      "name": "The Chocolate Room",
+      "outlet_type": "cafe",
+      "slug": "the-chocolate-room-koramangala"
+    }
+  ],
+  "opening_hours": "10:00-23:00",
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-14T14:41:31Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "starbucks-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/2647774013",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-05-22",
+  "website": "https://www.starbucks.com/"
+}

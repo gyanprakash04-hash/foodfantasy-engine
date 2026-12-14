@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11364283705",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.054083,
+  "lng": 72.830639,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Meraki",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Bandra West",
+      "name": "Perfect Juice Centre & Snacks",
+      "outlet_type": "fast_food",
+      "slug": "perfect-juice-centre-and-snacks-bandra-west"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Bandra West",
+      "name": "Imbiss Meating Joint",
+      "outlet_type": "restaurant",
+      "slug": "imbiss-meating-joint-bandra-west"
+    },
+    {
+      "distance_km": 0.18,
+      "locality": "Bandra West",
+      "name": "Shawarma House",
+      "outlet_type": "fast_food",
+      "slug": "shawarma-house-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-14T14:41:31Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "meraki-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/11364283705",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-11-20",
+  "website": "https://www.merakichinese.in/"
+}

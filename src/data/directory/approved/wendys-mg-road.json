@@ -31,18 +31,18 @@
       "slug": "shenzhen-kitchen-mg-road"
     },
     {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Tadka Singh",
+      "outlet_type": "restaurant",
+      "slug": "tadka-singh-mg-road"
+    },
+    {
       "distance_km": 0.02,
       "locality": "MG Road",
       "name": "The Doner Company",
       "outlet_type": "fast_food",
       "slug": "the-doner-company-mg-road"
-    },
-    {
-      "distance_km": 0.03,
-      "locality": "MG Road",
-      "name": "Subway",
-      "outlet_type": "fast_food",
-      "slug": "subway-mg-road-bengaluru"
     }
   ],
   "opening_hours": null,

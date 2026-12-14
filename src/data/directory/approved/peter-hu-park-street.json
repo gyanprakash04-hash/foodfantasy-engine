@@ -38,9 +38,9 @@
     {
       "distance_km": 0.12,
       "locality": "Park Street",
-      "name": "Wow! China Diner",
-      "outlet_type": "fast_food",
-      "slug": "wow-china-diner-park-street"
+      "name": "Oasis",
+      "outlet_type": "restaurant",
+      "slug": "oasis-park-street"
     }
   ],
   "opening_hours": null,

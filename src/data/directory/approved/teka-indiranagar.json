@@ -24,25 +24,25 @@
   "name": "TEKA",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Indiranagar",
+      "name": "Cafe Bengaluru",
+      "outlet_type": "restaurant",
+      "slug": "cafe-bengaluru-indiranagar"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Indiranagar",
+      "name": "Yogi-sthaan (Yoga House)",
+      "outlet_type": "cafe",
+      "slug": "yogi-sthaan-yoga-house-indiranagar"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Indiranagar",
       "name": "Spettacolare",
       "outlet_type": "restaurant",
       "slug": "spettacolare-indiranagar"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "Indiranagar",
-      "name": "KFC",
-      "outlet_type": "fast_food",
-      "slug": "kfc-indiranagar"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Indiranagar",
-      "name": "Beijing Bites",
-      "outlet_type": "fast_food",
-      "slug": "beijing-bites-indiranagar-bengaluru"
     }
   ],
   "opening_hours": null,

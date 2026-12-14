@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.56,
+      "locality": "Vijay Nagar",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-vijay-nagar-indore"
+    },
+    {
       "distance_km": 0.75,
       "locality": "Vijay Nagar",
       "name": "Sunset Bistro",

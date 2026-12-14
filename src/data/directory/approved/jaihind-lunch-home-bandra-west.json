@@ -29,18 +29,18 @@
       "slug": "tea-shop-bandra-west"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Bandra West",
+      "name": "Punjab Sweet House",
+      "outlet_type": "fast_food",
+      "slug": "punjab-sweet-house-bandra-west"
+    },
+    {
       "distance_km": 0.2,
       "locality": "Bandra West",
       "name": "The Family Table By Joseph's",
       "outlet_type": "fast_food",
       "slug": "the-family-table-by-josephs-bandra-west"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Bandra West",
-      "name": "Sandwizzaa",
-      "outlet_type": "fast_food",
-      "slug": "sandwizzaa-bandra-west"
     }
   ],
   "opening_hours": "Mo 11:30-16:00,19:30-00:00; We-Su 11:30-16:00,19:30-00:00",

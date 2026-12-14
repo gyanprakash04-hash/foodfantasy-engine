@@ -25,6 +25,13 @@
   "name": "Pachu’s Rolls",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "MG Road",
+      "name": "Tribal Brew Coffee",
+      "outlet_type": "cafe",
+      "slug": "tribal-brew-coffee-mg-road"
+    },
+    {
       "distance_km": 0.08,
       "locality": "MG Road",
       "name": "Paris Panini",
@@ -32,18 +39,11 @@
       "slug": "paris-panini-mg-road"
     },
     {
-      "distance_km": 0.12,
+      "distance_km": 0.1,
       "locality": "MG Road",
-      "name": "ASEAN - On The Edge",
+      "name": "Queen's Restaurant",
       "outlet_type": "restaurant",
-      "slug": "asean-on-the-edge-mg-road"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "MG Road",
-      "name": "Ayda",
-      "outlet_type": "restaurant",
-      "slug": "ayda-mg-road"
+      "slug": "queens-restaurant-mg-road"
     }
   ],
   "opening_hours": null,

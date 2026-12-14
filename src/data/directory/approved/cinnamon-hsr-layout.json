@@ -39,11 +39,11 @@
       "slug": "aromas-of-biryani-hsr-layout"
     },
     {
-      "distance_km": 0.36,
+      "distance_km": 0.32,
       "locality": "HSR Layout",
-      "name": "Frozen Bottle",
+      "name": "Juicy Fresh",
       "outlet_type": "fast_food",
-      "slug": "frozen-bottle-hsr-layout"
+      "slug": "juicy-fresh-hsr-layout"
     }
   ],
   "opening_hours": "12:00-15:30,19:00-23:00",

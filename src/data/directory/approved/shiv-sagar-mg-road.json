@@ -36,18 +36,18 @@
       "slug": "green-onion-mg-road"
     },
     {
-      "distance_km": 0.19,
+      "distance_km": 0.13,
       "locality": "MG Road",
-      "name": "Downtown Diner",
+      "name": "Pākaśāla",
       "outlet_type": "restaurant",
-      "slug": "downtown-diner-mg-road"
+      "slug": "p-ka-la-mg-road"
     },
     {
-      "distance_km": 0.21,
+      "distance_km": 0.14,
       "locality": "MG Road",
-      "name": "Pachu’s Rolls",
-      "outlet_type": "fast_food",
-      "slug": "pachus-rolls-mg-road-bengaluru"
+      "name": "Nagarjuna",
+      "outlet_type": "restaurant",
+      "slug": "nagarjuna-mg-road"
     }
   ],
   "opening_hours": "09:00-23:00",

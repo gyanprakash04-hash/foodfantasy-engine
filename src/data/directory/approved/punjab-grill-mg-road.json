@@ -1,0 +1,71 @@
+{
+  "address": "Forum Rex Walk, 202, Brigade Road, Ashok Nagar 560001",
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "north-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10265825074",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.972984,
+  "lng": 77.606417,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Punjab Grill",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Foo",
+      "outlet_type": "restaurant",
+      "slug": "foo-mg-road"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Ebisu",
+      "outlet_type": "restaurant",
+      "slug": "ebisu-mg-road"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Homiga",
+      "outlet_type": "restaurant",
+      "slug": "homiga-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-14T14:41:31Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "punjab-grill-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/10265825074",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-04-09",
+  "website": null
+}

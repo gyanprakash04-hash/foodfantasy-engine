@@ -29,18 +29,18 @@
       "slug": "do-say-idlicious-baner"
     },
     {
+      "distance_km": 0.25,
+      "locality": "Baner",
+      "name": "Trimurti Wadewale",
+      "outlet_type": "fast_food",
+      "slug": "trimurti-wadewale-baner"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Baner",
       "name": "Mathurawala",
       "outlet_type": "fast_food",
       "slug": "mathurawala-baner"
-    },
-    {
-      "distance_km": 0.32,
-      "locality": "Baner",
-      "name": "Circle of Crust",
-      "outlet_type": "restaurant",
-      "slug": "circle-of-crust-baner"
     }
   ],
   "opening_hours": null,

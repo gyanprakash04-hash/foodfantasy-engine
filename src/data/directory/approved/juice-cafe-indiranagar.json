@@ -25,6 +25,13 @@
   "name": "Juice Cafe",
   "nearby": [
     {
+      "distance_km": 0.15,
+      "locality": "Indiranagar",
+      "name": "Yogi-sthaan (Yoga House)",
+      "outlet_type": "cafe",
+      "slug": "yogi-sthaan-yoga-house-indiranagar"
+    },
+    {
       "distance_km": 0.2,
       "locality": "Indiranagar",
       "name": "Candice's Gourmet Sandwiches",
@@ -37,13 +44,6 @@
       "name": "Chinita",
       "outlet_type": "restaurant",
       "slug": "chinita-indiranagar"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Indiranagar",
-      "name": "Sharief Bhai",
-      "outlet_type": "restaurant",
-      "slug": "sharief-bhai-indiranagar"
     }
   ],
   "opening_hours": null,

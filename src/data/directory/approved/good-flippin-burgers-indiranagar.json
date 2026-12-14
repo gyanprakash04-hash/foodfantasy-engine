@@ -25,6 +25,13 @@
   "name": "Good Flippin' Burgers",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Indiranagar",
+      "name": "Thai Chy",
+      "outlet_type": "restaurant",
+      "slug": "thai-chy-indiranagar"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Indiranagar",
       "name": "Spettacolare",
@@ -37,13 +44,6 @@
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-indiranagar"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Indiranagar",
-      "name": "Beijing Bites",
-      "outlet_type": "fast_food",
-      "slug": "beijing-bites-indiranagar-bengaluru"
     }
   ],
   "opening_hours": null,

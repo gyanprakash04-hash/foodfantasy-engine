@@ -22,6 +22,13 @@
   "name": "Rajdhani",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Park Street",
+      "name": "Oasis",
+      "outlet_type": "restaurant",
+      "slug": "oasis-park-street"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Park Street",
       "name": "One Step Up",
@@ -34,13 +41,6 @@
       "name": "Barista",
       "outlet_type": "cafe",
       "slug": "barista-park-street"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Park Street",
-      "name": "Wow! China Diner",
-      "outlet_type": "fast_food",
-      "slug": "wow-china-diner-park-street"
     }
   ],
   "opening_hours": null,

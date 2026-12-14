@@ -1,0 +1,71 @@
+{
+  "address": "44/1, Residency Road",
+  "amenities": {
+    "air_conditioning": "yes",
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-3761074634",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.97323,
+  "lng": 77.609195,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Nagarjuna",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Green Onion",
+      "outlet_type": "restaurant",
+      "slug": "green-onion-mg-road"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "MG Road",
+      "name": "Downtown Diner",
+      "outlet_type": "restaurant",
+      "slug": "downtown-diner-mg-road"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "MG Road",
+      "name": "Shiv Sagar",
+      "outlet_type": "restaurant",
+      "slug": "shiv-sagar-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "25592233",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-14T14:41:31Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "nagarjuna-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/3761074634",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-12-14",
+  "website": null
+}

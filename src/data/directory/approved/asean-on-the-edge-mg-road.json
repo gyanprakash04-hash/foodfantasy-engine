@@ -22,25 +22,25 @@
   "name": "ASEAN - On The Edge",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "MG Road",
+      "name": "Ebony",
+      "outlet_type": "restaurant",
+      "slug": "ebony-mg-road"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "MG Road",
+      "name": "LUPA",
+      "outlet_type": "restaurant",
+      "slug": "lupa-mg-road"
+    },
+    {
       "distance_km": 0.08,
       "locality": "MG Road",
       "name": "Paris Panini",
       "outlet_type": "restaurant",
       "slug": "paris-panini-mg-road"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "MG Road",
-      "name": "Pachu’s Rolls",
-      "outlet_type": "fast_food",
-      "slug": "pachus-rolls-mg-road"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "MG Road",
-      "name": "Mainland China",
-      "outlet_type": "restaurant",
-      "slug": "mainland-china-mg-road"
     }
   ],
   "opening_hours": null,

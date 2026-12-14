@@ -23,6 +23,13 @@
   "name": "Ayda",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Good Flippin' Burgers",
+      "outlet_type": "fast_food",
+      "slug": "good-flippin-burgers-mg-road"
+    },
+    {
       "distance_km": 0.03,
       "locality": "MG Road",
       "name": "Starbucks",
@@ -35,13 +42,6 @@
       "name": "Pachu’s Rolls",
       "outlet_type": "fast_food",
       "slug": "pachus-rolls-mg-road-bengaluru"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "MG Road",
-      "name": "Pachu’s Rolls",
-      "outlet_type": "fast_food",
-      "slug": "pachus-rolls-mg-road-bengaluru-2"
     }
   ],
   "opening_hours": null,

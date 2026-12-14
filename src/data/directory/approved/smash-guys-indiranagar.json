@@ -39,11 +39,11 @@
       "slug": "la-gioia-indiranagar"
     },
     {
-      "distance_km": 0.12,
+      "distance_km": 0.1,
       "locality": "Indiranagar",
-      "name": "Kopitiam Lah",
-      "outlet_type": "cafe",
-      "slug": "kopitiam-lah-indiranagar"
+      "name": "MisoSexy",
+      "outlet_type": "restaurant",
+      "slug": "misosexy-indiranagar"
     }
   ],
   "opening_hours": null,

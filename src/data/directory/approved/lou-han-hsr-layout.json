@@ -32,18 +32,18 @@
       "slug": "tomatina-hsr-layout"
     },
     {
+      "distance_km": 0.34,
+      "locality": "HSR Layout",
+      "name": "Go Pizza",
+      "outlet_type": "fast_food",
+      "slug": "go-pizza-hsr-layout"
+    },
+    {
       "distance_km": 0.36,
       "locality": "HSR Layout",
       "name": "Nagashree Juice",
       "outlet_type": "fast_food",
       "slug": "nagashree-juice-hsr-layout"
-    },
-    {
-      "distance_km": 0.41,
-      "locality": "HSR Layout",
-      "name": "Chaayos",
-      "outlet_type": "cafe",
-      "slug": "chaayos-hsr-layout"
     }
   ],
   "opening_hours": null,

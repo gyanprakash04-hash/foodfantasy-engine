@@ -25,6 +25,13 @@
   "name": "Boss Burger",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Koramangala",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-koramangala"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Koramangala",
       "name": "Krispy Kreme",
@@ -37,13 +44,6 @@
       "name": "The Chocolate Room",
       "outlet_type": "cafe",
       "slug": "the-chocolate-room-koramangala"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Koramangala",
-      "name": "Truffles",
-      "outlet_type": "fast_food",
-      "slug": "truffles-koramangala"
     }
   ],
   "opening_hours": null,

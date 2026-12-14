@@ -40,11 +40,11 @@
       "slug": "mara-coffee-and-roasters-hsr-layout"
     },
     {
-      "distance_km": 0.5,
+      "distance_km": 0.49,
       "locality": "HSR Layout",
-      "name": "HSR Fresh Cane Juice",
+      "name": "Go Pizza",
       "outlet_type": "fast_food",
-      "slug": "hsr-fresh-cane-juice-hsr-layout"
+      "slug": "go-pizza-hsr-layout"
     }
   ],
   "opening_hours": "12:00-22:35",

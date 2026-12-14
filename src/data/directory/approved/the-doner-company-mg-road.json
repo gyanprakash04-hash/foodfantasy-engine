@@ -36,11 +36,11 @@
       "slug": "subway-mg-road-bengaluru"
     },
     {
-      "distance_km": 0.02,
+      "distance_km": 0.01,
       "locality": "MG Road",
-      "name": "Wendy's",
-      "outlet_type": "fast_food",
-      "slug": "wendys-mg-road"
+      "name": "Tadka Singh",
+      "outlet_type": "restaurant",
+      "slug": "tadka-singh-mg-road"
     }
   ],
   "opening_hours": null,

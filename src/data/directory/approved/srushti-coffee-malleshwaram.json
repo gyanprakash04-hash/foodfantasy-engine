@@ -24,6 +24,13 @@
   "name": "Srushti Coffee",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Malleshwaram",
+      "name": "Shristi Sagar",
+      "outlet_type": "restaurant",
+      "slug": "shristi-sagar-malleshwaram"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Malleshwaram",
       "name": "Bhramins Thate Idly Shop",
@@ -36,13 +43,6 @@
       "name": "Harmakki Coffee Company",
       "outlet_type": "cafe",
       "slug": "harmakki-coffee-company-malleshwaram"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Malleshwaram",
-      "name": "Sri Rama Veg",
-      "outlet_type": "fast_food",
-      "slug": "sri-rama-veg-malleshwaram"
     }
   ],
   "opening_hours": "11:00-23:00",

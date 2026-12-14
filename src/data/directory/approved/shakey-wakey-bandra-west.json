@@ -36,11 +36,11 @@
       "slug": "arbab-bandra-west"
     },
     {
-      "distance_km": 0.48,
+      "distance_km": 0.45,
       "locality": "Bandra West",
-      "name": "Perfect Juice Centre & Snacks",
-      "outlet_type": "fast_food",
-      "slug": "perfect-juice-centre-and-snacks-bandra-west"
+      "name": "Meraki",
+      "outlet_type": "restaurant",
+      "slug": "meraki-bandra-west"
     }
   ],
   "opening_hours": null,

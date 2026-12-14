@@ -31,18 +31,18 @@
       "slug": "izanagi-indiranagar"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-indiranagar"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Indiranagar",
       "name": "The Rameshwaram Cafe",
       "outlet_type": "fast_food",
       "slug": "the-rameshwaram-cafe-indiranagar"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "Indiranagar",
-      "name": "Glen's Bakehouse",
-      "outlet_type": "cafe",
-      "slug": "glens-bakehouse-indiranagar"
     }
   ],
   "opening_hours": null,

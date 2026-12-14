@@ -31,18 +31,18 @@
       "slug": "jaihind-lunch-home-bandra-west"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Bandra West",
+      "name": "Punjab Sweet House",
+      "outlet_type": "fast_food",
+      "slug": "punjab-sweet-house-bandra-west"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Bandra West",
       "name": "The Family Table By Joseph's",
       "outlet_type": "fast_food",
       "slug": "the-family-table-by-josephs-bandra-west"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Bandra West",
-      "name": "Sandwizzaa",
-      "outlet_type": "fast_food",
-      "slug": "sandwizzaa-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 08:00-22:00",

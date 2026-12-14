@@ -29,18 +29,18 @@
       "slug": "la-gioia-indiranagar"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
+      "name": "Baan Phad Thai",
+      "outlet_type": "restaurant",
+      "slug": "baan-phad-thai-indiranagar"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Indiranagar",
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-indiranagar"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Indiranagar",
-      "name": "Burgerman",
-      "outlet_type": "restaurant",
-      "slug": "burgerman-indiranagar"
     }
   ],
   "opening_hours": "Tu-Su 08:30-11:30,12:30-16:30",

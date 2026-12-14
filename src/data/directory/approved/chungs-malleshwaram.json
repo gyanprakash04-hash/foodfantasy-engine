@@ -29,18 +29,18 @@
       "slug": "1947-restaurant-malleshwaram"
     },
     {
+      "distance_km": 0.22,
+      "locality": "Malleshwaram",
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-malleshwaram"
+    },
+    {
       "distance_km": 0.26,
       "locality": "Malleshwaram",
       "name": "Pizza stop",
       "outlet_type": "restaurant",
       "slug": "pizza-stop-malleshwaram"
-    },
-    {
-      "distance_km": 0.29,
-      "locality": "Malleshwaram",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-malleshwaram"
     }
   ],
   "opening_hours": null,

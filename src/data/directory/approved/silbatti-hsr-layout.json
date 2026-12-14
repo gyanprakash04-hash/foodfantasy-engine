@@ -34,18 +34,18 @@
       "slug": "california-burrito-hsr-layout-bengaluru"
     },
     {
+      "distance_km": 0.25,
+      "locality": "HSR Layout",
+      "name": "Hotel Tanish",
+      "outlet_type": "restaurant",
+      "slug": "hotel-tanish-hsr-layout"
+    },
+    {
       "distance_km": 0.29,
       "locality": "HSR Layout",
       "name": "Brik Oven",
       "outlet_type": "restaurant",
       "slug": "brik-oven-hsr-layout"
-    },
-    {
-      "distance_km": 0.54,
-      "locality": "HSR Layout",
-      "name": "Mast Marathi",
-      "outlet_type": "restaurant",
-      "slug": "mast-marathi-hsr-layout"
     }
   ],
   "opening_hours": null,

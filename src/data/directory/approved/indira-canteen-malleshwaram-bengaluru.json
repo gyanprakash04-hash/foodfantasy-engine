@@ -24,6 +24,13 @@
   "name": "Indira Canteen",
   "nearby": [
     {
+      "distance_km": 0.37,
+      "locality": "Malleshwaram",
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-malleshwaram"
+    },
+    {
       "distance_km": 0.47,
       "locality": "Malleshwaram",
       "name": "Pizza stop",
@@ -36,13 +43,6 @@
       "name": "Chung's",
       "outlet_type": "restaurant",
       "slug": "chungs-malleshwaram"
-    },
-    {
-      "distance_km": 0.66,
-      "locality": "Malleshwaram",
-      "name": "Bhramins Thate Idly Shop",
-      "outlet_type": "restaurant",
-      "slug": "bhramins-thate-idly-shop-malleshwaram"
     }
   ],
   "opening_hours": null,

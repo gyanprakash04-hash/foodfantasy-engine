@@ -25,25 +25,25 @@
   "name": "Beyondburg Inc.",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Nandhini Delux",
+      "outlet_type": "restaurant",
+      "slug": "nandhini-delux-mg-road"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "MG Road",
+      "name": "Mavalli Tiffin Rooms",
+      "outlet_type": "restaurant",
+      "slug": "mavalli-tiffin-rooms-mg-road"
+    },
+    {
       "distance_km": 0.22,
       "locality": "MG Road",
       "name": "Yazu",
       "outlet_type": "restaurant",
       "slug": "yazu-mg-road"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "MG Road",
-      "name": "Si Nonna's",
-      "outlet_type": "restaurant",
-      "slug": "si-nonnas-mg-road"
-    },
-    {
-      "distance_km": 0.46,
-      "locality": "MG Road",
-      "name": "Maverick and Farmer Coffee",
-      "outlet_type": "cafe",
-      "slug": "maverick-and-farmer-coffee-mg-road"
     }
   ],
   "opening_hours": null,

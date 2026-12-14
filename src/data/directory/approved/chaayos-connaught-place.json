@@ -27,6 +27,13 @@
     {
       "distance_km": 0.07,
       "locality": "Connaught Place",
+      "name": "Mughlai Junction",
+      "outlet_type": "restaurant",
+      "slug": "mughlai-junction-connaught-place"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Connaught Place",
       "name": "Tirumala",
       "outlet_type": "restaurant",
       "slug": "tirumala-connaught-place"
@@ -37,13 +44,6 @@
       "name": "Nando's",
       "outlet_type": "restaurant",
       "slug": "nandos-connaught-place"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Connaught Place",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-connaught-place-new-delhi"
     }
   ],
   "opening_hours": null,

@@ -24,6 +24,13 @@
   "name": "Kuttanad Restaurant",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Koramangala",
+      "name": "Willy Vanilli",
+      "outlet_type": "restaurant",
+      "slug": "willy-vanilli-koramangala"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Koramangala",
       "name": "Chung wah",
@@ -31,18 +38,11 @@
       "slug": "chung-wah-koramangala"
     },
     {
-      "distance_km": 0.24,
+      "distance_km": 0.2,
       "locality": "Koramangala",
-      "name": "Thar - Rajasthani Restaurant",
+      "name": "Nandhana Grand",
       "outlet_type": "restaurant",
-      "slug": "thar-rajasthani-restaurant-koramangala"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Koramangala",
-      "name": "Amritsari",
-      "outlet_type": "restaurant",
-      "slug": "amritsari-koramangala"
+      "slug": "nandhana-grand-koramangala"
     }
   ],
   "opening_hours": null,

@@ -22,6 +22,13 @@
   "name": "Salim's Shahi Sigdi",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "Bandra West",
+      "name": "Bokka Coffee",
+      "outlet_type": "cafe",
+      "slug": "bokka-coffee-bandra-west"
+    },
+    {
       "distance_km": 0.31,
       "locality": "Bandra West",
       "name": "Jaihind Lunch Home",
@@ -34,13 +41,6 @@
       "name": "Tea Shop",
       "outlet_type": "cafe",
       "slug": "tea-shop-bandra-west"
-    },
-    {
-      "distance_km": 0.32,
-      "locality": "Bandra West",
-      "name": "Vietnom Mumbai",
-      "outlet_type": "restaurant",
-      "slug": "vietnom-mumbai-bandra-west"
     }
   ],
   "opening_hours": null,

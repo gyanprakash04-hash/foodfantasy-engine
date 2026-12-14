@@ -29,18 +29,18 @@
       "slug": "srushti-coffee-malleshwaram"
     },
     {
+      "distance_km": 0.19,
+      "locality": "Malleshwaram",
+      "name": "Shristi Sagar",
+      "outlet_type": "restaurant",
+      "slug": "shristi-sagar-malleshwaram"
+    },
+    {
       "distance_km": 0.22,
       "locality": "Malleshwaram",
       "name": "Bhramins Thate Idly Shop",
       "outlet_type": "restaurant",
       "slug": "bhramins-thate-idly-shop-malleshwaram"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "Malleshwaram",
-      "name": "Harmakki Coffee Company",
-      "outlet_type": "cafe",
-      "slug": "harmakki-coffee-company-malleshwaram"
     }
   ],
   "opening_hours": null,
