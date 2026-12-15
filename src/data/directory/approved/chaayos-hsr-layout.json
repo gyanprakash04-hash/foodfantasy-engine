@@ -31,18 +31,18 @@
       "slug": "go-pizza-hsr-layout"
     },
     {
-      "distance_km": 0.3,
+      "distance_km": 0.09,
       "locality": "HSR Layout",
-      "name": "HSR Fresh Cane Juice",
-      "outlet_type": "fast_food",
-      "slug": "hsr-fresh-cane-juice-hsr-layout"
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-hsr-layout"
     },
     {
-      "distance_km": 0.33,
+      "distance_km": 0.1,
       "locality": "HSR Layout",
-      "name": "Nagashree Juice",
+      "name": "Papa John's",
       "outlet_type": "fast_food",
-      "slug": "nagashree-juice-hsr-layout"
+      "slug": "papa-johns-hsr-layout"
     }
   ],
   "opening_hours": null,

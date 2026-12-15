@@ -31,18 +31,18 @@
       "slug": "dominos-vijay-nagar-indore"
     },
     {
+      "distance_km": 0.7,
+      "locality": "Vijay Nagar",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-vijay-nagar"
+    },
+    {
       "distance_km": 0.75,
       "locality": "Vijay Nagar",
       "name": "Sunset Bistro",
       "outlet_type": "cafe",
       "slug": "sunset-bistro-vijay-nagar"
-    },
-    {
-      "distance_km": 0.91,
-      "locality": "Vijay Nagar",
-      "name": "ChaiKetly",
-      "outlet_type": "cafe",
-      "slug": "chaiketly-vijay-nagar"
     }
   ],
   "opening_hours": null,

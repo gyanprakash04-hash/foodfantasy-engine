@@ -28,6 +28,13 @@
     {
       "distance_km": 0.0,
       "locality": "Indiranagar",
+      "name": "Green Pepper",
+      "outlet_type": "restaurant",
+      "slug": "green-pepper-indiranagar"
+    },
+    {
+      "distance_km": 0.0,
+      "locality": "Indiranagar",
       "name": "Spicy Corner",
       "outlet_type": "fast_food",
       "slug": "spicy-corner-indiranagar"
@@ -38,13 +45,6 @@
       "name": "Sendhoor Coffee",
       "outlet_type": "restaurant",
       "slug": "sendhoor-coffee-indiranagar"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Indiranagar",
-      "name": "California Burrito",
-      "outlet_type": "restaurant",
-      "slug": "california-burrito-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

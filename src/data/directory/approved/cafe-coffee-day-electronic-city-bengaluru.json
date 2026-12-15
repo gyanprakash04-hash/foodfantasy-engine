@@ -24,6 +24,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Electronic City",
+      "name": "Pallavi Grand",
+      "outlet_type": "restaurant",
+      "slug": "pallavi-grand-electronic-city"
+    },
+    {
       "distance_km": 0.52,
       "locality": "Electronic City",
       "name": "Aastha",
@@ -36,13 +43,6 @@
       "name": "Punjabi restaurant",
       "outlet_type": "restaurant",
       "slug": "punjabi-restaurant-electronic-city"
-    },
-    {
-      "distance_km": 0.54,
-      "locality": "Electronic City",
-      "name": "Beijing Bites",
-      "outlet_type": "fast_food",
-      "slug": "beijing-bites-electronic-city"
     }
   ],
   "opening_hours": null,

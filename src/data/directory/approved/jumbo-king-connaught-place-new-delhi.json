@@ -24,6 +24,13 @@
   "name": "Jumbo King",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Connaught Place",
+      "name": "Burgitos",
+      "outlet_type": "fast_food",
+      "slug": "burgitos-connaught-place"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Connaught Place",
       "name": "Diggin",
@@ -36,13 +43,6 @@
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-connaught-place"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Connaught Place",
-      "name": "Keventer's Milkshake",
-      "outlet_type": "fast_food",
-      "slug": "keventers-milkshake-connaught-place"
     }
   ],
   "opening_hours": null,

@@ -32,23 +32,23 @@
     {
       "distance_km": 0.11,
       "locality": "Indiranagar",
+      "name": "Kund",
+      "outlet_type": "restaurant",
+      "slug": "kund-indiranagar"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Indiranagar",
       "name": "Paratha Plaza",
       "outlet_type": "restaurant",
       "slug": "paratha-plaza-indiranagar"
     },
     {
-      "distance_km": 0.17,
+      "distance_km": 0.16,
       "locality": "Indiranagar",
-      "name": "Thai Basil",
+      "name": "Si Nonna's",
       "outlet_type": "restaurant",
-      "slug": "thai-basil-indiranagar"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "Indiranagar",
-      "name": "Cafe Bengaluru",
-      "outlet_type": "restaurant",
-      "slug": "cafe-bengaluru-indiranagar"
+      "slug": "si-nonnas-indiranagar"
     }
   ],
   "opening_hours": null,

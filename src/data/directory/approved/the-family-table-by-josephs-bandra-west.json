@@ -24,6 +24,13 @@
     {
       "distance_km": 0.14,
       "locality": "Bandra West",
+      "name": "Papa Pancho Da Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "papa-pancho-da-dhaba-bandra-west"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Bandra West",
       "name": "Sandwizzaa",
       "outlet_type": "fast_food",
       "slug": "sandwizzaa-bandra-west"
@@ -34,13 +41,6 @@
       "name": "The Fresh Press",
       "outlet_type": "fast_food",
       "slug": "the-fresh-press-bandra-west"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Bandra West",
-      "name": "Punjab Sweet House",
-      "outlet_type": "fast_food",
-      "slug": "punjab-sweet-house-bandra-west"
     }
   ],
   "opening_hours": null,

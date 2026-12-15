@@ -25,6 +25,13 @@
   "name": "Blue Tokai Coffee Roasters",
   "nearby": [
     {
+      "distance_km": 0.2,
+      "locality": "Koregaon Park",
+      "name": "The French Window Patisserie",
+      "outlet_type": "cafe",
+      "slug": "the-french-window-patisserie-koregaon-park"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Koregaon Park",
       "name": "Pizza Hut",
@@ -37,13 +44,6 @@
       "name": "The Burger Barn Cafe",
       "outlet_type": "fast_food",
       "slug": "the-burger-barn-cafe-koregaon-park"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Koregaon Park",
-      "name": "Mia Cuccina",
-      "outlet_type": "restaurant",
-      "slug": "mia-cuccina-koregaon-park"
     }
   ],
   "opening_hours": null,

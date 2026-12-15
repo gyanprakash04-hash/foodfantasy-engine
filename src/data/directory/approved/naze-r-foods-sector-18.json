@@ -38,11 +38,11 @@
       "slug": "desi-vibes-sector-18"
     },
     {
-      "distance_km": 0.06,
+      "distance_km": 0.05,
       "locality": "Sector 18",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-sector-18"
+      "name": "Reader's Coffee House",
+      "outlet_type": "cafe",
+      "slug": "readers-coffee-house-sector-18"
     }
   ],
   "opening_hours": null,

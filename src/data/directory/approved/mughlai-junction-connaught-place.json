@@ -29,18 +29,18 @@
       "slug": "tirumala-connaught-place"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Connaught Place",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-connaught-place-new-delhi"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Connaught Place",
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Connaught Place",
-      "name": "Chaayos",
-      "outlet_type": "cafe",
-      "slug": "chaayos-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 12:00-23:00",

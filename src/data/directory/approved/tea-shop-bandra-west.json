@@ -38,11 +38,11 @@
       "slug": "punjab-sweet-house-bandra-west"
     },
     {
-      "distance_km": 0.18,
+      "distance_km": 0.15,
       "locality": "Bandra West",
-      "name": "The Family Table By Joseph's",
-      "outlet_type": "fast_food",
-      "slug": "the-family-table-by-josephs-bandra-west"
+      "name": "Papa Pancho Da Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "papa-pancho-da-dhaba-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 08:00-22:00",

@@ -38,11 +38,11 @@
       "slug": "boss-burger-koramangala"
     },
     {
-      "distance_km": 0.19,
+      "distance_km": 0.05,
       "locality": "Koramangala",
-      "name": "The Chocolate Room",
-      "outlet_type": "cafe",
-      "slug": "the-chocolate-room-koramangala"
+      "name": "Thanco Fresh Fruitz Ice-Creams",
+      "outlet_type": "restaurant",
+      "slug": "thanco-fresh-fruitz-ice-creams-koramangala"
     }
   ],
   "opening_hours": "10:00-23:00",

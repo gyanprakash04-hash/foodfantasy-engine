@@ -25,6 +25,13 @@
   "name": "Pachu’s Rolls",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "MG Road",
+      "name": "Coffee All Day",
+      "outlet_type": "cafe",
+      "slug": "coffee-all-day-mg-road"
+    },
+    {
       "distance_km": 0.08,
       "locality": "MG Road",
       "name": "Subway",
@@ -37,13 +44,6 @@
       "name": "Ayda",
       "outlet_type": "restaurant",
       "slug": "ayda-mg-road"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "MG Road",
-      "name": "Downtown Diner",
-      "outlet_type": "restaurant",
-      "slug": "downtown-diner-mg-road"
     }
   ],
   "opening_hours": null,

@@ -42,9 +42,9 @@
     {
       "distance_km": 0.08,
       "locality": "Connaught Place",
-      "name": "Tirumala",
-      "outlet_type": "restaurant",
-      "slug": "tirumala-connaught-place"
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-connaught-place-new-delhi"
     }
   ],
   "opening_hours": "Mo-Su 10:00-01:00",

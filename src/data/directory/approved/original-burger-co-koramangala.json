@@ -32,18 +32,18 @@
       "slug": "roma-italian-deli-koramangala"
     },
     {
+      "distance_km": 0.24,
+      "locality": "Koramangala",
+      "name": "Adaa Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "adaa-restaurant-koramangala"
+    },
+    {
       "distance_km": 0.26,
       "locality": "Koramangala",
       "name": "Nagarjuna",
       "outlet_type": "restaurant",
       "slug": "nagarjuna-koramangala"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "Koramangala",
-      "name": "Momoz",
-      "outlet_type": "restaurant",
-      "slug": "momoz-koramangala"
     }
   ],
   "opening_hours": null,

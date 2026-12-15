@@ -36,18 +36,18 @@
       "slug": "quattro-ristorante-jayanagar"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Jayanagar",
+      "name": "Isobel",
+      "outlet_type": "cafe",
+      "slug": "isobel-jayanagar"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Jayanagar",
       "name": "Bengaluru Cafe",
       "outlet_type": "fast_food",
       "slug": "bengaluru-cafe-jayanagar"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Jayanagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-jayanagar-bengaluru"
     }
   ],
   "opening_hours": "Mo-Su 12:00-15:30,18:30-23:30",

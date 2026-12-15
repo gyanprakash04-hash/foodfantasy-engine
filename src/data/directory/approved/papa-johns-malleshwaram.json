@@ -32,18 +32,18 @@
       "slug": "cafe-coffee-day-malleshwaram"
     },
     {
+      "distance_km": 0.11,
+      "locality": "Malleshwaram",
+      "name": "Adiga's",
+      "outlet_type": "restaurant",
+      "slug": "adigas-malleshwaram"
+    },
+    {
       "distance_km": 0.26,
       "locality": "Malleshwaram",
       "name": "1947 Restaurant",
       "outlet_type": "restaurant",
       "slug": "1947-restaurant-malleshwaram"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "Malleshwaram",
-      "name": "Chung's",
-      "outlet_type": "restaurant",
-      "slug": "chungs-malleshwaram"
     }
   ],
   "opening_hours": "11:00 - 23:00",

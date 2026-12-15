@@ -29,18 +29,18 @@
       "slug": "just-momo-hsr-layout"
     },
     {
+      "distance_km": 0.16,
+      "locality": "HSR Layout",
+      "name": "Goan POIEE",
+      "outlet_type": "restaurant",
+      "slug": "goan-poiee-hsr-layout"
+    },
+    {
       "distance_km": 0.17,
       "locality": "HSR Layout",
       "name": "Nagashree Juice",
       "outlet_type": "fast_food",
       "slug": "nagashree-juice-hsr-layout"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "HSR Layout",
-      "name": "Chaayos",
-      "outlet_type": "cafe",
-      "slug": "chaayos-hsr-layout"
     }
   ],
   "opening_hours": null,

@@ -24,25 +24,25 @@
   "name": "Paratha Plaza",
   "nearby": [
     {
-      "distance_km": 0.08,
+      "distance_km": 0.01,
       "locality": "Indiranagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-indiranagar"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Indiranagar",
-      "name": "Thai Basil",
+      "name": "Kund",
       "outlet_type": "restaurant",
-      "slug": "thai-basil-indiranagar"
+      "slug": "kund-indiranagar"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.07,
       "locality": "Indiranagar",
-      "name": "Glen's Bakehouse",
-      "outlet_type": "cafe",
-      "slug": "glens-bakehouse-indiranagar"
+      "name": "Si Nonna's",
+      "outlet_type": "restaurant",
+      "slug": "si-nonnas-indiranagar"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Indiranagar",
+      "name": "Truffles",
+      "outlet_type": "fast_food",
+      "slug": "truffles-indiranagar"
     }
   ],
   "opening_hours": null,

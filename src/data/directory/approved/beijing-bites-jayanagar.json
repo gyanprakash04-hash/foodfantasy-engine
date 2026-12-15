@@ -29,18 +29,18 @@
       "slug": "kahale-filter-kaapi-bar-jayanagar"
     },
     {
+      "distance_km": 0.13,
+      "locality": "Jayanagar",
+      "name": "Satvik Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "satvik-kitchen-jayanagar"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Jayanagar",
       "name": "ibaco",
       "outlet_type": "fast_food",
       "slug": "ibaco-jayanagar"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "Jayanagar",
-      "name": "Chats Adda",
-      "outlet_type": "fast_food",
-      "slug": "chats-adda-jayanagar"
     }
   ],
   "opening_hours": null,

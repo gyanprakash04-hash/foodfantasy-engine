@@ -24,6 +24,13 @@
   "name": "McDonald's",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Connaught Place",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-connaught-place-new-delhi"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Connaught Place",
       "name": "Tirumala",
@@ -36,13 +43,6 @@
       "name": "Mughlai Junction",
       "outlet_type": "restaurant",
       "slug": "mughlai-junction-connaught-place"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Connaught Place",
-      "name": "KFC",
-      "outlet_type": "fast_food",
-      "slug": "kfc-connaught-place-new-delhi"
     }
   ],
   "opening_hours": "Mo-Su 10:00-12:00",

@@ -29,18 +29,18 @@
       "slug": "salims-shahi-sigdi-bandra-west"
     },
     {
+      "distance_km": 0.1,
+      "locality": "Bandra West",
+      "name": "Smokehouse Deli",
+      "outlet_type": "restaurant",
+      "slug": "smokehouse-deli-bandra-west"
+    },
+    {
       "distance_km": 0.26,
       "locality": "Bandra West",
       "name": "Vietnom Mumbai",
       "outlet_type": "restaurant",
       "slug": "vietnom-mumbai-bandra-west"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Bandra West",
-      "name": "Café Mommy Joon",
-      "outlet_type": "restaurant",
-      "slug": "caf-mommy-joon-bandra-west"
     }
   ],
   "opening_hours": null,

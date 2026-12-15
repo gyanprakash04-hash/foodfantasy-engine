@@ -31,18 +31,18 @@
       "slug": "nagarjuna-mg-road"
     },
     {
+      "distance_km": 0.07,
+      "locality": "MG Road",
+      "name": "Meghana Foods",
+      "outlet_type": "restaurant",
+      "slug": "meghana-foods-mg-road"
+    },
+    {
       "distance_km": 0.09,
       "locality": "MG Road",
       "name": "Downtown Diner",
       "outlet_type": "restaurant",
       "slug": "downtown-diner-mg-road"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "MG Road",
-      "name": "Shiv Sagar",
-      "outlet_type": "restaurant",
-      "slug": "shiv-sagar-mg-road"
     }
   ],
   "opening_hours": null,

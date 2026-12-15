@@ -32,18 +32,18 @@
       "slug": "papaya-park-street"
     },
     {
+      "distance_km": 0.32,
+      "locality": "Park Street",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-park-street"
+    },
+    {
       "distance_km": 0.33,
       "locality": "Park Street",
       "name": "Roll It Out",
       "outlet_type": "fast_food",
       "slug": "roll-it-out-park-street"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "Park Street",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-park-street"
     }
   ],
   "opening_hours": "12:00-23:00",

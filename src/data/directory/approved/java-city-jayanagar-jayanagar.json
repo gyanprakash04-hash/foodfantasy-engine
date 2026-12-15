@@ -38,11 +38,11 @@
       "slug": "juicy-bites-jayanagar"
     },
     {
-      "distance_km": 0.35,
+      "distance_km": 0.34,
       "locality": "Jayanagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-jayanagar-bengaluru"
+      "name": "Toscano",
+      "outlet_type": "restaurant",
+      "slug": "toscano-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 11:00-22:00",

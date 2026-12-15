@@ -29,18 +29,18 @@
       "slug": "beijing-bites-jayanagar"
     },
     {
-      "distance_km": 0.3,
+      "distance_km": 0.11,
       "locality": "Jayanagar",
-      "name": "ibaco",
-      "outlet_type": "fast_food",
-      "slug": "ibaco-jayanagar"
+      "name": "Satvik Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "satvik-kitchen-jayanagar"
     },
     {
-      "distance_km": 0.43,
+      "distance_km": 0.23,
       "locality": "Jayanagar",
-      "name": "Chats Adda",
+      "name": "Milano Pizza",
       "outlet_type": "fast_food",
-      "slug": "chats-adda-jayanagar"
+      "slug": "milano-pizza-jayanagar"
     }
   ],
   "opening_hours": "6 AM - 11 PM",

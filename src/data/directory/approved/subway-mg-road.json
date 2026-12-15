@@ -31,18 +31,18 @@
       "slug": "ferrara-mg-road"
     },
     {
+      "distance_km": 0.06,
+      "locality": "MG Road",
+      "name": "Coffee All Day",
+      "outlet_type": "cafe",
+      "slug": "coffee-all-day-mg-road"
+    },
+    {
       "distance_km": 0.07,
       "locality": "MG Road",
       "name": "Klava",
       "outlet_type": "cafe",
       "slug": "klava-mg-road"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "MG Road",
-      "name": "Krok Burgers",
-      "outlet_type": "restaurant",
-      "slug": "krok-burgers-mg-road"
     }
   ],
   "opening_hours": null,

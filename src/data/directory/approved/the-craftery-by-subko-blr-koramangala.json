@@ -25,6 +25,13 @@
   "name": "The Craftery by Subko, BLR",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Koramangala",
+      "name": "Big Guys: Wings & More",
+      "outlet_type": "fast_food",
+      "slug": "big-guys-wings-and-more-koramangala"
+    },
+    {
       "distance_km": 0.63,
       "locality": "Koramangala",
       "name": "Just Loaf",
@@ -37,13 +44,6 @@
       "name": "Fast Coffee",
       "outlet_type": "cafe",
       "slug": "fast-coffee-koramangala"
-    },
-    {
-      "distance_km": 0.84,
-      "locality": "Koramangala",
-      "name": "The Tower Of Pizza",
-      "outlet_type": "restaurant",
-      "slug": "the-tower-of-pizza-koramangala"
     }
   ],
   "opening_hours": null,

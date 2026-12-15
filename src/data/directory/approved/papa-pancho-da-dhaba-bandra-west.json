@@ -1,0 +1,68 @@
+{
+  "address": "Gaspar Enclave, St. John Street 400050",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2171343532",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.061657,
+  "lng": 72.829166,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Papa Pancho Da Dhaba",
+  "nearby": [
+    {
+      "distance_km": 0.1,
+      "locality": "Bandra West",
+      "name": "Punjab Sweet House",
+      "outlet_type": "fast_food",
+      "slug": "punjab-sweet-house-bandra-west"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Bandra West",
+      "name": "Sandwizzaa",
+      "outlet_type": "fast_food",
+      "slug": "sandwizzaa-bandra-west"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Bandra West",
+      "name": "The Fresh Press",
+      "outlet_type": "fast_food",
+      "slug": "the-fresh-press-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-15T19:45:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "papa-pancho-da-dhaba-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/2171343532",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-10-28",
+  "website": null
+}

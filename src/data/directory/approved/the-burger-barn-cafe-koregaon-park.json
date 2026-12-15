@@ -29,18 +29,18 @@
       "slug": "mia-cuccina-koregaon-park"
     },
     {
+      "distance_km": 0.09,
+      "locality": "Koregaon Park",
+      "name": "The French Window Patisserie",
+      "outlet_type": "cafe",
+      "slug": "the-french-window-patisserie-koregaon-park"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Koregaon Park",
       "name": "Uncle's Chinese",
       "outlet_type": "restaurant",
       "slug": "uncles-chinese-koregaon-park"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Koregaon Park",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-koregaon-park"
     }
   ],
   "opening_hours": null,

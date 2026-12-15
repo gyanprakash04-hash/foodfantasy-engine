@@ -24,6 +24,13 @@
   "name": "Hyderabadi Laziz",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Baner",
+      "name": "Surve's",
+      "outlet_type": "restaurant",
+      "slug": "surves-baner"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Baner",
       "name": "Circle of Crust",
@@ -36,13 +43,6 @@
       "name": "Trimurti Wadewale",
       "outlet_type": "fast_food",
       "slug": "trimurti-wadewale-baner"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "Baner",
-      "name": "Do Say Idlicious",
-      "outlet_type": "restaurant",
-      "slug": "do-say-idlicious-baner"
     }
   ],
   "opening_hours": null,

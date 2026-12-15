@@ -25,6 +25,13 @@
   "name": "Cafe Zubaan",
   "nearby": [
     {
+      "distance_km": 0.31,
+      "locality": "Koramangala",
+      "name": "Juice Maker",
+      "outlet_type": "cafe",
+      "slug": "juice-maker-koramangala"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Koramangala",
       "name": "Devi Sri Juice and Condiments",
@@ -37,13 +44,6 @@
       "name": "Naati oota",
       "outlet_type": "restaurant",
       "slug": "naati-oota-koramangala"
-    },
-    {
-      "distance_km": 0.53,
-      "locality": "Koramangala",
-      "name": "Ferrara",
-      "outlet_type": "restaurant",
-      "slug": "ferrara-koramangala"
     }
   ],
   "opening_hours": null,

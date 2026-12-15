@@ -31,18 +31,18 @@
       "slug": "the-chocolate-room-koramangala"
     },
     {
+      "distance_km": 0.17,
+      "locality": "Koramangala",
+      "name": "California Pizza Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "california-pizza-kitchen-koramangala"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Koramangala",
       "name": "Si Nonna's",
       "outlet_type": "restaurant",
       "slug": "si-nonnas-koramangala"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Koramangala",
-      "name": "Boss Burger",
-      "outlet_type": "fast_food",
-      "slug": "boss-burger-koramangala"
     }
   ],
   "opening_hours": "12 Noon to 3:30 PM, 7 PM to 11 PM",

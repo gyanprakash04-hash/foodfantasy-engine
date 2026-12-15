@@ -1,0 +1,71 @@
+{
+  "address": "1650, Jeevan Bhima Nagar 10th Main Road",
+  "amenities": {
+    "diet_vegetarian": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-3841346586",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.968809,
+  "lng": 77.648901,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Green Pepper",
+  "nearby": [
+    {
+      "distance_km": 0.0,
+      "locality": "Indiranagar",
+      "name": "Sabari Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "sabari-juice-junction-indiranagar"
+    },
+    {
+      "distance_km": 0.0,
+      "locality": "Indiranagar",
+      "name": "Spicy Corner",
+      "outlet_type": "fast_food",
+      "slug": "spicy-corner-indiranagar"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Indiranagar",
+      "name": "Sendhoor Coffee",
+      "outlet_type": "restaurant",
+      "slug": "sendhoor-coffee-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-15T19:45:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "green-pepper-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/3841346586",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2019-04-22",
+  "website": null
+}

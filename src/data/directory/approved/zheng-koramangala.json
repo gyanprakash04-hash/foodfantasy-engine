@@ -29,18 +29,18 @@
       "slug": "truffles-koramangala"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.13,
       "locality": "Koramangala",
-      "name": "Gully Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "gully-coffee-roasters-koramangala"
+      "name": "California Pizza Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "california-pizza-kitchen-koramangala"
     },
     {
-      "distance_km": 0.25,
+      "distance_km": 0.15,
       "locality": "Koramangala",
-      "name": "Boss Burger",
-      "outlet_type": "fast_food",
-      "slug": "boss-burger-koramangala"
+      "name": "Adaa Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "adaa-restaurant-koramangala"
     }
   ],
   "opening_hours": null,

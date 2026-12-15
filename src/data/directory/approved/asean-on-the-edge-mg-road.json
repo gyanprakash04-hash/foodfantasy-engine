@@ -36,11 +36,11 @@
       "slug": "lupa-mg-road"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.06,
       "locality": "MG Road",
-      "name": "Paris Panini",
+      "name": "The Pizza Bakery",
       "outlet_type": "restaurant",
-      "slug": "paris-panini-mg-road"
+      "slug": "the-pizza-bakery-mg-road"
     }
   ],
   "opening_hours": null,

@@ -28,6 +28,13 @@
   "name": "Indian Coffee House",
   "nearby": [
     {
+      "distance_km": 0.1,
+      "locality": "Connaught Place",
+      "name": "Bheemeshwara",
+      "outlet_type": "restaurant",
+      "slug": "bheemeshwara-connaught-place"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Connaught Place",
       "name": "Pind Balluchi",
@@ -40,13 +47,6 @@
       "name": "Saravana Bhavan",
       "outlet_type": "fast_food",
       "slug": "saravana-bhavan-connaught-place"
-    },
-    {
-      "distance_km": 0.33,
-      "locality": "Connaught Place",
-      "name": "Diggin",
-      "outlet_type": "restaurant",
-      "slug": "diggin-connaught-place"
     }
   ],
   "opening_hours": "08:30-21:00",

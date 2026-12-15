@@ -28,6 +28,13 @@
   "name": "LUPA",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "MG Road",
+      "name": "The Pizza Bakery",
+      "outlet_type": "restaurant",
+      "slug": "the-pizza-bakery-mg-road"
+    },
+    {
       "distance_km": 0.05,
       "locality": "MG Road",
       "name": "ASEAN - On The Edge",
@@ -40,13 +47,6 @@
       "name": "Ebony",
       "outlet_type": "restaurant",
       "slug": "ebony-mg-road"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "MG Road",
-      "name": "Paris Panini",
-      "outlet_type": "restaurant",
-      "slug": "paris-panini-mg-road"
     }
   ],
   "opening_hours": null,

@@ -24,6 +24,13 @@
     {
       "distance_km": 0.1,
       "locality": "Park Street",
+      "name": "Golden Dragon",
+      "outlet_type": "restaurant",
+      "slug": "golden-dragon-park-street"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Park Street",
       "name": "Koshe Kosha",
       "outlet_type": "restaurant",
       "slug": "koshe-kosha-park-street"
@@ -34,13 +41,6 @@
       "name": "Barista",
       "outlet_type": "cafe",
       "slug": "barista-park-street"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Park Street",
-      "name": "Oasis",
-      "outlet_type": "restaurant",
-      "slug": "oasis-park-street"
     }
   ],
   "opening_hours": null,

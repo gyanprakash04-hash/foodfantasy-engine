@@ -29,18 +29,18 @@
       "slug": "dominos-jayanagar-bengaluru"
     },
     {
+      "distance_km": 0.21,
+      "locality": "Jayanagar",
+      "name": "Toscano",
+      "outlet_type": "restaurant",
+      "slug": "toscano-jayanagar"
+    },
+    {
       "distance_km": 0.31,
       "locality": "Jayanagar",
       "name": "Java City Jayanagar",
       "outlet_type": "cafe",
       "slug": "java-city-jayanagar-jayanagar"
-    },
-    {
-      "distance_km": 0.44,
-      "locality": "Jayanagar",
-      "name": "Lassi Park",
-      "outlet_type": "cafe",
-      "slug": "lassi-park-jayanagar"
     }
   ],
   "opening_hours": null,

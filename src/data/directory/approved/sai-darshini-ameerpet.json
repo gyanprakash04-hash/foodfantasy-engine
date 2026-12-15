@@ -25,6 +25,13 @@
   "name": "Sai Darshini",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Ameerpet",
+      "name": "Shareef Bhai Chicken & Fish Fry Bandi",
+      "outlet_type": "fast_food",
+      "slug": "shareef-bhai-chicken-and-fish-fry-bandi-ameerpet"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Ameerpet",
       "name": "Universal Kababs & Biryani",
@@ -37,13 +44,6 @@
       "name": "Amaravathi Tiffens",
       "outlet_type": "restaurant",
       "slug": "amaravathi-tiffens-ameerpet"
-    },
-    {
-      "distance_km": 0.52,
-      "locality": "Ameerpet",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-ameerpet-hyderabad"
     }
   ],
   "opening_hours": "Mo-Su 09:00-21:00",

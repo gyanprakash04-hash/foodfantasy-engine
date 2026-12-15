@@ -25,25 +25,25 @@
   "name": "Saravana Bhavan",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "Connaught Place",
+      "name": "Bheemeshwara",
+      "outlet_type": "restaurant",
+      "slug": "bheemeshwara-connaught-place"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Connaught Place",
+      "name": "Hello Dada",
+      "outlet_type": "restaurant",
+      "slug": "hello-dada-connaught-place"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Connaught Place",
       "name": "Indian Coffee House",
       "outlet_type": "restaurant",
       "slug": "indian-coffee-house-connaught-place"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Connaught Place",
-      "name": "Diggin",
-      "outlet_type": "restaurant",
-      "slug": "diggin-connaught-place"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Connaught Place",
-      "name": "KFC",
-      "outlet_type": "fast_food",
-      "slug": "kfc-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

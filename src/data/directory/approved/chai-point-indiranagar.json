@@ -34,18 +34,18 @@
       "slug": "chaayos-indiranagar-bengaluru"
     },
     {
+      "distance_km": 0.07,
+      "locality": "Indiranagar",
+      "name": "Wanley Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "wanley-restaurant-indiranagar"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Indiranagar",
       "name": "Onestà",
       "outlet_type": "restaurant",
       "slug": "onest-indiranagar"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Indiranagar",
-      "name": "Glen's Bakehouse",
-      "outlet_type": "cafe",
-      "slug": "glens-bakehouse-indiranagar"
     }
   ],
   "opening_hours": null,

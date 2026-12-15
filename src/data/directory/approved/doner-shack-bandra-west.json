@@ -22,6 +22,13 @@
   "name": "Doner Shack",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Bandra West",
+      "name": "Bombay Coffee House",
+      "outlet_type": "cafe",
+      "slug": "bombay-coffee-house-bandra-west"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Bandra West",
       "name": "GOH JIA TING",
@@ -34,13 +41,6 @@
       "name": "Café Mommy Joon",
       "outlet_type": "restaurant",
       "slug": "caf-mommy-joon-bandra-west"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Bandra West",
-      "name": "Eat Around the Corner",
-      "outlet_type": "fast_food",
-      "slug": "eat-around-the-corner-bandra-west"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "juices"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11533104868",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.919699,
+  "lng": 77.649334,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Sri Ganesh Fruit Juice Centre",
+  "nearby": [
+    {
+      "distance_km": 0.45,
+      "locality": "HSR Layout",
+      "name": "Light of Italy",
+      "outlet_type": "restaurant",
+      "slug": "light-of-italy-hsr-layout"
+    },
+    {
+      "distance_km": 0.47,
+      "locality": "HSR Layout",
+      "name": "Lou Han",
+      "outlet_type": "restaurant",
+      "slug": "lou-han-hsr-layout"
+    },
+    {
+      "distance_km": 0.53,
+      "locality": "HSR Layout",
+      "name": "Hotel Tanish",
+      "outlet_type": "restaurant",
+      "slug": "hotel-tanish-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-15T19:45:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "sri-ganesh-fruit-juice-centre-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/11533104868",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-01-20",
+  "website": null
+}

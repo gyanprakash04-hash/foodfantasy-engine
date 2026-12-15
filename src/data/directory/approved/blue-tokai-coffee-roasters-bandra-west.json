@@ -41,11 +41,11 @@
       "slug": "cafe-andora-bandra-west"
     },
     {
-      "distance_km": 0.54,
+      "distance_km": 0.52,
       "locality": "Bandra West",
-      "name": "Sandwizzaa",
-      "outlet_type": "fast_food",
-      "slug": "sandwizzaa-bandra-west"
+      "name": "Papa Pancho Da Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "papa-pancho-da-dhaba-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 09:00-22:00",

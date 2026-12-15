@@ -22,6 +22,13 @@
   "name": "Classic Sandwich",
   "nearby": [
     {
+      "distance_km": 0.75,
+      "locality": "Baner",
+      "name": "Surve's",
+      "outlet_type": "restaurant",
+      "slug": "surves-baner"
+    },
+    {
       "distance_km": 0.76,
       "locality": "Baner",
       "name": "Hyderabadi Laziz",
@@ -34,13 +41,6 @@
       "name": "Circle of Crust",
       "outlet_type": "restaurant",
       "slug": "circle-of-crust-baner"
-    },
-    {
-      "distance_km": 0.99,
-      "locality": "Baner",
-      "name": "Trimurti Wadewale",
-      "outlet_type": "fast_food",
-      "slug": "trimurti-wadewale-baner"
     }
   ],
   "opening_hours": null,

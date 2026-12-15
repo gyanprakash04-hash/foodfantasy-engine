@@ -22,6 +22,13 @@
   "name": "Mainland China",
   "nearby": [
     {
+      "distance_km": 0.1,
+      "locality": "MG Road",
+      "name": "Burger Seigneur",
+      "outlet_type": "restaurant",
+      "slug": "burger-seigneur-mg-road"
+    },
+    {
       "distance_km": 0.11,
       "locality": "MG Road",
       "name": "Church Street Social",
@@ -34,13 +41,6 @@
       "name": "Maverick and Farmer Coffee",
       "outlet_type": "cafe",
       "slug": "maverick-and-farmer-coffee-mg-road"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "MG Road",
-      "name": "The Caffeine Baar",
-      "outlet_type": "cafe",
-      "slug": "the-caffeine-baar-mg-road"
     }
   ],
   "opening_hours": null,

@@ -29,18 +29,18 @@
       "slug": "the-fresh-press-bandra-west"
     },
     {
+      "distance_km": 0.1,
+      "locality": "Bandra West",
+      "name": "Papa Pancho Da Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "papa-pancho-da-dhaba-bandra-west"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Bandra West",
       "name": "The Family Table By Joseph's",
       "outlet_type": "fast_food",
       "slug": "the-family-table-by-josephs-bandra-west"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Bandra West",
-      "name": "Sahibaan",
-      "outlet_type": "restaurant",
-      "slug": "sahibaan-bandra-west"
     }
   ],
   "opening_hours": null,

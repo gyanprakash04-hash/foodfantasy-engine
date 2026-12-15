@@ -26,6 +26,13 @@
   "name": "Fish & Fries",
   "nearby": [
     {
+      "distance_km": 0.41,
+      "locality": "HSR Layout",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-hsr-layout"
+    },
+    {
       "distance_km": 0.43,
       "locality": "HSR Layout",
       "name": "Chaayos",
@@ -38,13 +45,6 @@
       "name": "Mara Coffee & Roasters",
       "outlet_type": "cafe",
       "slug": "mara-coffee-and-roasters-hsr-layout"
-    },
-    {
-      "distance_km": 0.49,
-      "locality": "HSR Layout",
-      "name": "Go Pizza",
-      "outlet_type": "fast_food",
-      "slug": "go-pizza-hsr-layout"
     }
   ],
   "opening_hours": "12:00-22:35",

@@ -38,11 +38,11 @@
       "slug": "caf-mommy-joon-bandra-west"
     },
     {
-      "distance_km": 0.26,
+      "distance_km": 0.24,
       "locality": "Bandra West",
-      "name": "Bokka Coffee",
-      "outlet_type": "cafe",
-      "slug": "bokka-coffee-bandra-west"
+      "name": "Sheetal Bukhara",
+      "outlet_type": "restaurant",
+      "slug": "sheetal-bukhara-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 12:00-24:00",

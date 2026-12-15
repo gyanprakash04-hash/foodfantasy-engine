@@ -33,16 +33,16 @@
     {
       "distance_km": 0.02,
       "locality": "Park Street",
-      "name": "Manchow",
+      "name": "Dosa Express",
       "outlet_type": "fast_food",
-      "slug": "manchow-park-street"
+      "slug": "dosa-express-park-street"
     },
     {
       "distance_km": 0.02,
       "locality": "Park Street",
-      "name": "Wow! Momo",
+      "name": "Manchow",
       "outlet_type": "fast_food",
-      "slug": "wow-momo-park-street"
+      "slug": "manchow-park-street"
     }
   ],
   "opening_hours": null,

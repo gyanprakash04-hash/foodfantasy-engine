@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Jayanagar",
+      "name": "Toscano",
+      "outlet_type": "restaurant",
+      "slug": "toscano-jayanagar"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Jayanagar",
       "name": "Juicy Bites",
@@ -36,13 +43,6 @@
       "name": "Bengaluru Cafe",
       "outlet_type": "fast_food",
       "slug": "bengaluru-cafe-jayanagar"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Jayanagar",
-      "name": "Quattro Ristorante",
-      "outlet_type": "restaurant",
-      "slug": "quattro-ristorante-jayanagar"
     }
   ],
   "opening_hours": null,

@@ -27,6 +27,13 @@
   "name": "Bengaluru Cafe",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Jayanagar",
+      "name": "Isobel",
+      "outlet_type": "cafe",
+      "slug": "isobel-jayanagar"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Jayanagar",
       "name": "Quattro Ristorante",
@@ -39,13 +46,6 @@
       "name": "SpiceKlub - Jayanagar",
       "outlet_type": "restaurant",
       "slug": "spiceklub-jayanagar-jayanagar"
-    },
-    {
-      "distance_km": 0.22,
-      "locality": "Jayanagar",
-      "name": "Namma SLN",
-      "outlet_type": "fast_food",
-      "slug": "namma-sln-jayanagar"
     }
   ],
   "opening_hours": null,

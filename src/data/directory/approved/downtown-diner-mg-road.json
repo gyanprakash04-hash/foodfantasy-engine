@@ -24,6 +24,13 @@
     {
       "distance_km": 0.06,
       "locality": "MG Road",
+      "name": "Meghana Foods",
+      "outlet_type": "restaurant",
+      "slug": "meghana-foods-mg-road"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "MG Road",
       "name": "Nagarjuna",
       "outlet_type": "restaurant",
       "slug": "nagarjuna-mg-road"
@@ -34,13 +41,6 @@
       "name": "Green Onion",
       "outlet_type": "restaurant",
       "slug": "green-onion-mg-road"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "MG Road",
-      "name": "Pachu’s Rolls",
-      "outlet_type": "fast_food",
-      "slug": "pachus-rolls-mg-road-bengaluru-2"
     }
   ],
   "opening_hours": null,

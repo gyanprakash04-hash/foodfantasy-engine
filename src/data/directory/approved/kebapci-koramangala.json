@@ -29,18 +29,18 @@
       "slug": "ferrara-koramangala"
     },
     {
+      "distance_km": 0.11,
+      "locality": "Koramangala",
+      "name": "China Pearl",
+      "outlet_type": "restaurant",
+      "slug": "china-pearl-koramangala"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Koramangala",
       "name": "Maffei Kitchen",
       "outlet_type": "restaurant",
       "slug": "maffei-kitchen-koramangala"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Koramangala",
-      "name": "Nandhana Grand",
-      "outlet_type": "restaurant",
-      "slug": "nandhana-grand-koramangala"
     }
   ],
   "opening_hours": null,

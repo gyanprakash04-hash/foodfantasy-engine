@@ -31,18 +31,18 @@
       "slug": "maryada-ramanna-kondapur"
     },
     {
+      "distance_km": 0.37,
+      "locality": "Kondapur",
+      "name": "Swaraaj military hotel",
+      "outlet_type": "restaurant",
+      "slug": "swaraaj-military-hotel-kondapur"
+    },
+    {
       "distance_km": 0.41,
       "locality": "Kondapur",
       "name": "BARBEQUE NATION",
       "outlet_type": "restaurant",
       "slug": "barbeque-nation-kondapur"
-    },
-    {
-      "distance_km": 0.43,
-      "locality": "Kondapur",
-      "name": "Figaro Pizza",
-      "outlet_type": "fast_food",
-      "slug": "figaro-pizza-kondapur"
     }
   ],
   "opening_hours": "10:00-24:00",

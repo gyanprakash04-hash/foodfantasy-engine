@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "Truffles",
+      "outlet_type": "fast_food",
+      "slug": "truffles-indiranagar"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Indiranagar",
       "name": "Izanagi",
@@ -36,13 +43,6 @@
       "name": "Punjabi Rasoi",
       "outlet_type": "restaurant",
       "slug": "punjabi-rasoi-indiranagar"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Indiranagar",
-      "name": "Thai Basil",
-      "outlet_type": "restaurant",
-      "slug": "thai-basil-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -26,6 +26,13 @@
     {
       "distance_km": 0.28,
       "locality": "Malleshwaram",
+      "name": "Blue Tokai Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-coffee-roasters-malleshwaram"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "Malleshwaram",
       "name": "Hotel Ayodhya Upahar",
       "outlet_type": "restaurant",
       "slug": "hotel-ayodhya-upahar-malleshwaram"
@@ -36,13 +43,6 @@
       "name": "Quattro Bistro",
       "outlet_type": "cafe",
       "slug": "quattro-bistro-malleshwaram"
-    },
-    {
-      "distance_km": 0.78,
-      "locality": "Malleshwaram",
-      "name": "Papa John's",
-      "outlet_type": "fast_food",
-      "slug": "papa-johns-malleshwaram"
     }
   ],
   "opening_hours": "12:00-23:00",

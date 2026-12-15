@@ -38,11 +38,11 @@
       "slug": "lassi-park-jayanagar"
     },
     {
-      "distance_km": 0.6,
+      "distance_km": 0.56,
       "locality": "Jayanagar",
-      "name": "KAHALE - Filter kaapi bar",
-      "outlet_type": "cafe",
-      "slug": "kahale-filter-kaapi-bar-jayanagar"
+      "name": "Krispy Kreme",
+      "outlet_type": "fast_food",
+      "slug": "krispy-kreme-jayanagar"
     }
   ],
   "opening_hours": null,

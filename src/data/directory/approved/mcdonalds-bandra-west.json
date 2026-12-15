@@ -39,11 +39,11 @@
       "slug": "caf-mommy-joon-bandra-west"
     },
     {
-      "distance_km": 0.26,
+      "distance_km": 0.24,
       "locality": "Bandra West",
-      "name": "Doner Shack",
-      "outlet_type": "fast_food",
-      "slug": "doner-shack-bandra-west"
+      "name": "Sheetal Bukhara",
+      "outlet_type": "restaurant",
+      "slug": "sheetal-bukhara-bandra-west"
     }
   ],
   "opening_hours": null,

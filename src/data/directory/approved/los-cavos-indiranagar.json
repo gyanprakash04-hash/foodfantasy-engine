@@ -24,6 +24,13 @@
   "name": "Los Cavos",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
+      "name": "Hungry Walker",
+      "outlet_type": "restaurant",
+      "slug": "hungry-walker-indiranagar"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Indiranagar",
       "name": "Chaayos",
@@ -36,13 +43,6 @@
       "name": "Kebapci",
       "outlet_type": "restaurant",
       "slug": "kebapci-indiranagar"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Indiranagar",
-      "name": "MisoSexy",
-      "outlet_type": "restaurant",
-      "slug": "misosexy-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 18:00-00:00",

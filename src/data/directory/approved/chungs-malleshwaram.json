@@ -36,11 +36,11 @@
       "slug": "chai-point-malleshwaram"
     },
     {
-      "distance_km": 0.26,
+      "distance_km": 0.25,
       "locality": "Malleshwaram",
-      "name": "Pizza stop",
+      "name": "Adiga's",
       "outlet_type": "restaurant",
-      "slug": "pizza-stop-malleshwaram"
+      "slug": "adigas-malleshwaram"
     }
   ],
   "opening_hours": null,

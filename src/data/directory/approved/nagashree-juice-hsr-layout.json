@@ -22,6 +22,13 @@
   "name": "Nagashree Juice",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "HSR Layout",
+      "name": "Goan POIEE",
+      "outlet_type": "restaurant",
+      "slug": "goan-poiee-hsr-layout"
+    },
+    {
       "distance_km": 0.17,
       "locality": "HSR Layout",
       "name": "HSR Fresh Cane Juice",
@@ -34,13 +41,6 @@
       "name": "Just momo",
       "outlet_type": "restaurant",
       "slug": "just-momo-hsr-layout"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "HSR Layout",
-      "name": "Go Pizza",
-      "outlet_type": "fast_food",
-      "slug": "go-pizza-hsr-layout"
     }
   ],
   "opening_hours": null,

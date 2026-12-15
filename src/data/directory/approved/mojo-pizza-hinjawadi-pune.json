@@ -29,18 +29,18 @@
       "slug": "box8-hinjawadi"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Hinjawadi",
+      "name": "Mahesh Andhra Mess",
+      "outlet_type": "restaurant",
+      "slug": "mahesh-andhra-mess-hinjawadi"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Hinjawadi",
       "name": "Jai Shri Ram Juice and Fruits Center",
       "outlet_type": "fast_food",
       "slug": "jai-shri-ram-juice-and-fruits-center-hinjawadi"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Hinjawadi",
-      "name": "Navnath Sugarcane Juice Bar",
-      "outlet_type": "fast_food",
-      "slug": "navnath-sugarcane-juice-bar-hinjawadi"
     }
   ],
   "opening_hours": null,

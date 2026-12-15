@@ -36,11 +36,11 @@
       "slug": "jaihind-lunch-home-bandra-west"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.1,
       "locality": "Bandra West",
-      "name": "The Family Table By Joseph's",
-      "outlet_type": "fast_food",
-      "slug": "the-family-table-by-josephs-bandra-west"
+      "name": "Papa Pancho Da Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "papa-pancho-da-dhaba-bandra-west"
     }
   ],
   "opening_hours": null,

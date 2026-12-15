@@ -24,6 +24,13 @@
   "name": "Cool Joint",
   "nearby": [
     {
+      "distance_km": 0.22,
+      "locality": "Jayanagar",
+      "name": "Krispy Kreme",
+      "outlet_type": "fast_food",
+      "slug": "krispy-kreme-jayanagar"
+    },
+    {
       "distance_km": 0.3,
       "locality": "Jayanagar",
       "name": "ibaco",
@@ -36,13 +43,6 @@
       "name": "Juice And Chats",
       "outlet_type": "fast_food",
       "slug": "juice-and-chats-jayanagar"
-    },
-    {
-      "distance_km": 0.49,
-      "locality": "Jayanagar",
-      "name": "Beijing Bites",
-      "outlet_type": "restaurant",
-      "slug": "beijing-bites-jayanagar"
     }
   ],
   "opening_hours": null,

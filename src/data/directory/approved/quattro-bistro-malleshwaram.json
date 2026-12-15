@@ -31,6 +31,13 @@
   "name": "Quattro Bistro",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Malleshwaram",
+      "name": "Blue Tokai Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-coffee-roasters-malleshwaram"
+    },
+    {
       "distance_km": 0.36,
       "locality": "Malleshwaram",
       "name": "Chung Wah",
@@ -43,13 +50,6 @@
       "name": "Hotel Ayodhya Upahar",
       "outlet_type": "restaurant",
       "slug": "hotel-ayodhya-upahar-malleshwaram"
-    },
-    {
-      "distance_km": 0.91,
-      "locality": "Malleshwaram",
-      "name": "Pizza stop",
-      "outlet_type": "restaurant",
-      "slug": "pizza-stop-malleshwaram"
     }
   ],
   "opening_hours": "Mo-Su 11:00-00:30",

@@ -29,18 +29,18 @@
       "slug": "mojo-pizza-hinjawadi-pune"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Hinjawadi",
+      "name": "Mahesh Andhra Mess",
+      "outlet_type": "restaurant",
+      "slug": "mahesh-andhra-mess-hinjawadi"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Hinjawadi",
       "name": "Jai Shri Ram Juice and Fruits Center",
       "outlet_type": "fast_food",
       "slug": "jai-shri-ram-juice-and-fruits-center-hinjawadi"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Hinjawadi",
-      "name": "Dilvar Juice Center",
-      "outlet_type": "fast_food",
-      "slug": "dilvar-juice-center-hinjawadi"
     }
   ],
   "opening_hours": null,

@@ -37,11 +37,11 @@
       "slug": "mcdonalds-connaught-place-new-delhi"
     },
     {
-      "distance_km": 0.07,
+      "distance_km": 0.05,
       "locality": "Connaught Place",
-      "name": "Chaayos",
+      "name": "Starbucks",
       "outlet_type": "cafe",
-      "slug": "chaayos-connaught-place"
+      "slug": "starbucks-connaught-place-new-delhi"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

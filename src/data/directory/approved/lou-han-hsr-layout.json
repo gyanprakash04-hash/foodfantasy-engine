@@ -25,6 +25,13 @@
   "name": "Lou Han",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "HSR Layout",
+      "name": "Light of Italy",
+      "outlet_type": "restaurant",
+      "slug": "light-of-italy-hsr-layout"
+    },
+    {
       "distance_km": 0.08,
       "locality": "HSR Layout",
       "name": "Tomatina",
@@ -32,18 +39,11 @@
       "slug": "tomatina-hsr-layout"
     },
     {
-      "distance_km": 0.34,
+      "distance_km": 0.3,
       "locality": "HSR Layout",
-      "name": "Go Pizza",
+      "name": "Papa John's",
       "outlet_type": "fast_food",
-      "slug": "go-pizza-hsr-layout"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "HSR Layout",
-      "name": "Nagashree Juice",
-      "outlet_type": "fast_food",
-      "slug": "nagashree-juice-hsr-layout"
+      "slug": "papa-johns-hsr-layout"
     }
   ],
   "opening_hours": null,

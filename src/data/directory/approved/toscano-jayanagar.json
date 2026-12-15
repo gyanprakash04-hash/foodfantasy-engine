@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "italian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4581285892",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.937064,
+  "lng": 77.585176,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Toscano",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Jayanagar",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-jayanagar-bengaluru"
+    },
+    {
+      "distance_km": 0.21,
+      "locality": "Jayanagar",
+      "name": "Juicy Bites",
+      "outlet_type": "fast_food",
+      "slug": "juicy-bites-jayanagar"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "Jayanagar",
+      "name": "Bengaluru Cafe",
+      "outlet_type": "fast_food",
+      "slug": "bengaluru-cafe-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+918041558423",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-15T19:45:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "toscano-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/4581285892",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2016-12-30",
+  "website": null
+}

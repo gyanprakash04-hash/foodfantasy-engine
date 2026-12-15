@@ -38,9 +38,9 @@
     {
       "distance_km": 0.21,
       "locality": "Bandra West",
-      "name": "Eat Around the Corner",
-      "outlet_type": "fast_food",
-      "slug": "eat-around-the-corner-bandra-west"
+      "name": "Bombay Coffee House",
+      "outlet_type": "cafe",
+      "slug": "bombay-coffee-house-bandra-west"
     }
   ],
   "opening_hours": null,

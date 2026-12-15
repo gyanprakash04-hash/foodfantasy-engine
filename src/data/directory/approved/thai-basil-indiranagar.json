@@ -22,6 +22,13 @@
   "name": "Thai Basil",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "Si Nonna's",
+      "outlet_type": "restaurant",
+      "slug": "si-nonnas-indiranagar"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Indiranagar",
       "name": "Domino's",
@@ -29,18 +36,11 @@
       "slug": "dominos-indiranagar"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.06,
       "locality": "Indiranagar",
-      "name": "Izanagi",
-      "outlet_type": "restaurant",
-      "slug": "izanagi-indiranagar"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Indiranagar",
-      "name": "Paratha Plaza",
-      "outlet_type": "restaurant",
-      "slug": "paratha-plaza-indiranagar"
+      "name": "Truffles",
+      "outlet_type": "fast_food",
+      "slug": "truffles-indiranagar"
     }
   ],
   "opening_hours": null,
