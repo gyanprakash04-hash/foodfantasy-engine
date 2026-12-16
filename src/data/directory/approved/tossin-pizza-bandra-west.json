@@ -29,18 +29,18 @@
       "slug": "shakey-wakey-bandra-west"
     },
     {
-      "distance_km": 0.42,
+      "distance_km": 0.18,
       "locality": "Bandra West",
-      "name": "Arbab",
+      "name": "Deepa Bar and Restaurant",
       "outlet_type": "restaurant",
-      "slug": "arbab-bandra-west"
+      "slug": "deepa-bar-and-restaurant-bandra-west"
     },
     {
-      "distance_km": 0.49,
+      "distance_km": 0.4,
       "locality": "Bandra West",
-      "name": "Hakkasan",
+      "name": "Stomach",
       "outlet_type": "restaurant",
-      "slug": "hakkasan-bandra-west"
+      "slug": "stomach-bandra-west"
     }
   ],
   "opening_hours": null,

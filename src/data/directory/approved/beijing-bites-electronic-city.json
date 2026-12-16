@@ -39,11 +39,11 @@
       "slug": "kaatizone-electronic-city"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.02,
       "locality": "Electronic City",
-      "name": "Aastha",
-      "outlet_type": "restaurant",
-      "slug": "aastha-electronic-city"
+      "name": "Ladoos",
+      "outlet_type": "fast_food",
+      "slug": "ladoos-electronic-city"
     }
   ],
   "opening_hours": null,

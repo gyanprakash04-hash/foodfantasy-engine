@@ -32,18 +32,18 @@
       "slug": "third-wave-coffee-roasters-indiranagar"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Indiranagar",
+      "name": "Daily Sushi",
+      "outlet_type": "restaurant",
+      "slug": "daily-sushi-indiranagar"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Indiranagar",
       "name": "La Gioia",
       "outlet_type": "restaurant",
       "slug": "la-gioia-indiranagar"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Indiranagar",
-      "name": "MisoSexy",
-      "outlet_type": "restaurant",
-      "slug": "misosexy-indiranagar"
     }
   ],
   "opening_hours": null,

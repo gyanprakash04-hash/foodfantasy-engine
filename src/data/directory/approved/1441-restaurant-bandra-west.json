@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12926034660",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.062096,
+  "lng": 72.834723,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "1441 Restaurant",
+  "nearby": [
+    {
+      "distance_km": 0.05,
+      "locality": "Bandra West",
+      "name": "GOH JIA TING",
+      "outlet_type": "restaurant",
+      "slug": "goh-jia-ting-bandra-west"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Bandra West",
+      "name": "Bombay Coffee House",
+      "outlet_type": "cafe",
+      "slug": "bombay-coffee-house-bandra-west"
+    },
+    {
+      "distance_km": 0.15,
+      "locality": "Bandra West",
+      "name": "Sigdi",
+      "outlet_type": "restaurant",
+      "slug": "sigdi-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-16T11:51:26Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "1441-restaurant-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/12926034660",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-06-19",
+  "website": null
+}

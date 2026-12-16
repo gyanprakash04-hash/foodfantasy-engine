@@ -22,25 +22,25 @@
   "name": "Satvik Kitchen",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Jayanagar",
+      "name": "Jayanagar Thindi Mane",
+      "outlet_type": "restaurant",
+      "slug": "jayanagar-thindi-mane-jayanagar"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Jayanagar",
+      "name": "Corner House",
+      "outlet_type": "fast_food",
+      "slug": "corner-house-jayanagar"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Jayanagar",
       "name": "KAHALE - Filter kaapi bar",
       "outlet_type": "cafe",
       "slug": "kahale-filter-kaapi-bar-jayanagar"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Jayanagar",
-      "name": "Beijing Bites",
-      "outlet_type": "restaurant",
-      "slug": "beijing-bites-jayanagar"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Jayanagar",
-      "name": "Milano Pizza",
-      "outlet_type": "fast_food",
-      "slug": "milano-pizza-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 07:00-21:00",

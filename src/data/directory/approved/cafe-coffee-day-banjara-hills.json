@@ -38,11 +38,11 @@
       "slug": "starbucks-banjara-hills"
     },
     {
-      "distance_km": 2.45,
+      "distance_km": 2.42,
       "locality": "Ameerpet",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-ameerpet-hyderabad"
+      "name": "Haveli",
+      "outlet_type": "restaurant",
+      "slug": "haveli-ameerpet"
     }
   ],
   "opening_hours": null,

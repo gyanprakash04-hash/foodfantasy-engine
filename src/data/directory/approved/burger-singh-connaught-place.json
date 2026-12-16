@@ -28,6 +28,13 @@
     {
       "distance_km": 0.02,
       "locality": "Connaught Place",
+      "name": "Blue Tokai",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-connaught-place"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Connaught Place",
       "name": "Flavours Of China",
       "outlet_type": "restaurant",
       "slug": "flavours-of-china-connaught-place"
@@ -38,13 +45,6 @@
       "name": "Si Nonna's",
       "outlet_type": "restaurant",
       "slug": "si-nonnas-connaught-place"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Connaught Place",
-      "name": "Chai 24/7",
-      "outlet_type": "cafe",
-      "slug": "chai-24-7-connaught-place"
     }
   ],
   "opening_hours": null,

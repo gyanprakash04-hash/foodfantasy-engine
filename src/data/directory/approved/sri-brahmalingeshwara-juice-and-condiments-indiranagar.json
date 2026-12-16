@@ -24,6 +24,13 @@
   "name": "Sri Brahmalingeshwara Juice And Condiments",
   "nearby": [
     {
+      "distance_km": 0.12,
+      "locality": "Indiranagar",
+      "name": "Tribe Roots",
+      "outlet_type": "restaurant",
+      "slug": "tribe-roots-indiranagar"
+    },
+    {
       "distance_km": 0.54,
       "locality": "Indiranagar",
       "name": "Good Flippin' Burgers",
@@ -36,13 +43,6 @@
       "name": "Thai Chy",
       "outlet_type": "restaurant",
       "slug": "thai-chy-indiranagar"
-    },
-    {
-      "distance_km": 0.57,
-      "locality": "Indiranagar",
-      "name": "Turtle Matcha",
-      "outlet_type": "restaurant",
-      "slug": "turtle-matcha-indiranagar"
     }
   ],
   "opening_hours": null,

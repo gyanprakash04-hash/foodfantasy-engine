@@ -29,18 +29,18 @@
       "slug": "siris-camilles-ice-cream-bar-indiranagar"
     },
     {
+      "distance_km": 0.06,
+      "locality": "Indiranagar",
+      "name": "Huvu Cafe",
+      "outlet_type": "cafe",
+      "slug": "huvu-cafe-indiranagar"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Indiranagar",
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-indiranagar-bengaluru"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Indiranagar",
-      "name": "Mai Mai",
-      "outlet_type": "restaurant",
-      "slug": "mai-mai-indiranagar"
     }
   ],
   "opening_hours": null,

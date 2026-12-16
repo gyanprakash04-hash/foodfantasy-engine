@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "only",
+    "wheelchair": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12697993702",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.940161,
+  "lng": 77.583947,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "block two coffee",
+  "nearby": [
+    {
+      "distance_km": 0.1,
+      "locality": "Jayanagar",
+      "name": "Isobel",
+      "outlet_type": "cafe",
+      "slug": "isobel-jayanagar"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Jayanagar",
+      "name": "Bengaluru Cafe",
+      "outlet_type": "fast_food",
+      "slug": "bengaluru-cafe-jayanagar"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Jayanagar",
+      "name": "Quattro Ristorante",
+      "outlet_type": "restaurant",
+      "slug": "quattro-ristorante-jayanagar"
+    }
+  ],
+  "opening_hours": "08:00-23:00",
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-16T11:51:26Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "block-two-coffee-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/12697993702",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-09-29",
+  "website": null
+}

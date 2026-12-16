@@ -41,11 +41,11 @@
       "slug": "chaayos-hsr-layout-bengaluru"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.11,
       "locality": "HSR Layout",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-hsr-layout"
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-hsr-layout-bengaluru"
     }
   ],
   "opening_hours": null,

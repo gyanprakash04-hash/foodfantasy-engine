@@ -31,18 +31,18 @@
       "slug": "brik-oven-hsr-layout"
     },
     {
+      "distance_km": 0.08,
+      "locality": "HSR Layout",
+      "name": "Shree Muthahalli Veg",
+      "outlet_type": "restaurant",
+      "slug": "shree-muthahalli-veg-hsr-layout"
+    },
+    {
       "distance_km": 0.23,
       "locality": "HSR Layout",
       "name": "Silbatti",
       "outlet_type": "restaurant",
       "slug": "silbatti-hsr-layout"
-    },
-    {
-      "distance_km": 0.26,
-      "locality": "HSR Layout",
-      "name": "Hotel Tanish",
-      "outlet_type": "restaurant",
-      "slug": "hotel-tanish-hsr-layout"
     }
   ],
   "opening_hours": null,

@@ -24,6 +24,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Juhu",
+      "name": "Copper Chimney",
+      "outlet_type": "restaurant",
+      "slug": "copper-chimney-juhu"
+    },
+    {
       "distance_km": 0.19,
       "locality": "Juhu",
       "name": "Domino's",
@@ -36,13 +43,6 @@
       "name": "LOYKA",
       "outlet_type": "cafe",
       "slug": "loyka-juhu"
-    },
-    {
-      "distance_km": 0.95,
-      "locality": "Juhu",
-      "name": "Smokin' Joe's",
-      "outlet_type": "fast_food",
-      "slug": "smokin-joes-andheri-west"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

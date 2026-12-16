@@ -30,6 +30,13 @@
   "name": "Glen's Bakehouse",
   "nearby": [
     {
+      "distance_km": 0.1,
+      "locality": "Indiranagar",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-indiranagar"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Indiranagar",
       "name": "Kund",
@@ -42,13 +49,6 @@
       "name": "Paratha Plaza",
       "outlet_type": "restaurant",
       "slug": "paratha-plaza-indiranagar"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Indiranagar",
-      "name": "Si Nonna's",
-      "outlet_type": "restaurant",
-      "slug": "si-nonnas-indiranagar"
     }
   ],
   "opening_hours": null,

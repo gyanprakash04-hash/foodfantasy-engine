@@ -36,11 +36,11 @@
       "slug": "bokka-coffee-bandra-west"
     },
     {
-      "distance_km": 0.31,
+      "distance_km": 0.23,
       "locality": "Bandra West",
-      "name": "Jaihind Lunch Home",
-      "outlet_type": "restaurant",
-      "slug": "jaihind-lunch-home-bandra-west"
+      "name": "Tim Hortons",
+      "outlet_type": "cafe",
+      "slug": "tim-hortons-bandra-west"
     }
   ],
   "opening_hours": null,

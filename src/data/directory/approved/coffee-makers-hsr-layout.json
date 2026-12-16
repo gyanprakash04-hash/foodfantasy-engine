@@ -32,18 +32,18 @@
       "slug": "mara-coffee-and-roasters-hsr-layout"
     },
     {
+      "distance_km": 0.61,
+      "locality": "HSR Layout",
+      "name": "HSR Juice Point",
+      "outlet_type": "fast_food",
+      "slug": "hsr-juice-point-hsr-layout"
+    },
+    {
       "distance_km": 0.62,
       "locality": "HSR Layout",
       "name": "Fish & Fries",
       "outlet_type": "restaurant",
       "slug": "fish-and-fries-hsr-layout"
-    },
-    {
-      "distance_km": 0.69,
-      "locality": "HSR Layout",
-      "name": "Indira Canteen",
-      "outlet_type": "fast_food",
-      "slug": "indira-canteen-hsr-layout-bengaluru"
     }
   ],
   "opening_hours": null,

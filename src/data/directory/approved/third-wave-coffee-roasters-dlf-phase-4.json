@@ -38,6 +38,13 @@
       "name": "Blue Tokai Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "blue-tokai-coffee-roasters-dlf-phase-4"
+    },
+    {
+      "distance_km": 0.83,
+      "locality": "DLF Phase 4",
+      "name": "ab.coffee",
+      "outlet_type": "cafe",
+      "slug": "ab-coffee-dlf-phase-4"
     }
   ],
   "opening_hours": "Mo-Su 08:00-00:00",

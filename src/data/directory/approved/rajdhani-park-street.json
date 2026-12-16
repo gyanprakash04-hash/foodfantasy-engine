@@ -36,11 +36,11 @@
       "slug": "one-step-up-park-street"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.1,
       "locality": "Park Street",
-      "name": "Barista",
+      "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
-      "slug": "barista-park-street"
+      "slug": "cafe-coffee-day-park-street"
     }
   ],
   "opening_hours": null,

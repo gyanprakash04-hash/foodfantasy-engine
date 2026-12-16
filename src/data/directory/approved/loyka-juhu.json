@@ -26,6 +26,13 @@
   "name": "LOYKA",
   "nearby": [
     {
+      "distance_km": 0.33,
+      "locality": "Juhu",
+      "name": "chaibucks",
+      "outlet_type": "restaurant",
+      "slug": "chaibucks-juhu"
+    },
+    {
       "distance_km": 0.55,
       "locality": "Juhu",
       "name": "Amar Juice Centre",
@@ -33,18 +40,11 @@
       "slug": "amar-juice-centre-andheri-west"
     },
     {
-      "distance_km": 0.88,
+      "distance_km": 0.87,
       "locality": "Juhu",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-juhu"
-    },
-    {
-      "distance_km": 0.94,
-      "locality": "Juhu",
-      "name": "Smokin' Joe's",
-      "outlet_type": "fast_food",
-      "slug": "smokin-joes-andheri-west"
+      "name": "Copper Chimney",
+      "outlet_type": "restaurant",
+      "slug": "copper-chimney-juhu"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

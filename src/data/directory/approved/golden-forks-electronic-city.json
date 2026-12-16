@@ -31,16 +31,16 @@
     {
       "distance_km": 0.25,
       "locality": "Electronic City",
+      "name": "Ladoos",
+      "outlet_type": "fast_food",
+      "slug": "ladoos-electronic-city"
+    },
+    {
+      "distance_km": 0.25,
+      "locality": "Electronic City",
       "name": "U.S. Pizza",
       "outlet_type": "fast_food",
       "slug": "u-s-pizza-electronic-city"
-    },
-    {
-      "distance_km": 0.26,
-      "locality": "Electronic City",
-      "name": "Beijing Bites",
-      "outlet_type": "fast_food",
-      "slug": "beijing-bites-electronic-city"
     }
   ],
   "opening_hours": null,

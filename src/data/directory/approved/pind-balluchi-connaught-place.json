@@ -22,6 +22,13 @@
   "name": "Pind Balluchi",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Connaught Place",
+      "name": "Kwality",
+      "outlet_type": "restaurant",
+      "slug": "kwality-connaught-place"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Connaught Place",
       "name": "Indian Coffee House",
@@ -34,13 +41,6 @@
       "name": "Bheemeshwara",
       "outlet_type": "restaurant",
       "slug": "bheemeshwara-connaught-place"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "Connaught Place",
-      "name": "Nando's",
-      "outlet_type": "restaurant",
-      "slug": "nandos-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 12:00-23:00",

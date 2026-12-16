@@ -1,0 +1,68 @@
+{
+  "address": "Jarimari Road 400050",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4345456815",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.055322,
+  "lng": 72.836463,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Deepa Bar and Restaurant",
+  "nearby": [
+    {
+      "distance_km": 0.18,
+      "locality": "Bandra West",
+      "name": "Tossin Pizza",
+      "outlet_type": "fast_food",
+      "slug": "tossin-pizza-bandra-west"
+    },
+    {
+      "distance_km": 0.25,
+      "locality": "Bandra West",
+      "name": "Shakey Wakey",
+      "outlet_type": "fast_food",
+      "slug": "shakey-wakey-bandra-west"
+    },
+    {
+      "distance_km": 0.55,
+      "locality": "Bandra West",
+      "name": "Stomach",
+      "outlet_type": "restaurant",
+      "slug": "stomach-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-16T11:51:26Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "deepa-bar-and-restaurant-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/4345456815",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2016-08-11",
+  "website": null
+}

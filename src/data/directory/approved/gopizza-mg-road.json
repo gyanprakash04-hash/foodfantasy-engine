@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10946873742",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.970207,
+  "lng": 77.610013,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Gopizza",
+  "nearby": [
+    {
+      "distance_km": 0.3,
+      "locality": "MG Road",
+      "name": "Meghana Foods",
+      "outlet_type": "restaurant",
+      "slug": "meghana-foods-mg-road"
+    },
+    {
+      "distance_km": 0.34,
+      "locality": "MG Road",
+      "name": "Downtown Diner",
+      "outlet_type": "restaurant",
+      "slug": "downtown-diner-mg-road"
+    },
+    {
+      "distance_km": 0.35,
+      "locality": "MG Road",
+      "name": "Nagarjuna",
+      "outlet_type": "restaurant",
+      "slug": "nagarjuna-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-16T11:51:26Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "gopizza-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/10946873742",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-10-05",
+  "website": null
+}

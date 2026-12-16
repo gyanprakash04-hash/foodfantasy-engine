@@ -29,6 +29,13 @@
     {
       "distance_km": 0.04,
       "locality": "Indiranagar",
+      "name": "Daily Sushi",
+      "outlet_type": "restaurant",
+      "slug": "daily-sushi-indiranagar"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
       "name": "Smash Guys",
       "outlet_type": "restaurant",
       "slug": "smash-guys-indiranagar"
@@ -39,13 +46,6 @@
       "name": "La Gioia",
       "outlet_type": "restaurant",
       "slug": "la-gioia-indiranagar"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Indiranagar",
-      "name": "Kopitiam Lah",
-      "outlet_type": "cafe",
-      "slug": "kopitiam-lah-indiranagar"
     }
   ],
   "opening_hours": null,

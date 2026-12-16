@@ -29,18 +29,18 @@
       "slug": "hsr-fresh-cane-juice-hsr-layout"
     },
     {
+      "distance_km": 0.15,
+      "locality": "HSR Layout",
+      "name": "The Pizza Bakery",
+      "outlet_type": "restaurant",
+      "slug": "the-pizza-bakery-hsr-layout"
+    },
+    {
       "distance_km": 0.18,
       "locality": "HSR Layout",
       "name": "Goan POIEE",
       "outlet_type": "restaurant",
       "slug": "goan-poiee-hsr-layout"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "HSR Layout",
-      "name": "Nagashree Juice",
-      "outlet_type": "fast_food",
-      "slug": "nagashree-juice-hsr-layout"
     }
   ],
   "opening_hours": null,

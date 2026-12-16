@@ -29,18 +29,18 @@
       "slug": "pasta-street-koramangala"
     },
     {
+      "distance_km": 0.38,
+      "locality": "Koramangala",
+      "name": "Onesta",
+      "outlet_type": "restaurant",
+      "slug": "onesta-koramangala"
+    },
+    {
       "distance_km": 0.5,
       "locality": "Koramangala",
       "name": "Brik Oven",
       "outlet_type": "restaurant",
       "slug": "brik-oven-koramangala"
-    },
-    {
-      "distance_km": 0.66,
-      "locality": "Koramangala",
-      "name": "Alt Pizza",
-      "outlet_type": "restaurant",
-      "slug": "alt-pizza-koramangala"
     }
   ],
   "opening_hours": null,

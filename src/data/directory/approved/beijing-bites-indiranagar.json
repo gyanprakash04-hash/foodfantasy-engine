@@ -32,18 +32,18 @@
       "slug": "california-burrito-indiranagar"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Indiranagar",
+      "name": "Huvu Cafe",
+      "outlet_type": "cafe",
+      "slug": "huvu-cafe-indiranagar"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Indiranagar",
       "name": "Green Pepper",
       "outlet_type": "restaurant",
       "slug": "green-pepper-indiranagar"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Indiranagar",
-      "name": "Sabari Juice Junction",
-      "outlet_type": "fast_food",
-      "slug": "sabari-juice-junction-indiranagar"
     }
   ],
   "opening_hours": null,

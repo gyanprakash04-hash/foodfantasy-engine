@@ -29,18 +29,18 @@
       "slug": "the-filter-coffee-koramangala"
     },
     {
+      "distance_km": 0.02,
+      "locality": "Koramangala",
+      "name": "Tim Tai",
+      "outlet_type": "restaurant",
+      "slug": "tim-tai-koramangala"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Koramangala",
       "name": "The Tower Of Pizza",
       "outlet_type": "restaurant",
       "slug": "the-tower-of-pizza-koramangala"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Koramangala",
-      "name": "Nagarjuna",
-      "outlet_type": "restaurant",
-      "slug": "nagarjuna-koramangala"
     }
   ],
   "opening_hours": null,

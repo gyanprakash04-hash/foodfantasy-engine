@@ -36,11 +36,11 @@
       "slug": "kfc-indiranagar-bengaluru"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.08,
       "locality": "Indiranagar",
-      "name": "Mai Mai",
-      "outlet_type": "restaurant",
-      "slug": "mai-mai-indiranagar"
+      "name": "Huvu Cafe",
+      "outlet_type": "cafe",
+      "slug": "huvu-cafe-indiranagar"
     }
   ],
   "opening_hours": null,

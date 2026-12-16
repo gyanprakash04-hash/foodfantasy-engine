@@ -24,25 +24,25 @@
   "name": "Bangalore Thindies",
   "nearby": [
     {
+      "distance_km": 0.39,
+      "locality": "MG Road",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-mg-road-bengaluru"
+    },
+    {
+      "distance_km": 0.54,
+      "locality": "MG Road",
+      "name": "Cafe Coffe Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffe-day-mg-road"
+    },
+    {
       "distance_km": 0.62,
       "locality": "MG Road",
       "name": "LUPA",
       "outlet_type": "restaurant",
       "slug": "lupa-mg-road"
-    },
-    {
-      "distance_km": 0.63,
-      "locality": "MG Road",
-      "name": "Church Street Social",
-      "outlet_type": "restaurant",
-      "slug": "church-street-social-mg-road"
-    },
-    {
-      "distance_km": 0.63,
-      "locality": "MG Road",
-      "name": "Hard Rock Cafe",
-      "outlet_type": "restaurant",
-      "slug": "hard-rock-cafe-mg-road"
     }
   ],
   "opening_hours": "08:00-21:30",

@@ -38,11 +38,11 @@
       "slug": "hotel-ayodhya-upahar-malleshwaram"
     },
     {
-      "distance_km": 0.36,
+      "distance_km": 0.29,
       "locality": "Malleshwaram",
-      "name": "Quattro Bistro",
-      "outlet_type": "cafe",
-      "slug": "quattro-bistro-malleshwaram"
+      "name": "Dakshin Express",
+      "outlet_type": "restaurant",
+      "slug": "dakshin-express-malleshwaram"
     }
   ],
   "opening_hours": "12:00-23:00",

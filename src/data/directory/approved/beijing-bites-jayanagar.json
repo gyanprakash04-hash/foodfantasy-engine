@@ -36,11 +36,11 @@
       "slug": "satvik-kitchen-jayanagar"
     },
     {
-      "distance_km": 0.25,
+      "distance_km": 0.14,
       "locality": "Jayanagar",
-      "name": "ibaco",
-      "outlet_type": "fast_food",
-      "slug": "ibaco-jayanagar"
+      "name": "Jayanagar Thindi Mane",
+      "outlet_type": "restaurant",
+      "slug": "jayanagar-thindi-mane-jayanagar"
     }
   ],
   "opening_hours": null,

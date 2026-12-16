@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Kolkata",
+  "city_slug": "kolkata",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2934412979",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 22.557918,
+  "lng": 88.354271,
+  "locality": "Park Street",
+  "locality_slug": "park-street",
+  "must_try_dishes": [],
+  "name": "Super Fried Chicken",
+  "nearby": [
+    {
+      "distance_km": 0.12,
+      "locality": "Park Street",
+      "name": "Radhuni Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "radhuni-restaurant-park-street"
+    },
+    {
+      "distance_km": 0.33,
+      "locality": "Park Street",
+      "name": "Wow! Momo",
+      "outlet_type": "fast_food",
+      "slug": "wow-momo-park-street-kolkata-2"
+    },
+    {
+      "distance_km": 0.37,
+      "locality": "Park Street",
+      "name": "Dosa Express",
+      "outlet_type": "fast_food",
+      "slug": "dosa-express-park-street"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-16T11:51:26Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "super-fried-chicken-park-street",
+  "source_reference": "https://www.openstreetmap.org/node/2934412979",
+  "state": "West Bengal",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2019-12-16",
+  "website": null
+}

@@ -34,18 +34,18 @@
       "slug": "isobel-jayanagar"
     },
     {
+      "distance_km": 0.11,
+      "locality": "Jayanagar",
+      "name": "block two coffee",
+      "outlet_type": "cafe",
+      "slug": "block-two-coffee-jayanagar"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Jayanagar",
       "name": "Quattro Ristorante",
       "outlet_type": "restaurant",
       "slug": "quattro-ristorante-jayanagar"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Jayanagar",
-      "name": "SpiceKlub - Jayanagar",
-      "outlet_type": "restaurant",
-      "slug": "spiceklub-jayanagar-jayanagar"
     }
   ],
   "opening_hours": null,

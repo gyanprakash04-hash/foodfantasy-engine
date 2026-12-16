@@ -1,0 +1,76 @@
+{
+  "address": "P-15/90, P-Block, Connaught Place 110001",
+  "amenities": {
+    "air_conditioning": "yes",
+    "diet_vegan": "limited",
+    "diet_vegetarian": "yes",
+    "outdoor_seating": "no",
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "south-indian",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11764334602",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.632488,
+  "lng": 77.216151,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "Naivedyam",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Connaught Place",
+      "name": "Saravana Bhavan",
+      "outlet_type": "fast_food",
+      "slug": "saravana-bhavan-connaught-place"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Connaught Place",
+      "name": "Bheemeshwara",
+      "outlet_type": "restaurant",
+      "slug": "bheemeshwara-connaught-place"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Connaught Place",
+      "name": "Hello Dada",
+      "outlet_type": "restaurant",
+      "slug": "hello-dada-connaught-place"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+91 11 4059 1444",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-16T11:51:26Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "naivedyam-connaught-place",
+  "source_reference": "https://www.openstreetmap.org/node/11764334602",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-03-01",
+  "website": null
+}

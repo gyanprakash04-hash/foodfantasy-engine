@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Pune",
+  "city_slug": "pune",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13762832063",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 18.558734,
+  "lng": 73.79132,
+  "locality": "Baner",
+  "locality_slug": "baner",
+  "must_try_dishes": [],
+  "name": "Ganesh Bhel",
+  "nearby": [
+    {
+      "distance_km": 0.17,
+      "locality": "Baner",
+      "name": "Classic Sandwich",
+      "outlet_type": "fast_food",
+      "slug": "classic-sandwich-baner"
+    },
+    {
+      "distance_km": 0.58,
+      "locality": "Baner",
+      "name": "Surve's",
+      "outlet_type": "restaurant",
+      "slug": "surves-baner"
+    },
+    {
+      "distance_km": 0.6,
+      "locality": "Baner",
+      "name": "Hyderabadi Laziz",
+      "outlet_type": "restaurant",
+      "slug": "hyderabadi-laziz-baner"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-16T11:51:26Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "ganesh-bhel-baner",
+  "source_reference": "https://www.openstreetmap.org/node/13762832063",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-04-26",
+  "website": null
+}

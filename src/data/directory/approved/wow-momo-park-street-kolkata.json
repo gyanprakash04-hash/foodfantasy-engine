@@ -39,11 +39,11 @@
       "slug": "wow-china-diner-park-street"
     },
     {
-      "distance_km": 0.05,
+      "distance_km": 0.02,
       "locality": "Park Street",
-      "name": "Golden Dragon",
-      "outlet_type": "restaurant",
-      "slug": "golden-dragon-park-street"
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-park-street"
     }
   ],
   "opening_hours": null,

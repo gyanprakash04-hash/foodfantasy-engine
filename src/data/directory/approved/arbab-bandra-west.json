@@ -24,6 +24,13 @@
   "name": "Arbab",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Bandra West",
+      "name": "Stomach",
+      "outlet_type": "restaurant",
+      "slug": "stomach-bandra-west"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Bandra West",
       "name": "Hakkasan",
@@ -36,13 +43,6 @@
       "name": "Sigdi",
       "outlet_type": "restaurant",
       "slug": "sigdi-bandra-west"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Bandra West",
-      "name": "GOH JIA TING",
-      "outlet_type": "restaurant",
-      "slug": "goh-jia-ting-bandra-west"
     }
   ],
   "opening_hours": null,

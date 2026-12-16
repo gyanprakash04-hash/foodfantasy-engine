@@ -22,6 +22,13 @@
   "name": "Lucky Restaurant",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Madhapur",
+      "name": "Gingercourt",
+      "outlet_type": "restaurant",
+      "slug": "gingercourt-madhapur"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Madhapur",
       "name": "Cafe Coffee Day",
@@ -34,13 +41,6 @@
       "name": "Forget Me Not Cafe",
       "outlet_type": "restaurant",
       "slug": "forget-me-not-cafe-madhapur"
-    },
-    {
-      "distance_km": 0.54,
-      "locality": "Madhapur",
-      "name": "Kshatriya Foods",
-      "outlet_type": "restaurant",
-      "slug": "kshatriya-foods-madhapur"
     }
   ],
   "opening_hours": null,

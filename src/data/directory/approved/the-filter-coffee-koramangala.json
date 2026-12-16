@@ -27,6 +27,13 @@
   "name": "The Filter Coffee",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Koramangala",
+      "name": "Tim Tai",
+      "outlet_type": "restaurant",
+      "slug": "tim-tai-koramangala"
+    },
+    {
       "distance_km": 0.02,
       "locality": "Koramangala",
       "name": "Casinova",
@@ -39,13 +46,6 @@
       "name": "The Tower Of Pizza",
       "outlet_type": "restaurant",
       "slug": "the-tower-of-pizza-koramangala"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Koramangala",
-      "name": "Maffei Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "maffei-kitchen-koramangala"
     }
   ],
   "opening_hours": null,

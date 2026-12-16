@@ -24,6 +24,13 @@
   "name": "Heart Cup Coffee",
   "nearby": [
     {
+      "distance_km": 0.31,
+      "locality": "Kondapur",
+      "name": "Oysters Blue",
+      "outlet_type": "restaurant",
+      "slug": "oysters-blue-kondapur"
+    },
+    {
       "distance_km": 0.36,
       "locality": "Kondapur",
       "name": "Maryada Ramanna",
@@ -36,13 +43,6 @@
       "name": "Swaraaj military hotel",
       "outlet_type": "restaurant",
       "slug": "swaraaj-military-hotel-kondapur"
-    },
-    {
-      "distance_km": 0.41,
-      "locality": "Kondapur",
-      "name": "BARBEQUE NATION",
-      "outlet_type": "restaurant",
-      "slug": "barbeque-nation-kondapur"
     }
   ],
   "opening_hours": "10:00-24:00",

@@ -29,18 +29,18 @@
       "slug": "baan-phad-thai-indiranagar"
     },
     {
+      "distance_km": 0.1,
+      "locality": "Indiranagar",
+      "name": "Cafe Noir",
+      "outlet_type": "restaurant",
+      "slug": "cafe-noir-indiranagar"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Indiranagar",
       "name": "Kopitiam Lah",
       "outlet_type": "cafe",
       "slug": "kopitiam-lah-indiranagar"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Indiranagar",
-      "name": "Pizza 4P's",
-      "outlet_type": "restaurant",
-      "slug": "pizza-4ps-indiranagar"
     }
   ],
   "opening_hours": null,

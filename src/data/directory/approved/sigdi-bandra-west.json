@@ -38,11 +38,11 @@
       "slug": "goh-jia-ting-bandra-west"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.15,
       "locality": "Bandra West",
-      "name": "Hakkasan",
+      "name": "1441 Restaurant",
       "outlet_type": "restaurant",
-      "slug": "hakkasan-bandra-west"
+      "slug": "1441-restaurant-bandra-west"
     }
   ],
   "opening_hours": "11:00-01:00",

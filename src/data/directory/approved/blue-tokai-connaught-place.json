@@ -1,0 +1,71 @@
+{
+  "address": "42, H, Connaught Place 110001",
+  "amenities": {
+    "air_conditioning": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13834324596",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.634371,
+  "lng": 77.217469,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "Blue Tokai",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "Flavours Of China",
+      "outlet_type": "restaurant",
+      "slug": "flavours-of-china-connaught-place"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Connaught Place",
+      "name": "Burger Singh",
+      "outlet_type": "fast_food",
+      "slug": "burger-singh-connaught-place"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Connaught Place",
+      "name": "Si Nonna's",
+      "outlet_type": "restaurant",
+      "slug": "si-nonnas-connaught-place"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-16T11:51:26Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "blue-tokai-connaught-place",
+  "source_reference": "https://www.openstreetmap.org/node/13834324596",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-05-16",
+  "website": null
+}

@@ -29,18 +29,18 @@
       "slug": "tossin-pizza-bandra-west"
     },
     {
-      "distance_km": 0.41,
+      "distance_km": 0.25,
       "locality": "Bandra West",
-      "name": "Arbab",
+      "name": "Deepa Bar and Restaurant",
       "outlet_type": "restaurant",
-      "slug": "arbab-bandra-west"
+      "slug": "deepa-bar-and-restaurant-bandra-west"
     },
     {
-      "distance_km": 0.45,
+      "distance_km": 0.39,
       "locality": "Bandra West",
-      "name": "Meraki",
+      "name": "Stomach",
       "outlet_type": "restaurant",
-      "slug": "meraki-bandra-west"
+      "slug": "stomach-bandra-west"
     }
   ],
   "opening_hours": null,

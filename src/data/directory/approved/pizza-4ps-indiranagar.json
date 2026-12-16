@@ -24,6 +24,13 @@
   "name": "Pizza 4P's",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "Cafe Noir",
+      "outlet_type": "restaurant",
+      "slug": "cafe-noir-indiranagar"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Indiranagar",
       "name": "Pathaan Sir",
@@ -36,13 +43,6 @@
       "name": "Burgerman",
       "outlet_type": "restaurant",
       "slug": "burgerman-indiranagar"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Indiranagar",
-      "name": "Baan Phad Thai",
-      "outlet_type": "restaurant",
-      "slug": "baan-phad-thai-indiranagar"
     }
   ],
   "opening_hours": null,

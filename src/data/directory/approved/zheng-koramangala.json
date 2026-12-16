@@ -36,11 +36,11 @@
       "slug": "california-pizza-kitchen-koramangala"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.13,
       "locality": "Koramangala",
-      "name": "Adaa Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "adaa-restaurant-koramangala"
+      "name": "Frozen Bottle",
+      "outlet_type": "fast_food",
+      "slug": "frozen-bottle-koramangala"
     }
   ],
   "opening_hours": null,

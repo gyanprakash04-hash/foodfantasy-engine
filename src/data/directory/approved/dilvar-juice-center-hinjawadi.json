@@ -29,18 +29,18 @@
       "slug": "navnath-sugarcane-juice-bar-hinjawadi"
     },
     {
+      "distance_km": 0.02,
+      "locality": "Hinjawadi",
+      "name": "Chamunda Purohit Dining Hall",
+      "outlet_type": "restaurant",
+      "slug": "chamunda-purohit-dining-hall-hinjawadi"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Hinjawadi",
       "name": "Jai Shri Ram Juice and Fruits Center",
       "outlet_type": "fast_food",
       "slug": "jai-shri-ram-juice-and-fruits-center-hinjawadi"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Hinjawadi",
-      "name": "Mahesh Andhra Mess",
-      "outlet_type": "restaurant",
-      "slug": "mahesh-andhra-mess-hinjawadi"
     }
   ],
   "opening_hours": null,

@@ -27,6 +27,13 @@
     {
       "distance_km": 0.05,
       "locality": "Connaught Place",
+      "name": "Blue Tokai",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-connaught-place"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Connaught Place",
       "name": "Burger Singh",
       "outlet_type": "fast_food",
       "slug": "burger-singh-connaught-place"
@@ -37,13 +44,6 @@
       "name": "Flavours Of China",
       "outlet_type": "restaurant",
       "slug": "flavours-of-china-connaught-place"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Connaught Place",
-      "name": "Keventer's Milkshake",
-      "outlet_type": "fast_food",
-      "slug": "keventers-milkshake-connaught-place"
     }
   ],
   "opening_hours": null,

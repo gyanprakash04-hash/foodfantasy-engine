@@ -1,0 +1,71 @@
+{
+  "address": "chaibucks, Gulmohar Road 400056",
+  "amenities": {
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "coffee",
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10576000695",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.103051,
+  "lng": 72.836855,
+  "locality": "Juhu",
+  "locality_slug": "juhu",
+  "must_try_dishes": [],
+  "name": "chaibucks",
+  "nearby": [
+    {
+      "distance_km": 0.33,
+      "locality": "Juhu",
+      "name": "LOYKA",
+      "outlet_type": "cafe",
+      "slug": "loyka-juhu"
+    },
+    {
+      "distance_km": 0.71,
+      "locality": "Juhu",
+      "name": "Amar Juice Centre",
+      "outlet_type": "restaurant",
+      "slug": "amar-juice-centre-andheri-west"
+    },
+    {
+      "distance_km": 1.02,
+      "locality": "Juhu",
+      "name": "Copper Chimney",
+      "outlet_type": "restaurant",
+      "slug": "copper-chimney-juhu"
+    }
+  ],
+  "opening_hours": "Mo-Su 10:00-22:00",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-16T11:51:26Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "chaibucks-juhu",
+  "source_reference": "https://www.openstreetmap.org/node/10576000695",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-01-23",
+  "website": null
+}

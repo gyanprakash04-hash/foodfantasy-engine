@@ -36,11 +36,11 @@
       "slug": "satvik-kitchen-jayanagar"
     },
     {
-      "distance_km": 0.23,
+      "distance_km": 0.12,
       "locality": "Jayanagar",
-      "name": "Milano Pizza",
-      "outlet_type": "fast_food",
-      "slug": "milano-pizza-jayanagar"
+      "name": "Jayanagar Thindi Mane",
+      "outlet_type": "restaurant",
+      "slug": "jayanagar-thindi-mane-jayanagar"
     }
   ],
   "opening_hours": "6 AM - 11 PM",

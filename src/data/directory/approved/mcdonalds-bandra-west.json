@@ -32,18 +32,18 @@
       "slug": "vietnom-mumbai-bandra-west"
     },
     {
+      "distance_km": 0.22,
+      "locality": "Bandra West",
+      "name": "Tim Hortons",
+      "outlet_type": "cafe",
+      "slug": "tim-hortons-bandra-west"
+    },
+    {
       "distance_km": 0.23,
       "locality": "Bandra West",
       "name": "Café Mommy Joon",
       "outlet_type": "restaurant",
       "slug": "caf-mommy-joon-bandra-west"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Bandra West",
-      "name": "Sheetal Bukhara",
-      "outlet_type": "restaurant",
-      "slug": "sheetal-bukhara-bandra-west"
     }
   ],
   "opening_hours": null,

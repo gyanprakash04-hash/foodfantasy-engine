@@ -22,6 +22,13 @@
   "name": "Café Mommy Joon",
   "nearby": [
     {
+      "distance_km": 0.14,
+      "locality": "Bandra West",
+      "name": "Tim Hortons",
+      "outlet_type": "cafe",
+      "slug": "tim-hortons-bandra-west"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Bandra West",
       "name": "Vietnom Mumbai",
@@ -34,13 +41,6 @@
       "name": "Doner Shack",
       "outlet_type": "fast_food",
       "slug": "doner-shack-bandra-west"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Bandra West",
-      "name": "Bombay Coffee House",
-      "outlet_type": "cafe",
-      "slug": "bombay-coffee-house-bandra-west"
     }
   ],
   "opening_hours": null,

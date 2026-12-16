@@ -36,11 +36,11 @@
       "slug": "jaihind-lunch-home-bandra-west"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.08,
       "locality": "Bandra West",
-      "name": "Papa Pancho Da Dhaba",
-      "outlet_type": "restaurant",
-      "slug": "papa-pancho-da-dhaba-bandra-west"
+      "name": "Good Flippin' Burgers",
+      "outlet_type": "fast_food",
+      "slug": "good-flippin-burgers-bandra-west"
     }
   ],
   "opening_hours": null,

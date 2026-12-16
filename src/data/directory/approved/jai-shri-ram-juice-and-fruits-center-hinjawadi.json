@@ -22,6 +22,13 @@
   "name": "Jai Shri Ram Juice and Fruits Center",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Hinjawadi",
+      "name": "Chamunda Purohit Dining Hall",
+      "outlet_type": "restaurant",
+      "slug": "chamunda-purohit-dining-hall-hinjawadi"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Hinjawadi",
       "name": "Mahesh Andhra Mess",
@@ -34,13 +41,6 @@
       "name": "Dilvar Juice Center",
       "outlet_type": "fast_food",
       "slug": "dilvar-juice-center-hinjawadi"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Hinjawadi",
-      "name": "Navnath Sugarcane Juice Bar",
-      "outlet_type": "fast_food",
-      "slug": "navnath-sugarcane-juice-bar-hinjawadi"
     }
   ],
   "opening_hours": null,

@@ -39,11 +39,11 @@
       "slug": "blue-tokai-coffee-roasters-malleshwaram"
     },
     {
-      "distance_km": 0.64,
+      "distance_km": 0.57,
       "locality": "Malleshwaram",
-      "name": "Quattro Bistro",
-      "outlet_type": "cafe",
-      "slug": "quattro-bistro-malleshwaram"
+      "name": "Dakshin Express",
+      "outlet_type": "restaurant",
+      "slug": "dakshin-express-malleshwaram"
     }
   ],
   "opening_hours": "07:00-22:30",

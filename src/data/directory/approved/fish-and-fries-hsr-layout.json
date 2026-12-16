@@ -26,6 +26,13 @@
   "name": "Fish & Fries",
   "nearby": [
     {
+      "distance_km": 0.23,
+      "locality": "HSR Layout",
+      "name": "HSR Juice Point",
+      "outlet_type": "fast_food",
+      "slug": "hsr-juice-point-hsr-layout"
+    },
+    {
       "distance_km": 0.41,
       "locality": "HSR Layout",
       "name": "Starbucks",
@@ -38,13 +45,6 @@
       "name": "Chaayos",
       "outlet_type": "cafe",
       "slug": "chaayos-hsr-layout"
-    },
-    {
-      "distance_km": 0.44,
-      "locality": "HSR Layout",
-      "name": "Mara Coffee & Roasters",
-      "outlet_type": "cafe",
-      "slug": "mara-coffee-and-roasters-hsr-layout"
     }
   ],
   "opening_hours": "12:00-22:35",

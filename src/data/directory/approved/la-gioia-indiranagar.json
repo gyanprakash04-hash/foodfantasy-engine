@@ -25,6 +25,13 @@
   "name": "La Gioia",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "Daily Sushi",
+      "outlet_type": "restaurant",
+      "slug": "daily-sushi-indiranagar"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Indiranagar",
       "name": "Kopitiam Lah",
@@ -37,13 +44,6 @@
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-indiranagar"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Indiranagar",
-      "name": "Baan Phad Thai",
-      "outlet_type": "restaurant",
-      "slug": "baan-phad-thai-indiranagar"
     }
   ],
   "opening_hours": "12:00-23:30",

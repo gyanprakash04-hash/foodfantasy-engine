@@ -31,18 +31,18 @@
       "slug": "papa-johns-malleshwaram"
     },
     {
+      "distance_km": 0.06,
+      "locality": "Malleshwaram",
+      "name": "Udupi Sri Krishnarajathadri",
+      "outlet_type": "restaurant",
+      "slug": "udupi-sri-krishnarajathadri-malleshwaram"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Malleshwaram",
       "name": "Adiga's",
       "outlet_type": "restaurant",
       "slug": "adigas-malleshwaram"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Malleshwaram",
-      "name": "1947 Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "1947-restaurant-malleshwaram"
     }
   ],
   "opening_hours": null,

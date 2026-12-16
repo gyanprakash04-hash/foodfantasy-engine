@@ -26,6 +26,13 @@
   "name": "The Pizza Bakery",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Coconut Grove",
+      "outlet_type": "restaurant",
+      "slug": "coconut-grove-mg-road"
+    },
+    {
       "distance_km": 0.04,
       "locality": "MG Road",
       "name": "LUPA",
@@ -38,13 +45,6 @@
       "name": "ASEAN - On The Edge",
       "outlet_type": "restaurant",
       "slug": "asean-on-the-edge-mg-road"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "MG Road",
-      "name": "Ebony",
-      "outlet_type": "restaurant",
-      "slug": "ebony-mg-road"
     }
   ],
   "opening_hours": null,

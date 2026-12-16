@@ -34,18 +34,18 @@
       "slug": "bengaluru-cafe-jayanagar"
     },
     {
+      "distance_km": 0.28,
+      "locality": "Jayanagar",
+      "name": "block two coffee",
+      "outlet_type": "cafe",
+      "slug": "block-two-coffee-jayanagar"
+    },
+    {
       "distance_km": 0.31,
       "locality": "Jayanagar",
       "name": "Isobel",
       "outlet_type": "cafe",
       "slug": "isobel-jayanagar"
-    },
-    {
-      "distance_km": 0.38,
-      "locality": "Jayanagar",
-      "name": "Toscano",
-      "outlet_type": "restaurant",
-      "slug": "toscano-jayanagar"
     }
   ],
   "opening_hours": null,

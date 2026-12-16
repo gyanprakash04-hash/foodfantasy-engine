@@ -1,0 +1,72 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9890165411",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.970107,
+  "lng": 77.636261,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Cafe Noir",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "Pizza 4P's",
+      "outlet_type": "restaurant",
+      "slug": "pizza-4ps-indiranagar"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Indiranagar",
+      "name": "Pathaan Sir",
+      "outlet_type": "fast_food",
+      "slug": "pathaan-sir-indiranagar"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Indiranagar",
+      "name": "Burgerman",
+      "outlet_type": "restaurant",
+      "slug": "burgerman-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-16T11:51:26Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "cafe-noir-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/9890165411",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-05-06",
+  "website": null
+}

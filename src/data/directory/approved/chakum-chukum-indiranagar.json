@@ -22,6 +22,13 @@
   "name": "Chakum Chukum",
   "nearby": [
     {
+      "distance_km": 0.11,
+      "locality": "Indiranagar",
+      "name": "New Life Kerala Mess",
+      "outlet_type": "restaurant",
+      "slug": "new-life-kerala-mess-indiranagar"
+    },
+    {
       "distance_km": 0.19,
       "locality": "Indiranagar",
       "name": "Bologna",
@@ -34,13 +41,6 @@
       "name": "Smash Guys",
       "outlet_type": "restaurant",
       "slug": "smash-guys-indiranagar"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Indiranagar",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-indiranagar"
     }
   ],
   "opening_hours": null,

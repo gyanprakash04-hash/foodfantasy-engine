@@ -23,6 +23,13 @@
   "name": "Radhuni Restaurant",
   "nearby": [
     {
+      "distance_km": 0.12,
+      "locality": "Park Street",
+      "name": "Super Fried Chicken",
+      "outlet_type": "restaurant",
+      "slug": "super-fried-chicken-park-street"
+    },
+    {
       "distance_km": 0.36,
       "locality": "Park Street",
       "name": "Koshe Kosha",
@@ -35,13 +42,6 @@
       "name": "Peter Hu?",
       "outlet_type": "restaurant",
       "slug": "peter-hu-park-street"
-    },
-    {
-      "distance_km": 0.45,
-      "locality": "Park Street",
-      "name": "Wow! Momo",
-      "outlet_type": "fast_food",
-      "slug": "wow-momo-park-street-kolkata-2"
     }
   ],
   "opening_hours": null,

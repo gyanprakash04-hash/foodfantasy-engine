@@ -32,18 +32,18 @@
       "slug": "juice-maker-koramangala"
     },
     {
+      "distance_km": 0.39,
+      "locality": "Koramangala",
+      "name": "heritage of Bengal",
+      "outlet_type": "restaurant",
+      "slug": "heritage-of-bengal-koramangala"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Koramangala",
       "name": "Devi Sri Juice and Condiments",
       "outlet_type": "restaurant",
       "slug": "devi-sri-juice-and-condiments-koramangala"
-    },
-    {
-      "distance_km": 0.44,
-      "locality": "Koramangala",
-      "name": "Naati oota",
-      "outlet_type": "restaurant",
-      "slug": "naati-oota-koramangala"
     }
   ],
   "opening_hours": null,

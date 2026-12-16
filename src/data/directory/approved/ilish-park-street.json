@@ -25,6 +25,13 @@
   "name": "Ilish",
   "nearby": [
     {
+      "distance_km": 0.13,
+      "locality": "Park Street",
+      "name": "Starters",
+      "outlet_type": "fast_food",
+      "slug": "starters-park-street"
+    },
+    {
       "distance_km": 0.23,
       "locality": "Park Street",
       "name": "Papaya",
@@ -37,13 +44,6 @@
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-park-street"
-    },
-    {
-      "distance_km": 0.33,
-      "locality": "Park Street",
-      "name": "Roll It Out",
-      "outlet_type": "fast_food",
-      "slug": "roll-it-out-park-street"
     }
   ],
   "opening_hours": "12:00-23:00",

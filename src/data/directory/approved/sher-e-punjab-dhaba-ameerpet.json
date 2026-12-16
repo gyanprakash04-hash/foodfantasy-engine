@@ -24,6 +24,13 @@
   "name": "Sher-e-Punjab Dhaba",
   "nearby": [
     {
+      "distance_km": 0.58,
+      "locality": "Ameerpet",
+      "name": "Haveli",
+      "outlet_type": "restaurant",
+      "slug": "haveli-ameerpet"
+    },
+    {
       "distance_km": 0.67,
       "locality": "Ameerpet",
       "name": "Cafe Coffee Day",
@@ -36,13 +43,6 @@
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-ameerpet-hyderabad"
-    },
-    {
-      "distance_km": 1.14,
-      "locality": "Ameerpet",
-      "name": "Amaravathi Tiffens",
-      "outlet_type": "restaurant",
-      "slug": "amaravathi-tiffens-ameerpet"
     }
   ],
   "opening_hours": null,

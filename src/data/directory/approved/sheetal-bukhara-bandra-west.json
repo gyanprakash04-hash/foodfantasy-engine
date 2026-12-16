@@ -37,11 +37,11 @@
       "slug": "vietnom-mumbai-bandra-west"
     },
     {
-      "distance_km": 0.42,
+      "distance_km": 0.33,
       "locality": "Bandra West",
-      "name": "Bokka Coffee",
+      "name": "Tim Hortons",
       "outlet_type": "cafe",
-      "slug": "bokka-coffee-bandra-west"
+      "slug": "tim-hortons-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 11:30-01:30",

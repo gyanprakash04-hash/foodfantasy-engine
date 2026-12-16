@@ -36,11 +36,11 @@
       "slug": "smokehouse-deli-bandra-west"
     },
     {
-      "distance_km": 0.26,
+      "distance_km": 0.17,
       "locality": "Bandra West",
-      "name": "Vietnom Mumbai",
-      "outlet_type": "restaurant",
-      "slug": "vietnom-mumbai-bandra-west"
+      "name": "Tim Hortons",
+      "outlet_type": "cafe",
+      "slug": "tim-hortons-bandra-west"
     }
   ],
   "opening_hours": null,

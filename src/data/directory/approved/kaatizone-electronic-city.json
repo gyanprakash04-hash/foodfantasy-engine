@@ -26,6 +26,13 @@
     {
       "distance_km": 0.01,
       "locality": "Electronic City",
+      "name": "Ladoos",
+      "outlet_type": "fast_food",
+      "slug": "ladoos-electronic-city"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Electronic City",
       "name": "U.S. Pizza",
       "outlet_type": "fast_food",
       "slug": "u-s-pizza-electronic-city"
@@ -36,13 +43,6 @@
       "name": "Beijing Bites",
       "outlet_type": "fast_food",
       "slug": "beijing-bites-electronic-city"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Electronic City",
-      "name": "Aastha",
-      "outlet_type": "restaurant",
-      "slug": "aastha-electronic-city"
     }
   ],
   "opening_hours": null,
