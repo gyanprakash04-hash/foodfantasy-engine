@@ -39,11 +39,11 @@
       "slug": "papaya-park-street"
     },
     {
-      "distance_km": 0.32,
+      "distance_km": 0.28,
       "locality": "Park Street",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-park-street"
+      "name": "Bably's Fast Food",
+      "outlet_type": "fast_food",
+      "slug": "bablys-fast-food-park-street"
     }
   ],
   "opening_hours": "12:00-23:00",

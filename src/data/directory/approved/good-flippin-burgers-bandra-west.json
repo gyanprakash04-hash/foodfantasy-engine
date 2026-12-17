@@ -31,18 +31,18 @@
       "slug": "papa-pancho-da-dhaba-bandra-west"
     },
     {
+      "distance_km": 0.07,
+      "locality": "Bandra West",
+      "name": "Javaphile",
+      "outlet_type": "cafe",
+      "slug": "javaphile-bandra-west"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Bandra West",
       "name": "Punjab Sweet House",
       "outlet_type": "fast_food",
       "slug": "punjab-sweet-house-bandra-west"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Bandra West",
-      "name": "Jaihind Lunch Home",
-      "outlet_type": "restaurant",
-      "slug": "jaihind-lunch-home-bandra-west"
     }
   ],
   "opening_hours": null,

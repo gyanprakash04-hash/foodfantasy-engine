@@ -29,18 +29,18 @@
       "slug": "hsr-fresh-cane-juice-hsr-layout"
     },
     {
+      "distance_km": 0.09,
+      "locality": "HSR Layout",
+      "name": "Tim Hortons",
+      "outlet_type": "cafe",
+      "slug": "tim-hortons-hsr-layout"
+    },
+    {
       "distance_km": 0.15,
       "locality": "HSR Layout",
       "name": "The Pizza Bakery",
       "outlet_type": "restaurant",
       "slug": "the-pizza-bakery-hsr-layout"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "HSR Layout",
-      "name": "Goan POIEE",
-      "outlet_type": "restaurant",
-      "slug": "goan-poiee-hsr-layout"
     }
   ],
   "opening_hours": null,

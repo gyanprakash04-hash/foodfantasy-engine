@@ -24,6 +24,13 @@
     {
       "distance_km": 0.03,
       "locality": "Sector 18",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-sector-18"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Sector 18",
       "name": "Dhaba At Atta",
       "outlet_type": "restaurant",
       "slug": "dhaba-at-atta-sector-18"
@@ -34,13 +41,6 @@
       "name": "Nazeër Foods",
       "outlet_type": "restaurant",
       "slug": "naze-r-foods-sector-18"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Sector 18",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-sector-18"
     }
   ],
   "opening_hours": null,

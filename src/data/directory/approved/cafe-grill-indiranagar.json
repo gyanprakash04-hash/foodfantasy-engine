@@ -1,0 +1,73 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "diet_vegetarian": "yes",
+    "takeaway": "yes",
+    "wheelchair": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-380094757",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.968636,
+  "lng": 77.648747,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Cafe Grill",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "Sabari Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "sabari-juice-junction-indiranagar"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "Spicy Corner",
+      "outlet_type": "fast_food",
+      "slug": "spicy-corner-indiranagar"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Green Pepper",
+      "outlet_type": "restaurant",
+      "slug": "green-pepper-indiranagar"
+    }
+  ],
+  "opening_hours": "Mo-Su 12:00-23:30",
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-17T06:20:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "cafe-grill-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/way/380094757",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-11-11",
+  "website": null
+}

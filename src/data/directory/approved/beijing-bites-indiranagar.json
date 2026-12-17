@@ -39,11 +39,11 @@
       "slug": "huvu-cafe-indiranagar"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.09,
       "locality": "Indiranagar",
-      "name": "Green Pepper",
-      "outlet_type": "restaurant",
-      "slug": "green-pepper-indiranagar"
+      "name": "Cafe Grill",
+      "outlet_type": "fast_food",
+      "slug": "cafe-grill-indiranagar"
     }
   ],
   "opening_hours": null,

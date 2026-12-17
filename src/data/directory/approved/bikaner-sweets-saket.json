@@ -22,6 +22,13 @@
   "name": "Bikaner Sweets",
   "nearby": [
     {
+      "distance_km": 0.4,
+      "locality": "Saket",
+      "name": "Burger Singh",
+      "outlet_type": "fast_food",
+      "slug": "burger-singh-saket"
+    },
+    {
       "distance_km": 0.43,
       "locality": "Saket",
       "name": "Southy",
@@ -34,13 +41,6 @@
       "name": "Mahabelly",
       "outlet_type": "restaurant",
       "slug": "mahabelly-saket"
-    },
-    {
-      "distance_km": 1.25,
-      "locality": "Saket",
-      "name": "Gulati Spice Market",
-      "outlet_type": "restaurant",
-      "slug": "gulati-spice-market-saket"
     }
   ],
   "opening_hours": null,

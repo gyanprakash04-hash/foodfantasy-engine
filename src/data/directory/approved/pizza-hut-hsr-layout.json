@@ -22,6 +22,13 @@
   "name": "Pizza Hut",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "HSR Layout",
+      "name": "Popeyes",
+      "outlet_type": "fast_food",
+      "slug": "popeyes-hsr-layout"
+    },
+    {
       "distance_km": 0.03,
       "locality": "HSR Layout",
       "name": "Dindigul Thalapakkatti",
@@ -34,13 +41,6 @@
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-hsr-layout"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "HSR Layout",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-hsr-layout"
     }
   ],
   "opening_hours": null,

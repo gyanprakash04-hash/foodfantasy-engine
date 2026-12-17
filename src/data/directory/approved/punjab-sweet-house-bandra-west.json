@@ -22,6 +22,13 @@
   "name": "Punjab Sweet House",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Bandra West",
+      "name": "Snack Shack",
+      "outlet_type": "restaurant",
+      "slug": "snack-shack-bandra-west"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Bandra West",
       "name": "Tea Shop",
@@ -34,13 +41,6 @@
       "name": "Jaihind Lunch Home",
       "outlet_type": "restaurant",
       "slug": "jaihind-lunch-home-bandra-west"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Bandra West",
-      "name": "Good Flippin' Burgers",
-      "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-bandra-west"
     }
   ],
   "opening_hours": null,

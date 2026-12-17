@@ -39,11 +39,11 @@
       "slug": "aromas-of-biryani-hsr-layout"
     },
     {
-      "distance_km": 0.56,
+      "distance_km": 0.53,
       "locality": "HSR Layout",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-hsr-layout"
+      "name": "New Udupi Upahar",
+      "outlet_type": "restaurant",
+      "slug": "new-udupi-upahar-hsr-layout"
     }
   ],
   "opening_hours": "Mo-Su 07:30-23:00",

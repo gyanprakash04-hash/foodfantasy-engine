@@ -32,18 +32,18 @@
       "slug": "chung-wah-malleshwaram"
     },
     {
+      "distance_km": 0.48,
+      "locality": "Malleshwaram",
+      "name": "Sattvam",
+      "outlet_type": "restaurant",
+      "slug": "sattvam-malleshwaram"
+    },
+    {
       "distance_km": 0.56,
       "locality": "Malleshwaram",
       "name": "Blue Tokai Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "blue-tokai-coffee-roasters-malleshwaram"
-    },
-    {
-      "distance_km": 0.57,
-      "locality": "Malleshwaram",
-      "name": "Dakshin Express",
-      "outlet_type": "restaurant",
-      "slug": "dakshin-express-malleshwaram"
     }
   ],
   "opening_hours": "07:00-22:30",

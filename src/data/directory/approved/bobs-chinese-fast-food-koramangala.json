@@ -39,11 +39,11 @@
       "slug": "cafe-zubaan-koramangala"
     },
     {
-      "distance_km": 0.9,
+      "distance_km": 0.74,
       "locality": "Koramangala",
-      "name": "Juice Maker",
-      "outlet_type": "cafe",
-      "slug": "juice-maker-koramangala"
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-koramangala"
     }
   ],
   "opening_hours": "09:30-13:30,14:30-21:00",

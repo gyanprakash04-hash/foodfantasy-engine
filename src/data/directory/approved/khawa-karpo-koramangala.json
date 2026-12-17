@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1781918451",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.934015,
+  "lng": 77.616337,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Khawa Karpo",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Koramangala",
+      "name": "Adaa Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "adaa-restaurant-koramangala"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Koramangala",
+      "name": "Frozen Bottle",
+      "outlet_type": "fast_food",
+      "slug": "frozen-bottle-koramangala"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Koramangala",
+      "name": "California Pizza Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "california-pizza-kitchen-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-17T06:20:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "khawa-karpo-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/1781918451",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2021-05-20",
+  "website": null
+}

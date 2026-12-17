@@ -25,6 +25,13 @@
   "name": "Juice Cafe",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Indiranagar",
+      "name": "Muru Muru",
+      "outlet_type": "cafe",
+      "slug": "muru-muru-indiranagar"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Indiranagar",
       "name": "Yogi-sthaan (Yoga House)",
@@ -37,13 +44,6 @@
       "name": "Candice's Gourmet Sandwiches",
       "outlet_type": "restaurant",
       "slug": "candices-gourmet-sandwiches-indiranagar"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Indiranagar",
-      "name": "Chinita",
-      "outlet_type": "restaurant",
-      "slug": "chinita-indiranagar"
     }
   ],
   "opening_hours": null,

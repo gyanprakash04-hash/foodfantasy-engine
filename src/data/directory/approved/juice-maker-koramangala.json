@@ -36,11 +36,11 @@
       "slug": "dave-and-busters-koramangala"
     },
     {
-      "distance_km": 0.49,
+      "distance_km": 0.45,
       "locality": "Koramangala",
-      "name": "Amritsari",
+      "name": "Pizza Hut",
       "outlet_type": "restaurant",
-      "slug": "amritsari-koramangala"
+      "slug": "pizza-hut-koramangala"
     }
   ],
   "opening_hours": "08:00-23:00",

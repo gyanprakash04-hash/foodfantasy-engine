@@ -28,6 +28,13 @@
   "name": "Indian Coffee House",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Connaught Place",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-connaught-place-new-delhi"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Connaught Place",
       "name": "Bheemeshwara",
@@ -40,13 +47,6 @@
       "name": "Kwality",
       "outlet_type": "restaurant",
       "slug": "kwality-connaught-place"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Connaught Place",
-      "name": "Pind Balluchi",
-      "outlet_type": "restaurant",
-      "slug": "pind-balluchi-connaught-place"
     }
   ],
   "opening_hours": "08:30-21:00",

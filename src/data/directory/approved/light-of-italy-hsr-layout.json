@@ -37,18 +37,18 @@
       "slug": "lou-han-hsr-layout"
     },
     {
+      "distance_km": 0.09,
+      "locality": "HSR Layout",
+      "name": "Napoli",
+      "outlet_type": "restaurant",
+      "slug": "napoli-hsr-layout"
+    },
+    {
       "distance_km": 0.1,
       "locality": "HSR Layout",
       "name": "Tomatina",
       "outlet_type": "restaurant",
       "slug": "tomatina-hsr-layout"
-    },
-    {
-      "distance_km": 0.31,
-      "locality": "HSR Layout",
-      "name": "Papa John's",
-      "outlet_type": "fast_food",
-      "slug": "papa-johns-hsr-layout"
     }
   ],
   "opening_hours": null,

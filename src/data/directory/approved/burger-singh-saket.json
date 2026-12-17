@@ -1,0 +1,72 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-5630006584",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.523871,
+  "lng": 77.206913,
+  "locality": "Saket",
+  "locality_slug": "saket",
+  "must_try_dishes": [],
+  "name": "Burger Singh",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Saket",
+      "name": "Southy",
+      "outlet_type": "fast_food",
+      "slug": "southy-saket"
+    },
+    {
+      "distance_km": 0.4,
+      "locality": "Saket",
+      "name": "Bikaner Sweets",
+      "outlet_type": "fast_food",
+      "slug": "bikaner-sweets-saket"
+    },
+    {
+      "distance_km": 1.05,
+      "locality": "Saket",
+      "name": "Mahabelly",
+      "outlet_type": "restaurant",
+      "slug": "mahabelly-saket"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-17T06:20:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "burger-singh-saket",
+  "source_reference": "https://www.openstreetmap.org/node/5630006584",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-07-23",
+  "website": null
+}

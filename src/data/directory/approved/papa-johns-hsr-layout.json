@@ -32,18 +32,18 @@
       "slug": "go-pizza-hsr-layout"
     },
     {
+      "distance_km": 0.09,
+      "locality": "HSR Layout",
+      "name": "Wang's Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "wangs-kitchen-hsr-layout"
+    },
+    {
       "distance_km": 0.1,
       "locality": "HSR Layout",
       "name": "Chaayos",
       "outlet_type": "cafe",
       "slug": "chaayos-hsr-layout"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "HSR Layout",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-hsr-layout"
     }
   ],
   "opening_hours": null,

@@ -39,11 +39,11 @@
       "slug": "spicy-corner-indiranagar"
     },
     {
-      "distance_km": 0.05,
+      "distance_km": 0.03,
       "locality": "Indiranagar",
-      "name": "Sendhoor Coffee",
-      "outlet_type": "restaurant",
-      "slug": "sendhoor-coffee-indiranagar"
+      "name": "Cafe Grill",
+      "outlet_type": "fast_food",
+      "slug": "cafe-grill-indiranagar"
     }
   ],
   "opening_hours": null,

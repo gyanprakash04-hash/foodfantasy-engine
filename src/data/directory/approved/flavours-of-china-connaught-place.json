@@ -36,11 +36,11 @@
       "slug": "burger-singh-connaught-place"
     },
     {
-      "distance_km": 0.07,
+      "distance_km": 0.06,
       "locality": "Connaught Place",
-      "name": "Si Nonna's",
-      "outlet_type": "restaurant",
-      "slug": "si-nonnas-connaught-place"
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-connaught-place"
     }
   ],
   "opening_hours": null,

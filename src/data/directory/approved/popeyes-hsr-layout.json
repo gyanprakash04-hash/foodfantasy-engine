@@ -1,0 +1,74 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "delivery": "yes",
+    "diet_vegetarian": "yes",
+    "outdoor_seating": "no",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "chicken"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9649527841",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.912156,
+  "lng": 77.637805,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Popeyes",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "HSR Layout",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-hsr-layout"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "HSR Layout",
+      "name": "Dindigul Thalapakkatti",
+      "outlet_type": "restaurant",
+      "slug": "dindigul-thalapakkatti-hsr-layout"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "HSR Layout",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-17T06:20:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "popeyes-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/9649527841",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-05-22",
+  "website": "https://www.popeyes.in/"
+}

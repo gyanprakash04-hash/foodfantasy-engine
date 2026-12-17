@@ -38,11 +38,11 @@
       "slug": "toffee-and-talk-jayanagar"
     },
     {
-      "distance_km": 0.36,
+      "distance_km": 0.33,
       "locality": "Jayanagar",
-      "name": "Beijing Bites",
-      "outlet_type": "restaurant",
-      "slug": "beijing-bites-jayanagar"
+      "name": "Iris Cafe",
+      "outlet_type": "cafe",
+      "slug": "iris-cafe-jayanagar"
     }
   ],
   "opening_hours": null,

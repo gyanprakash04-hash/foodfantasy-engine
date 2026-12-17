@@ -31,18 +31,18 @@
       "slug": "dhaba-shaba-indian-veg-bistro-koregaon-park"
     },
     {
-      "distance_km": 0.34,
+      "distance_km": 0.16,
       "locality": "Koregaon Park",
-      "name": "Effingut Koregaon Park",
-      "outlet_type": "restaurant",
-      "slug": "effingut-koregaon-park-koregaon-park"
+      "name": "Butter Brews",
+      "outlet_type": "fast_food",
+      "slug": "butter-brews-koregaon-park"
     },
     {
-      "distance_km": 0.43,
+      "distance_km": 0.31,
       "locality": "Koregaon Park",
-      "name": "Squisito - The Italian Ristorante",
+      "name": "Pimlico",
       "outlet_type": "restaurant",
-      "slug": "squisito-the-italian-ristorante-koregaon-park"
+      "slug": "pimlico-koregaon-park"
     }
   ],
   "opening_hours": null,

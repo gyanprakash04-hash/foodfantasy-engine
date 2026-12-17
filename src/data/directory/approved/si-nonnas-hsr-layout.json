@@ -25,6 +25,13 @@
   "name": "Si Nonna's",
   "nearby": [
     {
+      "distance_km": 0.22,
+      "locality": "HSR Layout",
+      "name": "Lassi n Snacks",
+      "outlet_type": "fast_food",
+      "slug": "lassi-n-snacks-hsr-layout"
+    },
+    {
       "distance_km": 0.38,
       "locality": "HSR Layout",
       "name": "Aromas of Biryani",
@@ -37,13 +44,6 @@
       "name": "Juicy Fresh",
       "outlet_type": "fast_food",
       "slug": "juicy-fresh-hsr-layout"
-    },
-    {
-      "distance_km": 0.46,
-      "locality": "HSR Layout",
-      "name": "Cinnamon",
-      "outlet_type": "restaurant",
-      "slug": "cinnamon-hsr-layout"
     }
   ],
   "opening_hours": null,

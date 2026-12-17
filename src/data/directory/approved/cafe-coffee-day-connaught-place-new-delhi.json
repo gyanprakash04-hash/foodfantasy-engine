@@ -28,6 +28,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Connaught Place",
+      "name": "Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "dhaba-connaught-place"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Connaught Place",
       "name": "Caffè Tonino",
@@ -40,13 +47,6 @@
       "name": "Rajasthali",
       "outlet_type": "restaurant",
       "slug": "rajasthali-connaught-place"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Connaught Place",
-      "name": "Chai 24/7",
-      "outlet_type": "cafe",
-      "slug": "chai-24-7-connaught-place"
     }
   ],
   "opening_hours": "PH open",

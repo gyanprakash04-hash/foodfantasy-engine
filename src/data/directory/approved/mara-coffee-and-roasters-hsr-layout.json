@@ -36,11 +36,11 @@
       "slug": "fish-and-fries-hsr-layout"
     },
     {
-      "distance_km": 0.47,
+      "distance_km": 0.46,
       "locality": "HSR Layout",
-      "name": "The Pizza Bakery",
-      "outlet_type": "restaurant",
-      "slug": "the-pizza-bakery-hsr-layout"
+      "name": "Tim Hortons",
+      "outlet_type": "cafe",
+      "slug": "tim-hortons-hsr-layout"
     }
   ],
   "opening_hours": null,

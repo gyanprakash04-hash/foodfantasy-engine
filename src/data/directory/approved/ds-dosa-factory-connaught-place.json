@@ -1,0 +1,70 @@
+{
+  "address": "N-19, Outer Circle, Connaught Place 110001",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "south-indian",
+    "north-indian",
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9279741263",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.630346,
+  "lng": 77.220809,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "DS Dosa Factory",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Connaught Place",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-connaught-place-new-delhi"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Connaught Place",
+      "name": "Mughlai Junction",
+      "outlet_type": "restaurant",
+      "slug": "mughlai-junction-connaught-place"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Connaught Place",
+      "name": "The Art House Cafe",
+      "outlet_type": "restaurant",
+      "slug": "the-art-house-cafe-connaught-place"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+91 11 4321 5555",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-17T06:20:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "ds-dosa-factory-connaught-place",
+  "source_reference": "https://www.openstreetmap.org/node/9279741263",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-02-16",
+  "website": null
+}

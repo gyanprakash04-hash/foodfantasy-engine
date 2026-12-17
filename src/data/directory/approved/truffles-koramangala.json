@@ -41,11 +41,11 @@
       "slug": "zheng-koramangala"
     },
     {
-      "distance_km": 0.2,
+      "distance_km": 0.13,
       "locality": "Koramangala",
-      "name": "Boss Burger",
-      "outlet_type": "fast_food",
-      "slug": "boss-burger-koramangala"
+      "name": "Hyderabad House",
+      "outlet_type": "restaurant",
+      "slug": "hyderabad-house-koramangala"
     }
   ],
   "opening_hours": null,

@@ -38,11 +38,11 @@
       "slug": "yogi-sthaan-yoga-house-indiranagar"
     },
     {
-      "distance_km": 0.18,
+      "distance_km": 0.16,
       "locality": "Indiranagar",
-      "name": "Spettacolare",
-      "outlet_type": "restaurant",
-      "slug": "spettacolare-indiranagar"
+      "name": "Shree Panjurli Cafe",
+      "outlet_type": "fast_food",
+      "slug": "shree-panjurli-cafe-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -36,11 +36,11 @@
       "slug": "papa-pancho-da-dhaba-bandra-west"
     },
     {
-      "distance_km": 0.13,
+      "distance_km": 0.12,
       "locality": "Bandra West",
-      "name": "Good Flippin' Burgers",
-      "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-bandra-west"
+      "name": "Javaphile",
+      "outlet_type": "cafe",
+      "slug": "javaphile-bandra-west"
     }
   ],
   "opening_hours": null,

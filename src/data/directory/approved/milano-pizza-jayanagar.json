@@ -40,9 +40,9 @@
     {
       "distance_km": 0.15,
       "locality": "Jayanagar",
-      "name": "Satvik Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "satvik-kitchen-jayanagar"
+      "name": "Iris Cafe",
+      "outlet_type": "cafe",
+      "slug": "iris-cafe-jayanagar"
     }
   ],
   "opening_hours": null,

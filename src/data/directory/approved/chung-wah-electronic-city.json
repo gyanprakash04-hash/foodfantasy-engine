@@ -36,11 +36,11 @@
       "slug": "cafe-coffee-day-electronic-city-bengaluru-2"
     },
     {
-      "distance_km": 0.54,
+      "distance_km": 0.53,
       "locality": "Electronic City",
-      "name": "Punjabi restaurant",
-      "outlet_type": "restaurant",
-      "slug": "punjabi-restaurant-electronic-city"
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-electronic-city-bengaluru-3"
     }
   ],
   "opening_hours": null,

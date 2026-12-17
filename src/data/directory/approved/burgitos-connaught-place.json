@@ -32,18 +32,18 @@
       "slug": "jumbo-king-connaught-place-new-delhi"
     },
     {
+      "distance_km": 0.06,
+      "locality": "Connaught Place",
+      "name": "Burger Singh",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-connaught-place"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Connaught Place",
       "name": "Burger King",
       "outlet_type": "fast_food",
       "slug": "burger-king-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Connaught Place",
-      "name": "Diggin",
-      "outlet_type": "restaurant",
-      "slug": "diggin-connaught-place"
     }
   ],
   "opening_hours": null,

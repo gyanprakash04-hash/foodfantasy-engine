@@ -34,16 +34,16 @@
     {
       "distance_km": 0.05,
       "locality": "MG Road",
+      "name": "Basaveshwar Khanavali",
+      "outlet_type": "restaurant",
+      "slug": "basaveshwar-khanavali-mg-road"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "MG Road",
       "name": "Meghana Foods",
       "outlet_type": "restaurant",
       "slug": "meghana-foods-mg-road"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "MG Road",
-      "name": "Downtown Diner",
-      "outlet_type": "restaurant",
-      "slug": "downtown-diner-mg-road"
     }
   ],
   "opening_hours": null,

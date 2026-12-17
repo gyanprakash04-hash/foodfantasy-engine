@@ -1,0 +1,72 @@
+{
+  "address": "33, 12th Cross Road, Indiranagar 560038",
+  "amenities": {
+    "delivery": "no",
+    "diet_vegetarian": "yes",
+    "takeaway": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12157006659",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.982184,
+  "lng": 77.637846,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Muru Muru",
+  "nearby": [
+    {
+      "distance_km": 0.06,
+      "locality": "Indiranagar",
+      "name": "Juice Cafe",
+      "outlet_type": "fast_food",
+      "slug": "juice-cafe-indiranagar"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Indiranagar",
+      "name": "Yogi-sthaan (Yoga House)",
+      "outlet_type": "cafe",
+      "slug": "yogi-sthaan-yoga-house-indiranagar"
+    },
+    {
+      "distance_km": 0.15,
+      "locality": "Indiranagar",
+      "name": "Candice's Gourmet Sandwiches",
+      "outlet_type": "restaurant",
+      "slug": "candices-gourmet-sandwiches-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-17T06:20:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "muru-muru-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/12157006659",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-09-05",
+  "website": null
+}

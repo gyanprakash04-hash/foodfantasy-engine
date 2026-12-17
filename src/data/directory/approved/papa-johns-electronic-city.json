@@ -38,11 +38,11 @@
       "slug": "punjabi-dhaba-electronic-city"
     },
     {
-      "distance_km": 0.81,
+      "distance_km": 0.53,
       "locality": "Electronic City",
-      "name": "Aastha",
-      "outlet_type": "restaurant",
-      "slug": "aastha-electronic-city"
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-electronic-city-bengaluru-3"
     }
   ],
   "opening_hours": null,

@@ -36,11 +36,11 @@
       "slug": "punjab-sweet-house-bandra-west"
     },
     {
-      "distance_km": 0.12,
+      "distance_km": 0.06,
       "locality": "Bandra West",
-      "name": "Good Flippin' Burgers",
-      "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-bandra-west"
+      "name": "Snack Shack",
+      "outlet_type": "restaurant",
+      "slug": "snack-shack-bandra-west"
     }
   ],
   "opening_hours": "Mo 11:30-16:00,19:30-00:00; We-Su 11:30-16:00,19:30-00:00",

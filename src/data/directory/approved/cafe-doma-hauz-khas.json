@@ -31,16 +31,16 @@
     {
       "distance_km": 0.18,
       "locality": "Hauz Khas",
+      "name": "Dear Naga",
+      "outlet_type": "restaurant",
+      "slug": "dear-naga-hauz-khas"
+    },
+    {
+      "distance_km": 0.18,
+      "locality": "Hauz Khas",
       "name": "Dine Estee",
       "outlet_type": "restaurant",
       "slug": "dine-estee-hauz-khas"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Hauz Khas",
-      "name": "Golden China Hut",
-      "outlet_type": "restaurant",
-      "slug": "golden-china-hut-hauz-khas"
     }
   ],
   "opening_hours": "Mo-Su 12:00-22:30",

@@ -33,18 +33,18 @@
       "slug": "dindigul-thalapakkatti-hsr-layout"
     },
     {
+      "distance_km": 0.02,
+      "locality": "HSR Layout",
+      "name": "Popeyes",
+      "outlet_type": "fast_food",
+      "slug": "popeyes-hsr-layout"
+    },
+    {
       "distance_km": 0.03,
       "locality": "HSR Layout",
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-hsr-layout"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "HSR Layout",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-hsr-layout"
     }
   ],
   "opening_hours": null,

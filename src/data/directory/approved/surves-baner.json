@@ -31,18 +31,18 @@
       "slug": "hyderabadi-laziz-baner"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Baner",
+      "name": "Spice It Up",
+      "outlet_type": "restaurant",
+      "slug": "spice-it-up-baner"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Baner",
       "name": "Circle of Crust",
       "outlet_type": "restaurant",
       "slug": "circle-of-crust-baner"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Baner",
-      "name": "Trimurti Wadewale",
-      "outlet_type": "fast_food",
-      "slug": "trimurti-wadewale-baner"
     }
   ],
   "opening_hours": null,

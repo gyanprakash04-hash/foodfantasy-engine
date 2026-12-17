@@ -31,18 +31,18 @@
       "slug": "satvik-kitchen-jayanagar"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Jayanagar",
+      "name": "Iris Cafe",
+      "outlet_type": "cafe",
+      "slug": "iris-cafe-jayanagar"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Jayanagar",
       "name": "Corner House",
       "outlet_type": "fast_food",
       "slug": "corner-house-jayanagar"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Jayanagar",
-      "name": "KAHALE - Filter kaapi bar",
-      "outlet_type": "cafe",
-      "slug": "kahale-filter-kaapi-bar-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 09:00-15:00, 18:00-22:00",

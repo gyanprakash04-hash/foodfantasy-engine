@@ -24,6 +24,13 @@
   "name": "Corner House",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Jayanagar",
+      "name": "Iris Cafe",
+      "outlet_type": "cafe",
+      "slug": "iris-cafe-jayanagar"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Jayanagar",
       "name": "Jayanagar Thindi Mane",
@@ -36,13 +43,6 @@
       "name": "Satvik Kitchen",
       "outlet_type": "restaurant",
       "slug": "satvik-kitchen-jayanagar"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Jayanagar",
-      "name": "Milano Pizza",
-      "outlet_type": "fast_food",
-      "slug": "milano-pizza-jayanagar"
     }
   ],
   "opening_hours": null,

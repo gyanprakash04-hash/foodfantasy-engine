@@ -23,6 +23,13 @@
   "name": "Cafe Andora",
   "nearby": [
     {
+      "distance_km": 0.12,
+      "locality": "Bandra West",
+      "name": "Kha",
+      "outlet_type": "fast_food",
+      "slug": "kha-bandra-west"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Bandra West",
       "name": "MIRARI",
@@ -35,13 +42,6 @@
       "name": "Ray's Cafe & Pizzeria",
       "outlet_type": "restaurant",
       "slug": "rays-cafe-and-pizzeria-bandra-west"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Bandra West",
-      "name": "Sahibaan",
-      "outlet_type": "restaurant",
-      "slug": "sahibaan-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 09:00-21:00",

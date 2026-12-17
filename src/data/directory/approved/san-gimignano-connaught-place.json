@@ -29,18 +29,18 @@
       "slug": "saravana-bhavan-connaught-place-new-delhi"
     },
     {
+      "distance_km": 0.31,
+      "locality": "Connaught Place",
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-connaught-place-new-delhi"
+    },
+    {
       "distance_km": 0.36,
       "locality": "Connaught Place",
       "name": "Punjab Grill",
       "outlet_type": "restaurant",
       "slug": "punjab-grill-connaught-place"
-    },
-    {
-      "distance_km": 0.43,
-      "locality": "Connaught Place",
-      "name": "Pind Balluchi",
-      "outlet_type": "restaurant",
-      "slug": "pind-balluchi-connaught-place-new-delhi"
     }
   ],
   "opening_hours": null,

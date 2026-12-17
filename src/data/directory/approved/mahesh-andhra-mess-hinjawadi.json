@@ -36,11 +36,11 @@
       "slug": "chamunda-purohit-dining-hall-hinjawadi"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.07,
       "locality": "Hinjawadi",
-      "name": "Box8",
-      "outlet_type": "fast_food",
-      "slug": "box8-hinjawadi"
+      "name": "Tamil Nadu Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "tamil-nadu-restaurant-hinjawadi"
     }
   ],
   "opening_hours": null,

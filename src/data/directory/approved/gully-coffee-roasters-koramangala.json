@@ -26,6 +26,13 @@
     {
       "distance_km": 0.06,
       "locality": "Koramangala",
+      "name": "Hyderabad House",
+      "outlet_type": "restaurant",
+      "slug": "hyderabad-house-koramangala"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Koramangala",
       "name": "Truffles",
       "outlet_type": "fast_food",
       "slug": "truffles-koramangala"
@@ -36,13 +43,6 @@
       "name": "Zheng",
       "outlet_type": "restaurant",
       "slug": "zheng-koramangala"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "Koramangala",
-      "name": "Krispy Kreme",
-      "outlet_type": "fast_food",
-      "slug": "krispy-kreme-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

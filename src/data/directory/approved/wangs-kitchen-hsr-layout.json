@@ -1,0 +1,68 @@
+{
+  "address": "27th Main",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-3198578925",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.912461,
+  "lng": 77.651748,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Wang's Kitchen",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "HSR Layout",
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-hsr-layout"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "HSR Layout",
+      "name": "Go Pizza",
+      "outlet_type": "fast_food",
+      "slug": "go-pizza-hsr-layout"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "HSR Layout",
+      "name": "Papa John's",
+      "outlet_type": "fast_food",
+      "slug": "papa-johns-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-17T06:20:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "wangs-kitchen-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/3198578925",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2015-05-22",
+  "website": null
+}

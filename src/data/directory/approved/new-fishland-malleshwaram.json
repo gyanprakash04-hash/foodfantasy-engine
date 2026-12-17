@@ -24,6 +24,13 @@
   "name": "New Fishland",
   "nearby": [
     {
+      "distance_km": 0.47,
+      "locality": "Malleshwaram",
+      "name": "Benji Coffee",
+      "outlet_type": "cafe",
+      "slug": "benji-coffee-malleshwaram"
+    },
+    {
       "distance_km": 0.76,
       "locality": "Malleshwaram",
       "name": "Udupi Sri Krishnarajathadri",
@@ -36,13 +43,6 @@
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-malleshwaram"
-    },
-    {
-      "distance_km": 0.81,
-      "locality": "Malleshwaram",
-      "name": "Papa John's",
-      "outlet_type": "fast_food",
-      "slug": "papa-johns-malleshwaram"
     }
   ],
   "opening_hours": "11:30-23:00",

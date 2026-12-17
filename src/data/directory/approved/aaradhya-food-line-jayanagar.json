@@ -24,6 +24,13 @@
   "name": "Aaradhya Food Line",
   "nearby": [
     {
+      "distance_km": 0.23,
+      "locality": "Jayanagar",
+      "name": "Acharya Cafe",
+      "outlet_type": "restaurant",
+      "slug": "acharya-cafe-jayanagar"
+    },
+    {
       "distance_km": 0.86,
       "locality": "Jayanagar",
       "name": "Navodaya Military Hotel",
@@ -36,13 +43,6 @@
       "name": "Sri Vinayaka Juice",
       "outlet_type": "fast_food",
       "slug": "sri-vinayaka-juice-jayanagar"
-    },
-    {
-      "distance_km": 1.06,
-      "locality": "Jayanagar",
-      "name": "Juice And Chats",
-      "outlet_type": "fast_food",
-      "slug": "juice-and-chats-jayanagar"
     }
   ],
   "opening_hours": null,

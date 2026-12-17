@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "only"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11125567297",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.974012,
+  "lng": 77.645094,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Pishon Pizza",
+  "nearby": [
+    {
+      "distance_km": 0.2,
+      "locality": "Indiranagar",
+      "name": "NH 8",
+      "outlet_type": "restaurant",
+      "slug": "nh-8-indiranagar"
+    },
+    {
+      "distance_km": 0.27,
+      "locality": "Indiranagar",
+      "name": "Ghar Ki Thali",
+      "outlet_type": "restaurant",
+      "slug": "ghar-ki-thali-indiranagar"
+    },
+    {
+      "distance_km": 0.38,
+      "locality": "Indiranagar",
+      "name": "Maiz Mexican Kitchen",
+      "outlet_type": "fast_food",
+      "slug": "maiz-mexican-kitchen-indiranagar"
+    }
+  ],
+  "opening_hours": "Mo-Su,PH 16:00-24:00",
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-17T06:20:57Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "pishon-pizza-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/11125567297",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-11-25",
+  "website": null
+}

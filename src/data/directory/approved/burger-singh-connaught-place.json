@@ -40,11 +40,11 @@
       "slug": "flavours-of-china-connaught-place"
     },
     {
-      "distance_km": 0.05,
+      "distance_km": 0.04,
       "locality": "Connaught Place",
-      "name": "Si Nonna's",
-      "outlet_type": "restaurant",
-      "slug": "si-nonnas-connaught-place"
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-connaught-place"
     }
   ],
   "opening_hours": null,

@@ -26,6 +26,13 @@
   "name": "Beliram Degchiwala",
   "nearby": [
     {
+      "distance_km": 0.2,
+      "locality": "Lajpat Nagar",
+      "name": "Tossin Pizza",
+      "outlet_type": "fast_food",
+      "slug": "tossin-pizza-lajpat-nagar"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Lajpat Nagar",
       "name": "Domino's",
@@ -38,13 +45,6 @@
       "name": "Burger King",
       "outlet_type": "fast_food",
       "slug": "burger-king-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.61,
-      "locality": "Lajpat Nagar",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-lajpat-nagar"
     }
   ],
   "opening_hours": null,

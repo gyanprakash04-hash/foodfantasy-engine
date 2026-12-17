@@ -25,25 +25,25 @@
   "name": "Chai 24/7",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "Connaught Place",
+      "name": "Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "dhaba-connaught-place"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Connaught Place",
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-connaught-place"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Connaught Place",
       "name": "Burger Singh",
       "outlet_type": "fast_food",
       "slug": "burger-singh-connaught-place"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Connaught Place",
-      "name": "Caffè Tonino",
-      "outlet_type": "restaurant",
-      "slug": "caff-tonino-connaught-place"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Connaught Place",
-      "name": "Flavours Of China",
-      "outlet_type": "restaurant",
-      "slug": "flavours-of-china-connaught-place"
     }
   ],
   "opening_hours": null,

@@ -31,18 +31,18 @@
       "slug": "cinnamon-hsr-layout"
     },
     {
-      "distance_km": 0.69,
+      "distance_km": 0.62,
       "locality": "HSR Layout",
-      "name": "Anjappar Chettinad Restaurant",
+      "name": "Taiki",
       "outlet_type": "restaurant",
-      "slug": "anjappar-chettinad-restaurant-hsr-layout"
+      "slug": "taiki-hsr-layout"
     },
     {
-      "distance_km": 0.83,
+      "distance_km": 0.64,
       "locality": "HSR Layout",
-      "name": "Si Nonna's",
-      "outlet_type": "restaurant",
-      "slug": "si-nonnas-hsr-layout"
+      "name": "Pizza Hut Delivery",
+      "outlet_type": "fast_food",
+      "slug": "pizza-hut-delivery-hsr-layout"
     }
   ],
   "opening_hours": null,

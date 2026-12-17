@@ -26,6 +26,13 @@
   "name": "The Art House Cafe",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Connaught Place",
+      "name": "DS Dosa Factory",
+      "outlet_type": "restaurant",
+      "slug": "ds-dosa-factory-connaught-place"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Connaught Place",
       "name": "Mughlai Junction",
@@ -38,13 +45,6 @@
       "name": "Blue Tokai Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "blue-tokai-coffee-roasters-connaught-place"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Connaught Place",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-connaught-place-new-delhi"
     }
   ],
   "opening_hours": "Mo-Su 10:00-01:00",

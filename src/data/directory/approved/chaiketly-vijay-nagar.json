@@ -37,18 +37,18 @@
       "slug": "sunset-bistro-vijay-nagar"
     },
     {
+      "distance_km": 0.26,
+      "locality": "Vijay Nagar",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-vijay-nagar-indore-3"
+    },
+    {
       "distance_km": 0.33,
       "locality": "Vijay Nagar",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-vijay-nagar-indore-2"
-    },
-    {
-      "distance_km": 0.73,
-      "locality": "Vijay Nagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-vijay-nagar-indore"
     }
   ],
   "opening_hours": "Mo-Su 11:00-22:30",

@@ -26,6 +26,13 @@
   "name": "Saravana Bhavan",
   "nearby": [
     {
+      "distance_km": 0.11,
+      "locality": "Connaught Place",
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-connaught-place-new-delhi"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Connaught Place",
       "name": "Punjab Grill",
@@ -38,13 +45,6 @@
       "name": "San Gimignano",
       "outlet_type": "restaurant",
       "slug": "san-gimignano-connaught-place"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Connaught Place",
-      "name": "Pind Balluchi",
-      "outlet_type": "restaurant",
-      "slug": "pind-balluchi-connaught-place-new-delhi"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

@@ -29,18 +29,18 @@
       "slug": "kwality-connaught-place"
     },
     {
+      "distance_km": 0.1,
+      "locality": "Connaught Place",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-connaught-place-new-delhi"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Connaught Place",
       "name": "Indian Coffee House",
       "outlet_type": "restaurant",
       "slug": "indian-coffee-house-connaught-place"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "Connaught Place",
-      "name": "Bheemeshwara",
-      "outlet_type": "restaurant",
-      "slug": "bheemeshwara-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 12:00-23:00",

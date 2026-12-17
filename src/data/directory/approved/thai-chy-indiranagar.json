@@ -29,18 +29,18 @@
       "slug": "good-flippin-burgers-indiranagar"
     },
     {
-      "distance_km": 0.21,
+      "distance_km": 0.18,
       "locality": "Indiranagar",
-      "name": "Spettacolare",
-      "outlet_type": "restaurant",
-      "slug": "spettacolare-indiranagar"
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-indiranagar"
     },
     {
-      "distance_km": 0.22,
+      "distance_km": 0.18,
       "locality": "Indiranagar",
-      "name": "McDonald's",
+      "name": "Shree Panjurli Cafe",
       "outlet_type": "fast_food",
-      "slug": "mcdonalds-indiranagar"
+      "slug": "shree-panjurli-cafe-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -27,6 +27,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Connaught Place",
+      "name": "DS Dosa Factory",
+      "outlet_type": "restaurant",
+      "slug": "ds-dosa-factory-connaught-place"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Connaught Place",
       "name": "McDonald's",
@@ -39,13 +46,6 @@
       "name": "Mughlai Junction",
       "outlet_type": "restaurant",
       "slug": "mughlai-junction-connaught-place"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Connaught Place",
-      "name": "Tirumala",
-      "outlet_type": "restaurant",
-      "slug": "tirumala-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 08:15-01:00",

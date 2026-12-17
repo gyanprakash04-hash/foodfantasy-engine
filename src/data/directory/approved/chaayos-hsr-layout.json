@@ -24,6 +24,13 @@
   "name": "Chaayos",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "HSR Layout",
+      "name": "Wang's Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "wangs-kitchen-hsr-layout"
+    },
+    {
       "distance_km": 0.07,
       "locality": "HSR Layout",
       "name": "Go Pizza",
@@ -36,13 +43,6 @@
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-hsr-layout"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "HSR Layout",
-      "name": "Papa John's",
-      "outlet_type": "fast_food",
-      "slug": "papa-johns-hsr-layout"
     }
   ],
   "opening_hours": null,

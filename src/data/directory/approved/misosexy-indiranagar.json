@@ -25,6 +25,13 @@
   "name": "MisoSexy",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
+      "name": "Wakame",
+      "outlet_type": "restaurant",
+      "slug": "wakame-indiranagar"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Indiranagar",
       "name": "Smash Guys",
@@ -37,13 +44,6 @@
       "name": "Chaayos",
       "outlet_type": "cafe",
       "slug": "chaayos-indiranagar"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Indiranagar",
-      "name": "Los Cavos",
-      "outlet_type": "restaurant",
-      "slug": "los-cavos-indiranagar"
     }
   ],
   "opening_hours": null,

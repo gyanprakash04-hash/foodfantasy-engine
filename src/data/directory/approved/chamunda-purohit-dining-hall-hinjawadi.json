@@ -24,6 +24,13 @@
   "name": "Chamunda Purohit Dining Hall",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Hinjawadi",
+      "name": "Tamil Nadu Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "tamil-nadu-restaurant-hinjawadi"
+    },
+    {
       "distance_km": 0.02,
       "locality": "Hinjawadi",
       "name": "Dilvar Juice Center",
@@ -36,13 +43,6 @@
       "name": "Navnath Sugarcane Juice Bar",
       "outlet_type": "fast_food",
       "slug": "navnath-sugarcane-juice-bar-hinjawadi"
-    },
-    {
-      "distance_km": 0.03,
-      "locality": "Hinjawadi",
-      "name": "Jai Shri Ram Juice and Fruits Center",
-      "outlet_type": "fast_food",
-      "slug": "jai-shri-ram-juice-and-fruits-center-hinjawadi"
     }
   ],
   "opening_hours": null,

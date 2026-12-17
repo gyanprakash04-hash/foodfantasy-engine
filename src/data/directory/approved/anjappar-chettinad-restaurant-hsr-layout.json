@@ -32,18 +32,18 @@
       "slug": "cinnamon-hsr-layout"
     },
     {
-      "distance_km": 0.24,
+      "distance_km": 0.13,
       "locality": "HSR Layout",
-      "name": "Frozen Bottle",
+      "name": "Pizza Hut Delivery",
       "outlet_type": "fast_food",
-      "slug": "frozen-bottle-hsr-layout"
+      "slug": "pizza-hut-delivery-hsr-layout"
     },
     {
-      "distance_km": 0.24,
+      "distance_km": 0.14,
       "locality": "HSR Layout",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-hsr-layout"
+      "name": "Krispy Kreme",
+      "outlet_type": "fast_food",
+      "slug": "krispy-kreme-hsr-layout"
     }
   ],
   "opening_hours": null,

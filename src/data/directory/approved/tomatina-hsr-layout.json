@@ -32,18 +32,18 @@
       "slug": "lou-han-hsr-layout"
     },
     {
+      "distance_km": 0.08,
+      "locality": "HSR Layout",
+      "name": "Napoli",
+      "outlet_type": "restaurant",
+      "slug": "napoli-hsr-layout"
+    },
+    {
       "distance_km": 0.1,
       "locality": "HSR Layout",
       "name": "Light of Italy",
       "outlet_type": "restaurant",
       "slug": "light-of-italy-hsr-layout"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "HSR Layout",
-      "name": "Papa John's",
-      "outlet_type": "fast_food",
-      "slug": "papa-johns-hsr-layout"
     }
   ],
   "opening_hours": "10:36 to 15:36 ,19:00 to 220:45",

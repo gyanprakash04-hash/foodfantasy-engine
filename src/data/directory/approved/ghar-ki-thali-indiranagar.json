@@ -29,18 +29,18 @@
       "slug": "nh-8-indiranagar"
     },
     {
+      "distance_km": 0.27,
+      "locality": "Indiranagar",
+      "name": "Pishon Pizza",
+      "outlet_type": "fast_food",
+      "slug": "pishon-pizza-indiranagar"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Indiranagar",
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-indiranagar-bengaluru"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Indiranagar",
-      "name": "Mai Mai",
-      "outlet_type": "restaurant",
-      "slug": "mai-mai-indiranagar"
     }
   ],
   "opening_hours": null,

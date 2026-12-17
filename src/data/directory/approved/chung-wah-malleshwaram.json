@@ -24,6 +24,13 @@
   "name": "Chung Wah",
   "nearby": [
     {
+      "distance_km": 0.27,
+      "locality": "Malleshwaram",
+      "name": "Sattvam",
+      "outlet_type": "restaurant",
+      "slug": "sattvam-malleshwaram"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Malleshwaram",
       "name": "Blue Tokai Coffee Roasters",
@@ -36,13 +43,6 @@
       "name": "Hotel Ayodhya Upahar",
       "outlet_type": "restaurant",
       "slug": "hotel-ayodhya-upahar-malleshwaram"
-    },
-    {
-      "distance_km": 0.29,
-      "locality": "Malleshwaram",
-      "name": "Dakshin Express",
-      "outlet_type": "restaurant",
-      "slug": "dakshin-express-malleshwaram"
     }
   ],
   "opening_hours": "12:00-23:00",
