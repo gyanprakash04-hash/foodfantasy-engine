@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "wheelchair": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12229924652",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.93678,
+  "lng": 77.624912,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Mitra Cafe",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Koramangala",
+      "name": "Naati oota",
+      "outlet_type": "restaurant",
+      "slug": "naati-oota-koramangala"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Koramangala",
+      "name": "heritage of Bengal",
+      "outlet_type": "restaurant",
+      "slug": "heritage-of-bengal-koramangala"
+    },
+    {
+      "distance_km": 0.23,
+      "locality": "Koramangala",
+      "name": "The Hole In The Wall Cafe",
+      "outlet_type": "cafe",
+      "slug": "the-hole-in-the-wall-cafe-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-18T05:43:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "mitra-cafe-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/12229924652",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-10-06",
+  "website": null
+}

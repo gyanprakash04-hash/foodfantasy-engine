@@ -36,11 +36,11 @@
       "slug": "good-flippin-burgers-bandra-west"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.06,
       "locality": "Bandra West",
-      "name": "Punjab Sweet House",
-      "outlet_type": "fast_food",
-      "slug": "punjab-sweet-house-bandra-west"
+      "name": "Pali Bhavan",
+      "outlet_type": "restaurant",
+      "slug": "pali-bhavan-bandra-west"
     }
   ],
   "opening_hours": null,

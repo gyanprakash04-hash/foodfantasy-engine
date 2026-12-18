@@ -39,11 +39,11 @@
       "slug": "quattro-bistro-malleshwaram"
     },
     {
-      "distance_km": 0.2,
+      "distance_km": 0.09,
       "locality": "Malleshwaram",
-      "name": "Sattvam",
-      "outlet_type": "restaurant",
-      "slug": "sattvam-malleshwaram"
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-malleshwaram-bengaluru"
     }
   ],
   "opening_hours": null,

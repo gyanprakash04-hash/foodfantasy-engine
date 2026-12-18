@@ -32,18 +32,18 @@
       "slug": "the-pizza-bakery-hsr-layout"
     },
     {
+      "distance_km": 0.07,
+      "locality": "HSR Layout",
+      "name": "Paris Panini",
+      "outlet_type": "restaurant",
+      "slug": "paris-panini-hsr-layout"
+    },
+    {
       "distance_km": 0.09,
       "locality": "HSR Layout",
       "name": "Just momo",
       "outlet_type": "restaurant",
       "slug": "just-momo-hsr-layout"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "HSR Layout",
-      "name": "HSR Fresh Cane Juice",
-      "outlet_type": "fast_food",
-      "slug": "hsr-fresh-cane-juice-hsr-layout"
     }
   ],
   "opening_hours": null,

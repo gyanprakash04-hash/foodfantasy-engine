@@ -43,11 +43,11 @@
       "slug": "haldirams-connaught-place"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.08,
       "locality": "Connaught Place",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-connaught-place-new-delhi-2"
+      "name": "The G.T. Road",
+      "outlet_type": "restaurant",
+      "slug": "the-g-t-road-connaught-place"
     }
   ],
   "opening_hours": "10:00-22:30",

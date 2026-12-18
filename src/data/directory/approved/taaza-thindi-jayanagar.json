@@ -33,16 +33,16 @@
     {
       "distance_km": 0.11,
       "locality": "Jayanagar",
+      "name": "Baithack",
+      "outlet_type": "cafe",
+      "slug": "baithack-jayanagar"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Jayanagar",
       "name": "Firefly Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "firefly-coffee-roasters-jayanagar"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Jayanagar",
-      "name": "Toffee & Talk",
-      "outlet_type": "restaurant",
-      "slug": "toffee-and-talk-jayanagar"
     }
   ],
   "opening_hours": "Mo-Fr 07:00-12:00,16:30-21:30;Sa-Su 07:00-12:30,16:30-21:30",

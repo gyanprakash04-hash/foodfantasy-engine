@@ -32,18 +32,18 @@
       "slug": "casinova-koramangala"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.14,
       "locality": "Koramangala",
-      "name": "The Filter Coffee",
+      "name": "Bamey's Gastro Bar",
       "outlet_type": "restaurant",
-      "slug": "the-filter-coffee-koramangala"
+      "slug": "bameys-gastro-bar-koramangala"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.14,
       "locality": "Koramangala",
-      "name": "Tim Tai",
+      "name": "Tuk Tuk Thai",
       "outlet_type": "restaurant",
-      "slug": "tim-tai-koramangala"
+      "slug": "tuk-tuk-thai-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:00-16:00,19:00-23:00",

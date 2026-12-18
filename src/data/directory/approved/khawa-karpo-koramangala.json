@@ -29,18 +29,18 @@
       "slug": "adaa-restaurant-koramangala"
     },
     {
+      "distance_km": 0.02,
+      "locality": "Koramangala",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-koramangala-bengaluru-2"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Koramangala",
       "name": "Frozen Bottle",
       "outlet_type": "fast_food",
       "slug": "frozen-bottle-koramangala"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Koramangala",
-      "name": "California Pizza Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "california-pizza-kitchen-koramangala"
     }
   ],
   "opening_hours": null,

@@ -22,6 +22,13 @@
   "name": "Spettacolare",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
+      "name": "Chowman",
+      "outlet_type": "restaurant",
+      "slug": "chowman-indiranagar"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Indiranagar",
       "name": "Candice's Gourmet Sandwiches",
@@ -34,13 +41,6 @@
       "name": "Chinita",
       "outlet_type": "restaurant",
       "slug": "chinita-indiranagar"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Indiranagar",
-      "name": "Fruit Face",
-      "outlet_type": "cafe",
-      "slug": "fruit-face-indiranagar"
     }
   ],
   "opening_hours": null,

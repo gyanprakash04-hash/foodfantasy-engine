@@ -29,18 +29,18 @@
       "slug": "chaayos-hsr-layout"
     },
     {
+      "distance_km": 0.02,
+      "locality": "HSR Layout",
+      "name": "Onesta",
+      "outlet_type": "restaurant",
+      "slug": "onesta-hsr-layout"
+    },
+    {
       "distance_km": 0.06,
       "locality": "HSR Layout",
       "name": "Go Pizza",
       "outlet_type": "fast_food",
       "slug": "go-pizza-hsr-layout"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "HSR Layout",
-      "name": "Papa John's",
-      "outlet_type": "fast_food",
-      "slug": "papa-johns-hsr-layout"
     }
   ],
   "opening_hours": null,

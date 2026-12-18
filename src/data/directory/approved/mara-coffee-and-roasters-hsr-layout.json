@@ -29,18 +29,18 @@
       "slug": "hsr-juice-point-hsr-layout"
     },
     {
+      "distance_km": 0.34,
+      "locality": "HSR Layout",
+      "name": "Fresh Cane Juice",
+      "outlet_type": "fast_food",
+      "slug": "fresh-cane-juice-hsr-layout"
+    },
+    {
       "distance_km": 0.44,
       "locality": "HSR Layout",
       "name": "Fish & Fries",
       "outlet_type": "restaurant",
       "slug": "fish-and-fries-hsr-layout"
-    },
-    {
-      "distance_km": 0.46,
-      "locality": "HSR Layout",
-      "name": "Tim Hortons",
-      "outlet_type": "cafe",
-      "slug": "tim-hortons-hsr-layout"
     }
   ],
   "opening_hours": null,

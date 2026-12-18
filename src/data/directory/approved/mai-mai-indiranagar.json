@@ -29,18 +29,18 @@
       "slug": "kfc-indiranagar-bengaluru"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Indiranagar",
+      "name": "Boss Burger",
+      "outlet_type": "fast_food",
+      "slug": "boss-burger-indiranagar"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Indiranagar",
       "name": "Empire Juice & Dosa Chicken",
       "outlet_type": "fast_food",
       "slug": "empire-indiranagar"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Indiranagar",
-      "name": "Siri's Camille's Ice Cream Bar",
-      "outlet_type": "cafe",
-      "slug": "siris-camilles-ice-cream-bar-indiranagar"
     }
   ],
   "opening_hours": null,

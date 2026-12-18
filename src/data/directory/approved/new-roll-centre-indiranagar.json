@@ -31,18 +31,18 @@
       "slug": "five-star-chicken-indiranagar"
     },
     {
+      "distance_km": 0.16,
+      "locality": "Indiranagar",
+      "name": "Hokkaido",
+      "outlet_type": "restaurant",
+      "slug": "hokkaido-indiranagar"
+    },
+    {
       "distance_km": 0.22,
       "locality": "Indiranagar",
       "name": "BUNGEO",
       "outlet_type": "cafe",
       "slug": "bungeo-indiranagar"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Indiranagar",
-      "name": "New Life Kerala Mess",
-      "outlet_type": "restaurant",
-      "slug": "new-life-kerala-mess-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-23:00",

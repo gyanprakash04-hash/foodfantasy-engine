@@ -24,25 +24,25 @@
   "name": "Momoz",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "Koramangala",
+      "name": "Popeyes",
+      "outlet_type": "fast_food",
+      "slug": "popeyes-koramangala"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Koramangala",
+      "name": "Chung Wah Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-restaurant-koramangala"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Koramangala",
       "name": "Easy Bites by Empire",
       "outlet_type": "fast_food",
       "slug": "easy-bites-by-empire-koramangala"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Koramangala",
-      "name": "The Chocolate Room",
-      "outlet_type": "cafe",
-      "slug": "the-chocolate-room-koramangala"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Koramangala",
-      "name": "California Pizza Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "california-pizza-kitchen-koramangala"
     }
   ],
   "opening_hours": "12 Noon to 3:30 PM, 7 PM to 11 PM",

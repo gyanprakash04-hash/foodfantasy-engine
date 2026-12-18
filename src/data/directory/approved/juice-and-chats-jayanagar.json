@@ -24,25 +24,25 @@
   "name": "Juice And Chats",
   "nearby": [
     {
-      "distance_km": 0.45,
+      "distance_km": 0.28,
       "locality": "Jayanagar",
-      "name": "Cool Joint",
-      "outlet_type": "fast_food",
-      "slug": "cool-joint-jayanagar"
+      "name": "Food Spring",
+      "outlet_type": "restaurant",
+      "slug": "food-spring-jayanagar"
     },
     {
-      "distance_km": 0.48,
+      "distance_km": 0.29,
       "locality": "Jayanagar",
-      "name": "Lassi Park",
-      "outlet_type": "cafe",
-      "slug": "lassi-park-jayanagar"
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-jayanagar"
     },
     {
-      "distance_km": 0.56,
+      "distance_km": 0.4,
       "locality": "Jayanagar",
-      "name": "Krispy Kreme",
-      "outlet_type": "fast_food",
-      "slug": "krispy-kreme-jayanagar"
+      "name": "Gelato Italiano",
+      "outlet_type": "restaurant",
+      "slug": "gelato-italiano-jayanagar"
     }
   ],
   "opening_hours": null,

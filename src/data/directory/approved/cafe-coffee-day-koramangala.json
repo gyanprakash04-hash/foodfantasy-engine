@@ -1,0 +1,70 @@
+{
+  "address": "80 Feet Road",
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-668990999",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.9357,
+  "lng": 77.614579,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Cafe Coffee Day",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "Koramangala",
+      "name": "The Chocolate Room",
+      "outlet_type": "cafe",
+      "slug": "the-chocolate-room-koramangala"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Koramangala",
+      "name": "Boss Burger",
+      "outlet_type": "fast_food",
+      "slug": "boss-burger-koramangala"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Koramangala",
+      "name": "Krispy Kreme",
+      "outlet_type": "fast_food",
+      "slug": "krispy-kreme-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-18T05:43:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "cafe-coffee-day-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/668990999",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-04-12",
+  "website": null
+}

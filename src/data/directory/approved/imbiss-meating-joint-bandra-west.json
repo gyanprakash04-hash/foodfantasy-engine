@@ -32,16 +32,16 @@
     {
       "distance_km": 0.09,
       "locality": "Bandra West",
+      "name": "Jimme's Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "jimmes-kitchen-bandra-west"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Bandra West",
       "name": "Meraki",
       "outlet_type": "restaurant",
       "slug": "meraki-bandra-west"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Bandra West",
-      "name": "Shawarma House",
-      "outlet_type": "fast_food",
-      "slug": "shawarma-house-bandra-west"
     }
   ],
   "opening_hours": "Tu-Su 11:30-15:00,18:00-23:00",

@@ -41,11 +41,11 @@
       "slug": "andhra-canteen-connaught-place"
     },
     {
-      "distance_km": 0.13,
+      "distance_km": 0.11,
       "locality": "Connaught Place",
-      "name": "Kalsang",
+      "name": "The G.T. Road",
       "outlet_type": "restaurant",
-      "slug": "kalsang-connaught-place"
+      "slug": "the-g-t-road-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 09:00-24:00",

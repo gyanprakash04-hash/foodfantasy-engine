@@ -32,18 +32,18 @@
       "slug": "onesta-koramangala"
     },
     {
+      "distance_km": 0.15,
+      "locality": "Koramangala",
+      "name": "Nasi and Mee",
+      "outlet_type": "restaurant",
+      "slug": "nasi-and-mee-koramangala"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Koramangala",
       "name": "Alt Pizza",
       "outlet_type": "restaurant",
       "slug": "alt-pizza-koramangala"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Koramangala",
-      "name": "Pasta Street",
-      "outlet_type": "restaurant",
-      "slug": "pasta-street-koramangala"
     }
   ],
   "opening_hours": null,

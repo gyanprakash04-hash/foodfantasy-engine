@@ -29,18 +29,18 @@
       "slug": "good-flippin-burgers-indiranagar"
     },
     {
-      "distance_km": 0.18,
+      "distance_km": 0.13,
       "locality": "Indiranagar",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-indiranagar"
+      "name": "Chowman",
+      "outlet_type": "restaurant",
+      "slug": "chowman-indiranagar"
     },
     {
-      "distance_km": 0.18,
+      "distance_km": 0.17,
       "locality": "Indiranagar",
-      "name": "Shree Panjurli Cafe",
-      "outlet_type": "fast_food",
-      "slug": "shree-panjurli-cafe-indiranagar"
+      "name": "Koshe Kosha",
+      "outlet_type": "restaurant",
+      "slug": "koshe-kosha-indiranagar"
     }
   ],
   "opening_hours": null,

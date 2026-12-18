@@ -24,6 +24,13 @@
   "name": "Good Flippin' Burgers",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Bandra West",
+      "name": "Pali Bhavan",
+      "outlet_type": "restaurant",
+      "slug": "pali-bhavan-bandra-west"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Bandra West",
       "name": "Papa Pancho Da Dhaba",
@@ -36,13 +43,6 @@
       "name": "Javaphile",
       "outlet_type": "cafe",
       "slug": "javaphile-bandra-west"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Bandra West",
-      "name": "Punjab Sweet House",
-      "outlet_type": "fast_food",
-      "slug": "punjab-sweet-house-bandra-west"
     }
   ],
   "opening_hours": null,

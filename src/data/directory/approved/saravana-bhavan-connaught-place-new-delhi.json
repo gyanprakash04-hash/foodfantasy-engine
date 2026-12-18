@@ -26,6 +26,13 @@
   "name": "Saravana Bhavan",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Connaught Place",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-connaught-place-new-delhi-3"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Connaught Place",
       "name": "Haldiram's",
@@ -38,13 +45,6 @@
       "name": "Punjab Grill",
       "outlet_type": "restaurant",
       "slug": "punjab-grill-connaught-place"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Connaught Place",
-      "name": "San Gimignano",
-      "outlet_type": "restaurant",
-      "slug": "san-gimignano-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

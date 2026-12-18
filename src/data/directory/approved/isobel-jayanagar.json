@@ -34,16 +34,16 @@
     {
       "distance_km": 0.08,
       "locality": "Jayanagar",
-      "name": "Quattro Ristorante",
-      "outlet_type": "restaurant",
-      "slug": "quattro-ristorante-jayanagar"
+      "name": "Karnataka Bhel House",
+      "outlet_type": "fast_food",
+      "slug": "karnataka-bhel-house-jayanagar"
     },
     {
       "distance_km": 0.08,
       "locality": "Jayanagar",
-      "name": "SpiceKlub - Jayanagar",
+      "name": "Quattro Ristorante",
       "outlet_type": "restaurant",
-      "slug": "spiceklub-jayanagar-jayanagar"
+      "slug": "quattro-ristorante-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 08:00-01:00",

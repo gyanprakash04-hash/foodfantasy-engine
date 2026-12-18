@@ -24,6 +24,13 @@
   "name": "Indira Canteen",
   "nearby": [
     {
+      "distance_km": 0.46,
+      "locality": "HSR Layout",
+      "name": "Tribes Coffee",
+      "outlet_type": "cafe",
+      "slug": "tribes-coffee-hsr-layout"
+    },
+    {
       "distance_km": 0.64,
       "locality": "HSR Layout",
       "name": "Mara Coffee & Roasters",
@@ -36,13 +43,6 @@
       "name": "Coffee Makers",
       "outlet_type": "cafe",
       "slug": "coffee-makers-hsr-layout"
-    },
-    {
-      "distance_km": 0.74,
-      "locality": "HSR Layout",
-      "name": "Mast Marathi",
-      "outlet_type": "restaurant",
-      "slug": "mast-marathi-hsr-layout"
     }
   ],
   "opening_hours": null,

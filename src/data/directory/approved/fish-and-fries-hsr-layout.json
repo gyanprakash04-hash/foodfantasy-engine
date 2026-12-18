@@ -40,11 +40,11 @@
       "slug": "starbucks-hsr-layout"
     },
     {
-      "distance_km": 0.43,
+      "distance_km": 0.42,
       "locality": "HSR Layout",
-      "name": "Chaayos",
-      "outlet_type": "cafe",
-      "slug": "chaayos-hsr-layout"
+      "name": "Fresh Cane Juice",
+      "outlet_type": "fast_food",
+      "slug": "fresh-cane-juice-hsr-layout"
     }
   ],
   "opening_hours": "12:00-22:35",

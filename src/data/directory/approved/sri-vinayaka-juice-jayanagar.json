@@ -31,18 +31,18 @@
       "slug": "eating-love-jayanagar"
     },
     {
+      "distance_km": 0.39,
+      "locality": "Jayanagar",
+      "name": "Karma Kaapi – Caffeine Studio",
+      "outlet_type": "cafe",
+      "slug": "karma-kaapi-caffeine-studio-jayanagar"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Jayanagar",
       "name": "Garden By Su",
       "outlet_type": "restaurant",
       "slug": "garden-by-su-jayanagar"
-    },
-    {
-      "distance_km": 0.46,
-      "locality": "Jayanagar",
-      "name": "Milano Pizza",
-      "outlet_type": "fast_food",
-      "slug": "milano-pizza-jayanagar"
     }
   ],
   "opening_hours": null,

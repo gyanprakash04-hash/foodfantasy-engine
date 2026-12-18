@@ -26,6 +26,13 @@
     {
       "distance_km": 0.01,
       "locality": "HSR Layout",
+      "name": "Onesta",
+      "outlet_type": "restaurant",
+      "slug": "onesta-hsr-layout"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "HSR Layout",
       "name": "Wang's Kitchen",
       "outlet_type": "restaurant",
       "slug": "wangs-kitchen-hsr-layout"
@@ -36,13 +43,6 @@
       "name": "Go Pizza",
       "outlet_type": "fast_food",
       "slug": "go-pizza-hsr-layout"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "HSR Layout",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-hsr-layout"
     }
   ],
   "opening_hours": null,

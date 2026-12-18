@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "sandwiches"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1604968797",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.924613,
+  "lng": 77.585001,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Subway",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Jayanagar",
+      "name": "KAHALE - Filter kaapi bar",
+      "outlet_type": "cafe",
+      "slug": "kahale-filter-kaapi-bar-jayanagar"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Jayanagar",
+      "name": "Beijing Bites",
+      "outlet_type": "restaurant",
+      "slug": "beijing-bites-jayanagar"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Jayanagar",
+      "name": "Satvik Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "satvik-kitchen-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-18T05:43:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "subway-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/1604968797",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-04-28",
+  "website": "https://www.subway.com/"
+}

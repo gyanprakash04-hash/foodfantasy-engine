@@ -34,18 +34,18 @@
       "slug": "pizza-hut-delivery-hsr-layout"
     },
     {
+      "distance_km": 0.06,
+      "locality": "HSR Layout",
+      "name": "Kottayam",
+      "outlet_type": "restaurant",
+      "slug": "kottayam-hsr-layout"
+    },
+    {
       "distance_km": 0.14,
       "locality": "HSR Layout",
       "name": "Anjappar Chettinad Restaurant",
       "outlet_type": "restaurant",
       "slug": "anjappar-chettinad-restaurant-hsr-layout"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "HSR Layout",
-      "name": "Krispy Kreme",
-      "outlet_type": "fast_food",
-      "slug": "krispy-kreme-hsr-layout"
     }
   ],
   "opening_hours": null,

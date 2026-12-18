@@ -24,6 +24,13 @@
   "name": "Fruit Face",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "Chetty's Coffee",
+      "outlet_type": "fast_food",
+      "slug": "chettys-coffee-indiranagar"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Indiranagar",
       "name": "Sharief Bhai",
@@ -36,13 +43,6 @@
       "name": "Candice's Gourmet Sandwiches",
       "outlet_type": "restaurant",
       "slug": "candices-gourmet-sandwiches-indiranagar"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Indiranagar",
-      "name": "Chinita",
-      "outlet_type": "restaurant",
-      "slug": "chinita-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 10:00-23:00",

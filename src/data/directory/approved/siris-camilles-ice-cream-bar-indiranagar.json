@@ -29,18 +29,18 @@
       "slug": "empire-indiranagar"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Indiranagar",
+      "name": "Boss Burger",
+      "outlet_type": "fast_food",
+      "slug": "boss-burger-indiranagar"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Indiranagar",
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-indiranagar-bengaluru"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Indiranagar",
-      "name": "Huvu Cafe",
-      "outlet_type": "cafe",
-      "slug": "huvu-cafe-indiranagar"
     }
   ],
   "opening_hours": null,

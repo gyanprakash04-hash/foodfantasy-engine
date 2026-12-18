@@ -25,25 +25,25 @@
   "name": "Roma Italian Deli",
   "nearby": [
     {
-      "distance_km": 0.11,
+      "distance_km": 0.03,
       "locality": "Koramangala",
-      "name": "Original Burger Co.",
-      "outlet_type": "fast_food",
-      "slug": "original-burger-co-koramangala"
+      "name": "Bamey's Gastro Bar",
+      "outlet_type": "restaurant",
+      "slug": "bameys-gastro-bar-koramangala"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.03,
       "locality": "Koramangala",
-      "name": "Nagarjuna",
+      "name": "Golmal Paratha",
       "outlet_type": "restaurant",
-      "slug": "nagarjuna-koramangala"
+      "slug": "golmal-paratha-koramangala"
     },
     {
-      "distance_km": 0.29,
+      "distance_km": 0.04,
       "locality": "Koramangala",
-      "name": "Casinova",
+      "name": "Mama mia",
       "outlet_type": "restaurant",
-      "slug": "casinova-koramangala"
+      "slug": "mama-mia-koramangala"
     }
   ],
   "opening_hours": null,

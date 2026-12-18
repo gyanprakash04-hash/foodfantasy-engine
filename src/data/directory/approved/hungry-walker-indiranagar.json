@@ -22,6 +22,13 @@
   "name": "Hungry Walker",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Indiranagar",
+      "name": "Chai Patti Teafe",
+      "outlet_type": "cafe",
+      "slug": "chai-patti-teafe-indiranagar"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Indiranagar",
       "name": "Los Cavos",
@@ -29,18 +36,11 @@
       "slug": "los-cavos-indiranagar"
     },
     {
-      "distance_km": 0.09,
+      "distance_km": 0.06,
       "locality": "Indiranagar",
-      "name": "Chaayos",
-      "outlet_type": "cafe",
-      "slug": "chaayos-indiranagar"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Indiranagar",
-      "name": "Kebapci",
+      "name": "1311 Restaurant",
       "outlet_type": "restaurant",
-      "slug": "kebapci-indiranagar"
+      "slug": "1311-restaurant-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 10:00-23:00",

@@ -31,18 +31,18 @@
       "slug": "burger-king-indiranagar"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
+      "name": "Koshe Kosha",
+      "outlet_type": "restaurant",
+      "slug": "koshe-kosha-indiranagar"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Indiranagar",
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-indiranagar"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Indiranagar",
-      "name": "KFC",
-      "outlet_type": "fast_food",
-      "slug": "kfc-indiranagar"
     }
   ],
   "opening_hours": null,

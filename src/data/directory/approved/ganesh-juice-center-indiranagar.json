@@ -27,6 +27,13 @@
   "name": "Ganesh Juice Center",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Indiranagar",
+      "name": "Dal Rotti Sabji",
+      "outlet_type": "restaurant",
+      "slug": "dal-rotti-sabji-indiranagar"
+    },
+    {
       "distance_km": 0.35,
       "locality": "Indiranagar",
       "name": "Beanlore Coffee Roasters",
@@ -39,13 +46,6 @@
       "name": "Onestà",
       "outlet_type": "restaurant",
       "slug": "onest-indiranagar"
-    },
-    {
-      "distance_km": 0.43,
-      "locality": "Indiranagar",
-      "name": "Wanley Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "wanley-restaurant-indiranagar"
     }
   ],
   "opening_hours": null,

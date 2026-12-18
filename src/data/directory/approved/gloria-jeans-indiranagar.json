@@ -1,0 +1,70 @@
+{
+  "address": "100 Feet Road(S K Karim Khan Road)",
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1474258844",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.976128,
+  "lng": 77.641214,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Gloria Jean's",
+  "nearby": [
+    {
+      "distance_km": 0.07,
+      "locality": "Indiranagar",
+      "name": "Anjappar Chettinad Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "anjappar-chettinad-restaurant-indiranagar"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Indiranagar",
+      "name": "99 Dosa",
+      "outlet_type": "fast_food",
+      "slug": "99-dosa-indiranagar"
+    },
+    {
+      "distance_km": 0.24,
+      "locality": "Indiranagar",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-18T05:43:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "gloria-jeans-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/1474258844",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-06-13",
+  "website": null
+}

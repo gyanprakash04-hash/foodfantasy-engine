@@ -31,6 +31,13 @@
   "name": "Quattro Bistro",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Malleshwaram",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-malleshwaram-bengaluru"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Malleshwaram",
       "name": "Blue Tokai Coffee Roasters",
@@ -43,13 +50,6 @@
       "name": "Dakshin Express",
       "outlet_type": "restaurant",
       "slug": "dakshin-express-malleshwaram"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "Malleshwaram",
-      "name": "Sattvam",
-      "outlet_type": "restaurant",
-      "slug": "sattvam-malleshwaram"
     }
   ],
   "opening_hours": "Mo-Su 11:00-00:30",

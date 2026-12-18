@@ -31,16 +31,16 @@
     {
       "distance_km": 0.01,
       "locality": "Hinjawadi",
+      "name": "Apna Indore",
+      "outlet_type": "fast_food",
+      "slug": "apna-indore-hinjawadi"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Hinjawadi",
       "name": "Tamil Nadu Restaurant",
       "outlet_type": "restaurant",
       "slug": "tamil-nadu-restaurant-hinjawadi"
-    },
-    {
-      "distance_km": 0.02,
-      "locality": "Hinjawadi",
-      "name": "Chamunda Purohit Dining Hall",
-      "outlet_type": "restaurant",
-      "slug": "chamunda-purohit-dining-hall-hinjawadi"
     }
   ],
   "opening_hours": null,

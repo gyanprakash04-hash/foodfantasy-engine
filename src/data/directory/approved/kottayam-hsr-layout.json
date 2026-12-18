@@ -1,0 +1,68 @@
+{
+  "address": "23, 14th main 560102",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1468908290",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.914355,
+  "lng": 77.63832,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Kottayam",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "HSR Layout",
+      "name": "Pizza Hut Delivery",
+      "outlet_type": "fast_food",
+      "slug": "pizza-hut-delivery-hsr-layout"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "HSR Layout",
+      "name": "Taiki",
+      "outlet_type": "restaurant",
+      "slug": "taiki-hsr-layout"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "HSR Layout",
+      "name": "Krispy Kreme",
+      "outlet_type": "fast_food",
+      "slug": "krispy-kreme-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-18T05:43:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "kottayam-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/1468908290",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-03-02",
+  "website": null
+}

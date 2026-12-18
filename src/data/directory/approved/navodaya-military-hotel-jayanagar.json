@@ -40,11 +40,11 @@
       "slug": "aaradhya-food-line-jayanagar"
     },
     {
-      "distance_km": 1.41,
+      "distance_km": 0.95,
       "locality": "Jayanagar",
-      "name": "Juice And Chats",
-      "outlet_type": "fast_food",
-      "slug": "juice-and-chats-jayanagar"
+      "name": "Venezia",
+      "outlet_type": "restaurant",
+      "slug": "venezia-jayanagar"
     }
   ],
   "opening_hours": null,

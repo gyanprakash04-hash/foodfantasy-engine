@@ -32,18 +32,18 @@
       "slug": "thai-chy-indiranagar"
     },
     {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
+      "name": "Chowman",
+      "outlet_type": "restaurant",
+      "slug": "chowman-indiranagar"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Indiranagar",
       "name": "Spettacolare",
       "outlet_type": "restaurant",
       "slug": "spettacolare-indiranagar"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "Indiranagar",
-      "name": "Shree Panjurli Cafe",
-      "outlet_type": "fast_food",
-      "slug": "shree-panjurli-cafe-indiranagar"
     }
   ],
   "opening_hours": null,

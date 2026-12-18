@@ -22,6 +22,13 @@
   "name": "Ferrara",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Dishkeyaun",
+      "outlet_type": "restaurant",
+      "slug": "dishkeyaun-mg-road"
+    },
+    {
       "distance_km": 0.02,
       "locality": "MG Road",
       "name": "Klava",
@@ -34,13 +41,6 @@
       "name": "Krok Burgers",
       "outlet_type": "restaurant",
       "slug": "krok-burgers-mg-road"
-    },
-    {
-      "distance_km": 0.03,
-      "locality": "MG Road",
-      "name": "Ebisu",
-      "outlet_type": "restaurant",
-      "slug": "ebisu-mg-road"
     }
   ],
   "opening_hours": "12:30-02:00",

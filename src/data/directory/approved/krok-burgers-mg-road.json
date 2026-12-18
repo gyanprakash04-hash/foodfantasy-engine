@@ -24,6 +24,13 @@
     {
       "distance_km": 0.01,
       "locality": "MG Road",
+      "name": "Dishkeyaun",
+      "outlet_type": "restaurant",
+      "slug": "dishkeyaun-mg-road"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "MG Road",
       "name": "Ebisu",
       "outlet_type": "restaurant",
       "slug": "ebisu-mg-road"
@@ -34,13 +41,6 @@
       "name": "Klava",
       "outlet_type": "cafe",
       "slug": "klava-mg-road"
-    },
-    {
-      "distance_km": 0.01,
-      "locality": "MG Road",
-      "name": "Kuuraku",
-      "outlet_type": "restaurant",
-      "slug": "kuuraku-mg-road"
     }
   ],
   "opening_hours": "12:30-01:00",

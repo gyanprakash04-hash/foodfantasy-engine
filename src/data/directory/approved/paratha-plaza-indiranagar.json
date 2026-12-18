@@ -31,18 +31,18 @@
       "slug": "kund-indiranagar"
     },
     {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "ilumi",
+      "outlet_type": "restaurant",
+      "slug": "ilumi-indiranagar"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Indiranagar",
       "name": "Si Nonna's",
       "outlet_type": "restaurant",
       "slug": "si-nonnas-indiranagar"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Indiranagar",
-      "name": "Truffles",
-      "outlet_type": "fast_food",
-      "slug": "truffles-indiranagar"
     }
   ],
   "opening_hours": null,

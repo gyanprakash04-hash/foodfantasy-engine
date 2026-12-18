@@ -22,6 +22,13 @@
   "name": "Circle of Crust",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Baner",
+      "name": "Kaveri Veg Maharashtrian Thali",
+      "outlet_type": "restaurant",
+      "slug": "kaveri-veg-maharashtrian-thali-baner"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Baner",
       "name": "Spice It Up",
@@ -34,13 +41,6 @@
       "name": "Trimurti Wadewale",
       "outlet_type": "fast_food",
       "slug": "trimurti-wadewale-baner"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Baner",
-      "name": "Hyderabadi Laziz",
-      "outlet_type": "restaurant",
-      "slug": "hyderabadi-laziz-baner"
     }
   ],
   "opening_hours": null,

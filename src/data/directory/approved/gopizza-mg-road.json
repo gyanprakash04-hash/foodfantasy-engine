@@ -25,6 +25,13 @@
   "name": "Gopizza",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "MG Road",
+      "name": "Araku",
+      "outlet_type": "cafe",
+      "slug": "araku-mg-road"
+    },
+    {
       "distance_km": 0.3,
       "locality": "MG Road",
       "name": "Basaveshwar Khanavali",
@@ -37,13 +44,6 @@
       "name": "Meghana Foods",
       "outlet_type": "restaurant",
       "slug": "meghana-foods-mg-road"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "MG Road",
-      "name": "Downtown Diner",
-      "outlet_type": "restaurant",
-      "slug": "downtown-diner-mg-road"
     }
   ],
   "opening_hours": null,

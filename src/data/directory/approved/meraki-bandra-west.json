@@ -22,6 +22,13 @@
   "name": "Meraki",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Bandra West",
+      "name": "Jimme's Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "jimmes-kitchen-bandra-west"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Bandra West",
       "name": "Perfect Juice Centre & Snacks",
@@ -34,13 +41,6 @@
       "name": "Imbiss Meating Joint",
       "outlet_type": "restaurant",
       "slug": "imbiss-meating-joint-bandra-west"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Bandra West",
-      "name": "Shawarma House",
-      "outlet_type": "fast_food",
-      "slug": "shawarma-house-bandra-west"
     }
   ],
   "opening_hours": null,

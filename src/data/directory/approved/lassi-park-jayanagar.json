@@ -29,18 +29,18 @@
       "slug": "java-city-jayanagar-jayanagar"
     },
     {
+      "distance_km": 0.25,
+      "locality": "Jayanagar",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-jayanagar"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Jayanagar",
       "name": "Juicy Bites",
       "outlet_type": "fast_food",
       "slug": "juicy-bites-jayanagar"
-    },
-    {
-      "distance_km": 0.48,
-      "locality": "Jayanagar",
-      "name": "Juice And Chats",
-      "outlet_type": "fast_food",
-      "slug": "juice-and-chats-jayanagar"
     }
   ],
   "opening_hours": null,

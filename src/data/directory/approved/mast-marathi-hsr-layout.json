@@ -35,18 +35,18 @@
       "slug": "brik-oven-hsr-layout"
     },
     {
+      "distance_km": 0.29,
+      "locality": "HSR Layout",
+      "name": "Tribes Coffee",
+      "outlet_type": "cafe",
+      "slug": "tribes-coffee-hsr-layout"
+    },
+    {
       "distance_km": 0.31,
       "locality": "HSR Layout",
       "name": "California Burrito",
       "outlet_type": "restaurant",
       "slug": "california-burrito-hsr-layout-bengaluru"
-    },
-    {
-      "distance_km": 0.32,
-      "locality": "HSR Layout",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-hsr-layout"
     }
   ],
   "opening_hours": "08:30-22:30",

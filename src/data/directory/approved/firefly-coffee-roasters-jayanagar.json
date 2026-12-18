@@ -24,6 +24,13 @@
   "name": "Firefly Coffee Roasters",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Jayanagar",
+      "name": "Baithack",
+      "outlet_type": "cafe",
+      "slug": "baithack-jayanagar"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Jayanagar",
       "name": "Eshanya",
@@ -36,13 +43,6 @@
       "name": "Taaza Thindi",
       "outlet_type": "fast_food",
       "slug": "taaza-thindi-jayanagar"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Jayanagar",
-      "name": "Toffee & Talk",
-      "outlet_type": "restaurant",
-      "slug": "toffee-and-talk-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 09:00-21:00",

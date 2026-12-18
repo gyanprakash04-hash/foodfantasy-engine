@@ -29,18 +29,18 @@
       "slug": "champaran-handiwale-koramangala"
     },
     {
+      "distance_km": 0.23,
+      "locality": "Koramangala",
+      "name": "Mitra Cafe",
+      "outlet_type": "restaurant",
+      "slug": "mitra-cafe-koramangala"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Koramangala",
       "name": "Naati oota",
       "outlet_type": "restaurant",
       "slug": "naati-oota-koramangala"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Koramangala",
-      "name": "Fast Coffee",
-      "outlet_type": "cafe",
-      "slug": "fast-coffee-koramangala"
     }
   ],
   "opening_hours": "Tu-Su 08:00-21:00",

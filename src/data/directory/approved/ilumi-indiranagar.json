@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "asian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12633608555",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.980278,
+  "lng": 77.640471,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "ilumi",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "Kund",
+      "outlet_type": "restaurant",
+      "slug": "kund-indiranagar"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "Paratha Plaza",
+      "outlet_type": "restaurant",
+      "slug": "paratha-plaza-indiranagar"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Indiranagar",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-18T05:43:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "ilumi-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/12633608555",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-03-03",
+  "website": null
+}

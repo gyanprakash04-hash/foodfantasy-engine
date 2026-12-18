@@ -31,16 +31,16 @@
     {
       "distance_km": 0.03,
       "locality": "Indiranagar",
-      "name": "Chinita",
-      "outlet_type": "restaurant",
-      "slug": "chinita-indiranagar"
+      "name": "Chetty's Coffee",
+      "outlet_type": "fast_food",
+      "slug": "chettys-coffee-indiranagar"
     },
     {
       "distance_km": 0.03,
       "locality": "Indiranagar",
-      "name": "Fruit Face",
-      "outlet_type": "cafe",
-      "slug": "fruit-face-indiranagar"
+      "name": "Chinita",
+      "outlet_type": "restaurant",
+      "slug": "chinita-indiranagar"
     }
   ],
   "opening_hours": null,

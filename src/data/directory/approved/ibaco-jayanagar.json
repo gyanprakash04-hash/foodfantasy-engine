@@ -29,18 +29,18 @@
       "slug": "krispy-kreme-jayanagar"
     },
     {
+      "distance_km": 0.12,
+      "locality": "Jayanagar",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-jayanagar"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Jayanagar",
       "name": "Beijing Bites",
       "outlet_type": "restaurant",
       "slug": "beijing-bites-jayanagar"
-    },
-    {
-      "distance_km": 0.26,
-      "locality": "Jayanagar",
-      "name": "Katte Kulture",
-      "outlet_type": "cafe",
-      "slug": "katte-kulture-jayanagar"
     }
   ],
   "opening_hours": null,

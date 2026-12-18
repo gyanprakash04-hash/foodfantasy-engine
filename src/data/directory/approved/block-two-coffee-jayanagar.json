@@ -25,6 +25,13 @@
   "name": "block two coffee",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "Jayanagar",
+      "name": "Karnataka Bhel House",
+      "outlet_type": "fast_food",
+      "slug": "karnataka-bhel-house-jayanagar"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Jayanagar",
       "name": "Isobel",
@@ -37,13 +44,6 @@
       "name": "Bengaluru Cafe",
       "outlet_type": "fast_food",
       "slug": "bengaluru-cafe-jayanagar"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Jayanagar",
-      "name": "Quattro Ristorante",
-      "outlet_type": "restaurant",
-      "slug": "quattro-ristorante-jayanagar"
     }
   ],
   "opening_hours": "08:00-23:00",

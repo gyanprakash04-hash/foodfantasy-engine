@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "desserts"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1474082863",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.927847,
+  "lng": 77.578207,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Gelato Italiano",
+  "nearby": [
+    {
+      "distance_km": 0.13,
+      "locality": "Jayanagar",
+      "name": "Venezia",
+      "outlet_type": "restaurant",
+      "slug": "venezia-jayanagar"
+    },
+    {
+      "distance_km": 0.4,
+      "locality": "Jayanagar",
+      "name": "Juice And Chats",
+      "outlet_type": "fast_food",
+      "slug": "juice-and-chats-jayanagar"
+    },
+    {
+      "distance_km": 0.46,
+      "locality": "Jayanagar",
+      "name": "Food Spring",
+      "outlet_type": "restaurant",
+      "slug": "food-spring-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-18T05:43:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "gelato-italiano-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/1474082863",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2021-03-19",
+  "website": null
+}

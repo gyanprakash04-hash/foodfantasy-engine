@@ -38,11 +38,11 @@
       "slug": "punjabi-dhaba-electronic-city"
     },
     {
-      "distance_km": 0.52,
+      "distance_km": 0.25,
       "locality": "Electronic City",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-electronic-city-bengaluru-3"
+      "name": "Andhra Mess",
+      "outlet_type": "restaurant",
+      "slug": "andhra-mess-electronic-city"
     }
   ],
   "opening_hours": null,

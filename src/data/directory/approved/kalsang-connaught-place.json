@@ -36,18 +36,18 @@
       "slug": "andhra-canteen-connaught-place"
     },
     {
+      "distance_km": 0.06,
+      "locality": "Connaught Place",
+      "name": "The G.T. Road",
+      "outlet_type": "restaurant",
+      "slug": "the-g-t-road-connaught-place"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Connaught Place",
       "name": "Haldiram's",
       "outlet_type": "fast_food",
       "slug": "haldirams-connaught-place"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Connaught Place",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-connaught-place-new-delhi-2"
     }
   ],
   "opening_hours": null,

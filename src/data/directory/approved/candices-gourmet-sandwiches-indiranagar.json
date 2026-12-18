@@ -43,9 +43,9 @@
     {
       "distance_km": 0.05,
       "locality": "Indiranagar",
-      "name": "Fruit Face",
-      "outlet_type": "cafe",
-      "slug": "fruit-face-indiranagar"
+      "name": "Chetty's Coffee",
+      "outlet_type": "fast_food",
+      "slug": "chettys-coffee-indiranagar"
     }
   ],
   "opening_hours": "12:00-23:00",

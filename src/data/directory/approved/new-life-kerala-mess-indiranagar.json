@@ -32,18 +32,18 @@
       "slug": "chakum-chukum-indiranagar"
     },
     {
+      "distance_km": 0.14,
+      "locality": "Indiranagar",
+      "name": "Hokkaido",
+      "outlet_type": "restaurant",
+      "slug": "hokkaido-indiranagar"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Indiranagar",
       "name": "Smash Guys",
       "outlet_type": "restaurant",
       "slug": "smash-guys-indiranagar"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Indiranagar",
-      "name": "New Roll Centre",
-      "outlet_type": "fast_food",
-      "slug": "new-roll-centre-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 09:00-23:00",

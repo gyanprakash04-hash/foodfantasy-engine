@@ -24,6 +24,13 @@
   "name": "Hello Dada",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Connaught Place",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-connaught-place"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Connaught Place",
       "name": "Diggin",
@@ -36,13 +43,6 @@
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-connaught-place"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Connaught Place",
-      "name": "Keventer's Milkshake",
-      "outlet_type": "fast_food",
-      "slug": "keventers-milkshake-connaught-place"
     }
   ],
   "opening_hours": null,

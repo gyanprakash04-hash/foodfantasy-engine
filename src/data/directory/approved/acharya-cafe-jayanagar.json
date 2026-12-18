@@ -32,18 +32,18 @@
       "slug": "aaradhya-food-line-jayanagar"
     },
     {
-      "distance_km": 0.71,
+      "distance_km": 0.41,
       "locality": "Jayanagar",
-      "name": "Navodaya Military Hotel",
+      "name": "Venezia",
       "outlet_type": "restaurant",
-      "slug": "navodaya-military-hotel-jayanagar"
+      "slug": "venezia-jayanagar"
     },
     {
-      "distance_km": 0.93,
+      "distance_km": 0.54,
       "locality": "Jayanagar",
-      "name": "Juice And Chats",
-      "outlet_type": "fast_food",
-      "slug": "juice-and-chats-jayanagar"
+      "name": "Gelato Italiano",
+      "outlet_type": "restaurant",
+      "slug": "gelato-italiano-jayanagar"
     }
   ],
   "opening_hours": "07:00-23:00",

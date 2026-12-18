@@ -23,6 +23,13 @@
   "name": "The Tower Of Pizza",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Koramangala",
+      "name": "Tuk Tuk Thai",
+      "outlet_type": "restaurant",
+      "slug": "tuk-tuk-thai-koramangala"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Koramangala",
       "name": "The Filter Coffee",
@@ -35,13 +42,6 @@
       "name": "Tim Tai",
       "outlet_type": "restaurant",
       "slug": "tim-tai-koramangala"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Koramangala",
-      "name": "Casinova",
-      "outlet_type": "restaurant",
-      "slug": "casinova-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:30-03:30",

@@ -22,6 +22,13 @@
   "name": "KAHALE - Filter kaapi bar",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Jayanagar",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-jayanagar"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Jayanagar",
       "name": "Beijing Bites",
@@ -34,13 +41,6 @@
       "name": "Satvik Kitchen",
       "outlet_type": "restaurant",
       "slug": "satvik-kitchen-jayanagar"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Jayanagar",
-      "name": "Jayanagar Thindi Mane",
-      "outlet_type": "restaurant",
-      "slug": "jayanagar-thindi-mane-jayanagar"
     }
   ],
   "opening_hours": "6 AM - 11 PM",

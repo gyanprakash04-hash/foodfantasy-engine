@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10051816949",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.979064,
+  "lng": 77.636639,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Chowman",
+  "nearby": [
+    {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
+      "name": "Good Flippin' Burgers",
+      "outlet_type": "fast_food",
+      "slug": "good-flippin-burgers-indiranagar"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
+      "name": "Spettacolare",
+      "outlet_type": "restaurant",
+      "slug": "spettacolare-indiranagar"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Indiranagar",
+      "name": "Thai Chy",
+      "outlet_type": "restaurant",
+      "slug": "thai-chy-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-18T05:43:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "chowman-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/10051816949",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-10-31",
+  "website": null
+}

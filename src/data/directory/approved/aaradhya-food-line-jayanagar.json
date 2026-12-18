@@ -31,18 +31,18 @@
       "slug": "acharya-cafe-jayanagar"
     },
     {
-      "distance_km": 0.86,
+      "distance_km": 0.57,
       "locality": "Jayanagar",
-      "name": "Navodaya Military Hotel",
+      "name": "Venezia",
       "outlet_type": "restaurant",
-      "slug": "navodaya-military-hotel-jayanagar"
+      "slug": "venezia-jayanagar"
     },
     {
-      "distance_km": 0.92,
+      "distance_km": 0.69,
       "locality": "Jayanagar",
-      "name": "Sri Vinayaka Juice",
-      "outlet_type": "fast_food",
-      "slug": "sri-vinayaka-juice-jayanagar"
+      "name": "Gelato Italiano",
+      "outlet_type": "restaurant",
+      "slug": "gelato-italiano-jayanagar"
     }
   ],
   "opening_hours": null,

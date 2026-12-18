@@ -29,18 +29,18 @@
       "slug": "good-flippin-burgers-bandra-west"
     },
     {
+      "distance_km": 0.13,
+      "locality": "Bandra West",
+      "name": "Pali Bhavan",
+      "outlet_type": "restaurant",
+      "slug": "pali-bhavan-bandra-west"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Bandra West",
       "name": "Papa Pancho Da Dhaba",
       "outlet_type": "restaurant",
       "slug": "papa-pancho-da-dhaba-bandra-west"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Bandra West",
-      "name": "Sandwizzaa",
-      "outlet_type": "fast_food",
-      "slug": "sandwizzaa-bandra-west"
     }
   ],
   "opening_hours": null,

@@ -29,18 +29,18 @@
       "slug": "naati-oota-koramangala"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Koramangala",
+      "name": "Mitra Cafe",
+      "outlet_type": "restaurant",
+      "slug": "mitra-cafe-koramangala"
+    },
+    {
       "distance_km": 0.22,
       "locality": "Koramangala",
       "name": "Ferrara",
       "outlet_type": "restaurant",
       "slug": "ferrara-koramangala"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Koramangala",
-      "name": "Kebapci",
-      "outlet_type": "restaurant",
-      "slug": "kebapci-koramangala"
     }
   ],
   "opening_hours": null,

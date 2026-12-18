@@ -28,6 +28,13 @@
     {
       "distance_km": 0.01,
       "locality": "MG Road",
+      "name": "Dishkeyaun",
+      "outlet_type": "restaurant",
+      "slug": "dishkeyaun-mg-road"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "MG Road",
       "name": "Ebisu",
       "outlet_type": "restaurant",
       "slug": "ebisu-mg-road"
@@ -38,13 +45,6 @@
       "name": "Klava",
       "outlet_type": "cafe",
       "slug": "klava-mg-road"
-    },
-    {
-      "distance_km": 0.01,
-      "locality": "MG Road",
-      "name": "Krok Burgers",
-      "outlet_type": "restaurant",
-      "slug": "krok-burgers-mg-road"
     }
   ],
   "opening_hours": "12:00-14:30; 18:00-22:30",

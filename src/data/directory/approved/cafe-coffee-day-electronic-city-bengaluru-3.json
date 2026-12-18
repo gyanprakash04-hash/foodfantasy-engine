@@ -24,6 +24,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.28,
+      "locality": "Electronic City",
+      "name": "Andhra Mess",
+      "outlet_type": "restaurant",
+      "slug": "andhra-mess-electronic-city"
+    },
+    {
       "distance_km": 0.29,
       "locality": "Electronic City",
       "name": "Punjabi Dhaba",
@@ -36,13 +43,6 @@
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-electronic-city"
-    },
-    {
-      "distance_km": 0.53,
-      "locality": "Electronic City",
-      "name": "Chung Wah",
-      "outlet_type": "restaurant",
-      "slug": "chung-wah-electronic-city"
     }
   ],
   "opening_hours": null,

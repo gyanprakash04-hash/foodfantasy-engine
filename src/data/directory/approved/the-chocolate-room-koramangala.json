@@ -38,18 +38,18 @@
       "slug": "si-nonnas-koramangala"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.08,
       "locality": "Koramangala",
-      "name": "Momoz",
-      "outlet_type": "restaurant",
-      "slug": "momoz-koramangala"
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-koramangala"
     },
     {
-      "distance_km": 0.17,
+      "distance_km": 0.09,
       "locality": "Koramangala",
-      "name": "Boss Burger",
+      "name": "Popeyes",
       "outlet_type": "fast_food",
-      "slug": "boss-burger-koramangala"
+      "slug": "popeyes-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

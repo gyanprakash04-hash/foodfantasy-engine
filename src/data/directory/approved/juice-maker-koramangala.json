@@ -29,18 +29,18 @@
       "slug": "cafe-zubaan-koramangala"
     },
     {
+      "distance_km": 0.4,
+      "locality": "Koramangala",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-koramangala-bengaluru"
+    },
+    {
       "distance_km": 0.45,
       "locality": "Koramangala",
       "name": "Dave & Buster's",
       "outlet_type": "restaurant",
       "slug": "dave-and-busters-koramangala"
-    },
-    {
-      "distance_km": 0.45,
-      "locality": "Koramangala",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-koramangala"
     }
   ],
   "opening_hours": "08:00-23:00",

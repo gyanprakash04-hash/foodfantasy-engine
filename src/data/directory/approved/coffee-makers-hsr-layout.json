@@ -25,6 +25,13 @@
   "name": "Coffee Makers",
   "nearby": [
     {
+      "distance_km": 0.21,
+      "locality": "HSR Layout",
+      "name": "Fresh Cane Juice",
+      "outlet_type": "fast_food",
+      "slug": "fresh-cane-juice-hsr-layout"
+    },
+    {
       "distance_km": 0.49,
       "locality": "HSR Layout",
       "name": "Mara Coffee & Roasters",
@@ -37,13 +44,6 @@
       "name": "HSR Juice Point",
       "outlet_type": "fast_food",
       "slug": "hsr-juice-point-hsr-layout"
-    },
-    {
-      "distance_km": 0.62,
-      "locality": "HSR Layout",
-      "name": "Fish & Fries",
-      "outlet_type": "restaurant",
-      "slug": "fish-and-fries-hsr-layout"
     }
   ],
   "opening_hours": null,

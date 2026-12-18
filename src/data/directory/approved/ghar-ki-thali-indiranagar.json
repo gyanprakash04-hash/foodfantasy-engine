@@ -29,18 +29,18 @@
       "slug": "nh-8-indiranagar"
     },
     {
-      "distance_km": 0.27,
+      "distance_km": 0.23,
       "locality": "Indiranagar",
-      "name": "Pishon Pizza",
+      "name": "Indira Canteen",
       "outlet_type": "fast_food",
-      "slug": "pishon-pizza-indiranagar"
+      "slug": "indira-canteen-indiranagar"
     },
     {
-      "distance_km": 0.28,
+      "distance_km": 0.27,
       "locality": "Indiranagar",
-      "name": "KFC",
+      "name": "Boss Burger",
       "outlet_type": "fast_food",
-      "slug": "kfc-indiranagar-bengaluru"
+      "slug": "boss-burger-indiranagar"
     }
   ],
   "opening_hours": null,
