@@ -24,6 +24,13 @@
   "name": "New Fishland",
   "nearby": [
     {
+      "distance_km": 0.28,
+      "locality": "Malleshwaram",
+      "name": "By2Coffee",
+      "outlet_type": "fast_food",
+      "slug": "by2coffee-malleshwaram"
+    },
+    {
       "distance_km": 0.47,
       "locality": "Malleshwaram",
       "name": "Benji Coffee",
@@ -36,13 +43,6 @@
       "name": "Maiyas",
       "outlet_type": "restaurant",
       "slug": "maiyas-malleshwaram"
-    },
-    {
-      "distance_km": 0.76,
-      "locality": "Malleshwaram",
-      "name": "Udupi Sri Krishnarajathadri",
-      "outlet_type": "restaurant",
-      "slug": "udupi-sri-krishnarajathadri-malleshwaram"
     }
   ],
   "opening_hours": "11:30-23:00",

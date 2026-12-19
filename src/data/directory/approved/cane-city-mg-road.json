@@ -36,11 +36,11 @@
       "slug": "komaama-mg-road"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.09,
       "locality": "MG Road",
-      "name": "Snacks Corner",
+      "name": "Fresh & Live",
       "outlet_type": "fast_food",
-      "slug": "snacks-corner-mg-road"
+      "slug": "fresh-and-live-mg-road"
     }
   ],
   "opening_hours": null,

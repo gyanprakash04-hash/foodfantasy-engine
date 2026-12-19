@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-14436761717",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.063517,
+  "lng": 72.834919,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Bastian Amma Kai",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Bandra West",
+      "name": "Doner Shack",
+      "outlet_type": "fast_food",
+      "slug": "doner-shack-bandra-west"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Bandra West",
+      "name": "Bombay Coffee House",
+      "outlet_type": "cafe",
+      "slug": "bombay-coffee-house-bandra-west"
+    },
+    {
+      "distance_km": 0.16,
+      "locality": "Bandra West",
+      "name": "1441 Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "1441-restaurant-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-19T05:34:44Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "bastian-amma-kai-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/14436761717",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-12-01",
+  "website": null
+}

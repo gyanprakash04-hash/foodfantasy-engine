@@ -24,25 +24,25 @@
   "name": "Kuttanad Restaurant",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Koramangala",
+      "name": "China Bowl restaurant",
+      "outlet_type": "restaurant",
+      "slug": "china-bowl-restaurant-koramangala"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Koramangala",
+      "name": "Fiero Pizza",
+      "outlet_type": "restaurant",
+      "slug": "fiero-pizza-koramangala"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Koramangala",
       "name": "Willy Vanilli",
       "outlet_type": "restaurant",
       "slug": "willy-vanilli-koramangala"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Koramangala",
-      "name": "Chung wah",
-      "outlet_type": "restaurant",
-      "slug": "chung-wah-koramangala"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Koramangala",
-      "name": "Nandhana Grand",
-      "outlet_type": "restaurant",
-      "slug": "nandhana-grand-koramangala"
     }
   ],
   "opening_hours": null,

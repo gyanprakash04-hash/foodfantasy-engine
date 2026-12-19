@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9892036254",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.959604,
+  "lng": 77.747881,
+  "locality": "Whitefield",
+  "locality_slug": "whitefield",
+  "must_try_dishes": [],
+  "name": "Gloria Jean's",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Whitefield",
+      "name": "Beijing Bites",
+      "outlet_type": "fast_food",
+      "slug": "beijing-bites-whitefield"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Whitefield",
+      "name": "Mitti Cafe",
+      "outlet_type": "cafe",
+      "slug": "mitti-cafe-whitefield"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Whitefield",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-whitefield"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-19T05:34:44Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "gloria-jeans-whitefield",
+  "source_reference": "https://www.openstreetmap.org/node/9892036254",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-08-26",
+  "website": null
+}

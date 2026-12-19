@@ -24,6 +24,13 @@
     {
       "distance_km": 0.02,
       "locality": "Bandra West",
+      "name": "Bastian Amma Kai",
+      "outlet_type": "restaurant",
+      "slug": "bastian-amma-kai-bandra-west"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Bandra West",
       "name": "Bombay Coffee House",
       "outlet_type": "cafe",
       "slug": "bombay-coffee-house-bandra-west"
@@ -34,13 +41,6 @@
       "name": "1441 Restaurant",
       "outlet_type": "restaurant",
       "slug": "1441-restaurant-bandra-west"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Bandra West",
-      "name": "GOH JIA TING",
-      "outlet_type": "restaurant",
-      "slug": "goh-jia-ting-bandra-west"
     }
   ],
   "opening_hours": null,

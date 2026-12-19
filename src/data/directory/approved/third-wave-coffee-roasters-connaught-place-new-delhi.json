@@ -36,18 +36,18 @@
       "slug": "burger-king-connaught-place-new-delhi-2"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Connaught Place",
+      "name": "United Coffee House",
+      "outlet_type": "restaurant",
+      "slug": "united-coffee-house-connaught-place"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Connaught Place",
       "name": "The G.T. Road",
       "outlet_type": "restaurant",
       "slug": "the-g-t-road-connaught-place"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Connaught Place",
-      "name": "Andhra Canteen",
-      "outlet_type": "restaurant",
-      "slug": "andhra-canteen-connaught-place"
     }
   ],
   "opening_hours": null,

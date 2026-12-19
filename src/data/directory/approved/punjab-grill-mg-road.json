@@ -32,18 +32,18 @@
       "slug": "foo-mg-road"
     },
     {
-      "distance_km": 0.03,
+      "distance_km": 0.01,
       "locality": "MG Road",
-      "name": "Ebisu",
+      "name": "Nando's",
       "outlet_type": "restaurant",
-      "slug": "ebisu-mg-road"
+      "slug": "nandos-mg-road"
     },
     {
-      "distance_km": 0.03,
+      "distance_km": 0.01,
       "locality": "MG Road",
-      "name": "Homiga",
+      "name": "Pinocchio",
       "outlet_type": "restaurant",
-      "slug": "homiga-mg-road"
+      "slug": "pinocchio-mg-road"
     }
   ],
   "opening_hours": null,

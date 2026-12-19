@@ -22,6 +22,13 @@
   "name": "Homiga",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "MG Road",
+      "name": "Pinocchio",
+      "outlet_type": "restaurant",
+      "slug": "pinocchio-mg-road"
+    },
+    {
       "distance_km": 0.03,
       "locality": "MG Road",
       "name": "Foo",
@@ -34,13 +41,6 @@
       "name": "Punjab Grill",
       "outlet_type": "restaurant",
       "slug": "punjab-grill-mg-road"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "MG Road",
-      "name": "Ebisu",
-      "outlet_type": "restaurant",
-      "slug": "ebisu-mg-road"
     }
   ],
   "opening_hours": "Mo-Fr 12:00-16:00,18:00-00:00; Sa-Su 12:00-24:00",

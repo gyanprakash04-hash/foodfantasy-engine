@@ -25,6 +25,13 @@
   "name": "Saravana Bhavan",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-connaught-place"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Connaught Place",
       "name": "Naivedyam",
@@ -37,13 +44,6 @@
       "name": "Bheemeshwara",
       "outlet_type": "restaurant",
       "slug": "bheemeshwara-connaught-place"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Connaught Place",
-      "name": "Hello Dada",
-      "outlet_type": "restaurant",
-      "slug": "hello-dada-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

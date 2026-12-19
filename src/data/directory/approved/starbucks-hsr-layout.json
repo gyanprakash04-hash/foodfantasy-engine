@@ -28,6 +28,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "HSR Layout",
+      "name": "Goli Vada Pav",
+      "outlet_type": "fast_food",
+      "slug": "goli-vada-pav-hsr-layout"
+    },
+    {
       "distance_km": 0.09,
       "locality": "HSR Layout",
       "name": "Chaayos",
@@ -40,13 +47,6 @@
       "name": "Onesta",
       "outlet_type": "restaurant",
       "slug": "onesta-hsr-layout"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "HSR Layout",
-      "name": "Wang's Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "wangs-kitchen-hsr-layout"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegetarian": "only"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11212197325",
+  "is_claimed": false,
+  "is_pure_veg": true,
+  "lat": 12.998396,
+  "lng": 77.569534,
+  "locality": "Malleshwaram",
+  "locality_slug": "malleshwaram",
+  "must_try_dishes": [],
+  "name": "By2Coffee",
+  "nearby": [
+    {
+      "distance_km": 0.28,
+      "locality": "Malleshwaram",
+      "name": "New Fishland",
+      "outlet_type": "restaurant",
+      "slug": "new-fishland-malleshwaram"
+    },
+    {
+      "distance_km": 0.29,
+      "locality": "Malleshwaram",
+      "name": "Benji Coffee",
+      "outlet_type": "cafe",
+      "slug": "benji-coffee-malleshwaram"
+    },
+    {
+      "distance_km": 0.42,
+      "locality": "Malleshwaram",
+      "name": "Maiyas",
+      "outlet_type": "restaurant",
+      "slug": "maiyas-malleshwaram"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-19T05:34:44Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "by2coffee-malleshwaram",
+  "source_reference": "https://www.openstreetmap.org/node/11212197325",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-08-04",
+  "website": null
+}

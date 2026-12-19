@@ -22,6 +22,13 @@
   "name": "Pizza Hut",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Jayanagar",
+      "name": "Nandini",
+      "outlet_type": "restaurant",
+      "slug": "nandini-jayanagar"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Jayanagar",
       "name": "Lassi Park",
@@ -34,13 +41,6 @@
       "name": "Juice And Chats",
       "outlet_type": "fast_food",
       "slug": "juice-and-chats-jayanagar"
-    },
-    {
-      "distance_km": 0.39,
-      "locality": "Jayanagar",
-      "name": "Cool Joint",
-      "outlet_type": "fast_food",
-      "slug": "cool-joint-jayanagar"
     }
   ],
   "opening_hours": null,

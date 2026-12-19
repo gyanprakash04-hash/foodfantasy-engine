@@ -23,6 +23,13 @@
   "name": "Black Box",
   "nearby": [
     {
+      "distance_km": 0.65,
+      "locality": "Nungambakkam",
+      "name": "Kappa Chakka Kandhari",
+      "outlet_type": "restaurant",
+      "slug": "kappa-chakka-kandhari-nungambakkam"
+    },
+    {
       "distance_km": 0.7,
       "locality": "Nungambakkam",
       "name": "Blah Bistro",
@@ -35,13 +42,6 @@
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-nungambakkam"
-    },
-    {
-      "distance_km": 1.62,
-      "locality": "T. Nagar",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-t-nagar"
     }
   ],
   "opening_hours": null,

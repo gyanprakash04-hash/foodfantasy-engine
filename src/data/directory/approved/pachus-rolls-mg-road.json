@@ -41,9 +41,9 @@
     {
       "distance_km": 0.08,
       "locality": "MG Road",
-      "name": "Paris Panini",
-      "outlet_type": "restaurant",
-      "slug": "paris-panini-mg-road"
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-mg-road"
     }
   ],
   "opening_hours": null,

@@ -40,11 +40,11 @@
       "slug": "cafe-coffee-day-whitefield-bengaluru"
     },
     {
-      "distance_km": 0.3,
+      "distance_km": 0.27,
       "locality": "Whitefield",
-      "name": "Beijing Bites",
-      "outlet_type": "fast_food",
-      "slug": "beijing-bites-whitefield"
+      "name": "Cream n Desserts",
+      "outlet_type": "cafe",
+      "slug": "cream-n-desserts-whitefield"
     }
   ],
   "opening_hours": "Mo-Su 12:00-15:00,19:00-23:00",

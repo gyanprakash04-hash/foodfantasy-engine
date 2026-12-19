@@ -29,18 +29,18 @@
       "slug": "grove-pizzeria-baner"
     },
     {
+      "distance_km": 0.23,
+      "locality": "Baner",
+      "name": "Indian Darbaar Pure Veg",
+      "outlet_type": "restaurant",
+      "slug": "indian-darbaar-pure-veg-baner"
+    },
+    {
       "distance_km": 0.69,
       "locality": "Baner",
       "name": "The Sandwich Bar",
       "outlet_type": "fast_food",
       "slug": "the-sandwich-bar-baner"
-    },
-    {
-      "distance_km": 0.71,
-      "locality": "Baner",
-      "name": "Do Say Idlicious",
-      "outlet_type": "restaurant",
-      "slug": "do-say-idlicious-baner"
     }
   ],
   "opening_hours": null,

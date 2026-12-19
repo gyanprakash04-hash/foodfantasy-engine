@@ -1,0 +1,68 @@
+{
+  "address": "Forum Value Mall",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "desserts"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1147232624",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.959914,
+  "lng": 77.748448,
+  "locality": "Whitefield",
+  "locality_slug": "whitefield",
+  "must_try_dishes": [],
+  "name": "Cream n Desserts",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Whitefield",
+      "name": "GoPizza",
+      "outlet_type": "fast_food",
+      "slug": "gopizza-whitefield"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Whitefield",
+      "name": "Mitti Cafe",
+      "outlet_type": "cafe",
+      "slug": "mitti-cafe-whitefield"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Whitefield",
+      "name": "Gloria Jean's",
+      "outlet_type": "cafe",
+      "slug": "gloria-jeans-whitefield"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-19T05:34:44Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "cream-n-desserts-whitefield",
+  "source_reference": "https://www.openstreetmap.org/node/1147232624",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2017-09-24",
+  "website": null
+}

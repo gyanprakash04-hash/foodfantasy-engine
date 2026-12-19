@@ -39,11 +39,11 @@
       "slug": "wangs-kitchen-hsr-layout"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.06,
       "locality": "HSR Layout",
-      "name": "Go Pizza",
+      "name": "Goli Vada Pav",
       "outlet_type": "fast_food",
-      "slug": "go-pizza-hsr-layout"
+      "slug": "goli-vada-pav-hsr-layout"
     }
   ],
   "opening_hours": null,

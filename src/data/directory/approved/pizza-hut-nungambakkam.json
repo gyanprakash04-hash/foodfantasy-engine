@@ -29,18 +29,18 @@
       "slug": "blah-bistro-nungambakkam"
     },
     {
+      "distance_km": 0.53,
+      "locality": "Nungambakkam",
+      "name": "Kappa Chakka Kandhari",
+      "outlet_type": "restaurant",
+      "slug": "kappa-chakka-kandhari-nungambakkam"
+    },
+    {
       "distance_km": 0.7,
       "locality": "Nungambakkam",
       "name": "Black Box",
       "outlet_type": "fast_food",
       "slug": "black-box-nungambakkam"
-    },
-    {
-      "distance_km": 2.17,
-      "locality": "T. Nagar",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-t-nagar"
     }
   ],
   "opening_hours": null,

@@ -33,18 +33,18 @@
       "slug": "blue-tokai-coffee-roasters-connaught-place"
     },
     {
+      "distance_km": 0.12,
+      "locality": "Connaught Place",
+      "name": "United Coffee House",
+      "outlet_type": "restaurant",
+      "slug": "united-coffee-house-connaught-place"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Connaught Place",
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Connaught Place",
-      "name": "The Art House Cafe",
-      "outlet_type": "restaurant",
-      "slug": "the-art-house-cafe-connaught-place"
     }
   ],
   "opening_hours": "08:00-23:00",

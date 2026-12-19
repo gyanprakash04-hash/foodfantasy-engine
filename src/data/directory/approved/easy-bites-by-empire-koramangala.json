@@ -25,6 +25,13 @@
   "name": "Easy Bites by Empire",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Koramangala",
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-koramangala"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Koramangala",
       "name": "California Pizza Kitchen",
@@ -37,13 +44,6 @@
       "name": "Frozen Bottle",
       "outlet_type": "fast_food",
       "slug": "frozen-bottle-koramangala"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Koramangala",
-      "name": "Chung Wah Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "chung-wah-restaurant-koramangala"
     }
   ],
   "opening_hours": null,

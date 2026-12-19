@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-347168988",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.054838,
+  "lng": 72.825897,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Wonton House",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "Bandra West",
+      "name": "House of Mandarin",
+      "outlet_type": "restaurant",
+      "slug": "house-of-mandarin-bandra-west"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Bandra West",
+      "name": "Ayaz's The Kebab Palace",
+      "outlet_type": "fast_food",
+      "slug": "ayazs-the-kebab-palace-bandra-west"
+    },
+    {
+      "distance_km": 0.25,
+      "locality": "Bandra West",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-bandra-west-mumbai"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-19T05:34:44Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "wonton-house-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/347168988",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-08-11",
+  "website": null
+}

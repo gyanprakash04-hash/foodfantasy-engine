@@ -32,18 +32,18 @@
       "slug": "gloria-jeans-indiranagar"
     },
     {
+      "distance_km": 0.12,
+      "locality": "Indiranagar",
+      "name": "Nashville Fried Chicken",
+      "outlet_type": "fast_food",
+      "slug": "nashville-fried-chicken-indiranagar"
+    },
+    {
       "distance_km": 0.24,
       "locality": "Indiranagar",
       "name": "99 Dosa",
       "outlet_type": "fast_food",
       "slug": "99-dosa-indiranagar"
-    },
-    {
-      "distance_km": 0.31,
-      "locality": "Indiranagar",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-indiranagar"
     }
   ],
   "opening_hours": null,

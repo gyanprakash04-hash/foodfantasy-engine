@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11770650943",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.937578,
+  "lng": 77.619171,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Fiero Pizza",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "Koramangala",
+      "name": "Kuttanad Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "kuttanad-restaurant-koramangala"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Koramangala",
+      "name": "China Bowl restaurant",
+      "outlet_type": "restaurant",
+      "slug": "china-bowl-restaurant-koramangala"
+    },
+    {
+      "distance_km": 0.15,
+      "locality": "Koramangala",
+      "name": "Willy Vanilli",
+      "outlet_type": "restaurant",
+      "slug": "willy-vanilli-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-19T05:34:44Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "fiero-pizza-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/11770650943",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-03-29",
+  "website": null
+}

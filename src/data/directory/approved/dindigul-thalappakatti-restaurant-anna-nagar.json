@@ -1,0 +1,64 @@
+{
+  "address": "AJ-213, 4th Avenue,Shanthi Colony,Anna Nagar,Chennai - 600040,Tamil Nadu India",
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Chennai",
+  "city_slug": "chennai",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4948882565",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 13.08231,
+  "lng": 80.209595,
+  "locality": "Anna Nagar",
+  "locality_slug": "anna-nagar",
+  "must_try_dishes": [],
+  "name": "Dindigul Thalappakatti Restaurant",
+  "nearby": [
+    {
+      "distance_km": 0.42,
+      "locality": "Anna Nagar",
+      "name": "KimLing",
+      "outlet_type": "restaurant",
+      "slug": "kimling-anna-nagar"
+    },
+    {
+      "distance_km": 1.33,
+      "locality": "Anna Nagar",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-anna-nagar"
+    }
+  ],
+  "opening_hours": "Mo-Su 11:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": "+914443581491",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-19T05:34:44Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "dindigul-thalappakatti-restaurant-anna-nagar",
+  "source_reference": "https://www.openstreetmap.org/node/4948882565",
+  "state": "Tamil Nadu",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-07-28",
+  "website": "https://thalappakatti.com/"
+}

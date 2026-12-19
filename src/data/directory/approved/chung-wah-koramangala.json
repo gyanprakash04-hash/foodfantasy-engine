@@ -29,18 +29,18 @@
       "slug": "willy-vanilli-koramangala"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Koramangala",
+      "name": "China Bowl restaurant",
+      "outlet_type": "restaurant",
+      "slug": "china-bowl-restaurant-koramangala"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Koramangala",
       "name": "Nandhana Grand",
       "outlet_type": "restaurant",
       "slug": "nandhana-grand-koramangala"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Koramangala",
-      "name": "China Pearl",
-      "outlet_type": "restaurant",
-      "slug": "china-pearl-koramangala"
     }
   ],
   "opening_hours": null,

@@ -32,18 +32,18 @@
       "slug": "cafe-coffee-day-t-nagar"
     },
     {
+      "distance_km": 0.46,
+      "locality": "T. Nagar",
+      "name": "That Mallu Joint",
+      "outlet_type": "restaurant",
+      "slug": "that-mallu-joint-t-nagar"
+    },
+    {
       "distance_km": 0.65,
       "locality": "T. Nagar",
       "name": "Geetha Cafe",
       "outlet_type": "fast_food",
       "slug": "geetha-cafe-t-nagar"
-    },
-    {
-      "distance_km": 0.69,
-      "locality": "T. Nagar",
-      "name": "Chintamani Softy and Juice Parlour",
-      "outlet_type": "fast_food",
-      "slug": "chintamani-softy-and-juice-parlour-t-nagar"
     }
   ],
   "opening_hours": null,

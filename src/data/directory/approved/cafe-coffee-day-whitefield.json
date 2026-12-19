@@ -39,11 +39,11 @@
       "slug": "street-chai-whitefield"
     },
     {
-      "distance_km": 1.04,
+      "distance_km": 0.93,
       "locality": "Whitefield",
-      "name": "Bangalore Mandarin",
-      "outlet_type": "restaurant",
-      "slug": "bangalore-mandarin-whitefield"
+      "name": "Bhangarpet Snacks Point",
+      "outlet_type": "fast_food",
+      "slug": "bhangarpet-snacks-point-whitefield"
     }
   ],
   "opening_hours": null,

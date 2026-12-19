@@ -43,11 +43,11 @@
       "slug": "the-g-t-road-connaught-place"
     },
     {
-      "distance_km": 0.07,
+      "distance_km": 0.06,
       "locality": "Connaught Place",
-      "name": "Haldiram's",
-      "outlet_type": "fast_food",
-      "slug": "haldirams-connaught-place"
+      "name": "The Imperial Spice",
+      "outlet_type": "restaurant",
+      "slug": "the-imperial-spice-connaught-place"
     }
   ],
   "opening_hours": null,

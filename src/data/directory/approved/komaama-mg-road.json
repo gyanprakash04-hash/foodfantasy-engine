@@ -36,11 +36,11 @@
       "slug": "cane-city-mg-road"
     },
     {
-      "distance_km": 0.07,
+      "distance_km": 0.06,
       "locality": "MG Road",
-      "name": "Snacks Corner",
+      "name": "Fresh & Live",
       "outlet_type": "fast_food",
-      "slug": "snacks-corner-mg-road"
+      "slug": "fresh-and-live-mg-road"
     }
   ],
   "opening_hours": null,

@@ -24,6 +24,13 @@
   "name": "Juice And Chats",
   "nearby": [
     {
+      "distance_km": 0.22,
+      "locality": "Jayanagar",
+      "name": "Nandini",
+      "outlet_type": "restaurant",
+      "slug": "nandini-jayanagar"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Jayanagar",
       "name": "Food Spring",
@@ -36,13 +43,6 @@
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-jayanagar"
-    },
-    {
-      "distance_km": 0.4,
-      "locality": "Jayanagar",
-      "name": "Gelato Italiano",
-      "outlet_type": "restaurant",
-      "slug": "gelato-italiano-jayanagar"
     }
   ],
   "opening_hours": null,

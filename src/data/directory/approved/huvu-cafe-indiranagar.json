@@ -22,6 +22,13 @@
   "name": "Huvu Cafe",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Bao Bangalore",
+      "outlet_type": "restaurant",
+      "slug": "bao-bangalore-indiranagar"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Indiranagar",
       "name": "Beijing Bites",
@@ -34,13 +41,6 @@
       "name": "Empire Juice & Dosa Chicken",
       "outlet_type": "fast_food",
       "slug": "empire-indiranagar"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Indiranagar",
-      "name": "California Burrito",
-      "outlet_type": "restaurant",
-      "slug": "california-burrito-indiranagar"
     }
   ],
   "opening_hours": null,

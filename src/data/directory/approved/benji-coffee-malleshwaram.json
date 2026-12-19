@@ -29,18 +29,18 @@
       "slug": "maiyas-malleshwaram"
     },
     {
-      "distance_km": 0.39,
+      "distance_km": 0.22,
       "locality": "Malleshwaram",
-      "name": "Udupi Sri Krishnarajathadri",
-      "outlet_type": "restaurant",
-      "slug": "udupi-sri-krishnarajathadri-malleshwaram"
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-malleshwaram-bengaluru"
     },
     {
-      "distance_km": 0.43,
+      "distance_km": 0.29,
       "locality": "Malleshwaram",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-malleshwaram"
+      "name": "By2Coffee",
+      "outlet_type": "fast_food",
+      "slug": "by2coffee-malleshwaram"
     }
   ],
   "opening_hours": null,

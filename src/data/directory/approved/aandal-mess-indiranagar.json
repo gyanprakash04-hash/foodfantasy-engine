@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4690003725",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.971244,
+  "lng": 77.647146,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Aandal Mess",
+  "nearby": [
+    {
+      "distance_km": 0.07,
+      "locality": "Indiranagar",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-indiranagar-bengaluru"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Indiranagar",
+      "name": "Mai Mai",
+      "outlet_type": "restaurant",
+      "slug": "mai-mai-indiranagar"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
+      "name": "Boss Burger",
+      "outlet_type": "fast_food",
+      "slug": "boss-burger-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-19T05:34:44Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "aandal-mess-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/4690003725",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-10-08",
+  "website": null
+}

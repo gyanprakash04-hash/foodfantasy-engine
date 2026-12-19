@@ -36,11 +36,11 @@
       "slug": "pizza-hut-jayanagar"
     },
     {
-      "distance_km": 0.44,
+      "distance_km": 0.28,
       "locality": "Jayanagar",
-      "name": "Juicy Bites",
-      "outlet_type": "fast_food",
-      "slug": "juicy-bites-jayanagar"
+      "name": "Nandini",
+      "outlet_type": "restaurant",
+      "slug": "nandini-jayanagar"
     }
   ],
   "opening_hours": null,

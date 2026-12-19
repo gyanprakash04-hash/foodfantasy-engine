@@ -36,11 +36,11 @@
       "slug": "kerala-home-kitchen-whitefield"
     },
     {
-      "distance_km": 0.13,
+      "distance_km": 0.11,
       "locality": "Whitefield",
-      "name": "Emperor",
-      "outlet_type": "restaurant",
-      "slug": "emperor-whitefield"
+      "name": "Bhangarpet Snacks Point",
+      "outlet_type": "fast_food",
+      "slug": "bhangarpet-snacks-point-whitefield"
     }
   ],
   "opening_hours": null,

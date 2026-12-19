@@ -29,18 +29,18 @@
       "slug": "misosexy-indiranagar"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Indiranagar",
+      "name": "PizzaExpress",
+      "outlet_type": "restaurant",
+      "slug": "pizzaexpress-indiranagar"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Indiranagar",
       "name": "Smash Guys",
       "outlet_type": "restaurant",
       "slug": "smash-guys-indiranagar"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Indiranagar",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-indiranagar"
     }
   ],
   "opening_hours": null,

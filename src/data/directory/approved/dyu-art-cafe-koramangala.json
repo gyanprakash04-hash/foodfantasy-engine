@@ -29,18 +29,18 @@
       "slug": "thar-rajasthani-restaurant-koramangala"
     },
     {
+      "distance_km": 0.17,
+      "locality": "Koramangala",
+      "name": "Fiero Pizza",
+      "outlet_type": "restaurant",
+      "slug": "fiero-pizza-koramangala"
+    },
+    {
       "distance_km": 0.2,
       "locality": "Koramangala",
       "name": "Amritsari",
       "outlet_type": "restaurant",
       "slug": "amritsari-koramangala"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Koramangala",
-      "name": "Kuttanad Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "kuttanad-restaurant-koramangala"
     }
   ],
   "opening_hours": "10:00-22:30",

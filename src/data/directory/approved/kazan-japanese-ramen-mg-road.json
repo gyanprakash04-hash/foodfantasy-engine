@@ -34,18 +34,18 @@
       "slug": "koriken-mg-road"
     },
     {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Persian Kebab Co",
+      "outlet_type": "fast_food",
+      "slug": "persian-kebab-co-mg-road"
+    },
+    {
       "distance_km": 0.04,
       "locality": "MG Road",
       "name": "Shenzhen Kitchen",
       "outlet_type": "restaurant",
       "slug": "shenzhen-kitchen-mg-road"
-    },
-    {
-      "distance_km": 0.04,
-      "locality": "MG Road",
-      "name": "Tadka Singh",
-      "outlet_type": "restaurant",
-      "slug": "tadka-singh-mg-road"
     }
   ],
   "opening_hours": null,

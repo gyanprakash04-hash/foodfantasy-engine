@@ -25,6 +25,13 @@
   "name": "Smash Guys",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "PizzaExpress",
+      "outlet_type": "restaurant",
+      "slug": "pizzaexpress-indiranagar"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Indiranagar",
       "name": "Third Wave Coffee Roasters",
@@ -37,13 +44,6 @@
       "name": "Wakame",
       "outlet_type": "restaurant",
       "slug": "wakame-indiranagar"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Indiranagar",
-      "name": "Daily Sushi",
-      "outlet_type": "restaurant",
-      "slug": "daily-sushi-indiranagar"
     }
   ],
   "opening_hours": null,

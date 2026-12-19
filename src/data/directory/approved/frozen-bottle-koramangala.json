@@ -30,18 +30,18 @@
       "slug": "california-pizza-kitchen-koramangala"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Koramangala",
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-koramangala"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Koramangala",
       "name": "Adaa Restaurant",
       "outlet_type": "restaurant",
       "slug": "adaa-restaurant-koramangala"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Koramangala",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-koramangala-bengaluru-2"
     }
   ],
   "opening_hours": null,

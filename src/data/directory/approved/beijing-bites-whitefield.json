@@ -25,25 +25,25 @@
   "name": "Beijing Bites",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Whitefield",
+      "name": "Gloria Jean's",
+      "outlet_type": "cafe",
+      "slug": "gloria-jeans-whitefield"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Whitefield",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-whitefield"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Whitefield",
-      "name": "Mitti Cafe",
+      "name": "Cream n Desserts",
       "outlet_type": "cafe",
-      "slug": "mitti-cafe-whitefield"
-    },
-    {
-      "distance_km": 0.22,
-      "locality": "Whitefield",
-      "name": "Udupi Adithya",
-      "outlet_type": "restaurant",
-      "slug": "udupi-adithya-whitefield"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "Whitefield",
-      "name": "Herbs & Spices",
-      "outlet_type": "restaurant",
-      "slug": "herbs-and-spices-whitefield"
+      "slug": "cream-n-desserts-whitefield"
     }
   ],
   "opening_hours": null,

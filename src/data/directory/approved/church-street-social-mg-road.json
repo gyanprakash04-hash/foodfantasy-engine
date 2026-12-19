@@ -31,16 +31,16 @@
     {
       "distance_km": 0.05,
       "locality": "MG Road",
-      "name": "Koriken",
+      "name": "Easy Bites by Empire",
       "outlet_type": "fast_food",
-      "slug": "koriken-mg-road"
+      "slug": "empire-mg-road"
     },
     {
       "distance_km": 0.05,
       "locality": "MG Road",
-      "name": "Maverick and Farmer Coffee",
-      "outlet_type": "cafe",
-      "slug": "maverick-and-farmer-coffee-mg-road"
+      "name": "Koriken",
+      "outlet_type": "fast_food",
+      "slug": "koriken-mg-road"
     }
   ],
   "opening_hours": null,

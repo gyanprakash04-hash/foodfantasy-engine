@@ -29,18 +29,18 @@
       "slug": "easy-bites-by-empire-koramangala"
     },
     {
+      "distance_km": 0.07,
+      "locality": "Koramangala",
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-koramangala"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Koramangala",
       "name": "Momoz",
       "outlet_type": "restaurant",
       "slug": "momoz-koramangala"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Koramangala",
-      "name": "California Pizza Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "california-pizza-kitchen-koramangala"
     }
   ],
   "opening_hours": null,

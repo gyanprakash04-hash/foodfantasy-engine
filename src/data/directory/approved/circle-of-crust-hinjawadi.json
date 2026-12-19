@@ -29,18 +29,18 @@
       "slug": "dominos-hinjawadi"
     },
     {
+      "distance_km": 0.26,
+      "locality": "Hinjawadi",
+      "name": "Kiro",
+      "outlet_type": "restaurant",
+      "slug": "kiro-hinjawadi"
+    },
+    {
       "distance_km": 1.0,
       "locality": "Hinjawadi",
       "name": "Mahesh Andhra Mess",
       "outlet_type": "restaurant",
       "slug": "mahesh-andhra-mess-hinjawadi"
-    },
-    {
-      "distance_km": 1.01,
-      "locality": "Hinjawadi",
-      "name": "Box8",
-      "outlet_type": "fast_food",
-      "slug": "box8-hinjawadi"
     }
   ],
   "opening_hours": null,

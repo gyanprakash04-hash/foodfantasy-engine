@@ -32,18 +32,18 @@
       "slug": "lassi-n-snacks-hsr-layout"
     },
     {
+      "distance_km": 0.3,
+      "locality": "HSR Layout",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-hsr-layout-bengaluru"
+    },
+    {
       "distance_km": 0.38,
       "locality": "HSR Layout",
       "name": "Aromas of Biryani",
       "outlet_type": "restaurant",
       "slug": "aromas-of-biryani-hsr-layout"
-    },
-    {
-      "distance_km": 0.44,
-      "locality": "HSR Layout",
-      "name": "Juicy Fresh",
-      "outlet_type": "fast_food",
-      "slug": "juicy-fresh-hsr-layout"
     }
   ],
   "opening_hours": null,

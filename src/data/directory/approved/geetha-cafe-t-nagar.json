@@ -33,18 +33,18 @@
       "slug": "chintamani-softy-and-juice-parlour-t-nagar"
     },
     {
+      "distance_km": 0.24,
+      "locality": "T. Nagar",
+      "name": "That Mallu Joint",
+      "outlet_type": "restaurant",
+      "slug": "that-mallu-joint-t-nagar"
+    },
+    {
       "distance_km": 0.38,
       "locality": "T. Nagar",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-t-nagar-chennai"
-    },
-    {
-      "distance_km": 0.41,
-      "locality": "T. Nagar",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-t-nagar-chennai-2"
     }
   ],
   "opening_hours": null,

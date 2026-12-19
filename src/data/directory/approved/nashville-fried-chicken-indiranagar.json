@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12862846451",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.976167,
+  "lng": 77.6405,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Nashville Fried Chicken",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "Indiranagar",
+      "name": "Gloria Jean's",
+      "outlet_type": "cafe",
+      "slug": "gloria-jeans-indiranagar"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Indiranagar",
+      "name": "Anjappar Chettinad Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "anjappar-chettinad-restaurant-indiranagar"
+    },
+    {
+      "distance_km": 0.18,
+      "locality": "Indiranagar",
+      "name": "99 Dosa",
+      "outlet_type": "fast_food",
+      "slug": "99-dosa-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-19T05:34:44Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "nashville-fried-chicken-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/12862846451",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-05-25",
+  "website": null
+}

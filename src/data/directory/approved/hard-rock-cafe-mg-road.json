@@ -32,18 +32,18 @@
       "slug": "kazan-japanese-ramen-mg-road"
     },
     {
+      "distance_km": 0.06,
+      "locality": "MG Road",
+      "name": "Persian Kebab Co",
+      "outlet_type": "fast_food",
+      "slug": "persian-kebab-co-mg-road"
+    },
+    {
       "distance_km": 0.07,
       "locality": "MG Road",
       "name": "Koriken",
       "outlet_type": "fast_food",
       "slug": "koriken-mg-road"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "MG Road",
-      "name": "Shenzhen Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "shenzhen-kitchen-mg-road"
     }
   ],
   "opening_hours": "Mo-Su 12:00-01:00",

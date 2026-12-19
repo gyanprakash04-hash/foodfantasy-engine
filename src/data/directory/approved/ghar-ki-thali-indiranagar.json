@@ -29,18 +29,18 @@
       "slug": "nh-8-indiranagar"
     },
     {
+      "distance_km": 0.2,
+      "locality": "Indiranagar",
+      "name": "Aandal Mess",
+      "outlet_type": "restaurant",
+      "slug": "aandal-mess-indiranagar"
+    },
+    {
       "distance_km": 0.23,
       "locality": "Indiranagar",
       "name": "Indira Canteen",
       "outlet_type": "fast_food",
       "slug": "indira-canteen-indiranagar"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Indiranagar",
-      "name": "Boss Burger",
-      "outlet_type": "fast_food",
-      "slug": "boss-burger-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -40,9 +40,9 @@
     {
       "distance_km": 0.38,
       "locality": "Indiranagar",
-      "name": "Maiz Mexican Kitchen",
-      "outlet_type": "fast_food",
-      "slug": "maiz-mexican-kitchen-indiranagar"
+      "name": "Aandal Mess",
+      "outlet_type": "restaurant",
+      "slug": "aandal-mess-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su,PH 16:00-24:00",

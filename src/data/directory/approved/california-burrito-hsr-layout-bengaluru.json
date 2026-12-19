@@ -38,11 +38,11 @@
       "slug": "shree-muthahalli-veg-hsr-layout"
     },
     {
-      "distance_km": 0.23,
+      "distance_km": 0.16,
       "locality": "HSR Layout",
-      "name": "Silbatti",
-      "outlet_type": "restaurant",
-      "slug": "silbatti-hsr-layout"
+      "name": "Blue Tokai",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-hsr-layout"
     }
   ],
   "opening_hours": null,

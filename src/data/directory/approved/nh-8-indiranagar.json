@@ -36,11 +36,11 @@
       "slug": "pishon-pizza-indiranagar"
     },
     {
-      "distance_km": 0.26,
+      "distance_km": 0.23,
       "locality": "Indiranagar",
-      "name": "Indira Canteen",
-      "outlet_type": "fast_food",
-      "slug": "indira-canteen-indiranagar"
+      "name": "Aandal Mess",
+      "outlet_type": "restaurant",
+      "slug": "aandal-mess-indiranagar"
     }
   ],
   "opening_hours": null,

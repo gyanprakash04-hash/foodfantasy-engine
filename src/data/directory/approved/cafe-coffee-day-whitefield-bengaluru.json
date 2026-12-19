@@ -39,11 +39,11 @@
       "slug": "udupi-adithya-whitefield"
     },
     {
-      "distance_km": 0.46,
+      "distance_km": 0.44,
       "locality": "Whitefield",
-      "name": "Beijing Bites",
-      "outlet_type": "fast_food",
-      "slug": "beijing-bites-whitefield"
+      "name": "Cream n Desserts",
+      "outlet_type": "cafe",
+      "slug": "cream-n-desserts-whitefield"
     }
   ],
   "opening_hours": null,

@@ -29,18 +29,18 @@
       "slug": "mcdonalds-mg-road"
     },
     {
+      "distance_km": 0.05,
+      "locality": "MG Road",
+      "name": "Taste of Tibet",
+      "outlet_type": "fast_food",
+      "slug": "taste-of-tibet-mg-road"
+    },
+    {
       "distance_km": 0.06,
       "locality": "MG Road",
       "name": "Pachu’s Rolls",
       "outlet_type": "fast_food",
       "slug": "pachus-rolls-mg-road-bengaluru-2"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "MG Road",
-      "name": "Subway",
-      "outlet_type": "fast_food",
-      "slug": "subway-mg-road"
     }
   ],
   "opening_hours": null,

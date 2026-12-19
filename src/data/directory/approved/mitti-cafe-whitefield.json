@@ -22,25 +22,25 @@
   "name": "Mitti Cafe",
   "nearby": [
     {
-      "distance_km": 0.08,
+      "distance_km": 0.03,
       "locality": "Whitefield",
-      "name": "Beijing Bites",
+      "name": "GoPizza",
       "outlet_type": "fast_food",
-      "slug": "beijing-bites-whitefield"
+      "slug": "gopizza-whitefield"
     },
     {
-      "distance_km": 0.26,
+      "distance_km": 0.05,
       "locality": "Whitefield",
-      "name": "Udupi Adithya",
-      "outlet_type": "restaurant",
-      "slug": "udupi-adithya-whitefield"
+      "name": "Cream n Desserts",
+      "outlet_type": "cafe",
+      "slug": "cream-n-desserts-whitefield"
     },
     {
-      "distance_km": 0.31,
+      "distance_km": 0.05,
       "locality": "Whitefield",
-      "name": "Herbs & Spices",
-      "outlet_type": "restaurant",
-      "slug": "herbs-and-spices-whitefield"
+      "name": "Gloria Jean's",
+      "outlet_type": "cafe",
+      "slug": "gloria-jeans-whitefield"
     }
   ],
   "opening_hours": null,

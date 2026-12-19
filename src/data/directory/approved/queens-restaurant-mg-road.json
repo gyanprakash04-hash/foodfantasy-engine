@@ -22,25 +22,25 @@
   "name": "Queen's Restaurant",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-mg-road"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-mg-road"
+    },
+    {
       "distance_km": 0.05,
       "locality": "MG Road",
       "name": "Easy Bites by Empire",
       "outlet_type": "fast_food",
       "slug": "easy-bites-by-empire-mg-road"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "MG Road",
-      "name": "Good Flippin' Burgers",
-      "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-mg-road"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "MG Road",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-mg-road"
     }
   ],
   "opening_hours": null,

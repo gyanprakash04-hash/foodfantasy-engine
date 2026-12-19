@@ -24,6 +24,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.25,
+      "locality": "Electronic City",
+      "name": "Kerala Mess",
+      "outlet_type": "restaurant",
+      "slug": "kerala-mess-electronic-city"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Electronic City",
       "name": "Andhra Mess",
@@ -36,13 +43,6 @@
       "name": "Punjabi Dhaba",
       "outlet_type": "restaurant",
       "slug": "punjabi-dhaba-electronic-city"
-    },
-    {
-      "distance_km": 0.52,
-      "locality": "Electronic City",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-electronic-city"
     }
   ],
   "opening_hours": null,

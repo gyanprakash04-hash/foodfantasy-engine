@@ -1,0 +1,68 @@
+{
+  "address": "27th Cross",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1462142036",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.930613,
+  "lng": 77.582515,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Nandini",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "Jayanagar",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-jayanagar"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "Jayanagar",
+      "name": "Juice And Chats",
+      "outlet_type": "fast_food",
+      "slug": "juice-and-chats-jayanagar"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "Jayanagar",
+      "name": "Lassi Park",
+      "outlet_type": "cafe",
+      "slug": "lassi-park-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-19T05:34:44Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "nandini-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/1462142036",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2017-04-22",
+  "website": null
+}

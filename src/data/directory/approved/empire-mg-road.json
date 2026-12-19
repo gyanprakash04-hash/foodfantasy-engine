@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1966567931",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.975386,
+  "lng": 77.602766,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Easy Bites by Empire",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Burger Seigneur",
+      "outlet_type": "restaurant",
+      "slug": "burger-seigneur-mg-road"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "MG Road",
+      "name": "Maverick and Farmer Coffee",
+      "outlet_type": "cafe",
+      "slug": "maverick-and-farmer-coffee-mg-road"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "MG Road",
+      "name": "Church Street Social",
+      "outlet_type": "restaurant",
+      "slug": "church-street-social-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-19T05:34:44Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "empire-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/12862846471",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-05-25",
+  "website": null
+}

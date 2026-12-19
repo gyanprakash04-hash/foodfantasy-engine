@@ -1,0 +1,72 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9981910307",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.974683,
+  "lng": 77.606711,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Third Wave Coffee Roasters",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Queen's Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "queens-restaurant-mg-road"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-mg-road"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "MG Road",
+      "name": "Easy Bites by Empire",
+      "outlet_type": "fast_food",
+      "slug": "easy-bites-by-empire-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-19T05:34:44Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "third-wave-coffee-roasters-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/9981910307",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-03-06",
+  "website": null
+}

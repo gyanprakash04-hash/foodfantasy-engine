@@ -1,0 +1,56 @@
+{
+  "address": "Sector 35 C",
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Chandigarh",
+  "city_slug": "chandigarh",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-7095439072",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 30.720014,
+  "lng": 76.75727,
+  "locality": "Sector 35",
+  "locality_slug": "sector-35",
+  "must_try_dishes": [],
+  "name": "Domino's",
+  "nearby": [
+    {
+      "distance_km": 0.27,
+      "locality": "Sector 35",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-sector-35"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-19T05:34:44Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "dominos-sector-35",
+  "source_reference": "https://www.openstreetmap.org/node/7095439072",
+  "state": "Chandigarh",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-02-20",
+  "website": null
+}

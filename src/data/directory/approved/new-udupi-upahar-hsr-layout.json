@@ -31,18 +31,18 @@
       "slug": "third-wave-coffee-roasters-hsr-layout-bengaluru"
     },
     {
+      "distance_km": 0.76,
+      "locality": "HSR Layout",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-hsr-layout-bengaluru"
+    },
+    {
       "distance_km": 0.97,
       "locality": "HSR Layout",
       "name": "Juicy Fresh",
       "outlet_type": "fast_food",
       "slug": "juicy-fresh-hsr-layout"
-    },
-    {
-      "distance_km": 1.0,
-      "locality": "HSR Layout",
-      "name": "Aromas of Biryani",
-      "outlet_type": "restaurant",
-      "slug": "aromas-of-biryani-hsr-layout"
     }
   ],
   "opening_hours": null,

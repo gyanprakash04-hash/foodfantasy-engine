@@ -31,18 +31,18 @@
       "slug": "maverick-and-farmer-coffee-mg-road"
     },
     {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Easy Bites by Empire",
+      "outlet_type": "fast_food",
+      "slug": "empire-mg-road"
+    },
+    {
       "distance_km": 0.04,
       "locality": "MG Road",
       "name": "Subway",
       "outlet_type": "fast_food",
       "slug": "subway-mg-road-bengaluru"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "MG Road",
-      "name": "Tadka Singh",
-      "outlet_type": "restaurant",
-      "slug": "tadka-singh-mg-road"
     }
   ],
   "opening_hours": null,

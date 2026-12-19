@@ -29,18 +29,18 @@
       "slug": "beijing-bites-indiranagar"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Indiranagar",
+      "name": "Bao Bangalore",
+      "outlet_type": "restaurant",
+      "slug": "bao-bangalore-indiranagar"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Indiranagar",
       "name": "Cafe Grill",
       "outlet_type": "fast_food",
       "slug": "cafe-grill-indiranagar"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Indiranagar",
-      "name": "Huvu Cafe",
-      "outlet_type": "cafe",
-      "slug": "huvu-cafe-indiranagar"
     }
   ],
   "opening_hours": null,

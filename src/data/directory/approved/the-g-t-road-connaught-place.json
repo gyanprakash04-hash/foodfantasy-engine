@@ -24,6 +24,13 @@
   "name": "The G.T. Road",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "The Imperial Spice",
+      "outlet_type": "restaurant",
+      "slug": "the-imperial-spice-connaught-place"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Connaught Place",
       "name": "Kalsang",
@@ -36,13 +43,6 @@
       "name": "Andhra Canteen",
       "outlet_type": "restaurant",
       "slug": "andhra-canteen-connaught-place"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Connaught Place",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-connaught-place-new-delhi-2"
     }
   ],
   "opening_hours": null,
