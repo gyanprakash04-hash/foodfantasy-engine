@@ -29,18 +29,18 @@
       "slug": "benji-coffee-malleshwaram"
     },
     {
+      "distance_km": 0.18,
+      "locality": "Malleshwaram",
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-malleshwaram"
+    },
+    {
       "distance_km": 0.19,
       "locality": "Malleshwaram",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-malleshwaram-bengaluru"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Malleshwaram",
-      "name": "Udupi Sri Krishnarajathadri",
-      "outlet_type": "restaurant",
-      "slug": "udupi-sri-krishnarajathadri-malleshwaram"
     }
   ],
   "opening_hours": null,

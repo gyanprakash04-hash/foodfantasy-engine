@@ -26,18 +26,25 @@
   "name": "Tim Hortons",
   "nearby": [
     {
+      "distance_km": 0.1,
+      "locality": "Cyber Hub",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-cyber-hub-gurugram"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Cyber Hub",
+      "name": "Copper Chimney",
+      "outlet_type": "restaurant",
+      "slug": "copper-chimney-cyber-hub"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Cyber Hub",
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-cyber-hub-gurugram"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Cyber Hub",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-cyber-hub"
     }
   ],
   "opening_hours": null,

@@ -38,11 +38,11 @@
       "slug": "cafe-coffee-day-banjara-hills-hyderabad"
     },
     {
-      "distance_km": 2.1,
+      "distance_km": 1.08,
       "locality": "Ameerpet",
-      "name": "Haveli",
-      "outlet_type": "restaurant",
-      "slug": "haveli-ameerpet"
+      "name": "KFC - Next Galleria Mall",
+      "outlet_type": "fast_food",
+      "slug": "kfc-next-galleria-mall-ameerpet"
     }
   ],
   "opening_hours": null,

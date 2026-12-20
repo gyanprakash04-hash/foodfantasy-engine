@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.55,
+      "locality": "Vijay Nagar",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-vijay-nagar"
+    },
+    {
       "distance_km": 0.56,
       "locality": "Vijay Nagar",
       "name": "Domino's",
@@ -36,13 +43,6 @@
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-vijay-nagar-indore-2"
-    },
-    {
-      "distance_km": 0.7,
-      "locality": "Vijay Nagar",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-vijay-nagar"
     }
   ],
   "opening_hours": null,

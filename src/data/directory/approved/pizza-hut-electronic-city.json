@@ -38,11 +38,11 @@
       "slug": "chung-wah-electronic-city"
     },
     {
-      "distance_km": 0.51,
+      "distance_km": 0.29,
       "locality": "Electronic City",
-      "name": "Punjabi restaurant",
+      "name": "EC1 Canteen",
       "outlet_type": "restaurant",
-      "slug": "punjabi-restaurant-electronic-city"
+      "slug": "ec1-canteen-electronic-city"
     }
   ],
   "opening_hours": null,

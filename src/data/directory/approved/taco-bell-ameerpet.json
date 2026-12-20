@@ -1,0 +1,70 @@
+{
+  "address": "Ameerpet Road - Panjagutta Main Road",
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "mexican"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10279842270",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.428983,
+  "lng": 78.45038,
+  "locality": "Ameerpet",
+  "locality_slug": "ameerpet",
+  "must_try_dishes": [],
+  "name": "Taco Bell",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Ameerpet",
+      "name": "KFC - Next Galleria Mall",
+      "outlet_type": "fast_food",
+      "slug": "kfc-next-galleria-mall-ameerpet"
+    },
+    {
+      "distance_km": 0.51,
+      "locality": "Ameerpet",
+      "name": "Chop Stick",
+      "outlet_type": "fast_food",
+      "slug": "chop-stick-ameerpet"
+    },
+    {
+      "distance_km": 1.08,
+      "locality": "Ameerpet",
+      "name": "Haveli",
+      "outlet_type": "restaurant",
+      "slug": "haveli-ameerpet"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-20T05:28:58Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "taco-bell-ameerpet",
+  "source_reference": "https://www.openstreetmap.org/node/10279842270",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-12-22",
+  "website": null
+}

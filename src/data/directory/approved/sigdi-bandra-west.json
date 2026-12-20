@@ -26,6 +26,13 @@
     {
       "distance_km": 0.11,
       "locality": "Bandra West",
+      "name": "China Gate",
+      "outlet_type": "restaurant",
+      "slug": "china-gate-bandra-west"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Bandra West",
       "name": "Eat Around the Corner",
       "outlet_type": "fast_food",
       "slug": "eat-around-the-corner-bandra-west"
@@ -36,13 +43,6 @@
       "name": "GOH JIA TING",
       "outlet_type": "restaurant",
       "slug": "goh-jia-ting-bandra-west"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Bandra West",
-      "name": "1441 Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "1441-restaurant-bandra-west"
     }
   ],
   "opening_hours": "11:00-01:00",

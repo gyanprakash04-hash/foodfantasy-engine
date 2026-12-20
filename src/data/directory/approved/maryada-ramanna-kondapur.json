@@ -29,18 +29,18 @@
       "slug": "swaraaj-military-hotel-kondapur"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.02,
       "locality": "Kondapur",
-      "name": "Figaro Pizza",
-      "outlet_type": "fast_food",
-      "slug": "figaro-pizza-kondapur"
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-kondapur"
     },
     {
-      "distance_km": 0.09,
+      "distance_km": 0.04,
       "locality": "Kondapur",
-      "name": "Taara South Indian Kitchen",
+      "name": "Blue Fox",
       "outlet_type": "restaurant",
-      "slug": "taara-south-indian-kitchen-kondapur"
+      "slug": "blue-fox-kondapur"
     }
   ],
   "opening_hours": null,

@@ -24,6 +24,13 @@
   "name": "Sher-e-Punjab Dhaba",
   "nearby": [
     {
+      "distance_km": 0.52,
+      "locality": "Ameerpet",
+      "name": "Good Luck Cafe",
+      "outlet_type": "cafe",
+      "slug": "good-luck-cafe-ameerpet"
+    },
+    {
       "distance_km": 0.58,
       "locality": "Ameerpet",
       "name": "Haveli",
@@ -36,13 +43,6 @@
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-ameerpet"
-    },
-    {
-      "distance_km": 1.13,
-      "locality": "Ameerpet",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-ameerpet-hyderabad"
     }
   ],
   "opening_hours": null,

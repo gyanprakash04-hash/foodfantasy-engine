@@ -36,11 +36,11 @@
       "slug": "brik-oven-koramangala"
     },
     {
-      "distance_km": 0.31,
+      "distance_km": 0.26,
       "locality": "Koramangala",
-      "name": "Nasi and Mee",
-      "outlet_type": "restaurant",
-      "slug": "nasi-and-mee-koramangala"
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-koramangala-bengaluru"
     }
   ],
   "opening_hours": null,

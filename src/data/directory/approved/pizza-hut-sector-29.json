@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Gurugram",
+  "city_slug": "gurugram",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1835582790",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.468404,
+  "lng": 77.062483,
+  "locality": "Sector 29",
+  "locality_slug": "sector-29",
+  "must_try_dishes": [],
+  "name": "Pizza Hut",
+  "nearby": [
+    {
+      "distance_km": 0.14,
+      "locality": "Sector 29",
+      "name": "Black Mambaa",
+      "outlet_type": "restaurant",
+      "slug": "black-mambaa-sector-29"
+    },
+    {
+      "distance_km": 1.89,
+      "locality": "DLF Phase 4",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-dlf-phase-4"
+    },
+    {
+      "distance_km": 1.89,
+      "locality": "DLF Phase 4",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-dlf-phase-4"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-20T05:28:58Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "pizza-hut-sector-29",
+  "source_reference": "https://www.openstreetmap.org/node/1835582790",
+  "state": "Haryana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-05-27",
+  "website": null
+}

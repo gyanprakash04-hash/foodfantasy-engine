@@ -24,6 +24,13 @@
     {
       "distance_km": 0.06,
       "locality": "Koramangala",
+      "name": "Chinese Cottage",
+      "outlet_type": "restaurant",
+      "slug": "chinese-cottage-koramangala"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Koramangala",
       "name": "Naati oota",
       "outlet_type": "restaurant",
       "slug": "naati-oota-koramangala"
@@ -34,13 +41,6 @@
       "name": "Mitra Cafe",
       "outlet_type": "restaurant",
       "slug": "mitra-cafe-koramangala"
-    },
-    {
-      "distance_km": 0.22,
-      "locality": "Koramangala",
-      "name": "Ferrara",
-      "outlet_type": "restaurant",
-      "slug": "ferrara-koramangala"
     }
   ],
   "opening_hours": null,

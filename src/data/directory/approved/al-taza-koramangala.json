@@ -30,18 +30,18 @@
       "slug": "belgian-waffle-koramangala"
     },
     {
+      "distance_km": 0.07,
+      "locality": "Koramangala",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-koramangala-bengaluru"
+    },
+    {
       "distance_km": 0.32,
       "locality": "Koramangala",
       "name": "Pasta Street",
       "outlet_type": "restaurant",
       "slug": "pasta-street-koramangala"
-    },
-    {
-      "distance_km": 0.35,
-      "locality": "Koramangala",
-      "name": "Onesta",
-      "outlet_type": "restaurant",
-      "slug": "onesta-koramangala"
     }
   ],
   "opening_hours": null,

@@ -29,18 +29,18 @@
       "slug": "taara-south-indian-kitchen-kondapur"
     },
     {
+      "distance_km": 0.06,
+      "locality": "Kondapur",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-kondapur"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Kondapur",
       "name": "Maryada Ramanna",
       "outlet_type": "restaurant",
       "slug": "maryada-ramanna-kondapur"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Kondapur",
-      "name": "Swaraaj military hotel",
-      "outlet_type": "restaurant",
-      "slug": "swaraaj-military-hotel-kondapur"
     }
   ],
   "opening_hours": null,

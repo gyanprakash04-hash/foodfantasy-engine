@@ -27,6 +27,13 @@
     {
       "distance_km": 0.07,
       "locality": "Connaught Place",
+      "name": "Dāsaprakāsh",
+      "outlet_type": "restaurant",
+      "slug": "d-saprak-sh-connaught-place"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Connaught Place",
       "name": "Dhaba",
       "outlet_type": "restaurant",
       "slug": "dhaba-connaught-place"
@@ -37,13 +44,6 @@
       "name": "Chai Point",
       "outlet_type": "cafe",
       "slug": "chai-point-connaught-place"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Connaught Place",
-      "name": "Burger Singh",
-      "outlet_type": "fast_food",
-      "slug": "burger-singh-connaught-place"
     }
   ],
   "opening_hours": null,

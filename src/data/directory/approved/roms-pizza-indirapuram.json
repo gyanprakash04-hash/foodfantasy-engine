@@ -38,6 +38,13 @@
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-indirapuram"
+    },
+    {
+      "distance_km": 1.31,
+      "locality": "Indirapuram",
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-indirapuram"
     }
   ],
   "opening_hours": null,

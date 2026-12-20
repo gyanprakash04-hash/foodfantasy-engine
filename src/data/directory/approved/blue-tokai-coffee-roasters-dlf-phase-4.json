@@ -34,18 +34,18 @@
       "slug": "starbucks-dlf-phase-4"
     },
     {
-      "distance_km": 0.06,
+      "distance_km": 0.03,
       "locality": "DLF Phase 4",
-      "name": "Third Wave Coffee Roasters",
+      "name": "Chaayos",
       "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-dlf-phase-4"
+      "slug": "chaayos-dlf-phase-4"
     },
     {
-      "distance_km": 0.84,
+      "distance_km": 0.06,
       "locality": "DLF Phase 4",
-      "name": "ab.coffee",
+      "name": "Barista",
       "outlet_type": "cafe",
-      "slug": "ab-coffee-dlf-phase-4"
+      "slug": "barista-dlf-phase-4"
     }
   ],
   "opening_hours": "Mo-Su 09:00-22:00",

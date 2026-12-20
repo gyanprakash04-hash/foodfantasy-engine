@@ -36,6 +36,13 @@
       "name": "Rom's Pizza",
       "outlet_type": "restaurant",
       "slug": "roms-pizza-indirapuram"
+    },
+    {
+      "distance_km": 1.75,
+      "locality": "Indirapuram",
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-indirapuram"
     }
   ],
   "opening_hours": null,

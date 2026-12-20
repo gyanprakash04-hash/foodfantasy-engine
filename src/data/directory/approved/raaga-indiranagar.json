@@ -1,0 +1,68 @@
+{
+  "address": "Chinmaya Mission Hospital Road",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-3837000889",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.978146,
+  "lng": 77.636488,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Raaga",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "Thai Chy",
+      "outlet_type": "restaurant",
+      "slug": "thai-chy-indiranagar"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Good Flippin' Burgers",
+      "outlet_type": "fast_food",
+      "slug": "good-flippin-burgers-indiranagar"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Indiranagar",
+      "name": "Chowman",
+      "outlet_type": "restaurant",
+      "slug": "chowman-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-20T05:28:58Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "raaga-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/3837000889",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2017-04-28",
+  "website": null
+}

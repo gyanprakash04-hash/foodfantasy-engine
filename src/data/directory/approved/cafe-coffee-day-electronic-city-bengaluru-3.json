@@ -31,18 +31,18 @@
       "slug": "kerala-mess-electronic-city"
     },
     {
+      "distance_km": 0.26,
+      "locality": "Electronic City",
+      "name": "EC1 Canteen",
+      "outlet_type": "restaurant",
+      "slug": "ec1-canteen-electronic-city"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Electronic City",
       "name": "Andhra Mess",
       "outlet_type": "restaurant",
       "slug": "andhra-mess-electronic-city"
-    },
-    {
-      "distance_km": 0.29,
-      "locality": "Electronic City",
-      "name": "Punjabi Dhaba",
-      "outlet_type": "restaurant",
-      "slug": "punjabi-dhaba-electronic-city"
     }
   ],
   "opening_hours": null,

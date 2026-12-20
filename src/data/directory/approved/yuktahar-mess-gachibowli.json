@@ -27,25 +27,25 @@
   "name": "Yuktahar Mess",
   "nearby": [
     {
+      "distance_km": 0.11,
+      "locality": "Gachibowli",
+      "name": "Juice Canteen",
+      "outlet_type": "fast_food",
+      "slug": "juice-canteen-gachibowli"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Gachibowli",
+      "name": "Bolledupati Sitaram and Brothers (BSB) Canteen",
+      "outlet_type": "fast_food",
+      "slug": "bolledupati-sitaram-and-brothers-bsb-canteen-gachibowli"
+    },
+    {
       "distance_km": 0.61,
       "locality": "Gachibowli",
       "name": "Am- Pm cafe",
       "outlet_type": "cafe",
       "slug": "am-pm-cafe-gachibowli"
-    },
-    {
-      "distance_km": 1.21,
-      "locality": "Gachibowli",
-      "name": "Mojo Pizza",
-      "outlet_type": "restaurant",
-      "slug": "mojo-pizza-gachibowli"
-    },
-    {
-      "distance_km": 1.23,
-      "locality": "Gachibowli",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-gachibowli-hyderabad"
     }
   ],
   "opening_hours": "Mo-Su 07:30-09:30,12:30-14:30,19:30-21:30",

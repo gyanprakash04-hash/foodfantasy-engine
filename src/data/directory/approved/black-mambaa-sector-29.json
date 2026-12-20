@@ -1,0 +1,76 @@
+{
+  "address": "SCO 6/7, 3 Floor, Sector 29 122007",
+  "amenities": {
+    "air_conditioning": "yes",
+    "diet_vegetarian": "yes",
+    "wheelchair": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Gurugram",
+  "city_slug": "gurugram",
+  "cons": [],
+  "cuisines": [
+    "italian",
+    "chinese",
+    "pizza",
+    "chicken",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-8499424058",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.46915,
+  "lng": 77.063644,
+  "locality": "Sector 29",
+  "locality_slug": "sector-29",
+  "must_try_dishes": [],
+  "name": "Black Mambaa",
+  "nearby": [
+    {
+      "distance_km": 0.14,
+      "locality": "Sector 29",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-sector-29"
+    },
+    {
+      "distance_km": 1.78,
+      "locality": "DLF Phase 4",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-dlf-phase-4"
+    },
+    {
+      "distance_km": 1.79,
+      "locality": "DLF Phase 4",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-dlf-phase-4"
+    }
+  ],
+  "opening_hours": "Everyday 12:00 PM to 1:00 AM",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-20T05:28:58Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "black-mambaa-sector-29",
+  "source_reference": "https://www.openstreetmap.org/node/8499424058",
+  "state": "Haryana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-08-20",
+  "website": null
+}

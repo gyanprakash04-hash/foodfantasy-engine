@@ -32,18 +32,18 @@
       "slug": "gloria-jeans-indiranagar"
     },
     {
+      "distance_km": 0.11,
+      "locality": "Indiranagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-indiranagar"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Indiranagar",
       "name": "Anjappar Chettinad Restaurant",
       "outlet_type": "restaurant",
       "slug": "anjappar-chettinad-restaurant-indiranagar"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Indiranagar",
-      "name": "99 Dosa",
-      "outlet_type": "fast_food",
-      "slug": "99-dosa-indiranagar"
     }
   ],
   "opening_hours": null,

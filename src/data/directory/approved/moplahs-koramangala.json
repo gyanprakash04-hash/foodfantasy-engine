@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegetarian": "yes",
+    "outdoor_seating": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10068956762",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.933459,
+  "lng": 77.621047,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Moplah's",
+  "nearby": [
+    {
+      "distance_km": 0.05,
+      "locality": "Koramangala",
+      "name": "Nagarjuna",
+      "outlet_type": "restaurant",
+      "slug": "nagarjuna-koramangala"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Koramangala",
+      "name": "Bamey's Gastro Bar",
+      "outlet_type": "restaurant",
+      "slug": "bameys-gastro-bar-koramangala"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Koramangala",
+      "name": "Casinova",
+      "outlet_type": "restaurant",
+      "slug": "casinova-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-20T05:28:58Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "moplahs-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/10068956762",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-10-02",
+  "website": null
+}

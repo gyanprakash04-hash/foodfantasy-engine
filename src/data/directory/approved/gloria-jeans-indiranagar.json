@@ -31,18 +31,18 @@
       "slug": "anjappar-chettinad-restaurant-indiranagar"
     },
     {
+      "distance_km": 0.07,
+      "locality": "Indiranagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-indiranagar"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Indiranagar",
       "name": "Nashville Fried Chicken",
       "outlet_type": "fast_food",
       "slug": "nashville-fried-chicken-indiranagar"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Indiranagar",
-      "name": "99 Dosa",
-      "outlet_type": "fast_food",
-      "slug": "99-dosa-indiranagar"
     }
   ],
   "opening_hours": null,

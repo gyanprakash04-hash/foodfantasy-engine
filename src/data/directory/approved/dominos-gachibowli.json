@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Gachibowli",
+      "name": "Manpasand Veg restaurant",
+      "outlet_type": "restaurant",
+      "slug": "manpasand-veg-restaurant-gachibowli"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Gachibowli",
       "name": "Domino's",
@@ -36,13 +43,6 @@
       "name": "Cafe Nandini",
       "outlet_type": "restaurant",
       "slug": "cafe-nandini-gachibowli"
-    },
-    {
-      "distance_km": 0.8,
-      "locality": "Gachibowli",
-      "name": "Mojo Pizza",
-      "outlet_type": "restaurant",
-      "slug": "mojo-pizza-gachibowli"
     }
   ],
   "opening_hours": null,

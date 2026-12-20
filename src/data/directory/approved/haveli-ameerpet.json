@@ -29,18 +29,18 @@
       "slug": "sher-e-punjab-dhaba-ameerpet"
     },
     {
-      "distance_km": 1.25,
+      "distance_km": 1.08,
       "locality": "Ameerpet",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-ameerpet"
+      "name": "Taco Bell",
+      "outlet_type": "fast_food",
+      "slug": "taco-bell-ameerpet"
     },
     {
-      "distance_km": 1.65,
+      "distance_km": 1.09,
       "locality": "Ameerpet",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-ameerpet-hyderabad"
+      "name": "KFC - Next Galleria Mall",
+      "outlet_type": "fast_food",
+      "slug": "kfc-next-galleria-mall-ameerpet"
     }
   ],
   "opening_hours": null,

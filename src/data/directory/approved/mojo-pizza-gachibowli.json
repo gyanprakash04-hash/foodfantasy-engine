@@ -29,18 +29,18 @@
       "slug": "am-pm-cafe-gachibowli"
     },
     {
+      "distance_km": 0.73,
+      "locality": "Gachibowli",
+      "name": "Manpasand Veg restaurant",
+      "outlet_type": "restaurant",
+      "slug": "manpasand-veg-restaurant-gachibowli"
+    },
+    {
       "distance_km": 0.75,
       "locality": "Gachibowli",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-gachibowli-hyderabad"
-    },
-    {
-      "distance_km": 0.8,
-      "locality": "Gachibowli",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-gachibowli"
     }
   ],
   "opening_hours": null,

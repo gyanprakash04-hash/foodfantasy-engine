@@ -38,11 +38,11 @@
       "slug": "starbucks-banjara-hills"
     },
     {
-      "distance_km": 2.57,
+      "distance_km": 1.58,
       "locality": "Ameerpet",
-      "name": "Haveli",
-      "outlet_type": "restaurant",
-      "slug": "haveli-ameerpet"
+      "name": "KFC - Next Galleria Mall",
+      "outlet_type": "fast_food",
+      "slug": "kfc-next-galleria-mall-ameerpet"
     }
   ],
   "opening_hours": null,

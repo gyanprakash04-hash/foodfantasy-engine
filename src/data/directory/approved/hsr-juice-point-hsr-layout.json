@@ -36,11 +36,11 @@
       "slug": "mara-coffee-and-roasters-hsr-layout"
     },
     {
-      "distance_km": 0.35,
+      "distance_km": 0.34,
       "locality": "HSR Layout",
-      "name": "HSR Fresh Cane Juice",
-      "outlet_type": "fast_food",
-      "slug": "hsr-fresh-cane-juice-hsr-layout"
+      "name": "Piro",
+      "outlet_type": "cafe",
+      "slug": "piro-hsr-layout"
     }
   ],
   "opening_hours": null,

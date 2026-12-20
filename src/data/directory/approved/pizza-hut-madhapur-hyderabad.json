@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-7035236529",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.434614,
+  "lng": 78.386904,
+  "locality": "Madhapur",
+  "locality_slug": "madhapur",
+  "must_try_dishes": [],
+  "name": "Pizza Hut",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Madhapur",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-madhapur-hyderabad"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Madhapur",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-madhapur"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Madhapur",
+      "name": "Chutneys",
+      "outlet_type": "restaurant",
+      "slug": "chutneys-madhapur"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-20T05:28:58Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "pizza-hut-madhapur-hyderabad",
+  "source_reference": "https://www.openstreetmap.org/node/7035236529",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-05-15",
+  "website": null
+}

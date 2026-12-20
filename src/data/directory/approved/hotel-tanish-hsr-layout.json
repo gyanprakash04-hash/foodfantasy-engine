@@ -24,6 +24,13 @@
   "name": "Hotel Tanish",
   "nearby": [
     {
+      "distance_km": 0.24,
+      "locality": "HSR Layout",
+      "name": "Cevi",
+      "outlet_type": "restaurant",
+      "slug": "cevi-hsr-layout"
+    },
+    {
       "distance_km": 0.25,
       "locality": "HSR Layout",
       "name": "Silbatti",
@@ -36,13 +43,6 @@
       "name": "California Burrito",
       "outlet_type": "restaurant",
       "slug": "california-burrito-hsr-layout-bengaluru"
-    },
-    {
-      "distance_km": 0.26,
-      "locality": "HSR Layout",
-      "name": "Shree Muthahalli Veg",
-      "outlet_type": "restaurant",
-      "slug": "shree-muthahalli-veg-hsr-layout"
     }
   ],
   "opening_hours": "Mo-Sa 08:00-20:00",

@@ -29,18 +29,18 @@
       "slug": "ganesh-juice-center-indiranagar"
     },
     {
+      "distance_km": 0.12,
+      "locality": "Indiranagar",
+      "name": "Brik Oven",
+      "outlet_type": "restaurant",
+      "slug": "brik-oven-indiranagar"
+    },
+    {
       "distance_km": 0.35,
       "locality": "Indiranagar",
       "name": "Beanlore Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "beanlore-coffee-roasters-indiranagar"
-    },
-    {
-      "distance_km": 0.38,
-      "locality": "Indiranagar",
-      "name": "Onestà",
-      "outlet_type": "restaurant",
-      "slug": "onest-indiranagar"
     }
   ],
   "opening_hours": "11:00-16:00,18:30-22:30; Sa off",

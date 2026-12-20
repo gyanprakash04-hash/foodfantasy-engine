@@ -24,6 +24,13 @@
   "name": "B- Eats",
   "nearby": [
     {
+      "distance_km": 0.12,
+      "locality": "Madhapur",
+      "name": "Soma's Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "somas-kitchen-madhapur"
+    },
+    {
       "distance_km": 0.2,
       "locality": "Madhapur",
       "name": "Spicy Hub",
@@ -36,13 +43,6 @@
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-madhapur"
-    },
-    {
-      "distance_km": 0.32,
-      "locality": "Madhapur",
-      "name": "Eat Country Style",
-      "outlet_type": "restaurant",
-      "slug": "eat-country-style-madhapur"
     }
   ],
   "opening_hours": null,

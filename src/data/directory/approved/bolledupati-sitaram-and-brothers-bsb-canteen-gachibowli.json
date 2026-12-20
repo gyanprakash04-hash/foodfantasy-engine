@@ -1,0 +1,72 @@
+{
+  "address": null,
+  "amenities": {
+    "outdoor_seating": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "south-indian",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-540025634",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.445956,
+  "lng": 78.347144,
+  "locality": "Gachibowli",
+  "locality_slug": "gachibowli",
+  "must_try_dishes": [],
+  "name": "Bolledupati Sitaram and Brothers (BSB) Canteen",
+  "nearby": [
+    {
+      "distance_km": 0.13,
+      "locality": "Gachibowli",
+      "name": "Yuktahar Mess",
+      "outlet_type": "fast_food",
+      "slug": "yuktahar-mess-gachibowli"
+    },
+    {
+      "distance_km": 0.23,
+      "locality": "Gachibowli",
+      "name": "Juice Canteen",
+      "outlet_type": "fast_food",
+      "slug": "juice-canteen-gachibowli"
+    },
+    {
+      "distance_km": 0.66,
+      "locality": "Gachibowli",
+      "name": "Am- Pm cafe",
+      "outlet_type": "cafe",
+      "slug": "am-pm-cafe-gachibowli"
+    }
+  ],
+  "opening_hours": "Mo-Su 09:00-01:00",
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-20T05:28:58Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "bolledupati-sitaram-and-brothers-bsb-canteen-gachibowli",
+  "source_reference": "https://www.openstreetmap.org/way/540025634",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-11-26",
+  "website": null
+}

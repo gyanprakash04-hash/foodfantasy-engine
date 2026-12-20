@@ -38,11 +38,11 @@
       "slug": "burger-king-connaught-place"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.05,
       "locality": "Connaught Place",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-connaught-place-new-delhi"
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-connaught-place"
     }
   ],
   "opening_hours": null,

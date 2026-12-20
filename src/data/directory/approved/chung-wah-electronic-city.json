@@ -36,11 +36,11 @@
       "slug": "cafe-coffee-day-electronic-city-bengaluru-2"
     },
     {
-      "distance_km": 0.53,
+      "distance_km": 0.28,
       "locality": "Electronic City",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-electronic-city-bengaluru-3"
+      "name": "EC1 Canteen",
+      "outlet_type": "restaurant",
+      "slug": "ec1-canteen-electronic-city"
     }
   ],
   "opening_hours": null,

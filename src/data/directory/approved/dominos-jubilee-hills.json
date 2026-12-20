@@ -1,0 +1,70 @@
+{
+  "address": "road no 2, jubleehills",
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2352130366",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.430872,
+  "lng": 78.421055,
+  "locality": "Jubilee Hills",
+  "locality_slug": "jubilee-hills",
+  "must_try_dishes": [],
+  "name": "Domino's",
+  "nearby": [
+    {
+      "distance_km": 1.5,
+      "locality": "Jubilee Hills",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-jubilee-hills"
+    },
+    {
+      "distance_km": 2.3,
+      "locality": "Ameerpet",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-ameerpet-hyderabad"
+    },
+    {
+      "distance_km": 2.36,
+      "locality": "Ameerpet",
+      "name": "Universal Kababs & Biryani",
+      "outlet_type": "restaurant",
+      "slug": "universal-kababs-and-biryani-ameerpet"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-20T05:28:58Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "dominos-jubilee-hills",
+  "source_reference": "https://www.openstreetmap.org/node/2352130366",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-05-15",
+  "website": null
+}

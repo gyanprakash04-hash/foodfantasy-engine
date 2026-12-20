@@ -22,6 +22,13 @@
   "name": "1441 Restaurant",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Bandra West",
+      "name": "China Gate",
+      "outlet_type": "restaurant",
+      "slug": "china-gate-bandra-west"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Bandra West",
       "name": "GOH JIA TING",
@@ -34,13 +41,6 @@
       "name": "Bombay Coffee House",
       "outlet_type": "cafe",
       "slug": "bombay-coffee-house-bandra-west"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Bandra West",
-      "name": "Sigdi",
-      "outlet_type": "restaurant",
-      "slug": "sigdi-bandra-west"
     }
   ],
   "opening_hours": null,

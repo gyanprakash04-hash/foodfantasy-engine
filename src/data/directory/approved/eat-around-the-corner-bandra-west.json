@@ -38,11 +38,11 @@
       "slug": "goh-jia-ting-bandra-west"
     },
     {
-      "distance_km": 0.21,
+      "distance_km": 0.17,
       "locality": "Bandra West",
-      "name": "1441 Restaurant",
+      "name": "China Gate",
       "outlet_type": "restaurant",
-      "slug": "1441-restaurant-bandra-west"
+      "slug": "china-gate-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

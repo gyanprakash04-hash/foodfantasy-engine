@@ -31,18 +31,18 @@
       "slug": "naati-oota-koramangala"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Chinese Cottage",
+      "outlet_type": "restaurant",
+      "slug": "chinese-cottage-koramangala"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Koramangala",
       "name": "heritage of Bengal",
       "outlet_type": "restaurant",
       "slug": "heritage-of-bengal-koramangala"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "Koramangala",
-      "name": "The Hole In The Wall Cafe",
-      "outlet_type": "cafe",
-      "slug": "the-hole-in-the-wall-cafe-koramangala"
     }
   ],
   "opening_hours": null,

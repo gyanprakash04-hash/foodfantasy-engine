@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Ghaziabad",
+  "city_slug": "ghaziabad",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-3316236810",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.639692,
+  "lng": 77.378216,
+  "locality": "Indirapuram",
+  "locality_slug": "indirapuram",
+  "must_try_dishes": [],
+  "name": "Haldiram's",
+  "nearby": [
+    {
+      "distance_km": 1.31,
+      "locality": "Indirapuram",
+      "name": "Rom's Pizza",
+      "outlet_type": "restaurant",
+      "slug": "roms-pizza-indirapuram"
+    },
+    {
+      "distance_km": 1.74,
+      "locality": "Indirapuram",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-indirapuram"
+    },
+    {
+      "distance_km": 1.75,
+      "locality": "Indirapuram",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-indirapuram"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-20T05:28:58Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "haldirams-indirapuram",
+  "source_reference": "https://www.openstreetmap.org/node/3316236810",
+  "state": "Uttar Pradesh",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-09-02",
+  "website": null
+}

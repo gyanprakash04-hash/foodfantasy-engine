@@ -29,18 +29,18 @@
       "slug": "mast-marathi-hsr-layout"
     },
     {
+      "distance_km": 0.31,
+      "locality": "HSR Layout",
+      "name": "Piro",
+      "outlet_type": "cafe",
+      "slug": "piro-hsr-layout"
+    },
+    {
       "distance_km": 0.44,
       "locality": "HSR Layout",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-hsr-layout"
-    },
-    {
-      "distance_km": 0.44,
-      "locality": "HSR Layout",
-      "name": "Taco Bell",
-      "outlet_type": "fast_food",
-      "slug": "taco-bell-hsr-layout"
     }
   ],
   "opening_hours": null,

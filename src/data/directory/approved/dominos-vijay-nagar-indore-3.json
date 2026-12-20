@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.17,
+      "locality": "Vijay Nagar",
+      "name": "Wayfare",
+      "outlet_type": "restaurant",
+      "slug": "wayfare-vijay-nagar"
+    },
+    {
       "distance_km": 0.26,
       "locality": "Vijay Nagar",
       "name": "ChaiKetly",
@@ -33,16 +40,9 @@
     {
       "distance_km": 0.29,
       "locality": "Vijay Nagar",
-      "name": "Sunset Bistro",
+      "name": "Starbucks",
       "outlet_type": "cafe",
-      "slug": "sunset-bistro-vijay-nagar"
-    },
-    {
-      "distance_km": 0.46,
-      "locality": "Vijay Nagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-vijay-nagar-indore-2"
+      "slug": "starbucks-vijay-nagar"
     }
   ],
   "opening_hours": null,

@@ -34,18 +34,18 @@
       "slug": "dal-rotti-sabji-indiranagar"
     },
     {
+      "distance_km": 0.12,
+      "locality": "Indiranagar",
+      "name": "Brik Oven",
+      "outlet_type": "restaurant",
+      "slug": "brik-oven-indiranagar"
+    },
+    {
       "distance_km": 0.35,
       "locality": "Indiranagar",
       "name": "Beanlore Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "beanlore-coffee-roasters-indiranagar"
-    },
-    {
-      "distance_km": 0.38,
-      "locality": "Indiranagar",
-      "name": "Onestà",
-      "outlet_type": "restaurant",
-      "slug": "onest-indiranagar"
     }
   ],
   "opening_hours": null,

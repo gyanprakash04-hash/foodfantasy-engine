@@ -26,6 +26,13 @@
     {
       "distance_km": 0.61,
       "locality": "Gachibowli",
+      "name": "Juice Canteen",
+      "outlet_type": "fast_food",
+      "slug": "juice-canteen-gachibowli"
+    },
+    {
+      "distance_km": 0.61,
+      "locality": "Gachibowli",
       "name": "Yuktahar Mess",
       "outlet_type": "fast_food",
       "slug": "yuktahar-mess-gachibowli"
@@ -36,13 +43,6 @@
       "name": "Mojo Pizza",
       "outlet_type": "restaurant",
       "slug": "mojo-pizza-gachibowli"
-    },
-    {
-      "distance_km": 0.75,
-      "locality": "Gachibowli",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-gachibowli-hyderabad"
     }
   ],
   "opening_hours": "24/7",

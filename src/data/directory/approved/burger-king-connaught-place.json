@@ -24,6 +24,13 @@
   "name": "Burger Singh",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-connaught-place"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Connaught Place",
       "name": "Jumbo King",
@@ -36,13 +43,6 @@
       "name": "Burger King",
       "outlet_type": "fast_food",
       "slug": "burger-king-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Connaught Place",
-      "name": "Burgitos",
-      "outlet_type": "fast_food",
-      "slug": "burgitos-connaught-place"
     }
   ],
   "opening_hours": null,

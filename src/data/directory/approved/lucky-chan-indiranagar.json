@@ -27,6 +27,13 @@
   "name": "Lucky Chan",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "Misu",
+      "outlet_type": "restaurant",
+      "slug": "misu-indiranagar"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Indiranagar",
       "name": "1311 Restaurant",
@@ -39,13 +46,6 @@
       "name": "Ainmane",
       "outlet_type": "cafe",
       "slug": "ainmane-indiranagar"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "Indiranagar",
-      "name": "Kebapci",
-      "outlet_type": "restaurant",
-      "slug": "kebapci-indiranagar"
     }
   ],
   "opening_hours": null,

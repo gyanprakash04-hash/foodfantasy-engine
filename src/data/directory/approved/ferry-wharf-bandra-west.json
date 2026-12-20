@@ -29,18 +29,18 @@
       "slug": "yam-sai-bandra-west"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Bandra West",
+      "name": "Uppu",
+      "outlet_type": "restaurant",
+      "slug": "uppu-bandra-west"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Bandra West",
       "name": "Mysore Thatte Tales",
       "outlet_type": "restaurant",
       "slug": "mysore-thatte-tales-bandra-west"
-    },
-    {
-      "distance_km": 0.26,
-      "locality": "Bandra West",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 11:00-15:30, 19:00-00:30",

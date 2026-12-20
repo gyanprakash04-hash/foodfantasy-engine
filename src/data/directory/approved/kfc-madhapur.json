@@ -31,18 +31,18 @@
       "slug": "dominos-madhapur-hyderabad"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Madhapur",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-madhapur-hyderabad"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Madhapur",
       "name": "Chutneys",
       "outlet_type": "restaurant",
       "slug": "chutneys-madhapur"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "Madhapur",
-      "name": "Sambal",
-      "outlet_type": "restaurant",
-      "slug": "sambal-madhapur"
     }
   ],
   "opening_hours": null,

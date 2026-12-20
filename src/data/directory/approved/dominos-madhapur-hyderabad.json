@@ -31,18 +31,18 @@
       "slug": "kfc-madhapur"
     },
     {
+      "distance_km": 0.02,
+      "locality": "Madhapur",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-madhapur-hyderabad"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Madhapur",
       "name": "Chutneys",
       "outlet_type": "restaurant",
       "slug": "chutneys-madhapur"
-    },
-    {
-      "distance_km": 0.38,
-      "locality": "Madhapur",
-      "name": "Sambal",
-      "outlet_type": "restaurant",
-      "slug": "sambal-madhapur"
     }
   ],
   "opening_hours": null,

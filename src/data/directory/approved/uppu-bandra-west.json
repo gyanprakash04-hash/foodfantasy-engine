@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11483543859",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.048937,
+  "lng": 72.828734,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Uppu",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "Bandra West",
+      "name": "Ferry Wharf",
+      "outlet_type": "restaurant",
+      "slug": "ferry-wharf-bandra-west"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Bandra West",
+      "name": "Yam Sai",
+      "outlet_type": "restaurant",
+      "slug": "yam-sai-bandra-west"
+    },
+    {
+      "distance_km": 0.24,
+      "locality": "Bandra West",
+      "name": "Mysore Thatte Tales",
+      "outlet_type": "restaurant",
+      "slug": "mysore-thatte-tales-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-20T05:28:58Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "uppu-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/11483543859",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-11-29",
+  "website": null
+}

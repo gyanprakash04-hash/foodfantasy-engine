@@ -31,18 +31,18 @@
       "slug": "heart-cup-coffee-kondapur"
     },
     {
+      "distance_km": 0.64,
+      "locality": "Kondapur",
+      "name": "Blue Fox",
+      "outlet_type": "restaurant",
+      "slug": "blue-fox-kondapur"
+    },
+    {
       "distance_km": 0.67,
       "locality": "Kondapur",
       "name": "Maryada Ramanna",
       "outlet_type": "restaurant",
       "slug": "maryada-ramanna-kondapur"
-    },
-    {
-      "distance_km": 0.67,
-      "locality": "Kondapur",
-      "name": "Swaraaj military hotel",
-      "outlet_type": "restaurant",
-      "slug": "swaraaj-military-hotel-kondapur"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "chicken"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-14063278753",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.428818,
+  "lng": 78.450478,
+  "locality": "Ameerpet",
+  "locality_slug": "ameerpet",
+  "must_try_dishes": [],
+  "name": "KFC - Next Galleria Mall",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Ameerpet",
+      "name": "Taco Bell",
+      "outlet_type": "fast_food",
+      "slug": "taco-bell-ameerpet"
+    },
+    {
+      "distance_km": 0.53,
+      "locality": "Ameerpet",
+      "name": "Chop Stick",
+      "outlet_type": "fast_food",
+      "slug": "chop-stick-ameerpet"
+    },
+    {
+      "distance_km": 1.08,
+      "locality": "Banjara Hills",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-banjara-hills"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-20T05:28:58Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "kfc-next-galleria-mall-ameerpet",
+  "source_reference": "https://www.openstreetmap.org/node/14063278753",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-07-31",
+  "website": null
+}

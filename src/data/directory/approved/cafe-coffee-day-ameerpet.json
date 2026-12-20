@@ -24,6 +24,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.15,
+      "locality": "Ameerpet",
+      "name": "Good Luck Cafe",
+      "outlet_type": "cafe",
+      "slug": "good-luck-cafe-ameerpet"
+    },
+    {
       "distance_km": 0.58,
       "locality": "Ameerpet",
       "name": "Amaravathi Tiffens",
@@ -36,13 +43,6 @@
       "name": "Sai Darshini",
       "outlet_type": "restaurant",
       "slug": "sai-darshini-ameerpet"
-    },
-    {
-      "distance_km": 0.67,
-      "locality": "Ameerpet",
-      "name": "Sher-e-Punjab Dhaba",
-      "outlet_type": "restaurant",
-      "slug": "sher-e-punjab-dhaba-ameerpet"
     }
   ],
   "opening_hours": null,

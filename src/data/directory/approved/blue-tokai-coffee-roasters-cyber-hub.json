@@ -27,6 +27,13 @@
   "name": "Blue Tokai Coffee Roasters",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Cyber Hub",
+      "name": "Copper Chimney",
+      "outlet_type": "restaurant",
+      "slug": "copper-chimney-cyber-hub"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Cyber Hub",
       "name": "Starbucks",
@@ -34,11 +41,11 @@
       "slug": "starbucks-cyber-hub-gurugram"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.05,
       "locality": "Cyber Hub",
-      "name": "Tim Hortons",
-      "outlet_type": "cafe",
-      "slug": "tim-hortons-cyber-hub"
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-cyber-hub-gurugram"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:45",
