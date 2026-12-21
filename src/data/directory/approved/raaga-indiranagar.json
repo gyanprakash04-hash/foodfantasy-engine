@@ -24,6 +24,13 @@
     {
       "distance_km": 0.02,
       "locality": "Indiranagar",
+      "name": "Bento Bento",
+      "outlet_type": "restaurant",
+      "slug": "bento-bento-indiranagar"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
       "name": "Thai Chy",
       "outlet_type": "restaurant",
       "slug": "thai-chy-indiranagar"
@@ -34,13 +41,6 @@
       "name": "Good Flippin' Burgers",
       "outlet_type": "fast_food",
       "slug": "good-flippin-burgers-indiranagar"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Indiranagar",
-      "name": "Chowman",
-      "outlet_type": "restaurant",
-      "slug": "chowman-indiranagar"
     }
   ],
   "opening_hours": null,

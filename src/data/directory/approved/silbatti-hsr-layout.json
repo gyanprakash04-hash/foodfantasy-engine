@@ -34,18 +34,18 @@
       "slug": "cevi-hsr-layout"
     },
     {
+      "distance_km": 0.12,
+      "locality": "HSR Layout",
+      "name": "Also Bawarchi Biryani",
+      "outlet_type": "fast_food",
+      "slug": "also-bawarchi-biryani-hsr-layout"
+    },
+    {
       "distance_km": 0.15,
       "locality": "HSR Layout",
       "name": "Shree Muthahalli Veg",
       "outlet_type": "restaurant",
       "slug": "shree-muthahalli-veg-hsr-layout"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "HSR Layout",
-      "name": "California Burrito",
-      "outlet_type": "restaurant",
-      "slug": "california-burrito-hsr-layout-bengaluru"
     }
   ],
   "opening_hours": null,

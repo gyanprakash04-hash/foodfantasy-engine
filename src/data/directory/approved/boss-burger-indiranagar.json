@@ -39,11 +39,11 @@
       "slug": "siris-camilles-ice-cream-bar-indiranagar"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.06,
       "locality": "Indiranagar",
-      "name": "Empire Juice & Dosa Chicken",
+      "name": "Papa John's",
       "outlet_type": "fast_food",
-      "slug": "empire-indiranagar"
+      "slug": "papa-johns-indiranagar"
     }
   ],
   "opening_hours": null,

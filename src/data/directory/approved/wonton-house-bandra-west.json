@@ -36,11 +36,11 @@
       "slug": "ayazs-the-kebab-palace-bandra-west"
     },
     {
-      "distance_km": 0.25,
+      "distance_km": 0.24,
       "locality": "Bandra West",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-bandra-west-mumbai"
+      "name": "Royal China",
+      "outlet_type": "restaurant",
+      "slug": "royal-china-bandra-west"
     }
   ],
   "opening_hours": null,

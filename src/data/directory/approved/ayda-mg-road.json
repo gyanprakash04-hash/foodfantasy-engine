@@ -30,18 +30,18 @@
       "slug": "good-flippin-burgers-mg-road"
     },
     {
+      "distance_km": 0.02,
+      "locality": "MG Road",
+      "name": "Matteo's Coffee",
+      "outlet_type": "cafe",
+      "slug": "matteos-coffee-mg-road"
+    },
+    {
       "distance_km": 0.03,
       "locality": "MG Road",
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-mg-road"
-    },
-    {
-      "distance_km": 0.04,
-      "locality": "MG Road",
-      "name": "Pachu’s Rolls",
-      "outlet_type": "fast_food",
-      "slug": "pachus-rolls-mg-road-bengaluru"
     }
   ],
   "opening_hours": null,

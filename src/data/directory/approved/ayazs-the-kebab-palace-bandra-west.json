@@ -29,18 +29,18 @@
       "slug": "wonton-house-bandra-west"
     },
     {
+      "distance_km": 0.15,
+      "locality": "Bandra West",
+      "name": "Royal China",
+      "outlet_type": "restaurant",
+      "slug": "royal-china-bandra-west"
+    },
+    {
       "distance_km": 0.19,
       "locality": "Bandra West",
       "name": "House of Mandarin",
       "outlet_type": "restaurant",
       "slug": "house-of-mandarin-bandra-west"
-    },
-    {
-      "distance_km": 0.35,
-      "locality": "Bandra West",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-bandra-west-mumbai"
     }
   ],
   "opening_hours": null,

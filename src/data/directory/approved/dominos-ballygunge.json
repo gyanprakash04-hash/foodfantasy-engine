@@ -38,11 +38,11 @@
       "slug": "dhaba-ballygunge"
     },
     {
-      "distance_km": 1.47,
+      "distance_km": 1.28,
       "locality": "Ballygunge",
-      "name": "Kolkata Tram World",
-      "outlet_type": "cafe",
-      "slug": "kolkata-tram-world-ballygunge"
+      "name": "Kasturi",
+      "outlet_type": "restaurant",
+      "slug": "kasturi-ballygunge"
     }
   ],
   "opening_hours": null,

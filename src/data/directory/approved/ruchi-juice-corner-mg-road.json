@@ -32,18 +32,18 @@
       "slug": "chicking-mg-road"
     },
     {
-      "distance_km": 0.68,
+      "distance_km": 0.39,
       "locality": "MG Road",
-      "name": "Fresh Juice Point",
-      "outlet_type": "fast_food",
-      "slug": "fresh-juice-point-mg-road"
+      "name": "Indian Coffee House",
+      "outlet_type": "restaurant",
+      "slug": "indian-coffee-house-mg-road-kochi"
     },
     {
-      "distance_km": 0.71,
+      "distance_km": 0.52,
       "locality": "MG Road",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-mg-road"
+      "name": "Chariot Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "chariot-restaurant-mg-road"
     }
   ],
   "opening_hours": null,

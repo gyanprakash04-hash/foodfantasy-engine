@@ -31,18 +31,18 @@
       "slug": "milano-pizza-jayanagar"
     },
     {
+      "distance_km": 0.34,
+      "locality": "Jayanagar",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-jayanagar"
+    },
+    {
       "distance_km": 0.35,
       "locality": "Jayanagar",
       "name": "Food Spring",
       "outlet_type": "restaurant",
       "slug": "food-spring-jayanagar"
-    },
-    {
-      "distance_km": 0.39,
-      "locality": "Jayanagar",
-      "name": "Corner House",
-      "outlet_type": "fast_food",
-      "slug": "corner-house-jayanagar"
     }
   ],
   "opening_hours": null,

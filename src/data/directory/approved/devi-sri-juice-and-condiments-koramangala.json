@@ -23,6 +23,13 @@
   "name": "Devi Sri Juice and Condiments",
   "nearby": [
     {
+      "distance_km": 0.35,
+      "locality": "Koramangala",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-koramangala"
+    },
+    {
       "distance_km": 0.38,
       "locality": "Koramangala",
       "name": "Bob's Chinese Fast Food",
@@ -35,13 +42,6 @@
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-koramangala"
-    },
-    {
-      "distance_km": 0.44,
-      "locality": "Koramangala",
-      "name": "Cafe Zubaan",
-      "outlet_type": "restaurant",
-      "slug": "cafe-zubaan-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

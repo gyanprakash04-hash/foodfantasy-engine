@@ -25,6 +25,13 @@
   "name": "Cafe Zubaan",
   "nearby": [
     {
+      "distance_km": 0.13,
+      "locality": "Koramangala",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-koramangala"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Koramangala",
       "name": "Pizza Hut",
@@ -37,13 +44,6 @@
       "name": "Juice Maker",
       "outlet_type": "cafe",
       "slug": "juice-maker-koramangala"
-    },
-    {
-      "distance_km": 0.39,
-      "locality": "Koramangala",
-      "name": "heritage of Bengal",
-      "outlet_type": "restaurant",
-      "slug": "heritage-of-bengal-koramangala"
     }
   ],
   "opening_hours": null,

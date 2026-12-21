@@ -26,6 +26,13 @@
   "name": "Chai Point",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "Nothing Before Coffee",
+      "outlet_type": "cafe",
+      "slug": "nothing-before-coffee-connaught-place"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Connaught Place",
       "name": "Burger Singh",
@@ -38,13 +45,6 @@
       "name": "Blue Tokai",
       "outlet_type": "cafe",
       "slug": "blue-tokai-connaught-place"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Connaught Place",
-      "name": "Flavours Of China",
-      "outlet_type": "restaurant",
-      "slug": "flavours-of-china-connaught-place"
     }
   ],
   "opening_hours": null,

@@ -29,18 +29,18 @@
       "slug": "roll-it-out-park-street"
     },
     {
+      "distance_km": 0.13,
+      "locality": "Park Street",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-park-street"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Park Street",
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-park-street"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Park Street",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-park-street"
     }
   ],
   "opening_hours": null,

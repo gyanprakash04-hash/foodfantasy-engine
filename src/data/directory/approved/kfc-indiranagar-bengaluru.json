@@ -42,9 +42,9 @@
     {
       "distance_km": 0.06,
       "locality": "Indiranagar",
-      "name": "Siri's Camille's Ice Cream Bar",
-      "outlet_type": "cafe",
-      "slug": "siris-camilles-ice-cream-bar-indiranagar"
+      "name": "Papa John's",
+      "outlet_type": "fast_food",
+      "slug": "papa-johns-indiranagar"
     }
   ],
   "opening_hours": null,

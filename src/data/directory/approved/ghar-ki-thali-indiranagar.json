@@ -36,11 +36,11 @@
       "slug": "aandal-mess-indiranagar"
     },
     {
-      "distance_km": 0.23,
+      "distance_km": 0.22,
       "locality": "Indiranagar",
-      "name": "Indira Canteen",
+      "name": "Papa John's",
       "outlet_type": "fast_food",
-      "slug": "indira-canteen-indiranagar"
+      "slug": "papa-johns-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -34,6 +34,13 @@
       "name": "Banana Leaf",
       "outlet_type": "restaurant",
       "slug": "banana-leaf-c-scheme"
+    },
+    {
+      "distance_km": 1.01,
+      "locality": "C-Scheme",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-c-scheme"
     }
   ],
   "opening_hours": null,

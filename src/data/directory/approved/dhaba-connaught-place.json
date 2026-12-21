@@ -42,11 +42,11 @@
       "slug": "chai-24-7-connaught-place"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.09,
       "locality": "Connaught Place",
-      "name": "Caffè Tonino",
-      "outlet_type": "restaurant",
-      "slug": "caff-tonino-connaught-place"
+      "name": "Nothing Before Coffee",
+      "outlet_type": "cafe",
+      "slug": "nothing-before-coffee-connaught-place"
     }
   ],
   "opening_hours": null,

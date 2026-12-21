@@ -42,11 +42,11 @@
       "slug": "five-star-chicken-indiranagar"
     },
     {
-      "distance_km": 0.28,
+      "distance_km": 0.22,
       "locality": "Indiranagar",
-      "name": "New Roll Centre",
-      "outlet_type": "fast_food",
-      "slug": "new-roll-centre-indiranagar"
+      "name": "Nagarjuna",
+      "outlet_type": "restaurant",
+      "slug": "nagarjuna-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-22:00",

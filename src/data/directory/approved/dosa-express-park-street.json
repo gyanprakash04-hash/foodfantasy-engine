@@ -31,18 +31,18 @@
       "slug": "manchow-park-street"
     },
     {
+      "distance_km": 0.01,
+      "locality": "Park Street",
+      "name": "Nescafe",
+      "outlet_type": "cafe",
+      "slug": "nescafe-park-street"
+    },
+    {
       "distance_km": 0.02,
       "locality": "Park Street",
       "name": "Haldiram's",
       "outlet_type": "fast_food",
       "slug": "haldirams-park-street"
-    },
-    {
-      "distance_km": 0.03,
-      "locality": "Park Street",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-park-street"
     }
   ],
   "opening_hours": null,

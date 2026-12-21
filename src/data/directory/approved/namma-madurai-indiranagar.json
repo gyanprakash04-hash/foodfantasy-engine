@@ -25,6 +25,13 @@
   "name": "Namma Madurai",
   "nearby": [
     {
+      "distance_km": 0.11,
+      "locality": "Indiranagar",
+      "name": "Mary's Cafe",
+      "outlet_type": "fast_food",
+      "slug": "marys-cafe-indiranagar"
+    },
+    {
       "distance_km": 0.32,
       "locality": "Indiranagar",
       "name": "Sendhoor Coffee",
@@ -37,13 +44,6 @@
       "name": "Boss Burger",
       "outlet_type": "fast_food",
       "slug": "boss-burger-indiranagar"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "Indiranagar",
-      "name": "Siri's Camille's Ice Cream Bar",
-      "outlet_type": "cafe",
-      "slug": "siris-camilles-ice-cream-bar-indiranagar"
     }
   ],
   "opening_hours": null,

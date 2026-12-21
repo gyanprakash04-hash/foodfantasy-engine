@@ -31,18 +31,18 @@
       "slug": "pizza-hut-electronic-city"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Electronic City",
+      "name": "Emperor",
+      "outlet_type": "restaurant",
+      "slug": "emperor-electronic-city"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Electronic City",
       "name": "Chung Wah",
       "outlet_type": "restaurant",
       "slug": "chung-wah-electronic-city"
-    },
-    {
-      "distance_km": 0.31,
-      "locality": "Electronic City",
-      "name": "EC1 Canteen",
-      "outlet_type": "restaurant",
-      "slug": "ec1-canteen-electronic-city"
     }
   ],
   "opening_hours": null,

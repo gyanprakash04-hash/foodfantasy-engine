@@ -22,6 +22,13 @@
   "name": "Aandal Mess",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
+      "name": "Papa John's",
+      "outlet_type": "fast_food",
+      "slug": "papa-johns-indiranagar"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Indiranagar",
       "name": "KFC",
@@ -34,13 +41,6 @@
       "name": "Mai Mai",
       "outlet_type": "restaurant",
       "slug": "mai-mai-indiranagar"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Indiranagar",
-      "name": "Boss Burger",
-      "outlet_type": "fast_food",
-      "slug": "boss-burger-indiranagar"
     }
   ],
   "opening_hours": null,

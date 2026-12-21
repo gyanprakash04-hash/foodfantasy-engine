@@ -29,18 +29,18 @@
       "slug": "tossin-pizza-bandra-west"
     },
     {
+      "distance_km": 0.13,
+      "locality": "Bandra West",
+      "name": "Jumbo King",
+      "outlet_type": "fast_food",
+      "slug": "jumbo-king-bandra-west"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Bandra West",
       "name": "Deepa Bar and Restaurant",
       "outlet_type": "restaurant",
       "slug": "deepa-bar-and-restaurant-bandra-west"
-    },
-    {
-      "distance_km": 0.39,
-      "locality": "Bandra West",
-      "name": "Stomach",
-      "outlet_type": "restaurant",
-      "slug": "stomach-bandra-west"
     }
   ],
   "opening_hours": null,

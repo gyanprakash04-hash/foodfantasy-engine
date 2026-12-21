@@ -36,11 +36,11 @@
       "slug": "deepa-bar-and-restaurant-bandra-west"
     },
     {
-      "distance_km": 0.4,
+      "distance_km": 0.21,
       "locality": "Bandra West",
-      "name": "Stomach",
-      "outlet_type": "restaurant",
-      "slug": "stomach-bandra-west"
+      "name": "Jumbo King",
+      "outlet_type": "fast_food",
+      "slug": "jumbo-king-bandra-west"
     }
   ],
   "opening_hours": null,

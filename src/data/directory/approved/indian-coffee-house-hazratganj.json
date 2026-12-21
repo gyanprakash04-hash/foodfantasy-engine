@@ -30,6 +30,13 @@
       "slug": "cafe-coffee-day-hazratganj-lucknow"
     },
     {
+      "distance_km": 0.57,
+      "locality": "Hazratganj",
+      "name": "Sharma ji ki Chai",
+      "outlet_type": "cafe",
+      "slug": "sharma-ji-ki-chai-hazratganj"
+    },
+    {
       "distance_km": 0.63,
       "locality": "Hazratganj",
       "name": "Cafe Coffee Day",

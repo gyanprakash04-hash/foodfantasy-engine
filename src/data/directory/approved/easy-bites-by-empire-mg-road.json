@@ -39,11 +39,11 @@
       "slug": "good-flippin-burgers-mg-road"
     },
     {
-      "distance_km": 0.05,
+      "distance_km": 0.04,
       "locality": "MG Road",
-      "name": "Ayda",
-      "outlet_type": "restaurant",
-      "slug": "ayda-mg-road"
+      "name": "Matteo's Coffee",
+      "outlet_type": "cafe",
+      "slug": "matteos-coffee-mg-road"
     }
   ],
   "opening_hours": null,

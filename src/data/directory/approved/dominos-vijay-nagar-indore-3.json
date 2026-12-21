@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.11,
+      "locality": "Vijay Nagar",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-vijay-nagar-indore-4"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Vijay Nagar",
       "name": "Wayfare",
@@ -31,18 +38,11 @@
       "slug": "wayfare-vijay-nagar"
     },
     {
-      "distance_km": 0.26,
+      "distance_km": 0.2,
       "locality": "Vijay Nagar",
-      "name": "ChaiKetly",
+      "name": "Make My Sandwich And Kulfi",
       "outlet_type": "cafe",
-      "slug": "chaiketly-vijay-nagar"
-    },
-    {
-      "distance_km": 0.29,
-      "locality": "Vijay Nagar",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-vijay-nagar"
+      "slug": "make-my-sandwich-and-kulfi-vijay-nagar"
     }
   ],
   "opening_hours": null,

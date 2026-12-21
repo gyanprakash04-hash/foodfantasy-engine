@@ -29,6 +29,13 @@
   "name": "Shiv Sagar",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Ullas Refreshment",
+      "outlet_type": "restaurant",
+      "slug": "ullas-refreshment-mg-road"
+    },
+    {
       "distance_km": 0.12,
       "locality": "MG Road",
       "name": "Green Onion",
@@ -41,13 +48,6 @@
       "name": "Pākaśāla",
       "outlet_type": "restaurant",
       "slug": "p-ka-la-mg-road"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "MG Road",
-      "name": "Nagarjuna",
-      "outlet_type": "restaurant",
-      "slug": "nagarjuna-mg-road"
     }
   ],
   "opening_hours": "09:00-23:00",

@@ -38,11 +38,11 @@
       "slug": "chung-wah-electronic-city"
     },
     {
-      "distance_km": 0.29,
+      "distance_km": 0.04,
       "locality": "Electronic City",
-      "name": "EC1 Canteen",
+      "name": "Emperor",
       "outlet_type": "restaurant",
-      "slug": "ec1-canteen-electronic-city"
+      "slug": "emperor-electronic-city"
     }
   ],
   "opening_hours": null,

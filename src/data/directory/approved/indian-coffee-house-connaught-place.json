@@ -42,11 +42,11 @@
       "slug": "bheemeshwara-connaught-place"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.13,
       "locality": "Connaught Place",
-      "name": "Kwality",
-      "outlet_type": "restaurant",
-      "slug": "kwality-connaught-place"
+      "name": "Coffee Home",
+      "outlet_type": "fast_food",
+      "slug": "coffee-home-connaught-place"
     }
   ],
   "opening_hours": "08:30-21:00",

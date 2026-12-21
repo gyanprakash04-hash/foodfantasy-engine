@@ -32,18 +32,18 @@
       "slug": "silbatti-hsr-layout"
     },
     {
+      "distance_km": 0.19,
+      "locality": "HSR Layout",
+      "name": "Also Bawarchi Biryani",
+      "outlet_type": "fast_food",
+      "slug": "also-bawarchi-biryani-hsr-layout"
+    },
+    {
       "distance_km": 0.23,
       "locality": "HSR Layout",
       "name": "Shree Muthahalli Veg",
       "outlet_type": "restaurant",
       "slug": "shree-muthahalli-veg-hsr-layout"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "HSR Layout",
-      "name": "Hotel Tanish",
-      "outlet_type": "restaurant",
-      "slug": "hotel-tanish-hsr-layout"
     }
   ],
   "opening_hours": null,

@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.22,
+      "locality": "Vijay Nagar",
+      "name": "Sanchi",
+      "outlet_type": "restaurant",
+      "slug": "sanchi-vijay-nagar"
+    },
+    {
       "distance_km": 0.55,
       "locality": "Vijay Nagar",
       "name": "McDonald's",
@@ -36,13 +43,6 @@
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-vijay-nagar-indore"
-    },
-    {
-      "distance_km": 0.61,
-      "locality": "Vijay Nagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-vijay-nagar-indore-2"
     }
   ],
   "opening_hours": null,

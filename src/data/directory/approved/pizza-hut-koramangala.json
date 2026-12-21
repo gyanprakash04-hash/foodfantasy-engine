@@ -22,6 +22,13 @@
   "name": "Pizza Hut",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Koramangala",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-koramangala"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Koramangala",
       "name": "Cafe Zubaan",
@@ -34,13 +41,6 @@
       "name": "heritage of Bengal",
       "outlet_type": "restaurant",
       "slug": "heritage-of-bengal-koramangala"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "Koramangala",
-      "name": "Chinese Cottage",
-      "outlet_type": "restaurant",
-      "slug": "chinese-cottage-koramangala"
     }
   ],
   "opening_hours": null,

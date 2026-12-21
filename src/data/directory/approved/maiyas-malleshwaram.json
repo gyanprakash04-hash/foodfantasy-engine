@@ -22,6 +22,13 @@
   "name": "Maiyas",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Malleshwaram",
+      "name": "Sarvam Upahara",
+      "outlet_type": "restaurant",
+      "slug": "sarvam-upahara-malleshwaram"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Malleshwaram",
       "name": "Benji Coffee",
@@ -34,13 +41,6 @@
       "name": "Haldiram's",
       "outlet_type": "fast_food",
       "slug": "haldirams-malleshwaram"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "Malleshwaram",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-malleshwaram-bengaluru"
     }
   ],
   "opening_hours": null,

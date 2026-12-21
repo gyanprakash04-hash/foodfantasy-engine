@@ -36,11 +36,11 @@
       "slug": "one-step-up-park-street"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.09,
       "locality": "Park Street",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-park-street"
+      "name": "Waldorf",
+      "outlet_type": "restaurant",
+      "slug": "waldorf-park-street"
     }
   ],
   "opening_hours": null,

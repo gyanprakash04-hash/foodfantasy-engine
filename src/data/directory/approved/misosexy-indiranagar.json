@@ -27,6 +27,13 @@
     {
       "distance_km": 0.04,
       "locality": "Indiranagar",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-indiranagar"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
       "name": "Wakame",
       "outlet_type": "restaurant",
       "slug": "wakame-indiranagar"
@@ -37,13 +44,6 @@
       "name": "PizzaExpress",
       "outlet_type": "restaurant",
       "slug": "pizzaexpress-indiranagar"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Indiranagar",
-      "name": "Smash Guys",
-      "outlet_type": "restaurant",
-      "slug": "smash-guys-indiranagar"
     }
   ],
   "opening_hours": null,

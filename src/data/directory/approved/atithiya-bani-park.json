@@ -1,0 +1,71 @@
+{
+  "address": "Kabir Marg 302016",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Jaipur",
+  "city_slug": "jaipur",
+  "cons": [],
+  "cuisines": [
+    "pizza",
+    "italian",
+    "asian",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-6509321886",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 26.92538,
+  "lng": 75.790907,
+  "locality": "Bani Park",
+  "locality_slug": "bani-park",
+  "must_try_dishes": [],
+  "name": "Atithiya",
+  "nearby": [
+    {
+      "distance_km": 0.23,
+      "locality": "Bani Park",
+      "name": "Rajastani Thali Dal Baati Churma",
+      "outlet_type": "restaurant",
+      "slug": "rajastani-thali-dal-baati-churma-bani-park"
+    },
+    {
+      "distance_km": 1.8,
+      "locality": "C-Scheme",
+      "name": "Annpoornam",
+      "outlet_type": "restaurant",
+      "slug": "annpoornam-c-scheme"
+    },
+    {
+      "distance_km": 2.17,
+      "locality": "C-Scheme",
+      "name": "thali and more",
+      "outlet_type": "restaurant",
+      "slug": "thali-and-more-c-scheme"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "8290405434",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-21T06:00:24Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "atithiya-bani-park",
+  "source_reference": "https://www.openstreetmap.org/node/6509321886",
+  "state": "Rajasthan",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2019-05-29",
+  "website": null
+}

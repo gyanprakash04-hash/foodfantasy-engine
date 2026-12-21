@@ -28,25 +28,25 @@
   "name": "Eating Love",
   "nearby": [
     {
+      "distance_km": 0.17,
+      "locality": "Jayanagar",
+      "name": "Karnataka Bhel House",
+      "outlet_type": "fast_food",
+      "slug": "karnataka-bhel-house-jayanagar-bengaluru"
+    },
+    {
+      "distance_km": 0.19,
+      "locality": "Jayanagar",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-jayanagar"
+    },
+    {
       "distance_km": 0.3,
       "locality": "Jayanagar",
       "name": "Garden By Su",
       "outlet_type": "restaurant",
       "slug": "garden-by-su-jayanagar"
-    },
-    {
-      "distance_km": 0.32,
-      "locality": "Jayanagar",
-      "name": "Sri Vinayaka Juice",
-      "outlet_type": "fast_food",
-      "slug": "sri-vinayaka-juice-jayanagar"
-    },
-    {
-      "distance_km": 0.35,
-      "locality": "Jayanagar",
-      "name": "Mojo Pizza",
-      "outlet_type": "fast_food",
-      "slug": "mojo-pizza-jayanagar"
     }
   ],
   "opening_hours": null,

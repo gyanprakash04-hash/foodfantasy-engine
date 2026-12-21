@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12706731748",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.053459,
+  "lng": 72.824109,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Royal China",
+  "nearby": [
+    {
+      "distance_km": 0.15,
+      "locality": "Bandra West",
+      "name": "Ayaz's The Kebab Palace",
+      "outlet_type": "fast_food",
+      "slug": "ayazs-the-kebab-palace-bandra-west"
+    },
+    {
+      "distance_km": 0.24,
+      "locality": "Bandra West",
+      "name": "Wonton House",
+      "outlet_type": "restaurant",
+      "slug": "wonton-house-bandra-west"
+    },
+    {
+      "distance_km": 0.32,
+      "locality": "Bandra West",
+      "name": "House of Mandarin",
+      "outlet_type": "restaurant",
+      "slug": "house-of-mandarin-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-21T06:00:24Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "royal-china-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/12706731748",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-03-28",
+  "website": null
+}

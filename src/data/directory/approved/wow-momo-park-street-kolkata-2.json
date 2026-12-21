@@ -24,6 +24,13 @@
   "name": "Wow! Momo",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Park Street",
+      "name": "Nescafe",
+      "outlet_type": "cafe",
+      "slug": "nescafe-park-street"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Park Street",
       "name": "Dosa Express",
@@ -36,13 +43,6 @@
       "name": "Haldiram's",
       "outlet_type": "fast_food",
       "slug": "haldirams-park-street"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Park Street",
-      "name": "Manchow",
-      "outlet_type": "fast_food",
-      "slug": "manchow-park-street"
     }
   ],
   "opening_hours": null,

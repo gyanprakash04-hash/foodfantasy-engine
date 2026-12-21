@@ -39,11 +39,11 @@
       "slug": "wangs-kitchen-hsr-layout"
     },
     {
-      "distance_km": 0.06,
+      "distance_km": 0.05,
       "locality": "HSR Layout",
-      "name": "Goli Vada Pav",
-      "outlet_type": "fast_food",
-      "slug": "goli-vada-pav-hsr-layout"
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-hsr-layout"
     }
   ],
   "opening_hours": null,

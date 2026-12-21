@@ -25,6 +25,13 @@
   "name": "Bohemian",
   "nearby": [
     {
+      "distance_km": 0.29,
+      "locality": "Ballygunge",
+      "name": "Kasturi",
+      "outlet_type": "restaurant",
+      "slug": "kasturi-ballygunge"
+    },
+    {
       "distance_km": 0.34,
       "locality": "Ballygunge",
       "name": "Dhaba",
@@ -37,13 +44,6 @@
       "name": "7th Mandeville Multi Cuisine Restro",
       "outlet_type": "restaurant",
       "slug": "7th-mandeville-multi-cuisine-restro-ballygunge"
-    },
-    {
-      "distance_km": 0.58,
-      "locality": "Ballygunge",
-      "name": "Kolkata Tram World",
-      "outlet_type": "cafe",
-      "slug": "kolkata-tram-world-ballygunge"
     }
   ],
   "opening_hours": null,

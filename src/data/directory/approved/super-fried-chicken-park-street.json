@@ -29,18 +29,18 @@
       "slug": "radhuni-restaurant-park-street"
     },
     {
+      "distance_km": 0.21,
+      "locality": "Park Street",
+      "name": "Khalsa",
+      "outlet_type": "restaurant",
+      "slug": "khalsa-park-street"
+    },
+    {
       "distance_km": 0.33,
       "locality": "Park Street",
       "name": "Wow! Momo",
       "outlet_type": "fast_food",
       "slug": "wow-momo-park-street-kolkata-2"
-    },
-    {
-      "distance_km": 0.37,
-      "locality": "Park Street",
-      "name": "Dosa Express",
-      "outlet_type": "fast_food",
-      "slug": "dosa-express-park-street"
     }
   ],
   "opening_hours": null,

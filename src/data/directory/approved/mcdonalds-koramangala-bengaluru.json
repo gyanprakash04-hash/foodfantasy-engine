@@ -33,16 +33,16 @@
     {
       "distance_km": 0.4,
       "locality": "Koramangala",
+      "name": "Dim Sum",
+      "outlet_type": "restaurant",
+      "slug": "dim-sum-koramangala"
+    },
+    {
+      "distance_km": 0.4,
+      "locality": "Koramangala",
       "name": "Juice Maker",
       "outlet_type": "cafe",
       "slug": "juice-maker-koramangala"
-    },
-    {
-      "distance_km": 0.65,
-      "locality": "Koramangala",
-      "name": "Dindigul Ponram",
-      "outlet_type": "restaurant",
-      "slug": "dindigul-ponram-koramangala"
     }
   ],
   "opening_hours": null,

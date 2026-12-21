@@ -29,18 +29,18 @@
       "slug": "papa-johns-hsr-layout"
     },
     {
+      "distance_km": 0.05,
+      "locality": "HSR Layout",
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-hsr-layout"
+    },
+    {
       "distance_km": 0.06,
       "locality": "HSR Layout",
       "name": "Wang's Kitchen",
       "outlet_type": "restaurant",
       "slug": "wangs-kitchen-hsr-layout"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "HSR Layout",
-      "name": "Chaayos",
-      "outlet_type": "cafe",
-      "slug": "chaayos-hsr-layout"
     }
   ],
   "opening_hours": null,

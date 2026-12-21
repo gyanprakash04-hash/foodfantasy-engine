@@ -24,6 +24,13 @@
   "name": "Sri Vinayaka Juice",
   "nearby": [
     {
+      "distance_km": 0.31,
+      "locality": "Jayanagar",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-jayanagar"
+    },
+    {
       "distance_km": 0.32,
       "locality": "Jayanagar",
       "name": "Eating Love",
@@ -36,13 +43,6 @@
       "name": "Karma Kaapi – Caffeine Studio",
       "outlet_type": "cafe",
       "slug": "karma-kaapi-caffeine-studio-jayanagar"
-    },
-    {
-      "distance_km": 0.44,
-      "locality": "Jayanagar",
-      "name": "Garden By Su",
-      "outlet_type": "restaurant",
-      "slug": "garden-by-su-jayanagar"
     }
   ],
   "opening_hours": null,

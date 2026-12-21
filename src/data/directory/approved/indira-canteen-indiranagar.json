@@ -39,11 +39,11 @@
       "slug": "nh-8-indiranagar"
     },
     {
-      "distance_km": 0.4,
+      "distance_km": 0.31,
       "locality": "Indiranagar",
-      "name": "Namma Madurai",
+      "name": "Mary's Cafe",
       "outlet_type": "fast_food",
-      "slug": "namma-madurai-indiranagar"
+      "slug": "marys-cafe-indiranagar"
     }
   ],
   "opening_hours": null,

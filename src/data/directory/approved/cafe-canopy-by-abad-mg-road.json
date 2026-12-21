@@ -48,11 +48,11 @@
       "slug": "pizza-hut-mg-road"
     },
     {
-      "distance_km": 0.25,
+      "distance_km": 0.23,
       "locality": "MG Road",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-mg-road-kochi"
+      "name": "Chariot Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "chariot-restaurant-mg-road"
     }
   ],
   "opening_hours": "Mo-Su 08:00-00:00",

@@ -29,18 +29,18 @@
       "slug": "mcdonalds-bandra-west-mumbai"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Bandra West",
+      "name": "Seefah",
+      "outlet_type": "restaurant",
+      "slug": "seefah-bandra-west"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Bandra West",
       "name": "House of Mandarin",
       "outlet_type": "restaurant",
       "slug": "house-of-mandarin-bandra-west"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Bandra West",
-      "name": "Imbiss Meating Joint",
-      "outlet_type": "restaurant",
-      "slug": "imbiss-meating-joint-bandra-west"
     }
   ],
   "opening_hours": null,

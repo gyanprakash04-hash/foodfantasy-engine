@@ -29,6 +29,13 @@
       "slug": "bean-stop-salt-lake"
     },
     {
+      "distance_km": 0.29,
+      "locality": "Salt Lake",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-salt-lake-kolkata"
+    },
+    {
       "distance_km": 0.61,
       "locality": "Salt Lake",
       "name": "Que Pasa",

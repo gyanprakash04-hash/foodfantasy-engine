@@ -31,18 +31,18 @@
       "slug": "al-taza-koramangala"
     },
     {
+      "distance_km": 0.07,
+      "locality": "Koramangala",
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-koramangala-bengaluru"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Koramangala",
       "name": "Belgian Waffle",
       "outlet_type": "cafe",
       "slug": "belgian-waffle-koramangala"
-    },
-    {
-      "distance_km": 0.26,
-      "locality": "Koramangala",
-      "name": "Pasta Street",
-      "outlet_type": "restaurant",
-      "slug": "pasta-street-koramangala"
     }
   ],
   "opening_hours": null,

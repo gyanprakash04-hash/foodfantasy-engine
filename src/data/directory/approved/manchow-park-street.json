@@ -29,18 +29,18 @@
       "slug": "dosa-express-park-street"
     },
     {
+      "distance_km": 0.01,
+      "locality": "Park Street",
+      "name": "Tea Junction",
+      "outlet_type": "cafe",
+      "slug": "tea-junction-park-street"
+    },
+    {
       "distance_km": 0.02,
       "locality": "Park Street",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-park-street"
-    },
-    {
-      "distance_km": 0.02,
-      "locality": "Park Street",
-      "name": "Haldiram's",
-      "outlet_type": "fast_food",
-      "slug": "haldirams-park-street"
     }
   ],
   "opening_hours": null,

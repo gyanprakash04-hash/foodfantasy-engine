@@ -22,6 +22,13 @@
   "name": "Salim's Shahi Sigdi",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Bandra West",
+      "name": "Khane Khas",
+      "outlet_type": "restaurant",
+      "slug": "khane-khas-bandra-west"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Bandra West",
       "name": "Smokehouse Deli",
@@ -34,13 +41,6 @@
       "name": "Bokka Coffee",
       "outlet_type": "cafe",
       "slug": "bokka-coffee-bandra-west"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "Bandra West",
-      "name": "Tim Hortons",
-      "outlet_type": "cafe",
-      "slug": "tim-hortons-bandra-west"
     }
   ],
   "opening_hours": null,

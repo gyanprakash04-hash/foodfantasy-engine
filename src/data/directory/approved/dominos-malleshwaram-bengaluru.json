@@ -39,11 +39,11 @@
       "slug": "benji-coffee-malleshwaram"
     },
     {
-      "distance_km": 0.24,
+      "distance_km": 0.22,
       "locality": "Malleshwaram",
-      "name": "Haldiram's",
-      "outlet_type": "fast_food",
-      "slug": "haldirams-malleshwaram"
+      "name": "Sarvam Upahara",
+      "outlet_type": "restaurant",
+      "slug": "sarvam-upahara-malleshwaram"
     }
   ],
   "opening_hours": null,

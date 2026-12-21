@@ -41,11 +41,11 @@
       "slug": "cafe-canopy-by-abad-mg-road"
     },
     {
-      "distance_km": 0.29,
+      "distance_km": 0.19,
       "locality": "MG Road",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-mg-road-kochi"
+      "name": "Chariot Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "chariot-restaurant-mg-road"
     }
   ],
   "opening_hours": null,

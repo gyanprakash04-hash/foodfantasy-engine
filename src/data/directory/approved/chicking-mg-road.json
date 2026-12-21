@@ -34,18 +34,18 @@
       "slug": "ruchi-juice-corner-mg-road"
     },
     {
+      "distance_km": 0.48,
+      "locality": "MG Road",
+      "name": "Chariot Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "chariot-restaurant-mg-road"
+    },
+    {
       "distance_km": 0.49,
       "locality": "MG Road",
       "name": "Fresh Juice Point",
       "outlet_type": "fast_food",
       "slug": "fresh-juice-point-mg-road"
-    },
-    {
-      "distance_km": 0.67,
-      "locality": "MG Road",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-mg-road"
     }
   ],
   "opening_hours": null,

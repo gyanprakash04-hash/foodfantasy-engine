@@ -31,6 +31,13 @@
       "slug": "indian-coffee-house-hazratganj"
     },
     {
+      "distance_km": 0.55,
+      "locality": "Hazratganj",
+      "name": "Sharma ji ki Chai",
+      "outlet_type": "cafe",
+      "slug": "sharma-ji-ki-chai-hazratganj"
+    },
+    {
       "distance_km": 0.61,
       "locality": "Hazratganj",
       "name": "Cafe Coffee Day",

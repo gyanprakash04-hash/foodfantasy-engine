@@ -1,0 +1,77 @@
+{
+  "address": "48, Sai Kanwal Complex, Bhai Bhagat Marg 400053",
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "burgers",
+    "pizza",
+    "chinese",
+    "sandwiches",
+    "chicken",
+    "seafood",
+    "kebabs",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-1077916495",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.126962,
+  "lng": 72.829047,
+  "locality": "Andheri West",
+  "locality_slug": "andheri-west",
+  "must_try_dishes": [],
+  "name": "Knoshh - The Food Hall",
+  "nearby": [
+    {
+      "distance_km": 1.04,
+      "locality": "Juhu",
+      "name": "Aglio Pizzeria & Deli",
+      "outlet_type": "fast_food",
+      "slug": "aglio-pizzeria-and-deli-andheri-west"
+    },
+    {
+      "distance_km": 1.2,
+      "locality": "Juhu",
+      "name": "Orange City Saoji",
+      "outlet_type": "restaurant",
+      "slug": "orange-city-saoji-andheri-west"
+    },
+    {
+      "distance_km": 1.4,
+      "locality": "Juhu",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-andheri-west-mumbai"
+    }
+  ],
+  "opening_hours": "24/7",
+  "outlet_type": "restaurant",
+  "phone": "+91 8657469920",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-21T06:00:24Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "knoshh-the-food-hall-andheri-west",
+  "source_reference": "https://www.openstreetmap.org/way/1077916495",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-07-12",
+  "website": null
+}

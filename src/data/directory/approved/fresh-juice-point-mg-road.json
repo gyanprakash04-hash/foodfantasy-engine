@@ -24,6 +24,13 @@
   "name": "Fresh Juice Point",
   "nearby": [
     {
+      "distance_km": 0.33,
+      "locality": "MG Road",
+      "name": "Chariot Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "chariot-restaurant-mg-road"
+    },
+    {
       "distance_km": 0.39,
       "locality": "MG Road",
       "name": "Burger King",
@@ -36,13 +43,6 @@
       "name": "Cafe Canopy by ABAD",
       "outlet_type": "restaurant",
       "slug": "cafe-canopy-by-abad-mg-road"
-    },
-    {
-      "distance_km": 0.41,
-      "locality": "MG Road",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-mg-road"
     }
   ],
   "opening_hours": null,

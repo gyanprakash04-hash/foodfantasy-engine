@@ -33,18 +33,18 @@
       "slug": "salims-shahi-sigdi-bandra-west"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Bandra West",
+      "name": "Khane Khas",
+      "outlet_type": "restaurant",
+      "slug": "khane-khas-bandra-west"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Bandra West",
       "name": "Bokka Coffee",
       "outlet_type": "cafe",
       "slug": "bokka-coffee-bandra-west"
-    },
-    {
-      "distance_km": 0.26,
-      "locality": "Bandra West",
-      "name": "Tim Hortons",
-      "outlet_type": "cafe",
-      "slug": "tim-hortons-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 09:00-00:30",
