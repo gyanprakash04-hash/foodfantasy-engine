@@ -29,18 +29,18 @@
       "slug": "indian-coffee-house-connaught-place"
     },
     {
+      "distance_km": 0.15,
+      "locality": "Connaught Place",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-connaught-place-new-delhi"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Connaught Place",
       "name": "Bheemeshwara",
       "outlet_type": "restaurant",
       "slug": "bheemeshwara-connaught-place"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "Connaught Place",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-connaught-place"
     }
   ],
   "opening_hours": null,

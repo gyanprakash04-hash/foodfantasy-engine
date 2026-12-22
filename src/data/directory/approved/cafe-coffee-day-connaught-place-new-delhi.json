@@ -28,6 +28,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Connaught Place",
+      "name": "Po",
+      "outlet_type": "restaurant",
+      "slug": "po-connaught-place"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Connaught Place",
       "name": "Dhaba",
@@ -35,18 +42,11 @@
       "slug": "dhaba-connaught-place"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.06,
       "locality": "Connaught Place",
-      "name": "Caffè Tonino",
-      "outlet_type": "restaurant",
-      "slug": "caff-tonino-connaught-place"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Connaught Place",
-      "name": "Rajasthali",
-      "outlet_type": "restaurant",
-      "slug": "rajasthali-connaught-place"
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-connaught-place"
     }
   ],
   "opening_hours": "PH open",

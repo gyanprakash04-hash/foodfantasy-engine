@@ -35,18 +35,18 @@
       "slug": "dominos-connaught-place-new-delhi"
     },
     {
+      "distance_km": 0.09,
+      "locality": "Connaught Place",
+      "name": "The Belgian Waffle Company",
+      "outlet_type": "fast_food",
+      "slug": "the-belgian-waffle-company-connaught-place"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Connaught Place",
       "name": "Bheemeshwara",
       "outlet_type": "restaurant",
       "slug": "bheemeshwara-connaught-place"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Connaught Place",
-      "name": "Coffee Home",
-      "outlet_type": "fast_food",
-      "slug": "coffee-home-connaught-place"
     }
   ],
   "opening_hours": "08:30-21:00",

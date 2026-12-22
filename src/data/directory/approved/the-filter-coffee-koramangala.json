@@ -41,11 +41,11 @@
       "slug": "casinova-koramangala"
     },
     {
-      "distance_km": 0.05,
+      "distance_km": 0.02,
       "locality": "Koramangala",
-      "name": "Tuk Tuk Thai",
+      "name": "Ping",
       "outlet_type": "restaurant",
-      "slug": "tuk-tuk-thai-koramangala"
+      "slug": "ping-koramangala"
     }
   ],
   "opening_hours": null,

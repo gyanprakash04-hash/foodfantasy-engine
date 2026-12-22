@@ -39,11 +39,11 @@
       "slug": "nagarjuna-koramangala"
     },
     {
-      "distance_km": 0.14,
+      "distance_km": 0.06,
       "locality": "Koramangala",
-      "name": "Bamey's Gastro Bar",
+      "name": "PizzaExpress",
       "outlet_type": "restaurant",
-      "slug": "bameys-gastro-bar-koramangala"
+      "slug": "pizzaexpress-koramangala"
     }
   ],
   "opening_hours": null,

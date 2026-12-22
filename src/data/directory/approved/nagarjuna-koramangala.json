@@ -32,18 +32,18 @@
       "slug": "cafe-malabars-koramangala"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Koramangala",
+      "name": "PizzaExpress",
+      "outlet_type": "restaurant",
+      "slug": "pizzaexpress-koramangala"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Koramangala",
       "name": "Moplah's",
       "outlet_type": "restaurant",
       "slug": "moplahs-koramangala"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Koramangala",
-      "name": "Casinova",
-      "outlet_type": "restaurant",
-      "slug": "casinova-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:00-16:00,19:00-23:00",

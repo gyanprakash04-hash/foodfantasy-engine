@@ -41,18 +41,18 @@
       "slug": "sagar-ratna-connaught-place"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Connaught Place",
+      "name": "Massala Singh",
+      "outlet_type": "restaurant",
+      "slug": "massala-singh-connaught-place"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Connaught Place",
       "name": "Caffè Tonino",
       "outlet_type": "restaurant",
       "slug": "caff-tonino-connaught-place"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Connaught Place",
-      "name": "Rajasthali",
-      "outlet_type": "restaurant",
-      "slug": "rajasthali-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

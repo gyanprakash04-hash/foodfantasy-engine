@@ -24,6 +24,13 @@
     {
       "distance_km": 0.06,
       "locality": "HSR Layout",
+      "name": "Bhartiya Jalpan",
+      "outlet_type": "restaurant",
+      "slug": "bhartiya-jalpan-hsr-layout"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "HSR Layout",
       "name": "Lou Han",
       "outlet_type": "restaurant",
       "slug": "lou-han-hsr-layout"
@@ -34,13 +41,6 @@
       "name": "Tomatina",
       "outlet_type": "restaurant",
       "slug": "tomatina-hsr-layout"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "HSR Layout",
-      "name": "Light of Italy",
-      "outlet_type": "restaurant",
-      "slug": "light-of-italy-hsr-layout"
     }
   ],
   "opening_hours": null,

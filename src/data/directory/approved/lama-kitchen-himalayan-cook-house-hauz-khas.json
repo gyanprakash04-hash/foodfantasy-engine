@@ -24,6 +24,13 @@
   "name": "Lama Kitchen Himalayan Cook House",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Hauz Khas",
+      "name": "Yakuza Cafe",
+      "outlet_type": "cafe",
+      "slug": "yakuza-cafe-hauz-khas"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Hauz Khas",
       "name": "Gangsta Pizzeria",
@@ -36,13 +43,6 @@
       "name": "Burger Bar",
       "outlet_type": "fast_food",
       "slug": "fork-you-steakhouse-and-burger-bar-hauz-khas"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Hauz Khas",
-      "name": "Mr K Korean Ramyun",
-      "outlet_type": "fast_food",
-      "slug": "mr-k-korean-ramyun-hauz-khas"
     }
   ],
   "opening_hours": null,

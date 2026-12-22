@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Juhu",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-juhu"
+    },
+    {
       "distance_km": 0.19,
       "locality": "Juhu",
       "name": "Starbucks",
@@ -36,13 +43,6 @@
       "name": "Copper Chimney",
       "outlet_type": "restaurant",
       "slug": "copper-chimney-juhu"
-    },
-    {
-      "distance_km": 1.0,
-      "locality": "Juhu",
-      "name": "LOYKA",
-      "outlet_type": "cafe",
-      "slug": "loyka-juhu"
     }
   ],
   "opening_hours": null,

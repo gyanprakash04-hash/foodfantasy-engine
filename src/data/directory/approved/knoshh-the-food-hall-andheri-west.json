@@ -38,18 +38,18 @@
       "slug": "aglio-pizzeria-and-deli-andheri-west"
     },
     {
+      "distance_km": 1.04,
+      "locality": "Juhu",
+      "name": "Za'atar",
+      "outlet_type": "fast_food",
+      "slug": "zaatar-andheri-west"
+    },
+    {
       "distance_km": 1.2,
       "locality": "Juhu",
       "name": "Orange City Saoji",
       "outlet_type": "restaurant",
       "slug": "orange-city-saoji-andheri-west"
-    },
-    {
-      "distance_km": 1.4,
-      "locality": "Juhu",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-andheri-west-mumbai"
     }
   ],
   "opening_hours": "24/7",

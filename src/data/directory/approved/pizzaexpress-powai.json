@@ -22,6 +22,13 @@
   "name": "PizzaExpress",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Powai",
+      "name": "Aromas",
+      "outlet_type": "restaurant",
+      "slug": "aromas-powai"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Powai",
       "name": "Poetry by Love and Cheesecake",
@@ -34,13 +41,6 @@
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-powai-mumbai"
-    },
-    {
-      "distance_km": 0.44,
-      "locality": "Powai",
-      "name": "The Nutcracker",
-      "outlet_type": "restaurant",
-      "slug": "the-nutcracker-powai"
     }
   ],
   "opening_hours": null,

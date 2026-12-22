@@ -32,18 +32,18 @@
       "slug": "blue-tokai-coffee-roasters-bandra-west"
     },
     {
+      "distance_km": 0.31,
+      "locality": "Bandra West",
+      "name": "vidhi'",
+      "outlet_type": "cafe",
+      "slug": "vidhi-bandra-west"
+    },
+    {
       "distance_km": 0.46,
       "locality": "Bandra West",
       "name": "Javaphile",
       "outlet_type": "cafe",
       "slug": "javaphile-bandra-west"
-    },
-    {
-      "distance_km": 0.47,
-      "locality": "Bandra West",
-      "name": "Jaihind Lunch Home",
-      "outlet_type": "restaurant",
-      "slug": "jaihind-lunch-home-bandra-west"
     }
   ],
   "opening_hours": "Tu-Su 12:00-23:00",

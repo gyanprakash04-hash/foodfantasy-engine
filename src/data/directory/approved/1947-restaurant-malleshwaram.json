@@ -38,11 +38,11 @@
       "slug": "adigas-malleshwaram"
     },
     {
-      "distance_km": 0.25,
+      "distance_km": 0.24,
       "locality": "Malleshwaram",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-malleshwaram"
+      "name": "Paakashaala",
+      "outlet_type": "restaurant",
+      "slug": "paakashaala-malleshwaram"
     }
   ],
   "opening_hours": "12:30-22:30",

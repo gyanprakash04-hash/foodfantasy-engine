@@ -24,25 +24,25 @@
   "name": "Smokin' Joe's",
   "nearby": [
     {
+      "distance_km": 0.14,
+      "locality": "Juhu",
+      "name": "Facing East",
+      "outlet_type": "restaurant",
+      "slug": "facing-east-andheri-west"
+    },
+    {
+      "distance_km": 0.39,
+      "locality": "Juhu",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-juhu-mumbai-2"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Juhu",
       "name": "Dakshinayan",
       "outlet_type": "restaurant",
       "slug": "dakshinayan-andheri-west"
-    },
-    {
-      "distance_km": 0.61,
-      "locality": "Juhu",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-andheri-west-mumbai"
-    },
-    {
-      "distance_km": 0.84,
-      "locality": "Juhu",
-      "name": "Orange City Saoji",
-      "outlet_type": "restaurant",
-      "slug": "orange-city-saoji-andheri-west"
     }
   ],
   "opening_hours": null,

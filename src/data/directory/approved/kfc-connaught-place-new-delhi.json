@@ -24,6 +24,13 @@
   "name": "KFC",
   "nearby": [
     {
+      "distance_km": 0.06,
+      "locality": "Connaught Place",
+      "name": "Taco Bell",
+      "outlet_type": "fast_food",
+      "slug": "taco-bell-connaught-place"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Connaught Place",
       "name": "McDonald's",
@@ -36,13 +43,6 @@
       "name": "Pind Balluchi",
       "outlet_type": "restaurant",
       "slug": "pind-balluchi-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Connaught Place",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-connaught-place-new-delhi"
     }
   ],
   "opening_hours": "Mo-Su 09:00-12:00",

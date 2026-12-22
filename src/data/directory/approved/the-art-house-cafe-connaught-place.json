@@ -33,18 +33,18 @@
       "slug": "ds-dosa-factory-connaught-place"
     },
     {
+      "distance_km": 0.06,
+      "locality": "Connaught Place",
+      "name": "Gupta Foods",
+      "outlet_type": "restaurant",
+      "slug": "gupta-foods-connaught-place"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Connaught Place",
       "name": "Mughlai Junction",
       "outlet_type": "restaurant",
       "slug": "mughlai-junction-connaught-place"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Connaught Place",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 10:00-01:00",

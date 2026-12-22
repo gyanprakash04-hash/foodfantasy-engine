@@ -29,18 +29,18 @@
       "slug": "starbucks-juhu"
     },
     {
-      "distance_km": 0.23,
+      "distance_km": 0.17,
       "locality": "Juhu",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-juhu"
+      "name": "Saffron",
+      "outlet_type": "restaurant",
+      "slug": "saffron-juhu"
     },
     {
-      "distance_km": 0.87,
+      "distance_km": 0.21,
       "locality": "Juhu",
-      "name": "LOYKA",
-      "outlet_type": "cafe",
-      "slug": "loyka-juhu"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-juhu"
     }
   ],
   "opening_hours": null,

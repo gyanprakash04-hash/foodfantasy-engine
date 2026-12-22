@@ -32,18 +32,18 @@
       "slug": "gloria-jeans-indiranagar"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Indiranagar",
+      "name": "Milano Pizza",
+      "outlet_type": "fast_food",
+      "slug": "milano-pizza-indiranagar"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Indiranagar",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-indiranagar"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Indiranagar",
-      "name": "Anjappar Chettinad Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "anjappar-chettinad-restaurant-indiranagar"
     }
   ],
   "opening_hours": null,

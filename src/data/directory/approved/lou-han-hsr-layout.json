@@ -34,16 +34,16 @@
     {
       "distance_km": 0.06,
       "locality": "HSR Layout",
+      "name": "Bhartiya Jalpan",
+      "outlet_type": "restaurant",
+      "slug": "bhartiya-jalpan-hsr-layout"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "HSR Layout",
       "name": "Napoli",
       "outlet_type": "restaurant",
       "slug": "napoli-hsr-layout"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "HSR Layout",
-      "name": "Tomatina",
-      "outlet_type": "restaurant",
-      "slug": "tomatina-hsr-layout"
     }
   ],
   "opening_hours": null,

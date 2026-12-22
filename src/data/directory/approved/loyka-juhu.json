@@ -40,11 +40,11 @@
       "slug": "amar-juice-centre-andheri-west"
     },
     {
-      "distance_km": 0.87,
+      "distance_km": 0.85,
       "locality": "Juhu",
-      "name": "Copper Chimney",
-      "outlet_type": "restaurant",
-      "slug": "copper-chimney-juhu"
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-juhu-mumbai-2"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

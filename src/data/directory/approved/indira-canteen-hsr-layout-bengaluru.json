@@ -31,18 +31,18 @@
       "slug": "tribes-coffee-hsr-layout"
     },
     {
+      "distance_km": 0.53,
+      "locality": "HSR Layout",
+      "name": "Indian Coffee House",
+      "outlet_type": "restaurant",
+      "slug": "indian-coffee-house-hsr-layout"
+    },
+    {
       "distance_km": 0.63,
       "locality": "HSR Layout",
       "name": "Piro",
       "outlet_type": "cafe",
       "slug": "piro-hsr-layout"
-    },
-    {
-      "distance_km": 0.64,
-      "locality": "HSR Layout",
-      "name": "Mara Coffee & Roasters",
-      "outlet_type": "cafe",
-      "slug": "mara-coffee-and-roasters-hsr-layout"
     }
   ],
   "opening_hours": null,

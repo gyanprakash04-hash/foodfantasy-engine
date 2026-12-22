@@ -24,6 +24,13 @@
   "name": "Burger King",
   "nearby": [
     {
+      "distance_km": 0.11,
+      "locality": "Lajpat Nagar",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-lajpat-nagar"
+    },
+    {
       "distance_km": 0.29,
       "locality": "Lajpat Nagar",
       "name": "McDonald's",
@@ -36,13 +43,6 @@
       "name": "Beliram Degchiwala",
       "outlet_type": "fast_food",
       "slug": "beliram-degchiwala-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "Lajpat Nagar",
-      "name": "Tossin Pizza",
-      "outlet_type": "fast_food",
-      "slug": "tossin-pizza-lajpat-nagar"
     }
   ],
   "opening_hours": null,

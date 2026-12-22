@@ -29,18 +29,18 @@
       "slug": "cafe-coffee-day-andheri-west-mumbai"
     },
     {
+      "distance_km": 0.36,
+      "locality": "Juhu",
+      "name": "Facing East",
+      "outlet_type": "restaurant",
+      "slug": "facing-east-andheri-west"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Juhu",
       "name": "Smokin' Joe's",
       "outlet_type": "fast_food",
       "slug": "smokin-joes-andheri-west"
-    },
-    {
-      "distance_km": 0.52,
-      "locality": "Juhu",
-      "name": "Orange City Saoji",
-      "outlet_type": "restaurant",
-      "slug": "orange-city-saoji-andheri-west"
     }
   ],
   "opening_hours": "Mo-Fr 11:00-23:00; Sa, Su 08:00-23:00",

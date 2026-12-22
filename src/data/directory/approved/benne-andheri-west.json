@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "south-indian",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13458734807",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.116237,
+  "lng": 72.832151,
+  "locality": "Juhu",
+  "locality_slug": "juhu",
+  "must_try_dishes": [],
+  "name": "Benne",
+  "nearby": [
+    {
+      "distance_km": 0.31,
+      "locality": "Juhu",
+      "name": "Orange City Saoji",
+      "outlet_type": "restaurant",
+      "slug": "orange-city-saoji-andheri-west"
+    },
+    {
+      "distance_km": 0.35,
+      "locality": "Juhu",
+      "name": "Aglio Pizzeria & Deli",
+      "outlet_type": "fast_food",
+      "slug": "aglio-pizzeria-and-deli-andheri-west"
+    },
+    {
+      "distance_km": 0.35,
+      "locality": "Juhu",
+      "name": "Za'atar",
+      "outlet_type": "fast_food",
+      "slug": "zaatar-andheri-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-22T06:54:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "benne-andheri-west",
+  "source_reference": "https://www.openstreetmap.org/node/13458734807",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-01-15",
+  "website": null
+}

@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "mexican"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11298645405",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.066485,
+  "lng": 72.833322,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Los Cavos",
+  "nearby": [
+    {
+      "distance_km": 0.07,
+      "locality": "Bandra West",
+      "name": "Vietnom Mumbai",
+      "outlet_type": "restaurant",
+      "slug": "vietnom-mumbai-bandra-west"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Bandra West",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-bandra-west"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Bandra West",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-22T06:54:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "los-cavos-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/11298645405",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-10-29",
+  "website": null
+}

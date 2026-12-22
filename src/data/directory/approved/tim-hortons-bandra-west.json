@@ -31,18 +31,18 @@
       "slug": "vietnom-mumbai-bandra-west"
     },
     {
+      "distance_km": 0.13,
+      "locality": "Bandra West",
+      "name": "Izumi",
+      "outlet_type": "restaurant",
+      "slug": "izumi-bandra-west"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Bandra West",
       "name": "Café Mommy Joon",
       "outlet_type": "restaurant",
       "slug": "caf-mommy-joon-bandra-west"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Bandra West",
-      "name": "Bokka Coffee",
-      "outlet_type": "cafe",
-      "slug": "bokka-coffee-bandra-west"
     }
   ],
   "opening_hours": null,

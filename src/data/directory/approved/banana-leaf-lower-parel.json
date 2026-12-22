@@ -27,6 +27,13 @@
   "name": "Banana Leaf",
   "nearby": [
     {
+      "distance_km": 0.16,
+      "locality": "Lower Parel",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-lower-parel"
+    },
+    {
       "distance_km": 0.46,
       "locality": "Lower Parel",
       "name": "Delhi Highway",

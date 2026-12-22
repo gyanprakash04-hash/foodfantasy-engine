@@ -34,18 +34,18 @@
       "slug": "ds-dosa-factory-connaught-place"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Connaught Place",
+      "name": "Taco Bell",
+      "outlet_type": "fast_food",
+      "slug": "taco-bell-connaught-place"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Connaught Place",
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Connaught Place",
-      "name": "Mughlai Junction",
-      "outlet_type": "restaurant",
-      "slug": "mughlai-junction-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 08:15-01:00",

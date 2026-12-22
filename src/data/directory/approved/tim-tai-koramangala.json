@@ -25,6 +25,13 @@
     {
       "distance_km": 0.01,
       "locality": "Koramangala",
+      "name": "Ping",
+      "outlet_type": "restaurant",
+      "slug": "ping-koramangala"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Koramangala",
       "name": "The Filter Coffee",
       "outlet_type": "restaurant",
       "slug": "the-filter-coffee-koramangala"
@@ -35,13 +42,6 @@
       "name": "Casinova",
       "outlet_type": "restaurant",
       "slug": "casinova-koramangala"
-    },
-    {
-      "distance_km": 0.04,
-      "locality": "Koramangala",
-      "name": "Tuk Tuk Thai",
-      "outlet_type": "restaurant",
-      "slug": "tuk-tuk-thai-koramangala"
     }
   ],
   "opening_hours": null,

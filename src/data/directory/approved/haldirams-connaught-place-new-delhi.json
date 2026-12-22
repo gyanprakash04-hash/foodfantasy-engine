@@ -26,23 +26,23 @@
     {
       "distance_km": 0.05,
       "locality": "Connaught Place",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-connaught-place"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Connaught Place",
       "name": "Punjab Grill",
       "outlet_type": "restaurant",
       "slug": "punjab-grill-connaught-place"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.1,
       "locality": "Connaught Place",
-      "name": "Saravana Bhavan",
-      "outlet_type": "fast_food",
-      "slug": "saravana-bhavan-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Connaught Place",
-      "name": "Pind Balluchi",
+      "name": "Sagar Ratna",
       "outlet_type": "restaurant",
-      "slug": "pind-balluchi-connaught-place-new-delhi"
+      "slug": "sagar-ratna-connaught-place-new-delhi"
     }
   ],
   "opening_hours": null,

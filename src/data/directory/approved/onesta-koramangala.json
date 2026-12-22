@@ -36,11 +36,11 @@
       "slug": "brik-oven-koramangala"
     },
     {
-      "distance_km": 0.27,
+      "distance_km": 0.22,
       "locality": "Koramangala",
-      "name": "Nasi and Mee",
-      "outlet_type": "restaurant",
-      "slug": "nasi-and-mee-koramangala"
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-koramangala"
     }
   ],
   "opening_hours": null,

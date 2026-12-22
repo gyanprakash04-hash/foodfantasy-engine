@@ -33,16 +33,16 @@
     {
       "distance_km": 0.05,
       "locality": "Connaught Place",
-      "name": "Mughlai Junction",
+      "name": "Gupta Foods",
       "outlet_type": "restaurant",
-      "slug": "mughlai-junction-connaught-place"
+      "slug": "gupta-foods-connaught-place"
     },
     {
       "distance_km": 0.05,
       "locality": "Connaught Place",
-      "name": "The Art House Cafe",
+      "name": "Mughlai Junction",
       "outlet_type": "restaurant",
-      "slug": "the-art-house-cafe-connaught-place"
+      "slug": "mughlai-junction-connaught-place"
     }
   ],
   "opening_hours": null,

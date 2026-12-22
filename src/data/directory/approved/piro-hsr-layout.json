@@ -24,6 +24,13 @@
     {
       "distance_km": 0.19,
       "locality": "HSR Layout",
+      "name": "Indian Coffee House",
+      "outlet_type": "restaurant",
+      "slug": "indian-coffee-house-hsr-layout"
+    },
+    {
+      "distance_km": 0.19,
+      "locality": "HSR Layout",
       "name": "Mara Coffee & Roasters",
       "outlet_type": "cafe",
       "slug": "mara-coffee-and-roasters-hsr-layout"
@@ -34,13 +41,6 @@
       "name": "Tribes Coffee",
       "outlet_type": "cafe",
       "slug": "tribes-coffee-hsr-layout"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "HSR Layout",
-      "name": "HSR Juice Point",
-      "outlet_type": "fast_food",
-      "slug": "hsr-juice-point-hsr-layout"
     }
   ],
   "opening_hours": null,

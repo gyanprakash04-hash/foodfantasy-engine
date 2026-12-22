@@ -41,11 +41,11 @@
       "slug": "toffee-and-talk-jayanagar"
     },
     {
-      "distance_km": 0.32,
+      "distance_km": 0.2,
       "locality": "Jayanagar",
-      "name": "Baithack",
-      "outlet_type": "cafe",
-      "slug": "baithack-jayanagar"
+      "name": "Ace Iyengar",
+      "outlet_type": "fast_food",
+      "slug": "ace-iyengar-jayanagar"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "outdoor_seating": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13104002195",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.976374,
+  "lng": 77.641204,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Milano Pizza",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Gloria Jean's",
+      "outlet_type": "cafe",
+      "slug": "gloria-jeans-indiranagar"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Indiranagar",
+      "name": "Nashville Fried Chicken",
+      "outlet_type": "fast_food",
+      "slug": "nashville-fried-chicken-indiranagar"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
+      "name": "Anjappar Chettinad Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "anjappar-chettinad-restaurant-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-22T06:54:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "milano-pizza-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/13104002195",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-02-07",
+  "website": null
+}

@@ -29,18 +29,18 @@
       "slug": "chowman-indiranagar"
     },
     {
+      "distance_km": 0.12,
+      "locality": "Indiranagar",
+      "name": "The Kabab Company",
+      "outlet_type": "restaurant",
+      "slug": "the-kabab-company-indiranagar"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Indiranagar",
       "name": "Candice's Gourmet Sandwiches",
       "outlet_type": "restaurant",
       "slug": "candices-gourmet-sandwiches-indiranagar"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Indiranagar",
-      "name": "Chinita",
-      "outlet_type": "restaurant",
-      "slug": "chinita-indiranagar"
     }
   ],
   "opening_hours": null,

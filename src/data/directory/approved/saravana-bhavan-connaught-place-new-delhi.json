@@ -26,6 +26,13 @@
   "name": "Saravana Bhavan",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "Sagar Ratna",
+      "outlet_type": "restaurant",
+      "slug": "sagar-ratna-connaught-place-new-delhi"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Connaught Place",
       "name": "McDonald's",
@@ -33,18 +40,11 @@
       "slug": "mcdonalds-connaught-place-new-delhi-3"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.06,
       "locality": "Connaught Place",
-      "name": "Haldiram's",
-      "outlet_type": "fast_food",
-      "slug": "haldirams-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Connaught Place",
-      "name": "Punjab Grill",
+      "name": "Pizza Hut",
       "outlet_type": "restaurant",
-      "slug": "punjab-grill-connaught-place"
+      "slug": "pizza-hut-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

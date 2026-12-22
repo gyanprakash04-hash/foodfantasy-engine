@@ -38,11 +38,11 @@
       "slug": "kalsang-connaught-place"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.07,
       "locality": "Connaught Place",
-      "name": "Andhra Canteen",
-      "outlet_type": "restaurant",
-      "slug": "andhra-canteen-connaught-place"
+      "name": "Jalish Shahi Chicken Biryani",
+      "outlet_type": "fast_food",
+      "slug": "jalish-shahi-chicken-biryani-connaught-place"
     }
   ],
   "opening_hours": null,

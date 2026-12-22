@@ -37,11 +37,11 @@
       "slug": "chai-point-koramangala"
     },
     {
-      "distance_km": 0.05,
+      "distance_km": 0.04,
       "locality": "Koramangala",
-      "name": "Adaa Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "adaa-restaurant-koramangala"
+      "name": "Goli Vada Pav",
+      "outlet_type": "fast_food",
+      "slug": "goli-vada-pav-koramangala"
     }
   ],
   "opening_hours": null,

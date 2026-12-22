@@ -38,11 +38,11 @@
       "slug": "hakkasan-bandra-west"
     },
     {
-      "distance_km": 0.2,
+      "distance_km": 0.19,
       "locality": "Bandra West",
-      "name": "Sigdi",
-      "outlet_type": "restaurant",
-      "slug": "sigdi-bandra-west"
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-bandra-west-mumbai"
     }
   ],
   "opening_hours": null,

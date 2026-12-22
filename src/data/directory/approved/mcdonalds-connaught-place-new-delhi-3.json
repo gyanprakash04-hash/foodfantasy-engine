@@ -31,18 +31,18 @@
       "slug": "saravana-bhavan-connaught-place-new-delhi"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.04,
       "locality": "Connaught Place",
-      "name": "Haldiram's",
-      "outlet_type": "fast_food",
-      "slug": "haldirams-connaught-place-new-delhi"
+      "name": "Sagar Ratna",
+      "outlet_type": "restaurant",
+      "slug": "sagar-ratna-connaught-place-new-delhi"
     },
     {
-      "distance_km": 0.18,
+      "distance_km": 0.1,
       "locality": "Connaught Place",
-      "name": "San Gimignano",
+      "name": "Pizza Hut",
       "outlet_type": "restaurant",
-      "slug": "san-gimignano-connaught-place"
+      "slug": "pizza-hut-connaught-place"
     }
   ],
   "opening_hours": null,

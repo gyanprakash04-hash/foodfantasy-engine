@@ -24,6 +24,13 @@
   "name": "Aaradhya Food Line",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Jayanagar",
+      "name": "Coffee Chemistry",
+      "outlet_type": "cafe",
+      "slug": "coffee-chemistry-jayanagar"
+    },
+    {
       "distance_km": 0.23,
       "locality": "Jayanagar",
       "name": "Acharya Cafe",
@@ -36,13 +43,6 @@
       "name": "Venezia",
       "outlet_type": "restaurant",
       "slug": "venezia-jayanagar"
-    },
-    {
-      "distance_km": 0.69,
-      "locality": "Jayanagar",
-      "name": "Gelato Italiano",
-      "outlet_type": "restaurant",
-      "slug": "gelato-italiano-jayanagar"
     }
   ],
   "opening_hours": null,

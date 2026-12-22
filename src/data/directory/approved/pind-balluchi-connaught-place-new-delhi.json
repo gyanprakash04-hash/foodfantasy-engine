@@ -22,6 +22,13 @@
   "name": "Pind Balluchi",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "Hard Rock Cafe",
+      "outlet_type": "restaurant",
+      "slug": "hard-rock-cafe-connaught-place"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Connaught Place",
       "name": "KFC",
@@ -34,13 +41,6 @@
       "name": "Punjab Grill",
       "outlet_type": "restaurant",
       "slug": "punjab-grill-connaught-place"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Connaught Place",
-      "name": "Haldiram's",
-      "outlet_type": "fast_food",
-      "slug": "haldirams-connaught-place-new-delhi"
     }
   ],
   "opening_hours": "12:00-23:30",

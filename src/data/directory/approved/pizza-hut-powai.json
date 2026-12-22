@@ -38,11 +38,11 @@
       "slug": "the-nutcracker-powai"
     },
     {
-      "distance_km": 0.87,
+      "distance_km": 0.8,
       "locality": "Powai",
-      "name": "PizzaExpress",
+      "name": "Aromas",
       "outlet_type": "restaurant",
-      "slug": "pizzaexpress-powai"
+      "slug": "aromas-powai"
     }
   ],
   "opening_hours": null,

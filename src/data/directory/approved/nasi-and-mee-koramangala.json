@@ -32,18 +32,18 @@
       "slug": "alt-pizza-koramangala"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Koramangala",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-koramangala"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Koramangala",
       "name": "Brik Oven",
       "outlet_type": "restaurant",
       "slug": "brik-oven-koramangala"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Koramangala",
-      "name": "Onesta",
-      "outlet_type": "restaurant",
-      "slug": "onesta-koramangala"
     }
   ],
   "opening_hours": null,

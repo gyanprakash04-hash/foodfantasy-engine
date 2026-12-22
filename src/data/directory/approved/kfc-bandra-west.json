@@ -1,0 +1,71 @@
+{
+  "address": "Linking Road 400050",
+  "amenities": {
+    "outdoor_seating": "no",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "chicken"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11364283728",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.065521,
+  "lng": 72.834151,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "KFC",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Bandra West",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-bandra-west"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Bandra West",
+      "name": "Vietnom Mumbai",
+      "outlet_type": "restaurant",
+      "slug": "vietnom-mumbai-bandra-west"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Bandra West",
+      "name": "Los Cavos",
+      "outlet_type": "restaurant",
+      "slug": "los-cavos-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-22T06:54:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "kfc-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/11364283728",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-10-16",
+  "website": null
+}

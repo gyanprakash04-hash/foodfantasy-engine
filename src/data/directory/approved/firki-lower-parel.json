@@ -39,6 +39,13 @@
       "name": "Banana Leaf",
       "outlet_type": "restaurant",
       "slug": "banana-leaf-lower-parel"
+    },
+    {
+      "distance_km": 1.08,
+      "locality": "Lower Parel",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-lower-parel"
     }
   ],
   "opening_hours": "Mo-Su 12:00-15:30,18:30-23:30",

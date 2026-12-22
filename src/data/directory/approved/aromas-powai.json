@@ -1,0 +1,76 @@
+{
+  "address": "1, Central Avenue 400076",
+  "amenities": {
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "coffee",
+    "sandwiches",
+    "burgers",
+    "italian",
+    "middle-eastern",
+    "chinese",
+    "desserts"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-6805301587",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.116857,
+  "lng": 72.909814,
+  "locality": "Powai",
+  "locality_slug": "powai",
+  "must_try_dishes": [],
+  "name": "Aromas",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "Powai",
+      "name": "PizzaExpress",
+      "outlet_type": "restaurant",
+      "slug": "pizzaexpress-powai"
+    },
+    {
+      "distance_km": 0.24,
+      "locality": "Powai",
+      "name": "Poetry by Love and Cheesecake",
+      "outlet_type": "restaurant",
+      "slug": "poetry-by-love-and-cheesecake-powai"
+    },
+    {
+      "distance_km": 0.25,
+      "locality": "Powai",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-powai-mumbai"
+    }
+  ],
+  "opening_hours": "Mo-Su 09:00-21:00",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-22T06:54:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "aromas-powai",
+  "source_reference": "https://www.openstreetmap.org/node/6805301587",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-12-10",
+  "website": null
+}

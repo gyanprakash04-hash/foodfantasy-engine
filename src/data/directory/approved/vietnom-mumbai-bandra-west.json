@@ -24,25 +24,25 @@
   "name": "Vietnom Mumbai",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "Bandra West",
+      "name": "Los Cavos",
+      "outlet_type": "restaurant",
+      "slug": "los-cavos-bandra-west"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Bandra West",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-bandra-west"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Bandra West",
       "name": "Tim Hortons",
       "outlet_type": "cafe",
       "slug": "tim-hortons-bandra-west"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Bandra West",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-bandra-west"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Bandra West",
-      "name": "Café Mommy Joon",
-      "outlet_type": "restaurant",
-      "slug": "caf-mommy-joon-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 12:00-24:00",

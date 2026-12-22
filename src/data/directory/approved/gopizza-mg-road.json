@@ -25,6 +25,13 @@
   "name": "Gopizza",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "MG Road",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-mg-road-bengaluru-2"
+    },
+    {
       "distance_km": 0.07,
       "locality": "MG Road",
       "name": "Araku",
@@ -37,13 +44,6 @@
       "name": "Basaveshwar Khanavali",
       "outlet_type": "restaurant",
       "slug": "basaveshwar-khanavali-mg-road"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "MG Road",
-      "name": "Meghana Foods",
-      "outlet_type": "restaurant",
-      "slug": "meghana-foods-mg-road"
     }
   ],
   "opening_hours": null,

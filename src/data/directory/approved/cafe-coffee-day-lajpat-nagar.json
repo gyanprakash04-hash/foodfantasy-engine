@@ -24,6 +24,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.34,
+      "locality": "Lajpat Nagar",
+      "name": "Zaika Muradabadi",
+      "outlet_type": "fast_food",
+      "slug": "zaika-muradabadi-lajpat-nagar"
+    },
+    {
       "distance_km": 0.47,
       "locality": "Lajpat Nagar",
       "name": "Nagpal chole bature",
@@ -36,13 +43,6 @@
       "name": "Woody's Pizzeria",
       "outlet_type": "fast_food",
       "slug": "woodys-pizzeria-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.8,
-      "locality": "Lajpat Nagar",
-      "name": "Haldiram's",
-      "outlet_type": "fast_food",
-      "slug": "haldirams-lajpat-nagar"
     }
   ],
   "opening_hours": null,

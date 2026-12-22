@@ -31,16 +31,16 @@
     {
       "distance_km": 0.14,
       "locality": "Connaught Place",
+      "name": "Massala Singh",
+      "outlet_type": "restaurant",
+      "slug": "massala-singh-connaught-place"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Connaught Place",
       "name": "Shake Square",
       "outlet_type": "restaurant",
       "slug": "shake-square-connaught-place"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Connaught Place",
-      "name": "Rajasthali",
-      "outlet_type": "restaurant",
-      "slug": "rajasthali-connaught-place"
     }
   ],
   "opening_hours": null,

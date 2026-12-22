@@ -24,6 +24,13 @@
   "name": "McDonald's",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Connaught Place",
+      "name": "Taco Bell",
+      "outlet_type": "fast_food",
+      "slug": "taco-bell-connaught-place"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Connaught Place",
       "name": "Starbucks",
@@ -36,13 +43,6 @@
       "name": "Tirumala",
       "outlet_type": "restaurant",
       "slug": "tirumala-connaught-place"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Connaught Place",
-      "name": "Mughlai Junction",
-      "outlet_type": "restaurant",
-      "slug": "mughlai-junction-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 10:00-12:00",

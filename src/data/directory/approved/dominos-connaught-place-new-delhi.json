@@ -25,6 +25,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Connaught Place",
+      "name": "The Belgian Waffle Company",
+      "outlet_type": "fast_food",
+      "slug": "the-belgian-waffle-company-connaught-place"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Connaught Place",
       "name": "Bheemeshwara",
@@ -37,13 +44,6 @@
       "name": "Indian Coffee House",
       "outlet_type": "restaurant",
       "slug": "indian-coffee-house-connaught-place"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Connaught Place",
-      "name": "Pind Balluchi",
-      "outlet_type": "restaurant",
-      "slug": "pind-balluchi-connaught-place"
     }
   ],
   "opening_hours": null,

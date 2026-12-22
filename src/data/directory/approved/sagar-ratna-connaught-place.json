@@ -29,6 +29,13 @@
   "name": "Sagar Ratna",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "Massala Singh",
+      "outlet_type": "restaurant",
+      "slug": "massala-singh-connaught-place"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Connaught Place",
       "name": "Hira Sweets",
@@ -41,13 +48,6 @@
       "name": "Rajasthali",
       "outlet_type": "restaurant",
       "slug": "rajasthali-connaught-place"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Connaught Place",
-      "name": "Shake Square",
-      "outlet_type": "restaurant",
-      "slug": "shake-square-connaught-place"
     }
   ],
   "opening_hours": "08:00-23:00",

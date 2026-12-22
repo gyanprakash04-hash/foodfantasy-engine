@@ -26,6 +26,13 @@
   "name": "Adiga's",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Malleshwaram",
+      "name": "Paakashaala",
+      "outlet_type": "restaurant",
+      "slug": "paakashaala-malleshwaram"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Malleshwaram",
       "name": "Cafe Coffee Day",
@@ -38,13 +45,6 @@
       "name": "Papa John's",
       "outlet_type": "fast_food",
       "slug": "papa-johns-malleshwaram"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Malleshwaram",
-      "name": "Udupi Sri Krishnarajathadri",
-      "outlet_type": "restaurant",
-      "slug": "udupi-sri-krishnarajathadri-malleshwaram"
     }
   ],
   "opening_hours": null,

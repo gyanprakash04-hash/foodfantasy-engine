@@ -38,11 +38,11 @@
       "slug": "haldirams-lajpat-nagar"
     },
     {
-      "distance_km": 0.47,
+      "distance_km": 0.44,
       "locality": "Lajpat Nagar",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-lajpat-nagar"
+      "name": "Zaika Muradabadi",
+      "outlet_type": "fast_food",
+      "slug": "zaika-muradabadi-lajpat-nagar"
     }
   ],
   "opening_hours": null,

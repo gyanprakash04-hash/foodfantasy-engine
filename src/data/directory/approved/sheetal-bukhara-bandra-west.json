@@ -23,25 +23,25 @@
   "name": "Sheetal Bukhara",
   "nearby": [
     {
-      "distance_km": 0.24,
+      "distance_km": 0.15,
       "locality": "Bandra West",
-      "name": "McDonald's",
+      "name": "Domino's",
       "outlet_type": "fast_food",
-      "slug": "mcdonalds-bandra-west"
+      "slug": "dominos-bandra-west"
     },
     {
-      "distance_km": 0.24,
+      "distance_km": 0.17,
       "locality": "Bandra West",
-      "name": "Vietnom Mumbai",
+      "name": "5 Spice",
       "outlet_type": "restaurant",
-      "slug": "vietnom-mumbai-bandra-west"
+      "slug": "5-spice-bandra-west"
     },
     {
-      "distance_km": 0.33,
+      "distance_km": 0.17,
       "locality": "Bandra West",
-      "name": "Tim Hortons",
-      "outlet_type": "cafe",
-      "slug": "tim-hortons-bandra-west"
+      "name": "Los Cavos",
+      "outlet_type": "restaurant",
+      "slug": "los-cavos-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 11:30-01:30",

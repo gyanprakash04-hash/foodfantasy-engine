@@ -36,11 +36,11 @@
       "slug": "kuuraku-bandra-west"
     },
     {
-      "distance_km": 0.29,
+      "distance_km": 0.23,
       "locality": "Bandra West",
-      "name": "1441 Restaurant",
+      "name": "Persian Darbar",
       "outlet_type": "restaurant",
-      "slug": "1441-restaurant-bandra-west"
+      "slug": "persian-darbar-bandra-west"
     }
   ],
   "opening_hours": null,

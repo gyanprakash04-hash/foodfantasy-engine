@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-7320270187",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.059811,
+  "lng": 72.832308,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Starbucks",
+  "nearby": [
+    {
+      "distance_km": 0.19,
+      "locality": "Bandra West",
+      "name": "Arbab",
+      "outlet_type": "restaurant",
+      "slug": "arbab-bandra-west"
+    },
+    {
+      "distance_km": 0.19,
+      "locality": "Bandra West",
+      "name": "Stomach",
+      "outlet_type": "restaurant",
+      "slug": "stomach-bandra-west"
+    },
+    {
+      "distance_km": 0.23,
+      "locality": "Bandra West",
+      "name": "Sigdi",
+      "outlet_type": "restaurant",
+      "slug": "sigdi-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-22T06:54:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "starbucks-bandra-west-mumbai",
+  "source_reference": "https://www.openstreetmap.org/node/7320270187",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-02-06",
+  "website": null
+}

@@ -35,18 +35,18 @@
       "slug": "blue-tokai-hsr-layout"
     },
     {
+      "distance_km": 0.24,
+      "locality": "HSR Layout",
+      "name": "Indian Coffee House",
+      "outlet_type": "restaurant",
+      "slug": "indian-coffee-house-hsr-layout"
+    },
+    {
       "distance_km": 0.26,
       "locality": "HSR Layout",
       "name": "Brik Oven",
       "outlet_type": "restaurant",
       "slug": "brik-oven-hsr-layout"
-    },
-    {
-      "distance_km": 0.29,
-      "locality": "HSR Layout",
-      "name": "Tribes Coffee",
-      "outlet_type": "cafe",
-      "slug": "tribes-coffee-hsr-layout"
     }
   ],
   "opening_hours": "08:30-22:30",

@@ -35,18 +35,18 @@
       "slug": "shake-square-connaught-place"
     },
     {
-      "distance_km": 0.07,
+      "distance_km": 0.05,
       "locality": "Connaught Place",
-      "name": "Sagar Ratna",
-      "outlet_type": "restaurant",
-      "slug": "sagar-ratna-connaught-place"
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-connaught-place"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.07,
       "locality": "Connaught Place",
-      "name": "Hira Sweets",
+      "name": "Massala Singh",
       "outlet_type": "restaurant",
-      "slug": "hira-sweets-connaught-place"
+      "slug": "massala-singh-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 12:00-16:00 \"lunch\", 19:00-23:00 \"dinner\"",

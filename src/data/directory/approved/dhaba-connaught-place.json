@@ -28,6 +28,13 @@
   "name": "Dhaba",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "Po",
+      "outlet_type": "restaurant",
+      "slug": "po-connaught-place"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Connaught Place",
       "name": "Cafe Coffee Day",
@@ -40,13 +47,6 @@
       "name": "Chai 24/7",
       "outlet_type": "cafe",
       "slug": "chai-24-7-connaught-place"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Connaught Place",
-      "name": "Nothing Before Coffee",
-      "outlet_type": "cafe",
-      "slug": "nothing-before-coffee-connaught-place"
     }
   ],
   "opening_hours": null,

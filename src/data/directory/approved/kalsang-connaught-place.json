@@ -38,16 +38,16 @@
     {
       "distance_km": 0.06,
       "locality": "Connaught Place",
-      "name": "The G.T. Road",
-      "outlet_type": "restaurant",
-      "slug": "the-g-t-road-connaught-place"
+      "name": "Jalish Shahi Chicken Biryani",
+      "outlet_type": "fast_food",
+      "slug": "jalish-shahi-chicken-biryani-connaught-place"
     },
     {
       "distance_km": 0.06,
       "locality": "Connaught Place",
-      "name": "The Imperial Spice",
+      "name": "The G.T. Road",
       "outlet_type": "restaurant",
-      "slug": "the-imperial-spice-connaught-place"
+      "slug": "the-g-t-road-connaught-place"
     }
   ],
   "opening_hours": null,

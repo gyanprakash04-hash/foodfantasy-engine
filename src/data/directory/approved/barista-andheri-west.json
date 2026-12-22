@@ -38,11 +38,11 @@
       "slug": "amar-juice-centre-andheri-west"
     },
     {
-      "distance_km": 1.24,
+      "distance_km": 1.04,
       "locality": "Juhu",
-      "name": "LOYKA",
-      "outlet_type": "cafe",
-      "slug": "loyka-juhu"
+      "name": "Benne",
+      "outlet_type": "restaurant",
+      "slug": "benne-andheri-west"
     }
   ],
   "opening_hours": null,

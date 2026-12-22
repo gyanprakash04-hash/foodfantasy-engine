@@ -36,11 +36,11 @@
       "slug": "tim-tai-koramangala"
     },
     {
-      "distance_km": 0.04,
+      "distance_km": 0.03,
       "locality": "Koramangala",
-      "name": "Tuk Tuk Thai",
+      "name": "Ping",
       "outlet_type": "restaurant",
-      "slug": "tuk-tuk-thai-koramangala"
+      "slug": "ping-koramangala"
     }
   ],
   "opening_hours": null,

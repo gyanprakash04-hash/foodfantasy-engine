@@ -29,18 +29,18 @@
       "slug": "si-nonnas-indiranagar"
     },
     {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "Yuki",
+      "outlet_type": "restaurant",
+      "slug": "yuki-indiranagar"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Indiranagar",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-indiranagar"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Indiranagar",
-      "name": "Truffles",
-      "outlet_type": "fast_food",
-      "slug": "truffles-indiranagar"
     }
   ],
   "opening_hours": null,

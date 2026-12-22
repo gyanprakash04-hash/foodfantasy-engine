@@ -39,11 +39,11 @@
       "slug": "dhaba-connaught-place"
     },
     {
-      "distance_km": 0.09,
+      "distance_km": 0.08,
       "locality": "Connaught Place",
-      "name": "Chai Point",
-      "outlet_type": "cafe",
-      "slug": "chai-point-connaught-place"
+      "name": "Po",
+      "outlet_type": "restaurant",
+      "slug": "po-connaught-place"
     }
   ],
   "opening_hours": null,

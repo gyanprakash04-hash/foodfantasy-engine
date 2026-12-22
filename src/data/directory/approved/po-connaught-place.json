@@ -1,0 +1,70 @@
+{
+  "address": "41, Block B, Connaught Place",
+  "amenities": {
+    "air_conditioning": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "asian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13447987233",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.634258,
+  "lng": 77.219026,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "Po",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "dhaba-connaught-place"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Connaught Place",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-connaught-place-new-delhi"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Connaught Place",
+      "name": "Chai 24/7",
+      "outlet_type": "cafe",
+      "slug": "chai-24-7-connaught-place"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-22T06:54:56Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "po-connaught-place",
+  "source_reference": "https://www.openstreetmap.org/node/13447987233",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-09-16",
+  "website": null
+}

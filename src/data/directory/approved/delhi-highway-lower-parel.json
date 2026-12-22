@@ -32,6 +32,13 @@
       "slug": "banana-leaf-lower-parel"
     },
     {
+      "distance_km": 0.6,
+      "locality": "Lower Parel",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-lower-parel"
+    },
+    {
       "distance_km": 0.72,
       "locality": "Lower Parel",
       "name": "Firki",

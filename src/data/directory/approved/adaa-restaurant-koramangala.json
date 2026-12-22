@@ -29,18 +29,18 @@
       "slug": "dominos-koramangala-bengaluru-2"
     },
     {
+      "distance_km": 0.01,
+      "locality": "Koramangala",
+      "name": "Goli Vada Pav",
+      "outlet_type": "fast_food",
+      "slug": "goli-vada-pav-koramangala"
+    },
+    {
       "distance_km": 0.02,
       "locality": "Koramangala",
       "name": "Khawa Karpo",
       "outlet_type": "restaurant",
       "slug": "khawa-karpo-koramangala"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Koramangala",
-      "name": "Frozen Bottle",
-      "outlet_type": "fast_food",
-      "slug": "frozen-bottle-koramangala"
     }
   ],
   "opening_hours": null,

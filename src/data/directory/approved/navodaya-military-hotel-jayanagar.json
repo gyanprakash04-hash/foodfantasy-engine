@@ -40,11 +40,11 @@
       "slug": "aaradhya-food-line-jayanagar"
     },
     {
-      "distance_km": 0.95,
+      "distance_km": 0.89,
       "locality": "Jayanagar",
-      "name": "Venezia",
-      "outlet_type": "restaurant",
-      "slug": "venezia-jayanagar"
+      "name": "Coffee Chemistry",
+      "outlet_type": "cafe",
+      "slug": "coffee-chemistry-jayanagar"
     }
   ],
   "opening_hours": null,
