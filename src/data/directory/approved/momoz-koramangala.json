@@ -38,11 +38,11 @@
       "slug": "chung-wah-restaurant-koramangala"
     },
     {
-      "distance_km": 0.14,
+      "distance_km": 0.13,
       "locality": "Koramangala",
-      "name": "Easy Bites by Empire",
-      "outlet_type": "fast_food",
-      "slug": "easy-bites-by-empire-koramangala"
+      "name": "Hotel Empire",
+      "outlet_type": "restaurant",
+      "slug": "hotel-empire-koramangala"
     }
   ],
   "opening_hours": "12 Noon to 3:30 PM, 7 PM to 11 PM",

@@ -32,18 +32,18 @@
       "slug": "jumbo-king-lajpat-nagar"
     },
     {
+      "distance_km": 0.18,
+      "locality": "Lajpat Nagar",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-lajpat-nagar"
+    },
+    {
       "distance_km": 0.2,
       "locality": "Lajpat Nagar",
       "name": "Chicago Pizza",
       "outlet_type": "fast_food",
       "slug": "chicago-pizza-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Lajpat Nagar",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-lajpat-nagar"
     }
   ],
   "opening_hours": null,

@@ -32,18 +32,18 @@
       "slug": "dominos-lajpat-nagar"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Lajpat Nagar",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-lajpat-nagar"
+    },
+    {
       "distance_km": 0.2,
       "locality": "Lajpat Nagar",
       "name": "Beliram Degchiwala",
       "outlet_type": "fast_food",
       "slug": "beliram-degchiwala-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "Lajpat Nagar",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-lajpat-nagar"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12334116825",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.068021,
+  "lng": 72.832356,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Jai Jawan",
+  "nearby": [
+    {
+      "distance_km": 0.0,
+      "locality": "Bandra West",
+      "name": "5 Spice",
+      "outlet_type": "restaurant",
+      "slug": "5-spice-bandra-west"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Bandra West",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-bandra-west"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Bandra West",
+      "name": "Sheetal Bukhara",
+      "outlet_type": "restaurant",
+      "slug": "sheetal-bukhara-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-23T06:23:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "jai-jawan-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/12334116825",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-11-12",
+  "website": null
+}

@@ -31,18 +31,18 @@
       "slug": "misosexy-indiranagar"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Indiranagar",
+      "name": "Omira",
+      "outlet_type": "cafe",
+      "slug": "omira-indiranagar"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Indiranagar",
       "name": "Wakame",
       "outlet_type": "restaurant",
       "slug": "wakame-indiranagar"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Indiranagar",
-      "name": "PizzaExpress",
-      "outlet_type": "restaurant",
-      "slug": "pizzaexpress-indiranagar"
     }
   ],
   "opening_hours": null,

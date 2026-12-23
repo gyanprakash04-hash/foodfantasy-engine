@@ -38,11 +38,11 @@
       "slug": "mcdonalds-lajpat-nagar"
     },
     {
-      "distance_km": 0.34,
+      "distance_km": 0.33,
       "locality": "Lajpat Nagar",
-      "name": "Beliram Degchiwala",
-      "outlet_type": "fast_food",
-      "slug": "beliram-degchiwala-lajpat-nagar"
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-lajpat-nagar"
     }
   ],
   "opening_hours": null,

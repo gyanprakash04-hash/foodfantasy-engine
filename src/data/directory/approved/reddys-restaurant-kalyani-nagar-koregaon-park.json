@@ -28,6 +28,13 @@
     {
       "distance_km": 0.5,
       "locality": "Koregaon Park",
+      "name": "Mad Over Donuts",
+      "outlet_type": "fast_food",
+      "slug": "mad-over-donuts-koregaon-park"
+    },
+    {
+      "distance_km": 0.5,
+      "locality": "Koregaon Park",
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-koregaon-park"
@@ -38,13 +45,6 @@
       "name": "Blue Tokai Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "blue-tokai-coffee-roasters-koregaon-park"
-    },
-    {
-      "distance_km": 0.66,
-      "locality": "Koregaon Park",
-      "name": "Mia Cuccina",
-      "outlet_type": "restaurant",
-      "slug": "mia-cuccina-koregaon-park"
     }
   ],
   "opening_hours": "Mo-Su 12:00-22:00",

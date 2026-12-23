@@ -32,6 +32,13 @@
   "name": "Neighbourhud",
   "nearby": [
     {
+      "distance_km": 0.69,
+      "locality": "Baner",
+      "name": "Caffee Delicioso",
+      "outlet_type": "cafe",
+      "slug": "caffee-delicioso-baner"
+    },
+    {
       "distance_km": 0.78,
       "locality": "Baner",
       "name": "The Sandwich Bar",
@@ -44,13 +51,6 @@
       "name": "Do Say Idlicious",
       "outlet_type": "restaurant",
       "slug": "do-say-idlicious-baner"
-    },
-    {
-      "distance_km": 1.03,
-      "locality": "Baner",
-      "name": "Trimurti Wadewale",
-      "outlet_type": "fast_food",
-      "slug": "trimurti-wadewale-baner"
     }
   ],
   "opening_hours": null,

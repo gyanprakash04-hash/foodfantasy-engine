@@ -34,18 +34,18 @@
       "slug": "buddha-paradise-koregaon-park"
     },
     {
-      "distance_km": 0.42,
+      "distance_km": 0.36,
       "locality": "Koregaon Park",
-      "name": "Prem's",
+      "name": "The Chickster",
       "outlet_type": "restaurant",
-      "slug": "prems-koregaon-park"
+      "slug": "the-chickster-koregaon-park"
     },
     {
-      "distance_km": 0.43,
+      "distance_km": 0.38,
       "locality": "Koregaon Park",
-      "name": "Starbucks",
+      "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
-      "slug": "starbucks-koregaon-park"
+      "slug": "cafe-coffee-day-koregaon-park"
     }
   ],
   "opening_hours": null,

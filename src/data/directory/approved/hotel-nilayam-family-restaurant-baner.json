@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Pune",
+  "city_slug": "pune",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2384119753",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 18.559645,
+  "lng": 73.790038,
+  "locality": "Baner",
+  "locality_slug": "baner",
+  "must_try_dishes": [],
+  "name": "Hotel Nilayam Family Restaurant",
+  "nearby": [
+    {
+      "distance_km": 0.17,
+      "locality": "Baner",
+      "name": "Ganesh Bhel",
+      "outlet_type": "fast_food",
+      "slug": "ganesh-bhel-baner"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "Baner",
+      "name": "Burger Singh",
+      "outlet_type": "fast_food",
+      "slug": "burger-singh-baner"
+    },
+    {
+      "distance_km": 0.33,
+      "locality": "Baner",
+      "name": "Classic Sandwich",
+      "outlet_type": "fast_food",
+      "slug": "classic-sandwich-baner"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-23T06:23:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "hotel-nilayam-family-restaurant-baner",
+  "source_reference": "https://www.openstreetmap.org/node/2384119753",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-02-25",
+  "website": null
+}

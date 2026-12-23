@@ -24,6 +24,13 @@
   "name": "By2Coffee",
   "nearby": [
     {
+      "distance_km": 0.19,
+      "locality": "Malleshwaram",
+      "name": "Sai Shakti",
+      "outlet_type": "restaurant",
+      "slug": "sai-shakti-malleshwaram"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Malleshwaram",
       "name": "New Fishland",
@@ -36,13 +43,6 @@
       "name": "Benji Coffee",
       "outlet_type": "cafe",
       "slug": "benji-coffee-malleshwaram"
-    },
-    {
-      "distance_km": 0.42,
-      "locality": "Malleshwaram",
-      "name": "Maiyas",
-      "outlet_type": "restaurant",
-      "slug": "maiyas-malleshwaram"
     }
   ],
   "opening_hours": null,

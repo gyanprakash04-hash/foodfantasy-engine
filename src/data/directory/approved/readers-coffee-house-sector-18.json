@@ -40,9 +40,9 @@
     {
       "distance_km": 0.05,
       "locality": "Sector 18",
-      "name": "Nazeër Foods",
-      "outlet_type": "restaurant",
-      "slug": "naze-r-foods-sector-18"
+      "name": "Blue Tokai",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-sector-18"
     }
   ],
   "opening_hours": null,

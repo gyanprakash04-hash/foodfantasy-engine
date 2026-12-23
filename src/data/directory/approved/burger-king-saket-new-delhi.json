@@ -24,25 +24,25 @@
   "name": "Burger King",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Saket",
+      "name": "Fat Tiger",
+      "outlet_type": "fast_food",
+      "slug": "fat-tiger-saket"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Saket",
+      "name": "CoCo Ichibanya",
+      "outlet_type": "restaurant",
+      "slug": "coco-ichibanya-saket"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Saket",
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-saket-new-delhi"
-    },
-    {
-      "distance_km": 0.03,
-      "locality": "Saket",
-      "name": "Saravanaa Bhavan",
-      "outlet_type": "fast_food",
-      "slug": "saravanaa-bhavan-saket"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Saket",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-saket"
     }
   ],
   "opening_hours": null,

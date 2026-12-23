@@ -31,18 +31,18 @@
       "slug": "marrakesh-bandra-west"
     },
     {
+      "distance_km": 0.15,
+      "locality": "Bandra West",
+      "name": "Dimsum Wu",
+      "outlet_type": "restaurant",
+      "slug": "dimsum-wu-bandra-west"
+    },
+    {
       "distance_km": 0.24,
       "locality": "Bandra West",
       "name": "Uppu",
       "outlet_type": "restaurant",
       "slug": "uppu-bandra-west"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Bandra West",
-      "name": "Mokai",
-      "outlet_type": "cafe",
-      "slug": "mokai-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

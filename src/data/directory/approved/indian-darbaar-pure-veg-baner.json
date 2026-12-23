@@ -40,9 +40,9 @@
     {
       "distance_km": 0.58,
       "locality": "Baner",
-      "name": "Mathurawala",
-      "outlet_type": "fast_food",
-      "slug": "mathurawala-baner"
+      "name": "Caffee Delicioso",
+      "outlet_type": "cafe",
+      "slug": "caffee-delicioso-baner"
     }
   ],
   "opening_hours": null,

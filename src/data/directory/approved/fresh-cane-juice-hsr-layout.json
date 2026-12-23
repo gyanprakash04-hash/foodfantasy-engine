@@ -36,11 +36,11 @@
       "slug": "mara-coffee-and-roasters-hsr-layout"
     },
     {
-      "distance_km": 0.41,
+      "distance_km": 0.36,
       "locality": "HSR Layout",
-      "name": "HSR Juice Point",
-      "outlet_type": "fast_food",
-      "slug": "hsr-juice-point-hsr-layout"
+      "name": "Coffee & More",
+      "outlet_type": "cafe",
+      "slug": "coffee-and-more-hsr-layout"
     }
   ],
   "opening_hours": null,

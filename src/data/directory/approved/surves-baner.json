@@ -24,6 +24,13 @@
   "name": "Surve's",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Baner",
+      "name": "Chinese Wok",
+      "outlet_type": "restaurant",
+      "slug": "chinese-wok-baner"
+    },
+    {
       "distance_km": 0.02,
       "locality": "Baner",
       "name": "Hyderabadi Laziz",
@@ -31,18 +38,11 @@
       "slug": "hyderabadi-laziz-baner"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.05,
       "locality": "Baner",
-      "name": "Spice It Up",
-      "outlet_type": "restaurant",
-      "slug": "spice-it-up-baner"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Baner",
-      "name": "Circle of Crust",
-      "outlet_type": "restaurant",
-      "slug": "circle-of-crust-baner"
+      "name": "Golden",
+      "outlet_type": "cafe",
+      "slug": "golden-baner"
     }
   ],
   "opening_hours": null,

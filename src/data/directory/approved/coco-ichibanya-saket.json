@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "japanese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13654074071",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.529632,
+  "lng": 77.219504,
+  "locality": "Saket",
+  "locality_slug": "saket",
+  "must_try_dishes": [],
+  "name": "CoCo Ichibanya",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Saket",
+      "name": "Saravanaa Bhavan",
+      "outlet_type": "fast_food",
+      "slug": "saravanaa-bhavan-saket"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Saket",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-saket-new-delhi"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Saket",
+      "name": "Fat Tiger",
+      "outlet_type": "fast_food",
+      "slug": "fat-tiger-saket"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-23T06:23:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "coco-ichibanya-saket",
+  "source_reference": "https://www.openstreetmap.org/node/13654074071",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-05-31",
+  "website": null
+}

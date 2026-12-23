@@ -24,6 +24,13 @@
   "name": "Just Loaf",
   "nearby": [
     {
+      "distance_km": 0.13,
+      "locality": "Koramangala",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-koramangala-bengaluru"
+    },
+    {
       "distance_km": 0.19,
       "locality": "Koramangala",
       "name": "Fast Coffee",
@@ -36,13 +43,6 @@
       "name": "The Tower Of Pizza",
       "outlet_type": "restaurant",
       "slug": "the-tower-of-pizza-koramangala"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Koramangala",
-      "name": "Tuk Tuk Thai",
-      "outlet_type": "restaurant",
-      "slug": "tuk-tuk-thai-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 08:00-23:00",

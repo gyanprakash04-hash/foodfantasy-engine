@@ -24,25 +24,25 @@
   "name": "Southy",
   "nearby": [
     {
-      "distance_km": 0.04,
+      "distance_km": 0.01,
       "locality": "Saket",
-      "name": "Burger Singh",
+      "name": "Wow! Momo",
       "outlet_type": "fast_food",
-      "slug": "burger-singh-saket"
+      "slug": "wow-momo-saket"
     },
     {
-      "distance_km": 0.43,
+      "distance_km": 0.03,
       "locality": "Saket",
-      "name": "Bikaner Sweets",
+      "name": "McDonald's",
       "outlet_type": "fast_food",
-      "slug": "bikaner-sweets-saket"
+      "slug": "mcdonalds-saket"
     },
     {
-      "distance_km": 1.03,
+      "distance_km": 0.03,
       "locality": "Saket",
-      "name": "Mahabelly",
-      "outlet_type": "restaurant",
-      "slug": "mahabelly-saket"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-saket"
     }
   ],
   "opening_hours": null,

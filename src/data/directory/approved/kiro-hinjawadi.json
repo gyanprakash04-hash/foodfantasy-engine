@@ -36,11 +36,11 @@
       "slug": "dominos-hinjawadi"
     },
     {
-      "distance_km": 0.74,
+      "distance_km": 0.28,
       "locality": "Hinjawadi",
-      "name": "Mahesh Andhra Mess",
-      "outlet_type": "restaurant",
-      "slug": "mahesh-andhra-mess-hinjawadi"
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-hinjawadi"
     }
   ],
   "opening_hours": null,

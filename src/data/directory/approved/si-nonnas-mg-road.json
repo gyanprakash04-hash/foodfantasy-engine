@@ -39,11 +39,11 @@
       "slug": "chutney-chang-mg-road"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.15,
       "locality": "MG Road",
-      "name": "Mavalli Tiffin Rooms",
-      "outlet_type": "restaurant",
-      "slug": "mavalli-tiffin-rooms-mg-road"
+      "name": "Amintri Cafe and Pastries",
+      "outlet_type": "cafe",
+      "slug": "amintri-cafe-and-pastries-mg-road"
     }
   ],
   "opening_hours": null,

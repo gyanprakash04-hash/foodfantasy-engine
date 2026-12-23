@@ -28,6 +28,13 @@
   "name": "Butter Brews",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Koregaon Park",
+      "name": "Toscano Pune Koregaon Park",
+      "outlet_type": "restaurant",
+      "slug": "toscano-pune-koregaon-park-koregaon-park"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Koregaon Park",
       "name": "Dhaba Shaba Indian Veg Bistro",
@@ -40,13 +47,6 @@
       "name": "Pimlico",
       "outlet_type": "restaurant",
       "slug": "pimlico-koregaon-park"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Koregaon Park",
-      "name": "Stories cafe",
-      "outlet_type": "cafe",
-      "slug": "stories-cafe-koregaon-park"
     }
   ],
   "opening_hours": null,

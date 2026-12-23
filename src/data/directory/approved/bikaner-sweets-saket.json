@@ -36,11 +36,11 @@
       "slug": "southy-saket"
     },
     {
-      "distance_km": 1.06,
+      "distance_km": 0.43,
       "locality": "Saket",
-      "name": "Mahabelly",
-      "outlet_type": "restaurant",
-      "slug": "mahabelly-saket"
+      "name": "Wow! Momo",
+      "outlet_type": "fast_food",
+      "slug": "wow-momo-saket"
     }
   ],
   "opening_hours": null,

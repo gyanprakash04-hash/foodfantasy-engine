@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Pune",
+  "city_slug": "pune",
+  "cons": [],
+  "cuisines": [
+    "italian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-3961482061",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 18.532986,
+  "lng": 73.896817,
+  "locality": "Koregaon Park",
+  "locality_slug": "koregaon-park",
+  "must_try_dishes": [],
+  "name": "Toscano Pune Koregaon Park",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Koregaon Park",
+      "name": "Butter Brews",
+      "outlet_type": "fast_food",
+      "slug": "butter-brews-koregaon-park"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Koregaon Park",
+      "name": "Dhaba Shaba Indian Veg Bistro",
+      "outlet_type": "restaurant",
+      "slug": "dhaba-shaba-indian-veg-bistro-koregaon-park"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Koregaon Park",
+      "name": "Stories cafe",
+      "outlet_type": "cafe",
+      "slug": "stories-cafe-koregaon-park"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-23T06:23:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "toscano-pune-koregaon-park-koregaon-park",
+  "source_reference": "https://www.openstreetmap.org/node/3961482061",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-03-10",
+  "website": null
+}

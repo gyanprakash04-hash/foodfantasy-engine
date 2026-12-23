@@ -29,18 +29,18 @@
       "slug": "chats-adda-jayanagar"
     },
     {
+      "distance_km": 0.16,
+      "locality": "Jayanagar",
+      "name": "Brewing Untold Stories",
+      "outlet_type": "cafe",
+      "slug": "brewing-untold-stories-jayanagar-bengaluru"
+    },
+    {
       "distance_km": 0.2,
       "locality": "Jayanagar",
       "name": "Bramha Cafe",
       "outlet_type": "fast_food",
       "slug": "bramha-cafe-jayanagar"
-    },
-    {
-      "distance_km": 0.35,
-      "locality": "Jayanagar",
-      "name": "Toffee & Talk",
-      "outlet_type": "restaurant",
-      "slug": "toffee-and-talk-jayanagar"
     }
   ],
   "opening_hours": null,

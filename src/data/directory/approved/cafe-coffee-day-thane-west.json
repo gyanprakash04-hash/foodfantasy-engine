@@ -1,0 +1,71 @@
+{
+  "address": "123, Ganesh Purushottam Rd 400605",
+  "amenities": {
+    "diet_vegetarian": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Thane",
+  "city_slug": "thane",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-6377237904",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.185025,
+  "lng": 72.974751,
+  "locality": "Thane West",
+  "locality_slug": "thane-west",
+  "must_try_dishes": [],
+  "name": "Cafe Coffee Day",
+  "nearby": [
+    {
+      "distance_km": 0.2,
+      "locality": "Thane West",
+      "name": "canteen",
+      "outlet_type": "restaurant",
+      "slug": "canteen-thane-west"
+    },
+    {
+      "distance_km": 0.34,
+      "locality": "Thane West",
+      "name": "Shiv Sagar Veg. Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "shiv-sagar-veg-restaurant-thane-west"
+    },
+    {
+      "distance_km": 0.77,
+      "locality": "Thane West",
+      "name": "Achija",
+      "outlet_type": "restaurant",
+      "slug": "achija-thane-west"
+    }
+  ],
+  "opening_hours": "Mo-Su 09:00-21:00",
+  "outlet_type": "cafe",
+  "phone": "+91 9807965789",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-23T06:23:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "cafe-coffee-day-thane-west",
+  "source_reference": "https://www.openstreetmap.org/node/6377237904",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-12-13",
+  "website": null
+}

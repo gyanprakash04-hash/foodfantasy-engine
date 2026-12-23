@@ -22,6 +22,13 @@
   "name": "The Sandwich Bar",
   "nearby": [
     {
+      "distance_km": 0.16,
+      "locality": "Baner",
+      "name": "Caffee Delicioso",
+      "outlet_type": "cafe",
+      "slug": "caffee-delicioso-baner"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Baner",
       "name": "Do Say Idlicious",
@@ -34,13 +41,6 @@
       "name": "Trimurti Wadewale",
       "outlet_type": "fast_food",
       "slug": "trimurti-wadewale-baner"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Baner",
-      "name": "Mathurawala",
-      "outlet_type": "fast_food",
-      "slug": "mathurawala-baner"
     }
   ],
   "opening_hours": null,

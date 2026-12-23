@@ -34,11 +34,18 @@
       "slug": "patel-nagar-ki-special-rohini"
     },
     {
-      "distance_km": 0.87,
+      "distance_km": 0.16,
       "locality": "Rohini",
-      "name": "Haldiram's",
-      "outlet_type": "fast_food",
-      "slug": "haldirams-rohini"
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-rohini"
+    },
+    {
+      "distance_km": 0.36,
+      "locality": "Rohini",
+      "name": "Swad Wala Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "swad-wala-restaurant-rohini"
     }
   ],
   "opening_hours": null,

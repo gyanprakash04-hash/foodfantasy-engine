@@ -25,6 +25,13 @@
   "name": "Saravanaa Bhavan",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Saket",
+      "name": "CoCo Ichibanya",
+      "outlet_type": "restaurant",
+      "slug": "coco-ichibanya-saket"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Saket",
       "name": "Burger King",
@@ -32,18 +39,11 @@
       "slug": "burger-king-saket-new-delhi"
     },
     {
-      "distance_km": 0.04,
+      "distance_km": 0.03,
       "locality": "Saket",
-      "name": "McDonald's",
+      "name": "Fat Tiger",
       "outlet_type": "fast_food",
-      "slug": "mcdonalds-saket-new-delhi"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Saket",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-saket"
+      "slug": "fat-tiger-saket"
     }
   ],
   "opening_hours": null,

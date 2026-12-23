@@ -31,18 +31,18 @@
       "slug": "smash-guys-indiranagar"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Omira",
+      "outlet_type": "cafe",
+      "slug": "omira-indiranagar"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Indiranagar",
       "name": "Wakame",
       "outlet_type": "restaurant",
       "slug": "wakame-indiranagar"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Indiranagar",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-indiranagar"
     }
   ],
   "opening_hours": null,

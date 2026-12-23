@@ -26,6 +26,13 @@
   "name": "Beliram Degchiwala",
   "nearby": [
     {
+      "distance_km": 0.17,
+      "locality": "Lajpat Nagar",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-lajpat-nagar"
+    },
+    {
       "distance_km": 0.2,
       "locality": "Lajpat Nagar",
       "name": "Tossin Pizza",
@@ -38,13 +45,6 @@
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "Lajpat Nagar",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-lajpat-nagar"
     }
   ],
   "opening_hours": null,

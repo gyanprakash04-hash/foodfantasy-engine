@@ -31,18 +31,18 @@
       "slug": "surves-baner"
     },
     {
-      "distance_km": 0.07,
+      "distance_km": 0.03,
       "locality": "Baner",
-      "name": "Spice It Up",
+      "name": "Chinese Wok",
       "outlet_type": "restaurant",
-      "slug": "spice-it-up-baner"
+      "slug": "chinese-wok-baner"
     },
     {
-      "distance_km": 0.14,
+      "distance_km": 0.03,
       "locality": "Baner",
-      "name": "Kaveri Veg Maharashtrian Thali",
-      "outlet_type": "restaurant",
-      "slug": "kaveri-veg-maharashtrian-thali-baner"
+      "name": "Golden",
+      "outlet_type": "cafe",
+      "slug": "golden-baner"
     }
   ],
   "opening_hours": null,

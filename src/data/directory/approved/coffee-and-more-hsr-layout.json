@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11433878025",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.908577,
+  "lng": 77.649948,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Coffee & More",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "HSR Layout",
+      "name": "HSR Juice Point",
+      "outlet_type": "fast_food",
+      "slug": "hsr-juice-point-hsr-layout"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "HSR Layout",
+      "name": "Fish & Fries",
+      "outlet_type": "restaurant",
+      "slug": "fish-and-fries-hsr-layout"
+    },
+    {
+      "distance_km": 0.27,
+      "locality": "HSR Layout",
+      "name": "Mara Coffee & Roasters",
+      "outlet_type": "cafe",
+      "slug": "mara-coffee-and-roasters-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-23T06:23:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "coffee-and-more-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/11433878025",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-12-20",
+  "website": null
+}

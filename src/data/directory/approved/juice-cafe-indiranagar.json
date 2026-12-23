@@ -32,18 +32,18 @@
       "slug": "muru-muru-indiranagar"
     },
     {
+      "distance_km": 0.12,
+      "locality": "Indiranagar",
+      "name": "Chaithanya Express",
+      "outlet_type": "restaurant",
+      "slug": "chaithanya-express-indiranagar"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Indiranagar",
       "name": "Yogi-sthaan (Yoga House)",
       "outlet_type": "cafe",
       "slug": "yogi-sthaan-yoga-house-indiranagar"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Indiranagar",
-      "name": "Candice's Gourmet Sandwiches",
-      "outlet_type": "restaurant",
-      "slug": "candices-gourmet-sandwiches-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,75 @@
+{
+  "address": "121-122, Vishwashanti Marg 411038",
+  "amenities": {
+    "delivery": "yes",
+    "outdoor_seating": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Pune",
+  "city_slug": "pune",
+  "cons": [],
+  "cuisines": [
+    "italian",
+    "american",
+    "chinese",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-359991973",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 18.512155,
+  "lng": 73.814689,
+  "locality": "Kothrud",
+  "locality_slug": "kothrud",
+  "must_try_dishes": [],
+  "name": "Wood Fire Grill",
+  "nearby": [
+    {
+      "distance_km": 0.27,
+      "locality": "Kothrud",
+      "name": "Royal Only Chicken",
+      "outlet_type": "restaurant",
+      "slug": "royal-only-chicken-kothrud"
+    },
+    {
+      "distance_km": 0.61,
+      "locality": "Kothrud",
+      "name": "Crown Bakery",
+      "outlet_type": "cafe",
+      "slug": "crown-bakery-kothrud"
+    },
+    {
+      "distance_km": 1.49,
+      "locality": "Kothrud",
+      "name": "Rana",
+      "outlet_type": "restaurant",
+      "slug": "rana-kothrud"
+    }
+  ],
+  "opening_hours": "Mo-Su 11:30-23:30",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-23T06:23:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "wood-fire-grill-kothrud",
+  "source_reference": "https://www.openstreetmap.org/way/359991973",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2018-11-24",
+  "website": null
+}

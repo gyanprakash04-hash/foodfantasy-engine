@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13654074070",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.529496,
+  "lng": 77.219273,
+  "locality": "Saket",
+  "locality_slug": "saket",
+  "must_try_dishes": [],
+  "name": "Fat Tiger",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Saket",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-saket-new-delhi"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Saket",
+      "name": "CoCo Ichibanya",
+      "outlet_type": "restaurant",
+      "slug": "coco-ichibanya-saket"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Saket",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-saket-new-delhi"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-23T06:23:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "fat-tiger-saket",
+  "source_reference": "https://www.openstreetmap.org/node/13654074070",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-05-31",
+  "website": null
+}

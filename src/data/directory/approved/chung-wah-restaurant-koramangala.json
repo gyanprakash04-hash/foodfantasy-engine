@@ -22,6 +22,13 @@
   "name": "Chung Wah Restaurant",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Koramangala",
+      "name": "Hotel Empire",
+      "outlet_type": "restaurant",
+      "slug": "hotel-empire-koramangala"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Koramangala",
       "name": "Easy Bites by Empire",
@@ -34,13 +41,6 @@
       "name": "Chai Point",
       "outlet_type": "cafe",
       "slug": "chai-point-koramangala"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Koramangala",
-      "name": "Momoz",
-      "outlet_type": "restaurant",
-      "slug": "momoz-koramangala"
     }
   ],
   "opening_hours": null,

@@ -31,6 +31,13 @@
       "slug": "ganesh-bhel-kothrud"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Kothrud",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-kothrud"
+    },
+    {
       "distance_km": 1.23,
       "locality": "Kothrud",
       "name": "Rana",

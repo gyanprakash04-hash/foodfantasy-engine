@@ -22,6 +22,13 @@
   "name": "Chutney Chang",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "MG Road",
+      "name": "Amintri Cafe and Pastries",
+      "outlet_type": "cafe",
+      "slug": "amintri-cafe-and-pastries-mg-road"
+    },
+    {
       "distance_km": 0.12,
       "locality": "MG Road",
       "name": "Si Nonna's",
@@ -34,13 +41,6 @@
       "name": "Yazu",
       "outlet_type": "restaurant",
       "slug": "yazu-mg-road"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "MG Road",
-      "name": "Burger Seigneur",
-      "outlet_type": "restaurant",
-      "slug": "burger-seigneur-mg-road"
     }
   ],
   "opening_hours": null,

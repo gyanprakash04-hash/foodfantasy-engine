@@ -26,6 +26,13 @@
   "name": "Fish & Fries",
   "nearby": [
     {
+      "distance_km": 0.17,
+      "locality": "HSR Layout",
+      "name": "Coffee & More",
+      "outlet_type": "cafe",
+      "slug": "coffee-and-more-hsr-layout"
+    },
+    {
       "distance_km": 0.23,
       "locality": "HSR Layout",
       "name": "HSR Juice Point",
@@ -38,13 +45,6 @@
       "name": "Goli Vada Pav",
       "outlet_type": "fast_food",
       "slug": "goli-vada-pav-hsr-layout"
-    },
-    {
-      "distance_km": 0.41,
-      "locality": "HSR Layout",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-hsr-layout"
     }
   ],
   "opening_hours": "12:00-22:35",

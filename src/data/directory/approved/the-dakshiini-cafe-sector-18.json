@@ -29,18 +29,18 @@
       "slug": "barista-sector-18-noida"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.08,
       "locality": "Sector 18",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-sector-18"
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-sector-18-noida"
     },
     {
       "distance_km": 0.16,
       "locality": "Sector 18",
-      "name": "Metro Dhaba",
+      "name": "Aggarwal Bikaneri Sweets",
       "outlet_type": "restaurant",
-      "slug": "metro-dhaba-sector-18"
+      "slug": "aggarwal-bikaneri-sweets-sector-18"
     }
   ],
   "opening_hours": null,

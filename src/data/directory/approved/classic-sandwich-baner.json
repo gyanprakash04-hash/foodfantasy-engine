@@ -29,18 +29,18 @@
       "slug": "ganesh-bhel-baner"
     },
     {
-      "distance_km": 0.75,
+      "distance_km": 0.33,
       "locality": "Baner",
-      "name": "Surve's",
+      "name": "Hotel Nilayam Family Restaurant",
       "outlet_type": "restaurant",
-      "slug": "surves-baner"
+      "slug": "hotel-nilayam-family-restaurant-baner"
     },
     {
-      "distance_km": 0.76,
+      "distance_km": 0.61,
       "locality": "Baner",
-      "name": "Hyderabadi Laziz",
-      "outlet_type": "restaurant",
-      "slug": "hyderabadi-laziz-baner"
+      "name": "Burger Singh",
+      "outlet_type": "fast_food",
+      "slug": "burger-singh-baner"
     }
   ],
   "opening_hours": null,

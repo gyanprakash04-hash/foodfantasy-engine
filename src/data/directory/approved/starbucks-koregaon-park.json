@@ -28,23 +28,23 @@
     {
       "distance_km": 0.05,
       "locality": "Koregaon Park",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-koregaon-park"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Koregaon Park",
       "name": "Savya Rasa",
       "outlet_type": "restaurant",
       "slug": "savya-rasa-koregaon-park"
     },
     {
-      "distance_km": 0.43,
+      "distance_km": 0.07,
       "locality": "Koregaon Park",
-      "name": "KP Veg",
+      "name": "The Chickster",
       "outlet_type": "restaurant",
-      "slug": "kp-veg-koregaon-park"
-    },
-    {
-      "distance_km": 0.49,
-      "locality": "Koregaon Park",
-      "name": "Buddha Paradise",
-      "outlet_type": "restaurant",
-      "slug": "buddha-paradise-koregaon-park"
+      "slug": "the-chickster-koregaon-park"
     }
   ],
   "opening_hours": null,

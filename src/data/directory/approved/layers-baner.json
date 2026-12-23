@@ -36,11 +36,11 @@
       "slug": "indian-darbaar-pure-veg-baner"
     },
     {
-      "distance_km": 0.69,
+      "distance_km": 0.58,
       "locality": "Baner",
-      "name": "The Sandwich Bar",
-      "outlet_type": "fast_food",
-      "slug": "the-sandwich-bar-baner"
+      "name": "Caffee Delicioso",
+      "outlet_type": "cafe",
+      "slug": "caffee-delicioso-baner"
     }
   ],
   "opening_hours": null,

@@ -29,18 +29,18 @@
       "slug": "classic-sandwich-baner"
     },
     {
-      "distance_km": 0.58,
+      "distance_km": 0.17,
       "locality": "Baner",
-      "name": "Surve's",
+      "name": "Hotel Nilayam Family Restaurant",
       "outlet_type": "restaurant",
-      "slug": "surves-baner"
+      "slug": "hotel-nilayam-family-restaurant-baner"
     },
     {
-      "distance_km": 0.6,
+      "distance_km": 0.45,
       "locality": "Baner",
-      "name": "Hyderabadi Laziz",
-      "outlet_type": "restaurant",
-      "slug": "hyderabadi-laziz-baner"
+      "name": "Burger Singh",
+      "outlet_type": "fast_food",
+      "slug": "burger-singh-baner"
     }
   ],
   "opening_hours": null,

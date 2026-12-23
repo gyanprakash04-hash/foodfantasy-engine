@@ -24,6 +24,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.3,
+      "locality": "Lajpat Nagar",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-lajpat-nagar"
+    },
+    {
       "distance_km": 0.36,
       "locality": "Lajpat Nagar",
       "name": "Jumbo King",
@@ -36,13 +43,6 @@
       "name": "Chicago Pizza",
       "outlet_type": "fast_food",
       "slug": "chicago-pizza-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.45,
-      "locality": "Lajpat Nagar",
-      "name": "Madras Coffee Hoise",
-      "outlet_type": "fast_food",
-      "slug": "madras-coffee-hoise-lajpat-nagar"
     }
   ],
   "opening_hours": null,

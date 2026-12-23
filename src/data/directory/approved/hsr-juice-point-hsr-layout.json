@@ -22,6 +22,13 @@
   "name": "HSR Juice Point",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "HSR Layout",
+      "name": "Coffee & More",
+      "outlet_type": "cafe",
+      "slug": "coffee-and-more-hsr-layout"
+    },
+    {
       "distance_km": 0.23,
       "locality": "HSR Layout",
       "name": "Fish & Fries",
@@ -34,13 +41,6 @@
       "name": "Mara Coffee & Roasters",
       "outlet_type": "cafe",
       "slug": "mara-coffee-and-roasters-hsr-layout"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "HSR Layout",
-      "name": "Piro",
-      "outlet_type": "cafe",
-      "slug": "piro-hsr-layout"
     }
   ],
   "opening_hours": null,

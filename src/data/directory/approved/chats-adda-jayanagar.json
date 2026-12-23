@@ -38,11 +38,11 @@
       "slug": "ace-iyengar-jayanagar"
     },
     {
-      "distance_km": 0.3,
+      "distance_km": 0.18,
       "locality": "Jayanagar",
-      "name": "Toffee & Talk",
-      "outlet_type": "restaurant",
-      "slug": "toffee-and-talk-jayanagar"
+      "name": "South Foods",
+      "outlet_type": "fast_food",
+      "slug": "south-foods-jayanagar"
     }
   ],
   "opening_hours": null,

@@ -22,6 +22,13 @@
   "name": "5 Spice",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Bandra West",
+      "name": "Jai Jawan",
+      "outlet_type": "restaurant",
+      "slug": "jai-jawan-bandra-west"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Bandra West",
       "name": "Domino's",
@@ -34,13 +41,6 @@
       "name": "Sheetal Bukhara",
       "outlet_type": "restaurant",
       "slug": "sheetal-bukhara-bandra-west"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Bandra West",
-      "name": "Los Cavos",
-      "outlet_type": "restaurant",
-      "slug": "los-cavos-bandra-west"
     }
   ],
   "opening_hours": null,

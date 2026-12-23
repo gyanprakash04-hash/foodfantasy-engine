@@ -31,18 +31,18 @@
       "slug": "taco-bell-hsr-layout"
     },
     {
+      "distance_km": 0.2,
+      "locality": "HSR Layout",
+      "name": "Namaste",
+      "outlet_type": "restaurant",
+      "slug": "namaste-hsr-layout"
+    },
+    {
       "distance_km": 0.28,
       "locality": "HSR Layout",
       "name": "Good Flippin' Burgers",
       "outlet_type": "fast_food",
       "slug": "good-flippin-burgers-hsr-layout"
-    },
-    {
-      "distance_km": 0.32,
-      "locality": "HSR Layout",
-      "name": "Mast Marathi",
-      "outlet_type": "restaurant",
-      "slug": "mast-marathi-hsr-layout"
     }
   ],
   "opening_hours": "Mo-Su 09:00-23:30",

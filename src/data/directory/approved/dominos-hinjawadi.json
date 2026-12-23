@@ -31,18 +31,18 @@
       "slug": "circle-of-crust-hinjawadi"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Hinjawadi",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-hinjawadi"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Hinjawadi",
       "name": "Kiro",
       "outlet_type": "restaurant",
       "slug": "kiro-hinjawadi"
-    },
-    {
-      "distance_km": 1.0,
-      "locality": "Hinjawadi",
-      "name": "Mahesh Andhra Mess",
-      "outlet_type": "restaurant",
-      "slug": "mahesh-andhra-mess-hinjawadi"
     }
   ],
   "opening_hours": null,

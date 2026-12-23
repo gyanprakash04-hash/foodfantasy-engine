@@ -27,6 +27,13 @@
     {
       "distance_km": 0.08,
       "locality": "Bandra West",
+      "name": "Dimsum Wu",
+      "outlet_type": "restaurant",
+      "slug": "dimsum-wu-bandra-west"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Bandra West",
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-bandra-west"
@@ -37,13 +44,6 @@
       "name": "Mokai",
       "outlet_type": "cafe",
       "slug": "mokai-bandra-west"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Bandra West",
-      "name": "Mysore Thatte Tales",
-      "outlet_type": "restaurant",
-      "slug": "mysore-thatte-tales-bandra-west"
     }
   ],
   "opening_hours": null,

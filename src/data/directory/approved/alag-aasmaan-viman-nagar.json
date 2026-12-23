@@ -34,6 +34,13 @@
       "name": "Brew Culture",
       "outlet_type": "cafe",
       "slug": "brew-culture-viman-nagar"
+    },
+    {
+      "distance_km": 0.51,
+      "locality": "Viman Nagar",
+      "name": "Cafe A26",
+      "outlet_type": "cafe",
+      "slug": "cafe-a26-viman-nagar"
     }
   ],
   "opening_hours": "Mo-Su 09:00-21:00",

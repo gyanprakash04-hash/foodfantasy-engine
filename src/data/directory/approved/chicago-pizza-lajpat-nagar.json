@@ -41,11 +41,11 @@
       "slug": "jumbo-king-lajpat-nagar"
     },
     {
-      "distance_km": 0.32,
+      "distance_km": 0.24,
       "locality": "Lajpat Nagar",
-      "name": "KFC",
+      "name": "Subway",
       "outlet_type": "fast_food",
-      "slug": "kfc-lajpat-nagar"
+      "slug": "subway-lajpat-nagar"
     }
   ],
   "opening_hours": null,

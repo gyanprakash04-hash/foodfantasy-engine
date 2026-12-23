@@ -24,6 +24,13 @@
   "name": "Haldiram's",
   "nearby": [
     {
+      "distance_km": 0.61,
+      "locality": "Rohini",
+      "name": "Swad Wala Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "swad-wala-restaurant-rohini"
+    },
+    {
       "distance_km": 0.87,
       "locality": "Rohini",
       "name": "Civil Lines ki Mashhoor",

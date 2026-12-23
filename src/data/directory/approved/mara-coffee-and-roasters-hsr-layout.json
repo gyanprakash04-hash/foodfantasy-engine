@@ -36,11 +36,11 @@
       "slug": "hsr-juice-point-hsr-layout"
     },
     {
-      "distance_km": 0.34,
+      "distance_km": 0.27,
       "locality": "HSR Layout",
-      "name": "Fresh Cane Juice",
-      "outlet_type": "fast_food",
-      "slug": "fresh-cane-juice-hsr-layout"
+      "name": "Coffee & More",
+      "outlet_type": "cafe",
+      "slug": "coffee-and-more-hsr-layout"
     }
   ],
   "opening_hours": null,

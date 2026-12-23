@@ -39,11 +39,11 @@
       "slug": "third-wave-coffee-roasters-indiranagar"
     },
     {
-      "distance_km": 0.06,
+      "distance_km": 0.05,
       "locality": "Indiranagar",
-      "name": "Wakame",
-      "outlet_type": "restaurant",
-      "slug": "wakame-indiranagar"
+      "name": "Omira",
+      "outlet_type": "cafe",
+      "slug": "omira-indiranagar"
     }
   ],
   "opening_hours": null,

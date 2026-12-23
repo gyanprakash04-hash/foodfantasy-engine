@@ -22,18 +22,25 @@
   "name": "Rana",
   "nearby": [
     {
+      "distance_km": 1.2,
+      "locality": "Kothrud",
+      "name": "Crown Bakery",
+      "outlet_type": "cafe",
+      "slug": "crown-bakery-kothrud"
+    },
+    {
+      "distance_km": 1.23,
+      "locality": "Kothrud",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-kothrud"
+    },
+    {
       "distance_km": 1.23,
       "locality": "Kothrud",
       "name": "Shri Krushnai  Hotel",
       "outlet_type": "restaurant",
       "slug": "shri-krushnai-hotel-kothrud"
-    },
-    {
-      "distance_km": 1.26,
-      "locality": "Kothrud",
-      "name": "Ganesh Bhel",
-      "outlet_type": "fast_food",
-      "slug": "ganesh-bhel-kothrud"
     }
   ],
   "opening_hours": null,

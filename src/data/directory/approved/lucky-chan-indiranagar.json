@@ -34,18 +34,18 @@
       "slug": "misu-indiranagar"
     },
     {
+      "distance_km": 0.07,
+      "locality": "Indiranagar",
+      "name": "Nomad Pizza",
+      "outlet_type": "restaurant",
+      "slug": "nomad-pizza-indiranagar"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Indiranagar",
       "name": "1311 Restaurant",
       "outlet_type": "restaurant",
       "slug": "1311-restaurant-indiranagar"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Indiranagar",
-      "name": "Ainmane",
-      "outlet_type": "cafe",
-      "slug": "ainmane-indiranagar"
     }
   ],
   "opening_hours": null,

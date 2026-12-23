@@ -22,6 +22,13 @@
   "name": "Pizza Hut",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Koregaon Park",
+      "name": "Mad Over Donuts",
+      "outlet_type": "fast_food",
+      "slug": "mad-over-donuts-koregaon-park"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Koregaon Park",
       "name": "Mia Cuccina",
@@ -34,13 +41,6 @@
       "name": "The Burger Barn Cafe",
       "outlet_type": "fast_food",
       "slug": "the-burger-barn-cafe-koregaon-park"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Koregaon Park",
-      "name": "The French Window Patisserie",
-      "outlet_type": "cafe",
-      "slug": "the-french-window-patisserie-koregaon-park"
     }
   ],
   "opening_hours": null,

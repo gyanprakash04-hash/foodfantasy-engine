@@ -40,11 +40,11 @@
       "slug": "the-dakshiini-cafe-sector-18"
     },
     {
-      "distance_km": 0.35,
+      "distance_km": 0.32,
       "locality": "Sector 18",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-sector-18"
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-sector-18-noida"
     }
   ],
   "opening_hours": null,

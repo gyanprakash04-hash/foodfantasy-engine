@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Pune",
+  "city_slug": "pune",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9128906269",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 18.50845,
+  "lng": 73.795336,
+  "locality": "Kothrud",
+  "locality_slug": "kothrud",
+  "must_try_dishes": [],
+  "name": "Cafe Coffee Day",
+  "nearby": [
+    {
+      "distance_km": 0.05,
+      "locality": "Kothrud",
+      "name": "Shri Krushnai  Hotel",
+      "outlet_type": "restaurant",
+      "slug": "shri-krushnai-hotel-kothrud"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Kothrud",
+      "name": "Ganesh Bhel",
+      "outlet_type": "fast_food",
+      "slug": "ganesh-bhel-kothrud"
+    },
+    {
+      "distance_km": 1.23,
+      "locality": "Kothrud",
+      "name": "Rana",
+      "outlet_type": "restaurant",
+      "slug": "rana-kothrud"
+    }
+  ],
+  "opening_hours": "Mo-Su 09:00-21:00",
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-23T06:23:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "cafe-coffee-day-kothrud",
+  "source_reference": "https://www.openstreetmap.org/node/9128906269",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-05-05",
+  "website": null
+}

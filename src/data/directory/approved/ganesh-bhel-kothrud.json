@@ -31,6 +31,13 @@
       "slug": "shri-krushnai-hotel-kothrud"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Kothrud",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-kothrud"
+    },
+    {
       "distance_km": 1.26,
       "locality": "Kothrud",
       "name": "Rana",

@@ -36,11 +36,11 @@
       "slug": "yam-sai-bandra-west"
     },
     {
-      "distance_km": 0.24,
+      "distance_km": 0.18,
       "locality": "Bandra West",
-      "name": "Mokai",
-      "outlet_type": "cafe",
-      "slug": "mokai-bandra-west"
+      "name": "Dimsum Wu",
+      "outlet_type": "restaurant",
+      "slug": "dimsum-wu-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 07:00-21:00",

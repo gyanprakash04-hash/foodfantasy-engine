@@ -22,6 +22,13 @@
   "name": "Pizza Express",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Sector 18",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-sector-18"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Sector 18",
       "name": "Domino's",
@@ -34,13 +41,6 @@
       "name": "Vaango!",
       "outlet_type": "fast_food",
       "slug": "vaango-sector-18"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Sector 18",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-sector-18"
     }
   ],
   "opening_hours": null,

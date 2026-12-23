@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegetarian": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "sandwiches"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-6150154260",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.523324,
+  "lng": 77.207273,
+  "locality": "Saket",
+  "locality_slug": "saket",
+  "must_try_dishes": [],
+  "name": "Subway",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Saket",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-saket"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Saket",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-saket"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Saket",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-saket"
+    }
+  ],
+  "opening_hours": "Mo-Su 09:00-23:30",
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-23T06:23:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "subway-saket",
+  "source_reference": "https://www.openstreetmap.org/node/6150154260",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-02-06",
+  "website": null
+}

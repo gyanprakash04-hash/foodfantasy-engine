@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11019815735",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.970432,
+  "lng": 77.643458,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Nomad Pizza",
+  "nearby": [
+    {
+      "distance_km": 0.07,
+      "locality": "Indiranagar",
+      "name": "Lucky Chan",
+      "outlet_type": "restaurant",
+      "slug": "lucky-chan-indiranagar"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Indiranagar",
+      "name": "Misu",
+      "outlet_type": "restaurant",
+      "slug": "misu-indiranagar"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Indiranagar",
+      "name": "Maiz Mexican Kitchen",
+      "outlet_type": "fast_food",
+      "slug": "maiz-mexican-kitchen-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-23T06:23:22Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "nomad-pizza-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/11019815735",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-11-08",
+  "website": null
+}

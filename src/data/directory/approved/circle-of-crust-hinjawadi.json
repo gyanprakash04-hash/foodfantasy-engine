@@ -24,6 +24,13 @@
     {
       "distance_km": 0.02,
       "locality": "Hinjawadi",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-hinjawadi"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Hinjawadi",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-hinjawadi"
@@ -34,13 +41,6 @@
       "name": "Kiro",
       "outlet_type": "restaurant",
       "slug": "kiro-hinjawadi"
-    },
-    {
-      "distance_km": 1.0,
-      "locality": "Hinjawadi",
-      "name": "Mahesh Andhra Mess",
-      "outlet_type": "restaurant",
-      "slug": "mahesh-andhra-mess-hinjawadi"
     }
   ],
   "opening_hours": null,

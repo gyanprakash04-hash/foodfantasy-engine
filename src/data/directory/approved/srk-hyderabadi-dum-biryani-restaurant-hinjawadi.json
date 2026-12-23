@@ -36,11 +36,11 @@
       "slug": "ghar-kaa-khana-hinjawadi"
     },
     {
-      "distance_km": 1.19,
+      "distance_km": 1.18,
       "locality": "Hinjawadi",
-      "name": "Box8",
-      "outlet_type": "fast_food",
-      "slug": "box8-hinjawadi"
+      "name": "Hotel Gaonkari",
+      "outlet_type": "restaurant",
+      "slug": "hotel-gaonkari-hinjawadi"
     }
   ],
   "opening_hours": null,

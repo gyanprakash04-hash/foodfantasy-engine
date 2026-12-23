@@ -39,11 +39,11 @@
       "slug": "wakame-indiranagar"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.05,
       "locality": "Indiranagar",
-      "name": "PizzaExpress",
-      "outlet_type": "restaurant",
-      "slug": "pizzaexpress-indiranagar"
+      "name": "Omira",
+      "outlet_type": "cafe",
+      "slug": "omira-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -30,6 +30,13 @@
   "name": "Toffee & Talk",
   "nearby": [
     {
+      "distance_km": 0.12,
+      "locality": "Jayanagar",
+      "name": "South Foods",
+      "outlet_type": "fast_food",
+      "slug": "south-foods-jayanagar"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Jayanagar",
       "name": "Bramha Cafe",
@@ -42,13 +49,6 @@
       "name": "Baithack",
       "outlet_type": "cafe",
       "slug": "baithack-jayanagar"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Jayanagar",
-      "name": "Firefly Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "firefly-coffee-roasters-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

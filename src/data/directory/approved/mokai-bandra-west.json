@@ -33,16 +33,16 @@
     {
       "distance_km": 0.11,
       "locality": "Bandra West",
+      "name": "Dimsum Wu",
+      "outlet_type": "restaurant",
+      "slug": "dimsum-wu-bandra-west"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Bandra West",
       "name": "Shawarma House",
       "outlet_type": "fast_food",
       "slug": "shawarma-house-bandra-west"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Bandra West",
-      "name": "Marrakesh",
-      "outlet_type": "restaurant",
-      "slug": "marrakesh-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 09:00-21:00",
