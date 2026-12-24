@@ -24,6 +24,13 @@
     {
       "distance_km": 0.04,
       "locality": "HSR Layout",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-hsr-layout"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "HSR Layout",
       "name": "Papa John's",
       "outlet_type": "fast_food",
       "slug": "papa-johns-hsr-layout"
@@ -34,13 +41,6 @@
       "name": "Chai Point",
       "outlet_type": "cafe",
       "slug": "chai-point-hsr-layout"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "HSR Layout",
-      "name": "Wang's Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "wangs-kitchen-hsr-layout"
     }
   ],
   "opening_hours": null,

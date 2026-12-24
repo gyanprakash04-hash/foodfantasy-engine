@@ -22,6 +22,13 @@
   "name": "Golden Forks",
   "nearby": [
     {
+      "distance_km": 0.12,
+      "locality": "Electronic City",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-electronic-city"
+    },
+    {
       "distance_km": 0.24,
       "locality": "Electronic City",
       "name": "KaatiZone",
@@ -34,13 +41,6 @@
       "name": "Ladoos",
       "outlet_type": "fast_food",
       "slug": "ladoos-electronic-city"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Electronic City",
-      "name": "U.S. Pizza",
-      "outlet_type": "fast_food",
-      "slug": "u-s-pizza-electronic-city"
     }
   ],
   "opening_hours": null,

@@ -29,18 +29,18 @@
       "slug": "aromas-of-biryani-hsr-layout"
     },
     {
-      "distance_km": 0.26,
+      "distance_km": 0.25,
       "locality": "HSR Layout",
-      "name": "Pizza Hut",
+      "name": "Calvins",
       "outlet_type": "restaurant",
-      "slug": "pizza-hut-hsr-layout"
+      "slug": "calvins-hsr-layout"
     },
     {
-      "distance_km": 0.27,
+      "distance_km": 0.25,
       "locality": "HSR Layout",
-      "name": "Anjappar Chettinad Restaurant",
+      "name": "Star Biryani",
       "outlet_type": "restaurant",
-      "slug": "anjappar-chettinad-restaurant-hsr-layout"
+      "slug": "star-biryani-hsr-layout"
     }
   ],
   "opening_hours": null,

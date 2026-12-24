@@ -27,6 +27,13 @@
     {
       "distance_km": 0.01,
       "locality": "Electronic City",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-electronic-city"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Electronic City",
       "name": "U.S. Pizza",
       "outlet_type": "fast_food",
       "slug": "u-s-pizza-electronic-city"
@@ -37,13 +44,6 @@
       "name": "KaatiZone",
       "outlet_type": "fast_food",
       "slug": "kaatizone-electronic-city"
-    },
-    {
-      "distance_km": 0.02,
-      "locality": "Electronic City",
-      "name": "Ladoos",
-      "outlet_type": "fast_food",
-      "slug": "ladoos-electronic-city"
     }
   ],
   "opening_hours": null,

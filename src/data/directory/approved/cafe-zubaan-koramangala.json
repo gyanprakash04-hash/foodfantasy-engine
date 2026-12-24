@@ -39,11 +39,11 @@
       "slug": "pizza-hut-koramangala"
     },
     {
-      "distance_km": 0.31,
+      "distance_km": 0.3,
       "locality": "Koramangala",
-      "name": "Juice Maker",
-      "outlet_type": "cafe",
-      "slug": "juice-maker-koramangala"
+      "name": "Sagar Fast Food",
+      "outlet_type": "restaurant",
+      "slug": "sagar-fast-food-koramangala"
     }
   ],
   "opening_hours": null,

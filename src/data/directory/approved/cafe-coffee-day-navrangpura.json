@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Ahmedabad",
+  "city_slug": "ahmedabad",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-3242226330",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 23.032976,
+  "lng": 72.560001,
+  "locality": "Navrangpura",
+  "locality_slug": "navrangpura",
+  "must_try_dishes": [],
+  "name": "Cafe Coffee Day",
+  "nearby": [
+    {
+      "distance_km": 0.21,
+      "locality": "Navrangpura",
+      "name": "choice",
+      "outlet_type": "restaurant",
+      "slug": "choice-navrangpura"
+    },
+    {
+      "distance_km": 0.36,
+      "locality": "Navrangpura",
+      "name": "Coffee Stand-CG Road",
+      "outlet_type": "cafe",
+      "slug": "coffee-stand-cg-road-navrangpura"
+    },
+    {
+      "distance_km": 0.57,
+      "locality": "Navrangpura",
+      "name": "Natural Ice Cream",
+      "outlet_type": "fast_food",
+      "slug": "natural-ice-cream-navrangpura"
+    }
+  ],
+  "opening_hours": "Mo-Su 09:00-23:00",
+  "outlet_type": "cafe",
+  "phone": "+91 93776 19151",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-24T06:32:52Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "cafe-coffee-day-navrangpura",
+  "source_reference": "https://www.openstreetmap.org/node/3242226330",
+  "state": "Gujarat",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-04-11",
+  "website": "https://www.cafecoffeeday.com/"
+}

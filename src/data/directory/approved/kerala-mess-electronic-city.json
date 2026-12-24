@@ -22,6 +22,13 @@
   "name": "Kerala Mess",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Electronic City",
+      "name": "Bombay Kulfi",
+      "outlet_type": "fast_food",
+      "slug": "bombay-kulfi-electronic-city"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Electronic City",
       "name": "Andhra Mess",
@@ -34,13 +41,6 @@
       "name": "Punjabi Dhaba",
       "outlet_type": "restaurant",
       "slug": "punjabi-dhaba-electronic-city"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Electronic City",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-electronic-city-bengaluru-3"
     }
   ],
   "opening_hours": null,

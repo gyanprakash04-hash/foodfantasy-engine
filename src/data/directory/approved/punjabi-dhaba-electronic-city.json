@@ -29,18 +29,18 @@
       "slug": "andhra-mess-electronic-city"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Electronic City",
+      "name": "Bombay Kulfi",
+      "outlet_type": "fast_food",
+      "slug": "bombay-kulfi-electronic-city"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Electronic City",
       "name": "Kerala Mess",
       "outlet_type": "restaurant",
       "slug": "kerala-mess-electronic-city"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Electronic City",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-electronic-city"
     }
   ],
   "opening_hours": null,

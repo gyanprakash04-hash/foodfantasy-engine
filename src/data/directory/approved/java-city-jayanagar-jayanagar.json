@@ -31,18 +31,18 @@
       "slug": "lassi-park-jayanagar"
     },
     {
+      "distance_km": 0.25,
+      "locality": "Jayanagar",
+      "name": "Nagarjuna Chimney",
+      "outlet_type": "restaurant",
+      "slug": "nagarjuna-chimney-jayanagar"
+    },
+    {
       "distance_km": 0.31,
       "locality": "Jayanagar",
       "name": "Juicy Bites",
       "outlet_type": "fast_food",
       "slug": "juicy-bites-jayanagar"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "Jayanagar",
-      "name": "Toscano",
-      "outlet_type": "restaurant",
-      "slug": "toscano-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 11:00-22:00",

@@ -24,6 +24,13 @@
     {
       "distance_km": 0.01,
       "locality": "MG Road",
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-mg-road-bengaluru"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "MG Road",
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-mg-road"
@@ -34,13 +41,6 @@
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-mg-road"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "MG Road",
-      "name": "Cafe Levista",
-      "outlet_type": "cafe",
-      "slug": "cafe-levista-mg-road"
     }
   ],
   "opening_hours": null,

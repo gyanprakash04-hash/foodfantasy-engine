@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2901145730",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.915216,
+  "lng": 77.635537,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Easy Bites by Empire",
+  "nearby": [
+    {
+      "distance_km": 0.13,
+      "locality": "HSR Layout",
+      "name": "Cinnamon",
+      "outlet_type": "restaurant",
+      "slug": "cinnamon-hsr-layout"
+    },
+    {
+      "distance_km": 0.15,
+      "locality": "HSR Layout",
+      "name": "Star Biryani",
+      "outlet_type": "restaurant",
+      "slug": "star-biryani-hsr-layout"
+    },
+    {
+      "distance_km": 0.21,
+      "locality": "HSR Layout",
+      "name": "Anjappar Chettinad Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "anjappar-chettinad-restaurant-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-24T06:32:52Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "empire-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/12862846463",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-05-25",
+  "website": null
+}

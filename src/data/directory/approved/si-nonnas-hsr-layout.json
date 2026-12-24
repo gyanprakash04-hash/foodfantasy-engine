@@ -39,11 +39,11 @@
       "slug": "dominos-hsr-layout-bengaluru"
     },
     {
-      "distance_km": 0.38,
+      "distance_km": 0.33,
       "locality": "HSR Layout",
-      "name": "Aromas of Biryani",
-      "outlet_type": "restaurant",
-      "slug": "aromas-of-biryani-hsr-layout"
+      "name": "Easy Bites by Empire",
+      "outlet_type": "fast_food",
+      "slug": "empire-hsr-layout"
     }
   ],
   "opening_hours": null,

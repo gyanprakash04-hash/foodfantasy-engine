@@ -36,11 +36,11 @@
       "slug": "lassi-park-jayanagar"
     },
     {
-      "distance_km": 0.29,
+      "distance_km": 0.26,
       "locality": "Jayanagar",
-      "name": "Juice And Chats",
-      "outlet_type": "fast_food",
-      "slug": "juice-and-chats-jayanagar"
+      "name": "Nagarjuna Chimney",
+      "outlet_type": "restaurant",
+      "slug": "nagarjuna-chimney-jayanagar"
     }
   ],
   "opening_hours": null,

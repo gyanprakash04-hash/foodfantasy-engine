@@ -38,11 +38,11 @@
       "slug": "krispy-kreme-jayanagar"
     },
     {
-      "distance_km": 0.3,
+      "distance_km": 0.28,
       "locality": "Jayanagar",
-      "name": "ibaco",
-      "outlet_type": "fast_food",
-      "slug": "ibaco-jayanagar"
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-jayanagar"
     }
   ],
   "opening_hours": null,

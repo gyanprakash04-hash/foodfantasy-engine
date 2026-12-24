@@ -34,18 +34,18 @@
       "slug": "cafe-coffee-day-hsr-layout"
     },
     {
+      "distance_km": 0.17,
+      "locality": "HSR Layout",
+      "name": "Mezziki",
+      "outlet_type": "restaurant",
+      "slug": "mezziki-hsr-layout"
+    },
+    {
       "distance_km": 0.18,
       "locality": "HSR Layout",
       "name": "Namaste",
       "outlet_type": "restaurant",
       "slug": "namaste-hsr-layout"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "HSR Layout",
-      "name": "Good Flippin' Burgers",
-      "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-hsr-layout"
     }
   ],
   "opening_hours": null,

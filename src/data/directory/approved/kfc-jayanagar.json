@@ -39,11 +39,11 @@
       "slug": "ibaco-jayanagar"
     },
     {
-      "distance_km": 0.21,
+      "distance_km": 0.15,
       "locality": "Jayanagar",
-      "name": "Cool Joint",
-      "outlet_type": "fast_food",
-      "slug": "cool-joint-jayanagar"
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-jayanagar"
     }
   ],
   "opening_hours": null,

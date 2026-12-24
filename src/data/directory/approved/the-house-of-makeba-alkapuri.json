@@ -24,18 +24,25 @@
   "name": "The House of Makeba",
   "nearby": [
     {
+      "distance_km": 0.55,
+      "locality": "Alkapuri",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-alkapuri"
+    },
+    {
+      "distance_km": 0.56,
+      "locality": "Alkapuri",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-alkapuri"
+    },
+    {
       "distance_km": 0.57,
       "locality": "Alkapuri",
       "name": "22nd Parallel",
       "outlet_type": "restaurant",
       "slug": "22nd-parallel-alkapuri"
-    },
-    {
-      "distance_km": 0.9,
-      "locality": "Alkapuri",
-      "name": "Delhi Express",
-      "outlet_type": "restaurant",
-      "slug": "delhi-express-alkapuri"
     }
   ],
   "opening_hours": null,

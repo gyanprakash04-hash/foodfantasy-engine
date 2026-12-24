@@ -22,6 +22,13 @@
   "name": "22nd Parallel",
   "nearby": [
     {
+      "distance_km": 0.22,
+      "locality": "Alkapuri",
+      "name": "Spice Kraft",
+      "outlet_type": "restaurant",
+      "slug": "spice-kraft-alkapuri"
+    },
+    {
       "distance_km": 0.34,
       "locality": "Alkapuri",
       "name": "Delhi Express",
@@ -29,11 +36,11 @@
       "slug": "delhi-express-alkapuri"
     },
     {
-      "distance_km": 0.57,
+      "distance_km": 0.53,
       "locality": "Alkapuri",
-      "name": "The House of Makeba",
+      "name": "Pizza Hut",
       "outlet_type": "restaurant",
-      "slug": "the-house-of-makeba-alkapuri"
+      "slug": "pizza-hut-alkapuri"
     }
   ],
   "opening_hours": null,

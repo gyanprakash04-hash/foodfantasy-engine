@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Thane",
+  "city_slug": "thane",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1855420661",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.192353,
+  "lng": 72.967157,
+  "locality": "Thane West",
+  "locality_slug": "thane-west",
+  "must_try_dishes": [],
+  "name": "Pizza Hut",
+  "nearby": [
+    {
+      "distance_km": 0.11,
+      "locality": "Thane West",
+      "name": "Family Tree",
+      "outlet_type": "restaurant",
+      "slug": "family-tree-thane-west"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Thane West",
+      "name": "Prashant Corner",
+      "outlet_type": "fast_food",
+      "slug": "prashant-corner-thane-west"
+    },
+    {
+      "distance_km": 0.36,
+      "locality": "Thane West",
+      "name": "Gajanan Vada Pav",
+      "outlet_type": "fast_food",
+      "slug": "gajanan-vada-pav-thane-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-24T06:32:52Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "pizza-hut-thane-west",
+  "source_reference": "https://www.openstreetmap.org/node/1855420661",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-01-26",
+  "website": null
+}

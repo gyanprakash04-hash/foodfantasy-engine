@@ -1,0 +1,68 @@
+{
+  "address": "Shri Krishna Centre, Law Garden Road 380009",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Ahmedabad",
+  "city_slug": "ahmedabad",
+  "cons": [],
+  "cuisines": [
+    "desserts"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1973440767",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 23.032881,
+  "lng": 72.565548,
+  "locality": "Navrangpura",
+  "locality_slug": "navrangpura",
+  "must_try_dishes": [],
+  "name": "Natural Ice Cream",
+  "nearby": [
+    {
+      "distance_km": 0.47,
+      "locality": "Navrangpura",
+      "name": "choice",
+      "outlet_type": "restaurant",
+      "slug": "choice-navrangpura"
+    },
+    {
+      "distance_km": 0.49,
+      "locality": "Navrangpura",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-navrangpura"
+    },
+    {
+      "distance_km": 0.53,
+      "locality": "Navrangpura",
+      "name": "Havmor Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "havmor-restaurant-navrangpura"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-24T06:32:52Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "natural-ice-cream-navrangpura",
+  "source_reference": "https://www.openstreetmap.org/node/1973440767",
+  "state": "Gujarat",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-10-24",
+  "website": "https://naturalicecreams.in/"
+}

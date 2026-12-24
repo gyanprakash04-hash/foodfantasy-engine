@@ -26,6 +26,13 @@
   "name": "Chai Point",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "HSR Layout",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-hsr-layout"
+    },
+    {
       "distance_km": 0.05,
       "locality": "HSR Layout",
       "name": "Burger King",
@@ -38,13 +45,6 @@
       "name": "Chaayos",
       "outlet_type": "cafe",
       "slug": "chaayos-hsr-layout-bengaluru"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "HSR Layout",
-      "name": "Dindigul Thalapakkatti",
-      "outlet_type": "restaurant",
-      "slug": "dindigul-thalapakkatti-hsr-layout"
     }
   ],
   "opening_hours": null,

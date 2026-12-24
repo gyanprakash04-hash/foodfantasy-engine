@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "outdoor_seating": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1484531940",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.92161,
+  "lng": 77.645305,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Nandana Palace",
+  "nearby": [
+    {
+      "distance_km": 0.39,
+      "locality": "HSR Layout",
+      "name": "Boba Bhai",
+      "outlet_type": "restaurant",
+      "slug": "boba-bhai-hsr-layout"
+    },
+    {
+      "distance_km": 0.49,
+      "locality": "HSR Layout",
+      "name": "Sri Ganesh Fruit Juice Centre",
+      "outlet_type": "fast_food",
+      "slug": "sri-ganesh-fruit-juice-centre-hsr-layout"
+    },
+    {
+      "distance_km": 0.53,
+      "locality": "HSR Layout",
+      "name": "Cevi",
+      "outlet_type": "restaurant",
+      "slug": "cevi-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-24T06:32:52Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "nandana-palace-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/1484531940",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-01-06",
+  "website": null
+}

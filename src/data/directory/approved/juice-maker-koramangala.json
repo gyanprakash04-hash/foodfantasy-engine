@@ -22,6 +22,13 @@
   "name": "Juice Maker",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Koramangala",
+      "name": "Sagar Fast Food",
+      "outlet_type": "restaurant",
+      "slug": "sagar-fast-food-koramangala"
+    },
+    {
       "distance_km": 0.31,
       "locality": "Koramangala",
       "name": "Cafe Zubaan",
@@ -34,13 +41,6 @@
       "name": "Dindigul Ponram",
       "outlet_type": "restaurant",
       "slug": "dindigul-ponram-koramangala"
-    },
-    {
-      "distance_km": 0.4,
-      "locality": "Koramangala",
-      "name": "Dim Sum",
-      "outlet_type": "restaurant",
-      "slug": "dim-sum-koramangala"
     }
   ],
   "opening_hours": "08:00-23:00",

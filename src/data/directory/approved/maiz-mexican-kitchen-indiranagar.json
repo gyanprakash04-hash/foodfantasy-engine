@@ -36,11 +36,11 @@
       "slug": "the-pizza-bakery-indiranagar"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.06,
       "locality": "Indiranagar",
-      "name": "The Veg & Veg",
+      "name": "The Fatty Bao",
       "outlet_type": "restaurant",
-      "slug": "the-veg-and-veg-indiranagar"
+      "slug": "the-fatty-bao-indiranagar"
     }
   ],
   "opening_hours": null,

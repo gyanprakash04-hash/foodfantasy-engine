@@ -24,6 +24,13 @@
   "name": "Indira Canteen",
   "nearby": [
     {
+      "distance_km": 0.21,
+      "locality": "HSR Layout",
+      "name": "Maiz Mexican Kitchen",
+      "outlet_type": "fast_food",
+      "slug": "maiz-mexican-kitchen-hsr-layout"
+    },
+    {
       "distance_km": 0.46,
       "locality": "HSR Layout",
       "name": "Tribes Coffee",
@@ -36,13 +43,6 @@
       "name": "Indian Coffee House",
       "outlet_type": "restaurant",
       "slug": "indian-coffee-house-hsr-layout"
-    },
-    {
-      "distance_km": 0.63,
-      "locality": "HSR Layout",
-      "name": "Piro",
-      "outlet_type": "cafe",
-      "slug": "piro-hsr-layout"
     }
   ],
   "opening_hours": null,

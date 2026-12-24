@@ -25,6 +25,13 @@
   "name": "Coffee Makers",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "HSR Layout",
+      "name": "Suku",
+      "outlet_type": "restaurant",
+      "slug": "suku-hsr-layout"
+    },
+    {
       "distance_km": 0.21,
       "locality": "HSR Layout",
       "name": "Fresh Cane Juice",
@@ -37,13 +44,6 @@
       "name": "Mara Coffee & Roasters",
       "outlet_type": "cafe",
       "slug": "mara-coffee-and-roasters-hsr-layout"
-    },
-    {
-      "distance_km": 0.57,
-      "locality": "HSR Layout",
-      "name": "Coffee & More",
-      "outlet_type": "cafe",
-      "slug": "coffee-and-more-hsr-layout"
     }
   ],
   "opening_hours": null,

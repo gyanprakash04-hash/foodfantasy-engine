@@ -25,6 +25,13 @@
   "name": "Tomatina",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "HSR Layout",
+      "name": "Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "juice-junction-hsr-layout"
+    },
+    {
       "distance_km": 0.03,
       "locality": "HSR Layout",
       "name": "Bhartiya Jalpan",
@@ -37,13 +44,6 @@
       "name": "Lou Han",
       "outlet_type": "restaurant",
       "slug": "lou-han-hsr-layout"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "HSR Layout",
-      "name": "Napoli",
-      "outlet_type": "restaurant",
-      "slug": "napoli-hsr-layout"
     }
   ],
   "opening_hours": "10:36 to 15:36 ,19:00 to 220:45",

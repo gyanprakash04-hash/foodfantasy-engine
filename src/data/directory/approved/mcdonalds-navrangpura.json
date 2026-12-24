@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Ahmedabad",
+  "city_slug": "ahmedabad",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-695666626",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 23.031764,
+  "lng": 72.570185,
+  "locality": "Navrangpura",
+  "locality_slug": "navrangpura",
+  "must_try_dishes": [],
+  "name": "McDonald's",
+  "nearby": [
+    {
+      "distance_km": 0.49,
+      "locality": "Navrangpura",
+      "name": "Natural Ice Cream",
+      "outlet_type": "fast_food",
+      "slug": "natural-ice-cream-navrangpura"
+    },
+    {
+      "distance_km": 0.8,
+      "locality": "Navrangpura",
+      "name": "Havmor Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "havmor-restaurant-navrangpura"
+    },
+    {
+      "distance_km": 0.96,
+      "locality": "Navrangpura",
+      "name": "choice",
+      "outlet_type": "restaurant",
+      "slug": "choice-navrangpura"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-24T06:32:52Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "mcdonalds-navrangpura",
+  "source_reference": "https://www.openstreetmap.org/node/695666626",
+  "state": "Gujarat",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-02-06",
+  "website": null
+}

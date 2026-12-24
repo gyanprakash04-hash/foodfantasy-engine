@@ -22,6 +22,13 @@
   "name": "The Family Table By Joseph's",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Bandra West",
+      "name": "Joseph's Tandoori Chicken",
+      "outlet_type": "restaurant",
+      "slug": "josephs-tandoori-chicken-bandra-west"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Bandra West",
       "name": "Good Flippin' Burgers",
@@ -34,13 +41,6 @@
       "name": "Pali Bhavan",
       "outlet_type": "restaurant",
       "slug": "pali-bhavan-bandra-west"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Bandra West",
-      "name": "Papa Pancho Da Dhaba",
-      "outlet_type": "restaurant",
-      "slug": "papa-pancho-da-dhaba-bandra-west"
     }
   ],
   "opening_hours": null,

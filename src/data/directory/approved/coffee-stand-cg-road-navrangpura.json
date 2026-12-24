@@ -30,7 +30,29 @@
   "locality_slug": "navrangpura",
   "must_try_dishes": [],
   "name": "Coffee Stand-CG Road",
-  "nearby": [],
+  "nearby": [
+    {
+      "distance_km": 0.18,
+      "locality": "Navrangpura",
+      "name": "choice",
+      "outlet_type": "restaurant",
+      "slug": "choice-navrangpura"
+    },
+    {
+      "distance_km": 0.36,
+      "locality": "Navrangpura",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-navrangpura"
+    },
+    {
+      "distance_km": 0.5,
+      "locality": "Navrangpura",
+      "name": "Havmor Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "havmor-restaurant-navrangpura"
+    }
+  ],
   "opening_hours": "24/7",
   "outlet_type": "cafe",
   "phone": "+919726323358",

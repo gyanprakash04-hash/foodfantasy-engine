@@ -24,6 +24,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.21,
+      "locality": "Electronic City",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-electronic-city"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Electronic City",
       "name": "Kerala Mess",
@@ -33,16 +40,9 @@
     {
       "distance_km": 0.26,
       "locality": "Electronic City",
-      "name": "EC1 Canteen",
-      "outlet_type": "restaurant",
-      "slug": "ec1-canteen-electronic-city"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Electronic City",
-      "name": "Andhra Mess",
-      "outlet_type": "restaurant",
-      "slug": "andhra-mess-electronic-city"
+      "name": "Bombay Kulfi",
+      "outlet_type": "fast_food",
+      "slug": "bombay-kulfi-electronic-city"
     }
   ],
   "opening_hours": null,

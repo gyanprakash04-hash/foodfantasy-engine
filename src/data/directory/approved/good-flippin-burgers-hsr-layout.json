@@ -32,18 +32,18 @@
       "slug": "burger-king-hsr-layout"
     },
     {
+      "distance_km": 0.08,
+      "locality": "HSR Layout",
+      "name": "Parika",
+      "outlet_type": "restaurant",
+      "slug": "parika-hsr-layout"
+    },
+    {
       "distance_km": 0.09,
       "locality": "HSR Layout",
       "name": "Frozen Bottle",
       "outlet_type": "fast_food",
       "slug": "frozen-bottle-hsr-layout"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "HSR Layout",
-      "name": "Namaste",
-      "outlet_type": "restaurant",
-      "slug": "namaste-hsr-layout"
     }
   ],
   "opening_hours": null,

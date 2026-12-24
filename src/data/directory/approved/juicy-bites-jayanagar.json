@@ -36,11 +36,11 @@
       "slug": "toscano-jayanagar"
     },
     {
-      "distance_km": 0.3,
+      "distance_km": 0.29,
       "locality": "Jayanagar",
-      "name": "Ground Up Coffee",
-      "outlet_type": "cafe",
-      "slug": "ground-up-coffee-jayanagar"
+      "name": "Nagarjuna Chimney",
+      "outlet_type": "restaurant",
+      "slug": "nagarjuna-chimney-jayanagar"
     }
   ],
   "opening_hours": null,

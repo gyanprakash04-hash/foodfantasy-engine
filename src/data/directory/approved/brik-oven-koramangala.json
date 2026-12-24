@@ -39,11 +39,11 @@
       "slug": "onesta-koramangala"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.14,
       "locality": "Koramangala",
-      "name": "Nasi and Mee",
-      "outlet_type": "restaurant",
-      "slug": "nasi-and-mee-koramangala"
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-koramangala"
     }
   ],
   "opening_hours": null,

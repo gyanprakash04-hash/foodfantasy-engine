@@ -1,0 +1,73 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "diet_vegetarian": "yes",
+    "outdoor_seating": "no",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "asian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4315678626",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.970492,
+  "lng": 77.645222,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "The Fatty Bao",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "The Veg & Veg",
+      "outlet_type": "restaurant",
+      "slug": "the-veg-and-veg-indiranagar"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Indiranagar",
+      "name": "Maiz Mexican Kitchen",
+      "outlet_type": "fast_food",
+      "slug": "maiz-mexican-kitchen-indiranagar"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Indiranagar",
+      "name": "The Pizza Bakery",
+      "outlet_type": "restaurant",
+      "slug": "the-pizza-bakery-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-24T06:32:52Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "the-fatty-bao-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/4315678626",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-03-26",
+  "website": null
+}

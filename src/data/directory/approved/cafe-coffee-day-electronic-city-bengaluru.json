@@ -31,18 +31,18 @@
       "slug": "pallavi-grand-electronic-city"
     },
     {
+      "distance_km": 0.36,
+      "locality": "Electronic City",
+      "name": "East",
+      "outlet_type": "restaurant",
+      "slug": "east-electronic-city"
+    },
+    {
       "distance_km": 0.52,
       "locality": "Electronic City",
       "name": "Aastha",
       "outlet_type": "restaurant",
       "slug": "aastha-electronic-city"
-    },
-    {
-      "distance_km": 0.52,
-      "locality": "Electronic City",
-      "name": "Punjabi restaurant",
-      "outlet_type": "restaurant",
-      "slug": "punjabi-restaurant-electronic-city"
     }
   ],
   "opening_hours": null,

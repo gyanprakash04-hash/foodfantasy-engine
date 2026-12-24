@@ -33,16 +33,16 @@
     {
       "distance_km": 0.01,
       "locality": "Electronic City",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-electronic-city"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Electronic City",
       "name": "U.S. Pizza",
       "outlet_type": "fast_food",
       "slug": "u-s-pizza-electronic-city"
-    },
-    {
-      "distance_km": 0.02,
-      "locality": "Electronic City",
-      "name": "Beijing Bites",
-      "outlet_type": "fast_food",
-      "slug": "beijing-bites-electronic-city"
     }
   ],
   "opening_hours": null,

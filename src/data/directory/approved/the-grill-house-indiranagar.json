@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "barbecue"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-3837007682",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.972318,
+  "lng": 77.637048,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "The Grill House",
+  "nearby": [
+    {
+      "distance_km": 0.0,
+      "locality": "Indiranagar",
+      "name": "Hokkaido",
+      "outlet_type": "restaurant",
+      "slug": "hokkaido-indiranagar"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Indiranagar",
+      "name": "New Life Kerala Mess",
+      "outlet_type": "restaurant",
+      "slug": "new-life-kerala-mess-indiranagar"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Indiranagar",
+      "name": "New Roll Centre",
+      "outlet_type": "fast_food",
+      "slug": "new-roll-centre-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-24T06:32:52Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "the-grill-house-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/3837007682",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2015-11-15",
+  "website": null
+}

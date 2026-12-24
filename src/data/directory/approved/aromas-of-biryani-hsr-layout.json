@@ -32,18 +32,18 @@
       "slug": "juicy-fresh-hsr-layout"
     },
     {
-      "distance_km": 0.25,
+      "distance_km": 0.21,
       "locality": "HSR Layout",
-      "name": "Anjappar Chettinad Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "anjappar-chettinad-restaurant-hsr-layout"
+      "name": "Easy Bites by Empire",
+      "outlet_type": "fast_food",
+      "slug": "empire-hsr-layout"
     },
     {
-      "distance_km": 0.28,
+      "distance_km": 0.22,
       "locality": "HSR Layout",
-      "name": "Cinnamon",
+      "name": "Star Biryani",
       "outlet_type": "restaurant",
-      "slug": "cinnamon-hsr-layout"
+      "slug": "star-biryani-hsr-layout"
     }
   ],
   "opening_hours": null,

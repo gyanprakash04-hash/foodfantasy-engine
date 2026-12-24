@@ -32,18 +32,18 @@
       "slug": "muru-muru-indiranagar"
     },
     {
+      "distance_km": 0.11,
+      "locality": "Indiranagar",
+      "name": "Al Zaid",
+      "outlet_type": "restaurant",
+      "slug": "al-zaid-indiranagar"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Indiranagar",
       "name": "Chaithanya Express",
       "outlet_type": "restaurant",
       "slug": "chaithanya-express-indiranagar"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Indiranagar",
-      "name": "Yogi-sthaan (Yoga House)",
-      "outlet_type": "cafe",
-      "slug": "yogi-sthaan-yoga-house-indiranagar"
     }
   ],
   "opening_hours": null,

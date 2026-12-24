@@ -25,6 +25,13 @@
   "name": "Hokkaido",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Indiranagar",
+      "name": "The Grill House",
+      "outlet_type": "restaurant",
+      "slug": "the-grill-house-indiranagar"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Indiranagar",
       "name": "New Life Kerala Mess",
@@ -37,13 +44,6 @@
       "name": "New Roll Centre",
       "outlet_type": "fast_food",
       "slug": "new-roll-centre-indiranagar"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Indiranagar",
-      "name": "Five Star Chicken",
-      "outlet_type": "fast_food",
-      "slug": "five-star-chicken-indiranagar"
     }
   ],
   "opening_hours": null,

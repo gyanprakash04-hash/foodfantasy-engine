@@ -22,6 +22,13 @@
   "name": "The Veg & Veg",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "The Fatty Bao",
+      "outlet_type": "restaurant",
+      "slug": "the-fatty-bao-indiranagar"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Indiranagar",
       "name": "Maiz Mexican Kitchen",
@@ -34,13 +41,6 @@
       "name": "Paris Panini",
       "outlet_type": "restaurant",
       "slug": "paris-panini-indiranagar"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Indiranagar",
-      "name": "The Pizza Bakery",
-      "outlet_type": "restaurant",
-      "slug": "the-pizza-bakery-indiranagar"
     }
   ],
   "opening_hours": null,

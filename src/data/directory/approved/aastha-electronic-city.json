@@ -38,9 +38,9 @@
     {
       "distance_km": 0.1,
       "locality": "Electronic City",
-      "name": "U.S. Pizza",
+      "name": "McDonald's",
       "outlet_type": "fast_food",
-      "slug": "u-s-pizza-electronic-city"
+      "slug": "mcdonalds-electronic-city"
     }
   ],
   "opening_hours": null,

@@ -25,6 +25,13 @@
   "name": "Cinnamon",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "HSR Layout",
+      "name": "Star Biryani",
+      "outlet_type": "restaurant",
+      "slug": "star-biryani-hsr-layout"
+    },
+    {
       "distance_km": 0.12,
       "locality": "HSR Layout",
       "name": "Anjappar Chettinad Restaurant",
@@ -32,18 +39,11 @@
       "slug": "anjappar-chettinad-restaurant-hsr-layout"
     },
     {
-      "distance_km": 0.19,
+      "distance_km": 0.13,
       "locality": "HSR Layout",
-      "name": "Pizza Hut Delivery",
+      "name": "Easy Bites by Empire",
       "outlet_type": "fast_food",
-      "slug": "pizza-hut-delivery-hsr-layout"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "HSR Layout",
-      "name": "Taiki",
-      "outlet_type": "restaurant",
-      "slug": "taiki-hsr-layout"
+      "slug": "empire-hsr-layout"
     }
   ],
   "opening_hours": "12:00-15:30,19:00-23:00",

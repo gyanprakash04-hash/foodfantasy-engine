@@ -29,18 +29,18 @@
       "slug": "family-tree-thane-west"
     },
     {
+      "distance_km": 0.11,
+      "locality": "Thane West",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-thane-west"
+    },
+    {
       "distance_km": 0.44,
       "locality": "Thane West",
       "name": "Achija",
       "outlet_type": "restaurant",
       "slug": "achija-thane-west"
-    },
-    {
-      "distance_km": 0.44,
-      "locality": "Thane West",
-      "name": "Gajanan Vada Pav",
-      "outlet_type": "fast_food",
-      "slug": "gajanan-vada-pav-thane-west"
     }
   ],
   "opening_hours": "Mo-Su 08:30-21:30",

@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "biryani",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10066902995",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.909207,
+  "lng": 77.638316,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Donne Biryani House",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "HSR Layout",
+      "name": "Chinese Wok",
+      "outlet_type": "restaurant",
+      "slug": "chinese-wok-hsr-layout"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "HSR Layout",
+      "name": "Daily Sushi",
+      "outlet_type": "restaurant",
+      "slug": "daily-sushi-hsr-layout"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "HSR Layout",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-24T06:32:52Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "donne-biryani-house-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/10066902995",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-04-02",
+  "website": null
+}

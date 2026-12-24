@@ -35,18 +35,18 @@
       "slug": "tomatina-hsr-layout"
     },
     {
+      "distance_km": 0.04,
+      "locality": "HSR Layout",
+      "name": "Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "juice-junction-hsr-layout"
+    },
+    {
       "distance_km": 0.06,
       "locality": "HSR Layout",
       "name": "Lou Han",
       "outlet_type": "restaurant",
       "slug": "lou-han-hsr-layout"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "HSR Layout",
-      "name": "Napoli",
-      "outlet_type": "restaurant",
-      "slug": "napoli-hsr-layout"
     }
   ],
   "opening_hours": null,

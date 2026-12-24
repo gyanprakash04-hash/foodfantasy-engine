@@ -33,16 +33,16 @@
     {
       "distance_km": 0.05,
       "locality": "MG Road",
-      "name": "Queen's Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "queens-restaurant-mg-road"
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-mg-road-bengaluru"
     },
     {
       "distance_km": 0.05,
       "locality": "MG Road",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-mg-road"
+      "name": "Queen's Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "queens-restaurant-mg-road"
     }
   ],
   "opening_hours": null,

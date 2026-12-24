@@ -33,18 +33,18 @@
       "slug": "blue-tokai-coffee-roasters-malleshwaram"
     },
     {
+      "distance_km": 0.02,
+      "locality": "Malleshwaram",
+      "name": "New Shanthi Sagar",
+      "outlet_type": "restaurant",
+      "slug": "new-shanthi-sagar-malleshwaram"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Malleshwaram",
       "name": "Quattro Bistro",
       "outlet_type": "cafe",
       "slug": "quattro-bistro-malleshwaram"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Malleshwaram",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-malleshwaram-bengaluru"
     }
   ],
   "opening_hours": null,

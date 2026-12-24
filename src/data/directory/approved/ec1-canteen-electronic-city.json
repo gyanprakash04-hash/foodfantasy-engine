@@ -22,6 +22,13 @@
   "name": "EC1 Canteen",
   "nearby": [
     {
+      "distance_km": 0.24,
+      "locality": "Electronic City",
+      "name": "Foodware",
+      "outlet_type": "fast_food",
+      "slug": "foodware-electronic-city"
+    },
+    {
       "distance_km": 0.26,
       "locality": "Electronic City",
       "name": "Cafe Coffee Day",
@@ -34,13 +41,6 @@
       "name": "Chung Wah",
       "outlet_type": "restaurant",
       "slug": "chung-wah-electronic-city"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Electronic City",
-      "name": "Emperor",
-      "outlet_type": "restaurant",
-      "slug": "emperor-electronic-city"
     }
   ],
   "opening_hours": null,

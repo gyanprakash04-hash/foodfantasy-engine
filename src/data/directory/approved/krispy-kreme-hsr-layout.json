@@ -24,6 +24,13 @@
   "name": "Krispy Kreme",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "HSR Layout",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-hsr-layout"
+    },
+    {
       "distance_km": 0.09,
       "locality": "HSR Layout",
       "name": "Kottayam",
@@ -36,13 +43,6 @@
       "name": "Frozen Bottle",
       "outlet_type": "fast_food",
       "slug": "frozen-bottle-hsr-layout"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "HSR Layout",
-      "name": "Pizza Hut Delivery",
-      "outlet_type": "fast_food",
-      "slug": "pizza-hut-delivery-hsr-layout"
     }
   ],
   "opening_hours": null,

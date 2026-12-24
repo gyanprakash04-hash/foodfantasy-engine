@@ -38,11 +38,11 @@
       "slug": "hokkaido-indiranagar"
     },
     {
-      "distance_km": 0.22,
+      "distance_km": 0.17,
       "locality": "Indiranagar",
-      "name": "BUNGEO",
-      "outlet_type": "cafe",
-      "slug": "bungeo-indiranagar"
+      "name": "The Grill House",
+      "outlet_type": "restaurant",
+      "slug": "the-grill-house-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-23:00",

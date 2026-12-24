@@ -1,0 +1,68 @@
+{
+  "address": "13th Main Road",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "kebabs"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2901369804",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.914592,
+  "lng": 77.636727,
+  "locality": "HSR Layout",
+  "locality_slug": "hsr-layout",
+  "must_try_dishes": [],
+  "name": "Star Biryani",
+  "nearby": [
+    {
+      "distance_km": 0.06,
+      "locality": "HSR Layout",
+      "name": "Anjappar Chettinad Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "anjappar-chettinad-restaurant-hsr-layout"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "HSR Layout",
+      "name": "Cinnamon",
+      "outlet_type": "restaurant",
+      "slug": "cinnamon-hsr-layout"
+    },
+    {
+      "distance_km": 0.15,
+      "locality": "HSR Layout",
+      "name": "Easy Bites by Empire",
+      "outlet_type": "fast_food",
+      "slug": "empire-hsr-layout"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-24T06:32:52Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "star-biryani-hsr-layout",
+  "source_reference": "https://www.openstreetmap.org/node/2901369804",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2014-06-05",
+  "website": null
+}

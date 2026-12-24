@@ -36,11 +36,11 @@
       "slug": "kfc-jayanagar"
     },
     {
-      "distance_km": 0.25,
+      "distance_km": 0.24,
       "locality": "Jayanagar",
-      "name": "Beijing Bites",
-      "outlet_type": "restaurant",
-      "slug": "beijing-bites-jayanagar"
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-jayanagar"
     }
   ],
   "opening_hours": null,

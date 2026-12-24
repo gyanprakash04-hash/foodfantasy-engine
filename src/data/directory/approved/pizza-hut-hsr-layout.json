@@ -24,6 +24,13 @@
     {
       "distance_km": 0.01,
       "locality": "HSR Layout",
+      "name": "Calvins",
+      "outlet_type": "restaurant",
+      "slug": "calvins-hsr-layout"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "HSR Layout",
       "name": "Popeyes",
       "outlet_type": "fast_food",
       "slug": "popeyes-hsr-layout"
@@ -34,13 +41,6 @@
       "name": "Dindigul Thalapakkatti",
       "outlet_type": "restaurant",
       "slug": "dindigul-thalapakkatti-hsr-layout"
-    },
-    {
-      "distance_km": 0.03,
-      "locality": "HSR Layout",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-hsr-layout"
     }
   ],
   "opening_hours": null,

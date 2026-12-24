@@ -29,18 +29,18 @@
       "slug": "goan-poiee-hsr-layout"
     },
     {
+      "distance_km": 0.15,
+      "locality": "HSR Layout",
+      "name": "Galatta",
+      "outlet_type": "restaurant",
+      "slug": "galatta-hsr-layout"
+    },
+    {
       "distance_km": 0.17,
       "locality": "HSR Layout",
       "name": "HSR Fresh Cane Juice",
       "outlet_type": "fast_food",
       "slug": "hsr-fresh-cane-juice-hsr-layout"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "HSR Layout",
-      "name": "Just momo",
-      "outlet_type": "restaurant",
-      "slug": "just-momo-hsr-layout"
     }
   ],
   "opening_hours": null,

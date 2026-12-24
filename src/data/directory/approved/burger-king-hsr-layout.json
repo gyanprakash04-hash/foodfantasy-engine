@@ -32,18 +32,18 @@
       "slug": "dindigul-thalapakkatti-hsr-layout"
     },
     {
+      "distance_km": 0.04,
+      "locality": "HSR Layout",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-hsr-layout"
+    },
+    {
       "distance_km": 0.05,
       "locality": "HSR Layout",
       "name": "Chai Point",
       "outlet_type": "cafe",
       "slug": "chai-point-hsr-layout-bengaluru"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "HSR Layout",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-hsr-layout"
     }
   ],
   "opening_hours": null,

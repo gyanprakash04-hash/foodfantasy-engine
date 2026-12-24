@@ -24,6 +24,13 @@
   "name": "Chaithanya Express",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "Al Zaid",
+      "outlet_type": "restaurant",
+      "slug": "al-zaid-indiranagar"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Indiranagar",
       "name": "Juice Cafe",
@@ -36,13 +43,6 @@
       "name": "Punjabi Rasoi",
       "outlet_type": "restaurant",
       "slug": "punjabi-rasoi-indiranagar"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Indiranagar",
-      "name": "Izanagi",
-      "outlet_type": "restaurant",
-      "slug": "izanagi-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -29,18 +29,18 @@
       "slug": "si-nonnas-hsr-layout"
     },
     {
+      "distance_km": 0.48,
+      "locality": "HSR Layout",
+      "name": "Easy Bites by Empire",
+      "outlet_type": "fast_food",
+      "slug": "empire-hsr-layout"
+    },
+    {
       "distance_km": 0.51,
       "locality": "HSR Layout",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-hsr-layout-bengaluru"
-    },
-    {
-      "distance_km": 0.58,
-      "locality": "HSR Layout",
-      "name": "Aromas of Biryani",
-      "outlet_type": "restaurant",
-      "slug": "aromas-of-biryani-hsr-layout"
     }
   ],
   "opening_hours": null,

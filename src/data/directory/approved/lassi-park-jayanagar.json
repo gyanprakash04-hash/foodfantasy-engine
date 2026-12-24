@@ -29,18 +29,18 @@
       "slug": "java-city-jayanagar-jayanagar"
     },
     {
+      "distance_km": 0.21,
+      "locality": "Jayanagar",
+      "name": "Nagarjuna Chimney",
+      "outlet_type": "restaurant",
+      "slug": "nagarjuna-chimney-jayanagar"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Jayanagar",
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-jayanagar"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Jayanagar",
-      "name": "Nandini",
-      "outlet_type": "restaurant",
-      "slug": "nandini-jayanagar"
     }
   ],
   "opening_hours": null,
