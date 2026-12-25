@@ -25,25 +25,25 @@
   "name": "Food Spring",
   "nearby": [
     {
+      "distance_km": 0.25,
+      "locality": "Jayanagar",
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-jayanagar"
+    },
+    {
+      "distance_km": 0.27,
+      "locality": "Jayanagar",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-jayanagar"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Jayanagar",
       "name": "Juice And Chats",
       "outlet_type": "fast_food",
       "slug": "juice-and-chats-jayanagar"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "Jayanagar",
-      "name": "Chai Point",
-      "outlet_type": "cafe",
-      "slug": "chai-point-jayanagar"
-    },
-    {
-      "distance_km": 0.35,
-      "locality": "Jayanagar",
-      "name": "Karma Kaapi – Caffeine Studio",
-      "outlet_type": "cafe",
-      "slug": "karma-kaapi-caffeine-studio-jayanagar"
     }
   ],
   "opening_hours": null,

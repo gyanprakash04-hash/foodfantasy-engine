@@ -24,6 +24,13 @@
     {
       "distance_km": 0.01,
       "locality": "Indiranagar",
+      "name": "Leon Grill",
+      "outlet_type": "fast_food",
+      "slug": "leon-grill-indiranagar"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
       "name": "Si Nonna's",
       "outlet_type": "restaurant",
       "slug": "si-nonnas-indiranagar"
@@ -34,13 +41,6 @@
       "name": "Thai Basil",
       "outlet_type": "restaurant",
       "slug": "thai-basil-indiranagar"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Indiranagar",
-      "name": "ilumi",
-      "outlet_type": "restaurant",
-      "slug": "ilumi-indiranagar"
     }
   ],
   "opening_hours": null,

@@ -25,6 +25,13 @@
     {
       "distance_km": 0.01,
       "locality": "Koramangala",
+      "name": "Black Pearl",
+      "outlet_type": "restaurant",
+      "slug": "black-pearl-koramangala"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Koramangala",
       "name": "California Pizza Kitchen",
       "outlet_type": "restaurant",
       "slug": "california-pizza-kitchen-koramangala"
@@ -35,13 +42,6 @@
       "name": "Chai Point",
       "outlet_type": "cafe",
       "slug": "chai-point-koramangala"
-    },
-    {
-      "distance_km": 0.04,
-      "locality": "Koramangala",
-      "name": "Goli Vada Pav",
-      "outlet_type": "fast_food",
-      "slug": "goli-vada-pav-koramangala"
     }
   ],
   "opening_hours": null,

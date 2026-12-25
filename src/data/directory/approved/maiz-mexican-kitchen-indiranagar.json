@@ -22,6 +22,13 @@
   "name": "Maiz Mexican Kitchen",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Sri Racha",
+      "outlet_type": "restaurant",
+      "slug": "sri-racha-indiranagar"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Indiranagar",
       "name": "Paris Panini",
@@ -34,13 +41,6 @@
       "name": "The Pizza Bakery",
       "outlet_type": "restaurant",
       "slug": "the-pizza-bakery-indiranagar"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Indiranagar",
-      "name": "The Fatty Bao",
-      "outlet_type": "restaurant",
-      "slug": "the-fatty-bao-indiranagar"
     }
   ],
   "opening_hours": null,

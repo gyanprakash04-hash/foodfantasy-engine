@@ -26,6 +26,13 @@
   "name": "Third Wave Coffee Roasters",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Jayanagar",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-jayanagar-bengaluru"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Jayanagar",
       "name": "Karnataka Bhel House",
@@ -33,18 +40,11 @@
       "slug": "karnataka-bhel-house-jayanagar-bengaluru"
     },
     {
-      "distance_km": 0.19,
+      "distance_km": 0.15,
       "locality": "Jayanagar",
-      "name": "Eating Love",
+      "name": "California Burrito",
       "outlet_type": "restaurant",
-      "slug": "eating-love-jayanagar"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Jayanagar",
-      "name": "Milano Pizza",
-      "outlet_type": "fast_food",
-      "slug": "milano-pizza-jayanagar"
+      "slug": "california-burrito-jayanagar"
     }
   ],
   "opening_hours": null,

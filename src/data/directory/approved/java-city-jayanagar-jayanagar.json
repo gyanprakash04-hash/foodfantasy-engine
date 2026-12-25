@@ -24,6 +24,13 @@
   "name": "Java City Jayanagar",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Jayanagar",
+      "name": "KUBO",
+      "outlet_type": "restaurant",
+      "slug": "kubo-jayanagar"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Jayanagar",
       "name": "Lassi Park",
@@ -33,16 +40,9 @@
     {
       "distance_km": 0.25,
       "locality": "Jayanagar",
-      "name": "Nagarjuna Chimney",
+      "name": "Empire",
       "outlet_type": "restaurant",
-      "slug": "nagarjuna-chimney-jayanagar"
-    },
-    {
-      "distance_km": 0.31,
-      "locality": "Jayanagar",
-      "name": "Juicy Bites",
-      "outlet_type": "fast_food",
-      "slug": "juicy-bites-jayanagar"
+      "slug": "empire-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 11:00-22:00",

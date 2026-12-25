@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "chicken"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-5234797803",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.92846,
+  "lng": 77.592774,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Five Star Chicken",
+  "nearby": [
+    {
+      "distance_km": 0.46,
+      "locality": "Jayanagar",
+      "name": "Katte Kulture",
+      "outlet_type": "cafe",
+      "slug": "katte-kulture-jayanagar"
+    },
+    {
+      "distance_km": 0.6,
+      "locality": "Jayanagar",
+      "name": "Baithack",
+      "outlet_type": "cafe",
+      "slug": "baithack-jayanagar"
+    },
+    {
+      "distance_km": 0.6,
+      "locality": "Jayanagar",
+      "name": "Eshanya",
+      "outlet_type": "restaurant",
+      "slug": "eshanya-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-25T06:42:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "five-star-chicken-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/5234797803",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-02-18",
+  "website": null
+}

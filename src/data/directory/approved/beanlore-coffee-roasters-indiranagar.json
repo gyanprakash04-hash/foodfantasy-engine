@@ -24,6 +24,13 @@
   "name": "Beanlore Coffee Roasters",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Baking Bad",
+      "outlet_type": "restaurant",
+      "slug": "baking-bad-indiranagar"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Indiranagar",
       "name": "Onestà",
@@ -36,13 +43,6 @@
       "name": "Chai Point",
       "outlet_type": "cafe",
       "slug": "chai-point-indiranagar"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Indiranagar",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-indiranagar-bengaluru"
     }
   ],
   "opening_hours": null,

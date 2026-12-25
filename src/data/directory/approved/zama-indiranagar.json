@@ -1,0 +1,68 @@
+{
+  "address": "303, 100 Feet Road, Indiranagar",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "kebabs"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9892036251",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.98029,
+  "lng": 77.640548,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Zama",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "ilumi",
+      "outlet_type": "restaurant",
+      "slug": "ilumi-indiranagar"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "Kund",
+      "outlet_type": "restaurant",
+      "slug": "kund-indiranagar"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "Paratha Plaza",
+      "outlet_type": "restaurant",
+      "slug": "paratha-plaza-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-25T06:42:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "zama-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/9892036251",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-07-31",
+  "website": null
+}

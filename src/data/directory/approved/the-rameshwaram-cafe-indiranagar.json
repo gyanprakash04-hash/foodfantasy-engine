@@ -41,11 +41,11 @@
       "slug": "izanagi-indiranagar"
     },
     {
-      "distance_km": 0.12,
+      "distance_km": 0.09,
       "locality": "Indiranagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-indiranagar"
+      "name": "Paper & Pie",
+      "outlet_type": "cafe",
+      "slug": "paper-and-pie-indiranagar"
     }
   ],
   "opening_hours": "05:00-01:00",

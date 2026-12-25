@@ -29,18 +29,18 @@
       "slug": "dominos-koramangala"
     },
     {
+      "distance_km": 0.06,
+      "locality": "Koramangala",
+      "name": "Sri Ganesh Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "sri-ganesh-juice-junction-koramangala"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Koramangala",
       "name": "Cafe Zubaan",
       "outlet_type": "restaurant",
       "slug": "cafe-zubaan-koramangala"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "Koramangala",
-      "name": "heritage of Bengal",
-      "outlet_type": "restaurant",
-      "slug": "heritage-of-bengal-koramangala"
     }
   ],
   "opening_hours": null,

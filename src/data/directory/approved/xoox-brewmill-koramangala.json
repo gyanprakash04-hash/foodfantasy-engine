@@ -1,0 +1,68 @@
+{
+  "address": "8, 80 Feet Road",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "asian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-6067927667",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.935462,
+  "lng": 77.615096,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Xoox Brewmill",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-koramangala"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Koramangala",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-koramangala"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Koramangala",
+      "name": "Chung Wah Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-restaurant-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-25T06:42:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "xoox-brewmill-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/6067927667",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-10-28",
+  "website": null
+}

@@ -29,18 +29,18 @@
       "slug": "mama-mia-koramangala"
     },
     {
+      "distance_km": 0.02,
+      "locality": "Koramangala",
+      "name": "Tunday Kabab",
+      "outlet_type": "restaurant",
+      "slug": "tunday-kabab-koramangala"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Koramangala",
       "name": "Roma Italian Deli",
       "outlet_type": "restaurant",
       "slug": "roma-italian-deli-koramangala"
-    },
-    {
-      "distance_km": 0.04,
-      "locality": "Koramangala",
-      "name": "Bamey's Gastro Bar",
-      "outlet_type": "restaurant",
-      "slug": "bameys-gastro-bar-koramangala"
     }
   ],
   "opening_hours": null,

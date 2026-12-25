@@ -31,18 +31,18 @@
       "slug": "al-zaid-indiranagar"
     },
     {
-      "distance_km": 0.12,
+      "distance_km": 0.02,
       "locality": "Indiranagar",
-      "name": "Juice Cafe",
+      "name": "Juicemaker",
       "outlet_type": "fast_food",
-      "slug": "juice-cafe-indiranagar"
+      "slug": "juicemaker-indiranagar"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.07,
       "locality": "Indiranagar",
-      "name": "Punjabi Rasoi",
-      "outlet_type": "restaurant",
-      "slug": "punjabi-rasoi-indiranagar"
+      "name": "Chai Gali",
+      "outlet_type": "cafe",
+      "slug": "chai-gali-indiranagar"
     }
   ],
   "opening_hours": null,

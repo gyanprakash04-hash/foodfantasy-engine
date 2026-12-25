@@ -40,11 +40,11 @@
       "slug": "los-cavos-indiranagar"
     },
     {
-      "distance_km": 0.09,
+      "distance_km": 0.06,
       "locality": "Indiranagar",
-      "name": "1311 Restaurant",
+      "name": "Chianti",
       "outlet_type": "restaurant",
-      "slug": "1311-restaurant-indiranagar"
+      "slug": "chianti-indiranagar"
     }
   ],
   "opening_hours": null,

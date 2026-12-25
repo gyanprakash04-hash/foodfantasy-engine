@@ -38,11 +38,11 @@
       "slug": "eating-love-jayanagar"
     },
     {
-      "distance_km": 0.45,
+      "distance_km": 0.39,
       "locality": "Jayanagar",
-      "name": "Karnataka Bhel House",
-      "outlet_type": "fast_food",
-      "slug": "karnataka-bhel-house-jayanagar-bengaluru"
+      "name": "California Burrito",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-jayanagar"
     }
   ],
   "opening_hours": null,

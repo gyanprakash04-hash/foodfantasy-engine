@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1465610689",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.935447,
+  "lng": 77.615409,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "McDonald's",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Xoox Brewmill",
+      "outlet_type": "restaurant",
+      "slug": "xoox-brewmill-koramangala"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Koramangala",
+      "name": "Chung Wah Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-restaurant-koramangala"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Koramangala",
+      "name": "Hotel Empire",
+      "outlet_type": "restaurant",
+      "slug": "hotel-empire-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-25T06:42:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "mcdonalds-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/1465610689",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-05-22",
+  "website": null
+}

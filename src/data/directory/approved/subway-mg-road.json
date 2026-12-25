@@ -24,6 +24,13 @@
   "name": "Subway",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "MG Road",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-mg-road-bengaluru"
+    },
+    {
       "distance_km": 0.05,
       "locality": "MG Road",
       "name": "Ferrara",
@@ -36,13 +43,6 @@
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-mg-road"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "MG Road",
-      "name": "Coffee All Day",
-      "outlet_type": "cafe",
-      "slug": "coffee-all-day-mg-road"
     }
   ],
   "opening_hours": null,

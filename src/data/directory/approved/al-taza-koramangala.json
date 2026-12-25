@@ -37,11 +37,11 @@
       "slug": "belgian-waffle-koramangala"
     },
     {
-      "distance_km": 0.07,
+      "distance_km": 0.05,
       "locality": "Koramangala",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-koramangala-bengaluru"
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-koramangala-bengaluru"
     }
   ],
   "opening_hours": null,

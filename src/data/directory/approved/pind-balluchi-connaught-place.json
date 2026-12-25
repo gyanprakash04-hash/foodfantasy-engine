@@ -36,11 +36,11 @@
       "slug": "the-belgian-waffle-company-connaught-place"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.09,
       "locality": "Connaught Place",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-connaught-place-new-delhi"
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-connaught-place-new-delhi-4"
     }
   ],
   "opening_hours": "Mo-Su 12:00-23:00",

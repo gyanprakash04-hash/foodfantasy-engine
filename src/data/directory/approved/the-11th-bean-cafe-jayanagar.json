@@ -29,18 +29,18 @@
       "slug": "namma-sln-jayanagar"
     },
     {
-      "distance_km": 0.68,
+      "distance_km": 0.65,
       "locality": "Jayanagar",
-      "name": "Java City Jayanagar",
-      "outlet_type": "cafe",
-      "slug": "java-city-jayanagar-jayanagar"
+      "name": "Empire",
+      "outlet_type": "restaurant",
+      "slug": "empire-jayanagar"
     },
     {
-      "distance_km": 0.72,
+      "distance_km": 0.67,
       "locality": "Jayanagar",
-      "name": "Lassi Park",
-      "outlet_type": "cafe",
-      "slug": "lassi-park-jayanagar"
+      "name": "KUBO",
+      "outlet_type": "restaurant",
+      "slug": "kubo-jayanagar"
     }
   ],
   "opening_hours": null,

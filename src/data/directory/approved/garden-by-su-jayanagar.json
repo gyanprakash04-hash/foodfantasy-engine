@@ -52,11 +52,11 @@
       "slug": "eating-love-jayanagar"
     },
     {
-      "distance_km": 0.44,
+      "distance_km": 0.34,
       "locality": "Jayanagar",
-      "name": "Sri Vinayaka Juice",
-      "outlet_type": "fast_food",
-      "slug": "sri-vinayaka-juice-jayanagar"
+      "name": "California Burrito",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-jayanagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-23:00",

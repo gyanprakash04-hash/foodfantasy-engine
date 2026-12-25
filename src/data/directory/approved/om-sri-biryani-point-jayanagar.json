@@ -1,0 +1,77 @@
+{
+  "address": "42, Krishna Rajendra Road",
+  "amenities": {
+    "air_conditioning": "no",
+    "delivery": "no",
+    "diet_vegetarian": "yes",
+    "takeaway": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "seafood",
+    "kebabs",
+    "chicken",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12949690546",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.926938,
+  "lng": 77.57372,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Om Sri Biryani Point",
+  "nearby": [
+    {
+      "distance_km": 0.13,
+      "locality": "Jayanagar",
+      "name": "Acharya Cafe",
+      "outlet_type": "restaurant",
+      "slug": "acharya-cafe-jayanagar"
+    },
+    {
+      "distance_km": 0.36,
+      "locality": "Jayanagar",
+      "name": "Aaradhya Food Line",
+      "outlet_type": "restaurant",
+      "slug": "aaradhya-food-line-jayanagar"
+    },
+    {
+      "distance_km": 0.37,
+      "locality": "Jayanagar",
+      "name": "Venezia",
+      "outlet_type": "restaurant",
+      "slug": "venezia-jayanagar"
+    }
+  ],
+  "opening_hours": "10:00-22:00",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-25T06:42:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "om-sri-biryani-point-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/12949690546",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-02-10",
+  "website": null
+}

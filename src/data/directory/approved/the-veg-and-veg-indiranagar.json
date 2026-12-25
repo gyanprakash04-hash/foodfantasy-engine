@@ -29,18 +29,18 @@
       "slug": "the-fatty-bao-indiranagar"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Indiranagar",
+      "name": "Sri Racha",
+      "outlet_type": "restaurant",
+      "slug": "sri-racha-indiranagar"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Indiranagar",
       "name": "Maiz Mexican Kitchen",
       "outlet_type": "fast_food",
       "slug": "maiz-mexican-kitchen-indiranagar"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Indiranagar",
-      "name": "Paris Panini",
-      "outlet_type": "restaurant",
-      "slug": "paris-panini-indiranagar"
     }
   ],
   "opening_hours": null,

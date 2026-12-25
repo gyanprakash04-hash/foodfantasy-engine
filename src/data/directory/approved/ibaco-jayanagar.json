@@ -36,11 +36,11 @@
       "slug": "kfc-jayanagar"
     },
     {
-      "distance_km": 0.24,
+      "distance_km": 0.21,
       "locality": "Jayanagar",
-      "name": "Chai Point",
-      "outlet_type": "cafe",
-      "slug": "chai-point-jayanagar"
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-jayanagar"
     }
   ],
   "opening_hours": null,

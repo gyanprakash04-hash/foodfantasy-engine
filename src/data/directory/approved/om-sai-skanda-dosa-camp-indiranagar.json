@@ -25,6 +25,13 @@
   "name": "Om Sai Skanda Dosa Camp",
   "nearby": [
     {
+      "distance_km": 0.17,
+      "locality": "Indiranagar",
+      "name": "Hong Kong Chinese Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "hong-kong-chinese-restaurant-indiranagar"
+    },
+    {
       "distance_km": 0.52,
       "locality": "Indiranagar",
       "name": "Pathaan Sir",
@@ -34,16 +41,9 @@
     {
       "distance_km": 0.55,
       "locality": "Indiranagar",
-      "name": "Pizza 4P's",
+      "name": "Katana",
       "outlet_type": "restaurant",
-      "slug": "pizza-4ps-indiranagar"
-    },
-    {
-      "distance_km": 0.57,
-      "locality": "Indiranagar",
-      "name": "Cafe Noir",
-      "outlet_type": "restaurant",
-      "slug": "cafe-noir-indiranagar"
+      "slug": "katana-indiranagar"
     }
   ],
   "opening_hours": null,

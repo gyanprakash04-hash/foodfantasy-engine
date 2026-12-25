@@ -29,18 +29,18 @@
       "slug": "the-hole-in-the-wall-cafe-koramangala"
     },
     {
+      "distance_km": 0.2,
+      "locality": "Koramangala",
+      "name": "154 Breakfast Club",
+      "outlet_type": "restaurant",
+      "slug": "154-breakfast-club-koramangala"
+    },
+    {
       "distance_km": 0.26,
       "locality": "Koramangala",
       "name": "Mitra Cafe",
       "outlet_type": "restaurant",
       "slug": "mitra-cafe-koramangala"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "Koramangala",
-      "name": "Fast Coffee",
-      "outlet_type": "cafe",
-      "slug": "fast-coffee-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 09:00-22:30",

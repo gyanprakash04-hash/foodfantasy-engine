@@ -26,6 +26,13 @@
   "name": "Si Nonna's",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Indiranagar",
+      "name": "Leon Grill",
+      "outlet_type": "fast_food",
+      "slug": "leon-grill-indiranagar"
+    },
+    {
       "distance_km": 0.01,
       "locality": "Indiranagar",
       "name": "Thai Basil",
@@ -38,13 +45,6 @@
       "name": "Yuki",
       "outlet_type": "restaurant",
       "slug": "yuki-indiranagar"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Indiranagar",
-      "name": "Truffles",
-      "outlet_type": "fast_food",
-      "slug": "truffles-indiranagar"
     }
   ],
   "opening_hours": null,

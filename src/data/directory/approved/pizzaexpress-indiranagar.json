@@ -24,6 +24,13 @@
   "name": "PizzaExpress",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "Paris Panini",
+      "outlet_type": "restaurant",
+      "slug": "paris-panini-indiranagar-bengaluru"
+    },
+    {
       "distance_km": 0.02,
       "locality": "Indiranagar",
       "name": "Smash Guys",
@@ -36,13 +43,6 @@
       "name": "Omira",
       "outlet_type": "cafe",
       "slug": "omira-indiranagar"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Indiranagar",
-      "name": "Wakame",
-      "outlet_type": "restaurant",
-      "slug": "wakame-indiranagar"
     }
   ],
   "opening_hours": null,

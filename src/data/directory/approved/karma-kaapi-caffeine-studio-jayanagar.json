@@ -24,6 +24,13 @@
   "name": "Karma Kaapi – Caffeine Studio",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Jayanagar",
+      "name": "Alchemy Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "alchemy-coffee-roasters-jayanagar"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Jayanagar",
       "name": "Milano Pizza",
@@ -31,18 +38,11 @@
       "slug": "milano-pizza-jayanagar"
     },
     {
-      "distance_km": 0.34,
+      "distance_km": 0.31,
       "locality": "Jayanagar",
-      "name": "Third Wave Coffee Roasters",
+      "name": "Starbucks",
       "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-jayanagar"
-    },
-    {
-      "distance_km": 0.35,
-      "locality": "Jayanagar",
-      "name": "Food Spring",
-      "outlet_type": "restaurant",
-      "slug": "food-spring-jayanagar"
+      "slug": "starbucks-jayanagar"
     }
   ],
   "opening_hours": null,

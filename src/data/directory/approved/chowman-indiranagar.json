@@ -22,25 +22,25 @@
   "name": "Chowman",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "Esplanade",
+      "outlet_type": "restaurant",
+      "slug": "esplanade-indiranagar"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Adupadi",
+      "outlet_type": "restaurant",
+      "slug": "adupadi-indiranagar"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Indiranagar",
       "name": "The Kabab Company",
       "outlet_type": "restaurant",
       "slug": "the-kabab-company-indiranagar"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Indiranagar",
-      "name": "Good Flippin' Burgers",
-      "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-indiranagar"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Indiranagar",
-      "name": "Spettacolare",
-      "outlet_type": "restaurant",
-      "slug": "spettacolare-indiranagar"
     }
   ],
   "opening_hours": null,

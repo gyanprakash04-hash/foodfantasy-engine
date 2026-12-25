@@ -22,6 +22,13 @@
   "name": "Venezia",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Jayanagar",
+      "name": "Polar Bear",
+      "outlet_type": "restaurant",
+      "slug": "polar-bear-jayanagar"
+    },
+    {
       "distance_km": 0.13,
       "locality": "Jayanagar",
       "name": "Gelato Italiano",
@@ -29,18 +36,11 @@
       "slug": "gelato-italiano-jayanagar"
     },
     {
-      "distance_km": 0.41,
+      "distance_km": 0.37,
       "locality": "Jayanagar",
-      "name": "Acharya Cafe",
+      "name": "Om Sri Biryani Point",
       "outlet_type": "restaurant",
-      "slug": "acharya-cafe-jayanagar"
-    },
-    {
-      "distance_km": 0.52,
-      "locality": "Jayanagar",
-      "name": "Juice And Chats",
-      "outlet_type": "fast_food",
-      "slug": "juice-and-chats-jayanagar"
+      "slug": "om-sri-biryani-point-jayanagar"
     }
   ],
   "opening_hours": null,

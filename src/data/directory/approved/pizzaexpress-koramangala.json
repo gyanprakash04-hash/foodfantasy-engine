@@ -29,18 +29,18 @@
       "slug": "nagarjuna-koramangala"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Koramangala",
+      "name": "Beijing Bites",
+      "outlet_type": "restaurant",
+      "slug": "beijing-bites-koramangala"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Koramangala",
       "name": "Cafe Malabars",
       "outlet_type": "restaurant",
       "slug": "cafe-malabars-koramangala"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Koramangala",
-      "name": "Moplah's",
-      "outlet_type": "restaurant",
-      "slug": "moplahs-koramangala"
     }
   ],
   "opening_hours": null,

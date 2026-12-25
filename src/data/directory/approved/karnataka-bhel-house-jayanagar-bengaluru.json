@@ -32,18 +32,18 @@
       "slug": "third-wave-coffee-roasters-jayanagar"
     },
     {
-      "distance_km": 0.17,
+      "distance_km": 0.13,
       "locality": "Jayanagar",
-      "name": "Eating Love",
-      "outlet_type": "restaurant",
-      "slug": "eating-love-jayanagar"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-jayanagar-bengaluru"
     },
     {
-      "distance_km": 0.24,
+      "distance_km": 0.14,
       "locality": "Jayanagar",
-      "name": "Milano Pizza",
-      "outlet_type": "fast_food",
-      "slug": "milano-pizza-jayanagar"
+      "name": "California Burrito",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-jayanagar"
     }
   ],
   "opening_hours": null,

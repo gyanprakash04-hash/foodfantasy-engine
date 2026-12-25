@@ -38,9 +38,9 @@
     {
       "distance_km": 0.05,
       "locality": "Indiranagar",
-      "name": "Punjabi Rasoi",
-      "outlet_type": "restaurant",
-      "slug": "punjabi-rasoi-indiranagar"
+      "name": "Five Star Cafe",
+      "outlet_type": "fast_food",
+      "slug": "five-star-cafe-indiranagar"
     }
   ],
   "opening_hours": null,

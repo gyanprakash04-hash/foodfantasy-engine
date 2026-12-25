@@ -34,18 +34,18 @@
       "slug": "cafe-coffee-day-hsr-layout"
     },
     {
+      "distance_km": 0.04,
+      "locality": "HSR Layout",
+      "name": "Beanlore",
+      "outlet_type": "cafe",
+      "slug": "beanlore-hsr-layout"
+    },
+    {
       "distance_km": 0.17,
       "locality": "HSR Layout",
       "name": "Mezziki",
       "outlet_type": "restaurant",
       "slug": "mezziki-hsr-layout"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "HSR Layout",
-      "name": "Namaste",
-      "outlet_type": "restaurant",
-      "slug": "namaste-hsr-layout"
     }
   ],
   "opening_hours": null,

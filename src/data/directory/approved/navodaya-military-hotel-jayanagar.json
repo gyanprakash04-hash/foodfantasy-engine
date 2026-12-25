@@ -26,6 +26,13 @@
   "name": "Navodaya Military Hotel",
   "nearby": [
     {
+      "distance_km": 0.63,
+      "locality": "Jayanagar",
+      "name": "Om Sri Biryani Point",
+      "outlet_type": "restaurant",
+      "slug": "om-sri-biryani-point-jayanagar"
+    },
+    {
       "distance_km": 0.71,
       "locality": "Jayanagar",
       "name": "Acharya Cafe",
@@ -38,13 +45,6 @@
       "name": "Aaradhya Food Line",
       "outlet_type": "restaurant",
       "slug": "aaradhya-food-line-jayanagar"
-    },
-    {
-      "distance_km": 0.89,
-      "locality": "Jayanagar",
-      "name": "Coffee Chemistry",
-      "outlet_type": "cafe",
-      "slug": "coffee-chemistry-jayanagar"
     }
   ],
   "opening_hours": null,

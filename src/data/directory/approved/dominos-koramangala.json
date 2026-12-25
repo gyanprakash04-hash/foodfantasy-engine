@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Koramangala",
+      "name": "Sri Ganesh Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "sri-ganesh-juice-junction-koramangala"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Koramangala",
       "name": "Pizza Hut",
@@ -36,13 +43,6 @@
       "name": "Cafe Zubaan",
       "outlet_type": "restaurant",
       "slug": "cafe-zubaan-koramangala"
-    },
-    {
-      "distance_km": 0.35,
-      "locality": "Koramangala",
-      "name": "Devi Sri Juice and Condiments",
-      "outlet_type": "restaurant",
-      "slug": "devi-sri-juice-and-condiments-koramangala"
     }
   ],
   "opening_hours": null,

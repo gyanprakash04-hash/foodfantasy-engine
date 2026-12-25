@@ -39,11 +39,11 @@
       "slug": "dominos-koramangala"
     },
     {
-      "distance_km": 0.73,
+      "distance_km": 0.72,
       "locality": "Koramangala",
-      "name": "Cafe Zubaan",
-      "outlet_type": "restaurant",
-      "slug": "cafe-zubaan-koramangala"
+      "name": "Sri Ganesh Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "sri-ganesh-juice-junction-koramangala"
     }
   ],
   "opening_hours": "09:30-13:30,14:30-21:00",

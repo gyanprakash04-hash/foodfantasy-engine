@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "juices"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11505724627",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.940276,
+  "lng": 77.624847,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Sri Ganesh Juice Junction",
+  "nearby": [
+    {
+      "distance_km": 0.05,
+      "locality": "Koramangala",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-koramangala"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Koramangala",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-koramangala"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Koramangala",
+      "name": "Cafe Zubaan",
+      "outlet_type": "restaurant",
+      "slug": "cafe-zubaan-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-25T06:42:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "sri-ganesh-juice-junction-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/11505724627",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-01-10",
+  "website": null
+}

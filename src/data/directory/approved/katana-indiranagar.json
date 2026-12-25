@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "japanese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12999130466",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.968809,
+  "lng": 77.635952,
+  "locality": "Indiranagar",
+  "locality_slug": "indiranagar",
+  "must_try_dishes": [],
+  "name": "Katana",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Kura",
+      "outlet_type": "cafe",
+      "slug": "kura-indiranagar"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
+      "name": "Chilli and Chives",
+      "outlet_type": "restaurant",
+      "slug": "chilli-and-chives-indiranagar"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Indiranagar",
+      "name": "Pizza 4P's",
+      "outlet_type": "restaurant",
+      "slug": "pizza-4ps-indiranagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-25T06:42:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "katana-indiranagar",
+  "source_reference": "https://www.openstreetmap.org/node/12999130466",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-07-14",
+  "website": null
+}

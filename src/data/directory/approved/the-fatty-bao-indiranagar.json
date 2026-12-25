@@ -34,18 +34,18 @@
       "slug": "the-veg-and-veg-indiranagar"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Sri Racha",
+      "outlet_type": "restaurant",
+      "slug": "sri-racha-indiranagar"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Indiranagar",
       "name": "Maiz Mexican Kitchen",
       "outlet_type": "fast_food",
       "slug": "maiz-mexican-kitchen-indiranagar"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Indiranagar",
-      "name": "The Pizza Bakery",
-      "outlet_type": "restaurant",
-      "slug": "the-pizza-bakery-indiranagar"
     }
   ],
   "opening_hours": null,

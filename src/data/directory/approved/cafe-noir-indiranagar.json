@@ -28,6 +28,13 @@
     {
       "distance_km": 0.02,
       "locality": "Indiranagar",
+      "name": "Koreyaki",
+      "outlet_type": "restaurant",
+      "slug": "koreyaki-indiranagar"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
       "name": "Pizza 4P's",
       "outlet_type": "restaurant",
       "slug": "pizza-4ps-indiranagar"
@@ -38,13 +45,6 @@
       "name": "Pathaan Sir",
       "outlet_type": "fast_food",
       "slug": "pathaan-sir-indiranagar"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Indiranagar",
-      "name": "Burgerman",
-      "outlet_type": "restaurant",
-      "slug": "burgerman-indiranagar"
     }
   ],
   "opening_hours": null,

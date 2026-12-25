@@ -30,6 +30,13 @@
     {
       "distance_km": 0.09,
       "locality": "Connaught Place",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-connaught-place-new-delhi-4"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Connaught Place",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-connaught-place-new-delhi"
@@ -40,13 +47,6 @@
       "name": "The Belgian Waffle Company",
       "outlet_type": "fast_food",
       "slug": "the-belgian-waffle-company-connaught-place"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Connaught Place",
-      "name": "Bheemeshwara",
-      "outlet_type": "restaurant",
-      "slug": "bheemeshwara-connaught-place"
     }
   ],
   "opening_hours": "08:30-21:00",

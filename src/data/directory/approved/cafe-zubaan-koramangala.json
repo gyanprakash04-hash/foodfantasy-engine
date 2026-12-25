@@ -25,6 +25,13 @@
   "name": "Cafe Zubaan",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Koramangala",
+      "name": "Sri Ganesh Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "sri-ganesh-juice-junction-koramangala"
+    },
+    {
       "distance_km": 0.13,
       "locality": "Koramangala",
       "name": "Domino's",
@@ -37,13 +44,6 @@
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-koramangala"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "Koramangala",
-      "name": "Sagar Fast Food",
-      "outlet_type": "restaurant",
-      "slug": "sagar-fast-food-koramangala"
     }
   ],
   "opening_hours": null,

@@ -24,6 +24,13 @@
   "name": "Chai Point",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Jayanagar",
+      "name": "La Casa",
+      "outlet_type": "restaurant",
+      "slug": "la-casa-jayanagar"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Jayanagar",
       "name": "KFC",
@@ -36,13 +43,6 @@
       "name": "Krispy Kreme",
       "outlet_type": "fast_food",
       "slug": "krispy-kreme-jayanagar"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Jayanagar",
-      "name": "Subway",
-      "outlet_type": "fast_food",
-      "slug": "subway-jayanagar"
     }
   ],
   "opening_hours": null,

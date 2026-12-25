@@ -26,6 +26,13 @@
     {
       "distance_km": 0.31,
       "locality": "Jayanagar",
+      "name": "California Burrito",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-jayanagar"
+    },
+    {
+      "distance_km": 0.31,
+      "locality": "Jayanagar",
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-jayanagar"
@@ -36,13 +43,6 @@
       "name": "Eating Love",
       "outlet_type": "restaurant",
       "slug": "eating-love-jayanagar"
-    },
-    {
-      "distance_km": 0.39,
-      "locality": "Jayanagar",
-      "name": "Karma Kaapi – Caffeine Studio",
-      "outlet_type": "cafe",
-      "slug": "karma-kaapi-caffeine-studio-jayanagar"
     }
   ],
   "opening_hours": null,

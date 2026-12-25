@@ -22,6 +22,13 @@
   "name": "ilumi",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "Zama",
+      "outlet_type": "restaurant",
+      "slug": "zama-indiranagar"
+    },
+    {
       "distance_km": 0.02,
       "locality": "Indiranagar",
       "name": "Kund",
@@ -34,13 +41,6 @@
       "name": "Paratha Plaza",
       "outlet_type": "restaurant",
       "slug": "paratha-plaza-indiranagar"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Indiranagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-indiranagar"
     }
   ],
   "opening_hours": null,

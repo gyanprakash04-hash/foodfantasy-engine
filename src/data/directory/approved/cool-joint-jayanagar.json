@@ -24,6 +24,13 @@
   "name": "Cool Joint",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Jayanagar",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-jayanagar"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Jayanagar",
       "name": "KFC",
@@ -36,13 +43,6 @@
       "name": "Krispy Kreme",
       "outlet_type": "fast_food",
       "slug": "krispy-kreme-jayanagar"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Jayanagar",
-      "name": "Chai Point",
-      "outlet_type": "cafe",
-      "slug": "chai-point-jayanagar"
     }
   ],
   "opening_hours": null,

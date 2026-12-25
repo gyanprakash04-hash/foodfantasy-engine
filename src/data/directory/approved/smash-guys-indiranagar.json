@@ -25,6 +25,13 @@
   "name": "Smash Guys",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "Paris Panini",
+      "outlet_type": "restaurant",
+      "slug": "paris-panini-indiranagar-bengaluru"
+    },
+    {
       "distance_km": 0.02,
       "locality": "Indiranagar",
       "name": "PizzaExpress",
@@ -37,13 +44,6 @@
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-indiranagar"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Indiranagar",
-      "name": "Omira",
-      "outlet_type": "cafe",
-      "slug": "omira-indiranagar"
     }
   ],
   "opening_hours": null,

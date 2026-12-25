@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1474784771",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.923128,
+  "lng": 77.586027,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Domino's",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "Jayanagar",
+      "name": "Iris Cafe",
+      "outlet_type": "cafe",
+      "slug": "iris-cafe-jayanagar"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Jayanagar",
+      "name": "Jayanagar Thindi Mane",
+      "outlet_type": "restaurant",
+      "slug": "jayanagar-thindi-mane-jayanagar"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Jayanagar",
+      "name": "Corner House",
+      "outlet_type": "fast_food",
+      "slug": "corner-house-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-25T06:42:41Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "dominos-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/1474784771",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-05-22",
+  "website": null
+}

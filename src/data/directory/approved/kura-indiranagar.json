@@ -22,6 +22,13 @@
   "name": "Kura",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Katana",
+      "outlet_type": "restaurant",
+      "slug": "katana-indiranagar"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Indiranagar",
       "name": "Chilli and Chives",
@@ -34,13 +41,6 @@
       "name": "Cafe Noir",
       "outlet_type": "restaurant",
       "slug": "cafe-noir-indiranagar"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Indiranagar",
-      "name": "Pizza 4P's",
-      "outlet_type": "restaurant",
-      "slug": "pizza-4ps-indiranagar"
     }
   ],
   "opening_hours": null,

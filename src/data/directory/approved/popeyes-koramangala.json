@@ -39,11 +39,11 @@
       "slug": "the-chocolate-room-koramangala"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.1,
       "locality": "Koramangala",
-      "name": "Chung Wah Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "chung-wah-restaurant-koramangala"
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-koramangala"
     }
   ],
   "opening_hours": null,

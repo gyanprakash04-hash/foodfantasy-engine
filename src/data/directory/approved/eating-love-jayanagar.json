@@ -28,6 +28,13 @@
   "name": "Eating Love",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Jayanagar",
+      "name": "California Burrito",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-jayanagar"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Jayanagar",
       "name": "Karnataka Bhel House",
@@ -40,13 +47,6 @@
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-jayanagar"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "Jayanagar",
-      "name": "Garden By Su",
-      "outlet_type": "restaurant",
-      "slug": "garden-by-su-jayanagar"
     }
   ],
   "opening_hours": null,

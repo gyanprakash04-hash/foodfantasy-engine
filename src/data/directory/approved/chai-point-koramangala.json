@@ -33,16 +33,16 @@
     {
       "distance_km": 0.02,
       "locality": "Koramangala",
+      "name": "Black Pearl",
+      "outlet_type": "restaurant",
+      "slug": "black-pearl-koramangala"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Koramangala",
       "name": "Hotel Empire",
       "outlet_type": "restaurant",
       "slug": "hotel-empire-koramangala"
-    },
-    {
-      "distance_km": 0.03,
-      "locality": "Koramangala",
-      "name": "California Pizza Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "california-pizza-kitchen-koramangala"
     }
   ],
   "opening_hours": null,

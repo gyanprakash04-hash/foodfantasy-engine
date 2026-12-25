@@ -31,18 +31,18 @@
       "slug": "taco-bell-hsr-layout"
     },
     {
+      "distance_km": 0.03,
+      "locality": "HSR Layout",
+      "name": "Beanlore",
+      "outlet_type": "cafe",
+      "slug": "beanlore-hsr-layout"
+    },
+    {
       "distance_km": 0.19,
       "locality": "HSR Layout",
       "name": "Mezziki",
       "outlet_type": "restaurant",
       "slug": "mezziki-hsr-layout"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "HSR Layout",
-      "name": "Namaste",
-      "outlet_type": "restaurant",
-      "slug": "namaste-hsr-layout"
     }
   ],
   "opening_hours": "Mo-Su 09:00-23:30",

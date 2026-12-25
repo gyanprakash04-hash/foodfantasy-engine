@@ -29,18 +29,18 @@
       "slug": "chaithanya-express-indiranagar"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.03,
       "locality": "Indiranagar",
-      "name": "Juice Cafe",
+      "name": "Juicemaker",
       "outlet_type": "fast_food",
-      "slug": "juice-cafe-indiranagar"
+      "slug": "juicemaker-indiranagar"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.07,
       "locality": "Indiranagar",
-      "name": "Muru Muru",
+      "name": "Chai Gali",
       "outlet_type": "cafe",
-      "slug": "muru-muru-indiranagar"
+      "slug": "chai-gali-indiranagar"
     }
   ],
   "opening_hours": null,

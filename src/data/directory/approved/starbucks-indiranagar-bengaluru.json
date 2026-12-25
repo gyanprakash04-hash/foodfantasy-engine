@@ -31,18 +31,18 @@
       "slug": "beanlore-coffee-roasters-indiranagar"
     },
     {
+      "distance_km": 0.15,
+      "locality": "Indiranagar",
+      "name": "Baking Bad",
+      "outlet_type": "restaurant",
+      "slug": "baking-bad-indiranagar"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Indiranagar",
       "name": "Onestà",
       "outlet_type": "restaurant",
       "slug": "onest-indiranagar"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Indiranagar",
-      "name": "Brik Oven",
-      "outlet_type": "restaurant",
-      "slug": "brik-oven-indiranagar"
     }
   ],
   "opening_hours": null,

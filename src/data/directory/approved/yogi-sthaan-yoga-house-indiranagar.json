@@ -38,9 +38,9 @@
     {
       "distance_km": 0.14,
       "locality": "Indiranagar",
-      "name": "Chinita",
-      "outlet_type": "restaurant",
-      "slug": "chinita-indiranagar"
+      "name": "Chai Gali",
+      "outlet_type": "cafe",
+      "slug": "chai-gali-indiranagar"
     }
   ],
   "opening_hours": "08:00-21:00",

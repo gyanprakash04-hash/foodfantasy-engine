@@ -26,6 +26,13 @@
     {
       "distance_km": 0.04,
       "locality": "Indiranagar",
+      "name": "Krispy Kreme",
+      "outlet_type": "fast_food",
+      "slug": "krispy-kreme-indiranagar"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
       "name": "MisoSexy",
       "outlet_type": "restaurant",
       "slug": "misosexy-indiranagar"
@@ -36,13 +43,6 @@
       "name": "Omira",
       "outlet_type": "cafe",
       "slug": "omira-indiranagar"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Indiranagar",
-      "name": "Wakame",
-      "outlet_type": "restaurant",
-      "slug": "wakame-indiranagar"
     }
   ],
   "opening_hours": null,

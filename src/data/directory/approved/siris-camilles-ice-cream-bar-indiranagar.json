@@ -24,6 +24,13 @@
     {
       "distance_km": 0.04,
       "locality": "Indiranagar",
+      "name": "Alfaham Grilled Chicken and Shawarma",
+      "outlet_type": "fast_food",
+      "slug": "alfaham-grilled-chicken-and-shawarma-indiranagar"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
       "name": "Empire Juice & Dosa Chicken",
       "outlet_type": "fast_food",
       "slug": "empire-indiranagar"
@@ -34,13 +41,6 @@
       "name": "Boss Burger",
       "outlet_type": "fast_food",
       "slug": "boss-burger-indiranagar"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Indiranagar",
-      "name": "KFC",
-      "outlet_type": "fast_food",
-      "slug": "kfc-indiranagar-bengaluru"
     }
   ],
   "opening_hours": null,

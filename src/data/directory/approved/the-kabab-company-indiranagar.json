@@ -22,25 +22,25 @@
   "name": "The Kabab Company",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "Adupadi",
+      "outlet_type": "restaurant",
+      "slug": "adupadi-indiranagar"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Indiranagar",
+      "name": "Esplanade",
+      "outlet_type": "restaurant",
+      "slug": "esplanade-indiranagar"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Indiranagar",
       "name": "Chowman",
       "outlet_type": "restaurant",
       "slug": "chowman-indiranagar"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Indiranagar",
-      "name": "Good Flippin' Burgers",
-      "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-indiranagar"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Indiranagar",
-      "name": "Raaga",
-      "outlet_type": "restaurant",
-      "slug": "raaga-indiranagar"
     }
   ],
   "opening_hours": null,
