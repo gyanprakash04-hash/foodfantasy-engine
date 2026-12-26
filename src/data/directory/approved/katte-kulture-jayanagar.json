@@ -24,6 +24,13 @@
   "name": "Katte Kulture",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Jayanagar",
+      "name": "The Bloom",
+      "outlet_type": "cafe",
+      "slug": "the-bloom-jayanagar"
+    },
+    {
       "distance_km": 0.26,
       "locality": "Jayanagar",
       "name": "ibaco",
@@ -36,13 +43,6 @@
       "name": "Toffee & Talk",
       "outlet_type": "restaurant",
       "slug": "toffee-and-talk-jayanagar"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "Jayanagar",
-      "name": "Krispy Kreme",
-      "outlet_type": "fast_food",
-      "slug": "krispy-kreme-jayanagar"
     }
   ],
   "opening_hours": "10:00-21:00",

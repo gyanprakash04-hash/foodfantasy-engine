@@ -39,16 +39,16 @@
     {
       "distance_km": 0.11,
       "locality": "Indiranagar",
-      "name": "Kund",
+      "name": "Dofu",
       "outlet_type": "restaurant",
-      "slug": "kund-indiranagar"
+      "slug": "dofu-indiranagar"
     },
     {
       "distance_km": 0.11,
       "locality": "Indiranagar",
-      "name": "Paratha Plaza",
+      "name": "Kund",
       "outlet_type": "restaurant",
-      "slug": "paratha-plaza-indiranagar"
+      "slug": "kund-indiranagar"
     }
   ],
   "opening_hours": null,

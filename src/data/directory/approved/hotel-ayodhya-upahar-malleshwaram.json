@@ -25,6 +25,13 @@
   "name": "Hotel Ayodhya Upahar",
   "nearby": [
     {
+      "distance_km": 0.17,
+      "locality": "Malleshwaram",
+      "name": "Pakvan",
+      "outlet_type": "restaurant",
+      "slug": "pakvan-malleshwaram"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Malleshwaram",
       "name": "Chung Wah",
@@ -32,18 +39,11 @@
       "slug": "chung-wah-malleshwaram"
     },
     {
-      "distance_km": 0.48,
+      "distance_km": 0.35,
       "locality": "Malleshwaram",
-      "name": "Sattvam",
+      "name": "California Burrito",
       "outlet_type": "restaurant",
-      "slug": "sattvam-malleshwaram"
-    },
-    {
-      "distance_km": 0.56,
-      "locality": "Malleshwaram",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-malleshwaram"
+      "slug": "california-burrito-malleshwaram"
     }
   ],
   "opening_hours": "07:00-22:30",

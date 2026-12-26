@@ -34,16 +34,16 @@
     {
       "distance_km": 0.04,
       "locality": "MG Road",
-      "name": "Maverick and Farmer Coffee",
-      "outlet_type": "cafe",
-      "slug": "maverick-and-farmer-coffee-mg-road"
+      "name": "Biggies Burger",
+      "outlet_type": "fast_food",
+      "slug": "biggies-burger-mg-road"
     },
     {
-      "distance_km": 0.05,
+      "distance_km": 0.04,
       "locality": "MG Road",
-      "name": "Church Street Social",
+      "name": "Hooked",
       "outlet_type": "restaurant",
-      "slug": "church-street-social-mg-road"
+      "slug": "hooked-mg-road"
     }
   ],
   "opening_hours": null,

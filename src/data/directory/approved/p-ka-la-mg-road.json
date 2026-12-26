@@ -26,6 +26,13 @@
   "name": "Pākaśāla",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "MG Road",
+      "name": "saatvikk",
+      "outlet_type": "restaurant",
+      "slug": "saatvikk-mg-road"
+    },
+    {
       "distance_km": 0.1,
       "locality": "MG Road",
       "name": "Pachu’s Rolls",
@@ -35,16 +42,9 @@
     {
       "distance_km": 0.12,
       "locality": "MG Road",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-mg-road"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "MG Road",
-      "name": "Ayda",
+      "name": "Chung Wah",
       "outlet_type": "restaurant",
-      "slug": "ayda-mg-road"
+      "slug": "chung-wah-mg-road"
     }
   ],
   "opening_hours": "07:30-22:00",

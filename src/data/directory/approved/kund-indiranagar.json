@@ -26,6 +26,13 @@
     {
       "distance_km": 0.01,
       "locality": "Indiranagar",
+      "name": "Dofu",
+      "outlet_type": "restaurant",
+      "slug": "dofu-indiranagar"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
       "name": "Paratha Plaza",
       "outlet_type": "restaurant",
       "slug": "paratha-plaza-indiranagar"
@@ -36,13 +43,6 @@
       "name": "ilumi",
       "outlet_type": "restaurant",
       "slug": "ilumi-indiranagar"
-    },
-    {
-      "distance_km": 0.02,
-      "locality": "Indiranagar",
-      "name": "Zama",
-      "outlet_type": "restaurant",
-      "slug": "zama-indiranagar"
     }
   ],
   "opening_hours": null,

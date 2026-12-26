@@ -40,11 +40,11 @@
       "slug": "new-shanthi-sagar-malleshwaram"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.07,
       "locality": "Malleshwaram",
-      "name": "Quattro Bistro",
-      "outlet_type": "cafe",
-      "slug": "quattro-bistro-malleshwaram"
+      "name": "The Lassi Corner",
+      "outlet_type": "fast_food",
+      "slug": "the-lassi-corner-malleshwaram"
     }
   ],
   "opening_hours": null,

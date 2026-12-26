@@ -1,0 +1,74 @@
+{
+  "address": "B001(a), Garden of Eden by UKN Whitefield Main Road 560066",
+  "amenities": {
+    "delivery": "yes",
+    "outdoor_seating": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "american",
+    "chicken",
+    "desserts",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-14342159931",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.980354,
+  "lng": 77.75084,
+  "locality": "Whitefield",
+  "locality_slug": "whitefield",
+  "must_try_dishes": [],
+  "name": "My Healthy Kitchen",
+  "nearby": [
+    {
+      "distance_km": 0.12,
+      "locality": "Whitefield",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-whitefield"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Whitefield",
+      "name": "Chung WAH",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-whitefield"
+    },
+    {
+      "distance_km": 0.8,
+      "locality": "Whitefield",
+      "name": "Street Chai",
+      "outlet_type": "cafe",
+      "slug": "street-chai-whitefield"
+    }
+  ],
+  "opening_hours": "Mo-Su 08:30-24:00",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "my-healthy-kitchen-whitefield",
+  "source_reference": "https://www.openstreetmap.org/node/14342159931",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-11-02",
+  "website": "https://myhealthykitchen.in/"
+}

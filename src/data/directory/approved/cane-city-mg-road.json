@@ -36,11 +36,11 @@
       "slug": "komaama-mg-road"
     },
     {
-      "distance_km": 0.09,
+      "distance_km": 0.07,
       "locality": "MG Road",
-      "name": "Fresh & Live",
+      "name": "Dunkin'",
       "outlet_type": "fast_food",
-      "slug": "fresh-and-live-mg-road"
+      "slug": "dunkin-mg-road"
     }
   ],
   "opening_hours": null,

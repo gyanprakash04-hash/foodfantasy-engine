@@ -34,18 +34,18 @@
       "slug": "cream-n-desserts-whitefield"
     },
     {
+      "distance_km": 0.02,
+      "locality": "Whitefield",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-whitefield"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Whitefield",
       "name": "Mitti Cafe",
       "outlet_type": "cafe",
       "slug": "mitti-cafe-whitefield"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Whitefield",
-      "name": "Gloria Jean's",
-      "outlet_type": "cafe",
-      "slug": "gloria-jeans-whitefield"
     }
   ],
   "opening_hours": null,

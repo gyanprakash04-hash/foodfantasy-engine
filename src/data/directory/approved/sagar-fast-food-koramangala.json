@@ -36,11 +36,11 @@
       "slug": "cafe-zubaan-koramangala"
     },
     {
-      "distance_km": 0.36,
+      "distance_km": 0.35,
       "locality": "Koramangala",
-      "name": "Dindigul Ponram",
-      "outlet_type": "restaurant",
-      "slug": "dindigul-ponram-koramangala"
+      "name": "Tim Hortons",
+      "outlet_type": "cafe",
+      "slug": "tim-hortons-koramangala"
     }
   ],
   "opening_hours": null,

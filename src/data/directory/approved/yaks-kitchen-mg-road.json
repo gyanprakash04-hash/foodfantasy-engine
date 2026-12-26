@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "momos"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9144230968",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.973842,
+  "lng": 77.606845,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Yak's Kitchen",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "MG Road",
+      "name": "Taste of Tibet",
+      "outlet_type": "fast_food",
+      "slug": "taste-of-tibet-mg-road"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "MG Road",
+      "name": "Matteo's Coffee",
+      "outlet_type": "cafe",
+      "slug": "matteos-coffee-mg-road"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "MG Road",
+      "name": "Ayda",
+      "outlet_type": "restaurant",
+      "slug": "ayda-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "yaks-kitchen-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/9144230968",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-03-09",
+  "website": null
+}

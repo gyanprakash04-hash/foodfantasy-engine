@@ -24,6 +24,13 @@
   "name": "Momoz",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Bamey’s Restro Cafe",
+      "outlet_type": "restaurant",
+      "slug": "bameys-restro-cafe-koramangala"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Koramangala",
       "name": "Popeyes",
@@ -36,13 +43,6 @@
       "name": "Chung Wah Restaurant",
       "outlet_type": "restaurant",
       "slug": "chung-wah-restaurant-koramangala"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Koramangala",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-koramangala"
     }
   ],
   "opening_hours": "12 Noon to 3:30 PM, 7 PM to 11 PM",

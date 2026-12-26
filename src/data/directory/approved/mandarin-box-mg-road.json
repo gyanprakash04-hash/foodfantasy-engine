@@ -22,25 +22,25 @@
   "name": "Mandarin Box",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Roomali",
+      "outlet_type": "restaurant",
+      "slug": "roomali-mg-road"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Hooked",
+      "outlet_type": "restaurant",
+      "slug": "hooked-mg-road"
+    },
+    {
       "distance_km": 0.03,
       "locality": "MG Road",
       "name": "KaatiZone",
       "outlet_type": "fast_food",
       "slug": "kaatizone-mg-road"
-    },
-    {
-      "distance_km": 0.03,
-      "locality": "MG Road",
-      "name": "Mainland China",
-      "outlet_type": "restaurant",
-      "slug": "mainland-china-mg-road"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "MG Road",
-      "name": "Easy Bites by Empire",
-      "outlet_type": "fast_food",
-      "slug": "empire-mg-road"
     }
   ],
   "opening_hours": null,

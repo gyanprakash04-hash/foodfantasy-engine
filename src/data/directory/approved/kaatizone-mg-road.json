@@ -24,25 +24,25 @@
   "name": "KaatiZone",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "MG Road",
+      "name": "Hooked",
+      "outlet_type": "restaurant",
+      "slug": "hooked-mg-road"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Biggies Burger",
+      "outlet_type": "fast_food",
+      "slug": "biggies-burger-mg-road"
+    },
+    {
       "distance_km": 0.03,
       "locality": "MG Road",
       "name": "Mandarin Box",
       "outlet_type": "restaurant",
       "slug": "mandarin-box-mg-road"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "MG Road",
-      "name": "Easy Bites by Empire",
-      "outlet_type": "fast_food",
-      "slug": "empire-mg-road"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "MG Road",
-      "name": "Mainland China",
-      "outlet_type": "restaurant",
-      "slug": "mainland-china-mg-road"
     }
   ],
   "opening_hours": null,

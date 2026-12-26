@@ -29,18 +29,18 @@
       "slug": "si-nonnas-hsr-layout"
     },
     {
+      "distance_km": 0.42,
+      "locality": "HSR Layout",
+      "name": "Swathi Spice and Ice",
+      "outlet_type": "restaurant",
+      "slug": "swathi-spice-and-ice-hsr-layout"
+    },
+    {
       "distance_km": 0.48,
       "locality": "HSR Layout",
       "name": "Easy Bites by Empire",
       "outlet_type": "fast_food",
       "slug": "empire-hsr-layout"
-    },
-    {
-      "distance_km": 0.51,
-      "locality": "HSR Layout",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-hsr-layout-bengaluru"
     }
   ],
   "opening_hours": null,

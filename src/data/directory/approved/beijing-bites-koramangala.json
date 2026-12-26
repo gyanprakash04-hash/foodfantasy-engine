@@ -29,18 +29,18 @@
       "slug": "chianti-koramangala"
     },
     {
+      "distance_km": 0.01,
+      "locality": "Koramangala",
+      "name": "Fermentation Stories",
+      "outlet_type": "fast_food",
+      "slug": "fermentation-stories-koramangala"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Koramangala",
       "name": "PizzaExpress",
       "outlet_type": "restaurant",
       "slug": "pizzaexpress-koramangala"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Koramangala",
-      "name": "Casinova",
-      "outlet_type": "restaurant",
-      "slug": "casinova-koramangala"
     }
   ],
   "opening_hours": null,

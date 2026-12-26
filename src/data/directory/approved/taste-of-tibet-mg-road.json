@@ -25,6 +25,13 @@
   "name": "Taste of Tibet",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "MG Road",
+      "name": "Yak's Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "yaks-kitchen-mg-road"
+    },
+    {
       "distance_km": 0.05,
       "locality": "MG Road",
       "name": "Coffee All Day",
@@ -37,13 +44,6 @@
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-mg-road"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "MG Road",
-      "name": "Dishkeyaun",
-      "outlet_type": "restaurant",
-      "slug": "dishkeyaun-mg-road"
     }
   ],
   "opening_hours": null,

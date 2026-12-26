@@ -36,18 +36,18 @@
       "slug": "chutney-chang-mg-road"
     },
     {
+      "distance_km": 0.09,
+      "locality": "MG Road",
+      "name": "Muro",
+      "outlet_type": "restaurant",
+      "slug": "muro-mg-road"
+    },
+    {
       "distance_km": 0.15,
       "locality": "MG Road",
       "name": "Si Nonna's",
       "outlet_type": "restaurant",
       "slug": "si-nonnas-mg-road"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "MG Road",
-      "name": "Mainland China",
-      "outlet_type": "restaurant",
-      "slug": "mainland-china-mg-road"
     }
   ],
   "opening_hours": null,

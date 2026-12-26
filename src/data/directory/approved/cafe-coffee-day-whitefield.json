@@ -32,18 +32,18 @@
       "slug": "chung-wah-whitefield"
     },
     {
+      "distance_km": 0.12,
+      "locality": "Whitefield",
+      "name": "My Healthy Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "my-healthy-kitchen-whitefield"
+    },
+    {
       "distance_km": 0.7,
       "locality": "Whitefield",
       "name": "Street Chai",
       "outlet_type": "cafe",
       "slug": "street-chai-whitefield"
-    },
-    {
-      "distance_km": 0.93,
-      "locality": "Whitefield",
-      "name": "Bhangarpet Snacks Point",
-      "outlet_type": "fast_food",
-      "slug": "bhangarpet-snacks-point-whitefield"
     }
   ],
   "opening_hours": null,

@@ -26,6 +26,13 @@
     {
       "distance_km": 0.19,
       "locality": "Malleshwaram",
+      "name": "Indira Canteen",
+      "outlet_type": "fast_food",
+      "slug": "indira-canteen-malleshwaram"
+    },
+    {
+      "distance_km": 0.19,
+      "locality": "Malleshwaram",
       "name": "Sai Shakti",
       "outlet_type": "restaurant",
       "slug": "sai-shakti-malleshwaram"
@@ -36,13 +43,6 @@
       "name": "New Fishland",
       "outlet_type": "restaurant",
       "slug": "new-fishland-malleshwaram"
-    },
-    {
-      "distance_km": 0.29,
-      "locality": "Malleshwaram",
-      "name": "Benji Coffee",
-      "outlet_type": "cafe",
-      "slug": "benji-coffee-malleshwaram"
     }
   ],
   "opening_hours": null,

@@ -24,25 +24,25 @@
   "name": "Chung Wah",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Malleshwaram",
+      "name": "California Burrito",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-malleshwaram"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Malleshwaram",
+      "name": "Pakvan",
+      "outlet_type": "restaurant",
+      "slug": "pakvan-malleshwaram"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Malleshwaram",
       "name": "Sattvam",
       "outlet_type": "restaurant",
       "slug": "sattvam-malleshwaram"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Malleshwaram",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-malleshwaram"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Malleshwaram",
-      "name": "Hotel Ayodhya Upahar",
-      "outlet_type": "restaurant",
-      "slug": "hotel-ayodhya-upahar-malleshwaram"
     }
   ],
   "opening_hours": "12:00-23:00",

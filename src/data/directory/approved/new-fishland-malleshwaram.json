@@ -24,25 +24,25 @@
   "name": "New Fishland",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Malleshwaram",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-malleshwaram"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "Malleshwaram",
+      "name": "Chandu's Deluxe",
+      "outlet_type": "restaurant",
+      "slug": "chandus-deluxe-malleshwaram"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Malleshwaram",
       "name": "By2Coffee",
       "outlet_type": "fast_food",
       "slug": "by2coffee-malleshwaram"
-    },
-    {
-      "distance_km": 0.47,
-      "locality": "Malleshwaram",
-      "name": "Benji Coffee",
-      "outlet_type": "cafe",
-      "slug": "benji-coffee-malleshwaram"
-    },
-    {
-      "distance_km": 0.47,
-      "locality": "Malleshwaram",
-      "name": "Sai Shakti",
-      "outlet_type": "restaurant",
-      "slug": "sai-shakti-malleshwaram"
     }
   ],
   "opening_hours": "11:30-23:00",

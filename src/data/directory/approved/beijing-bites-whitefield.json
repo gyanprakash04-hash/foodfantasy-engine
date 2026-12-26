@@ -39,11 +39,11 @@
       "slug": "kfc-whitefield"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.06,
       "locality": "Whitefield",
-      "name": "Cream n Desserts",
-      "outlet_type": "cafe",
-      "slug": "cream-n-desserts-whitefield"
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-whitefield"
     }
   ],
   "opening_hours": null,

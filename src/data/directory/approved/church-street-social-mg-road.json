@@ -24,23 +24,23 @@
     {
       "distance_km": 0.02,
       "locality": "MG Road",
+      "name": "Daily Sushi",
+      "outlet_type": "restaurant",
+      "slug": "daily-sushi-mg-road"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "MG Road",
       "name": "The Caffeine Baar",
       "outlet_type": "cafe",
       "slug": "the-caffeine-baar-mg-road"
     },
     {
-      "distance_km": 0.05,
+      "distance_km": 0.03,
       "locality": "MG Road",
-      "name": "Easy Bites by Empire",
+      "name": "Biggies Burger",
       "outlet_type": "fast_food",
-      "slug": "empire-mg-road"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "MG Road",
-      "name": "Koriken",
-      "outlet_type": "fast_food",
-      "slug": "koriken-mg-road"
+      "slug": "biggies-burger-mg-road"
     }
   ],
   "opening_hours": null,

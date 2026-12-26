@@ -29,18 +29,18 @@
       "slug": "cafe-coffee-day-whitefield"
     },
     {
+      "distance_km": 0.14,
+      "locality": "Whitefield",
+      "name": "My Healthy Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "my-healthy-kitchen-whitefield"
+    },
+    {
       "distance_km": 0.68,
       "locality": "Whitefield",
       "name": "Street Chai",
       "outlet_type": "cafe",
       "slug": "street-chai-whitefield"
-    },
-    {
-      "distance_km": 0.91,
-      "locality": "Whitefield",
-      "name": "Bhangarpet Snacks Point",
-      "outlet_type": "fast_food",
-      "slug": "bhangarpet-snacks-point-whitefield"
     }
   ],
   "opening_hours": null,

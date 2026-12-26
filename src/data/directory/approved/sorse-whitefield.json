@@ -1,0 +1,74 @@
+{
+  "address": "33, Sundari Armadale, First Floor, Whitefield Main Road 560066",
+  "amenities": {
+    "air_conditioning": "yes",
+    "delivery": "yes",
+    "diet_vegetarian": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "bengali",
+    "north-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-8889472867",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.958767,
+  "lng": 77.746611,
+  "locality": "Whitefield",
+  "locality_slug": "whitefield",
+  "must_try_dishes": [],
+  "name": "Sorse",
+  "nearby": [
+    {
+      "distance_km": 0.12,
+      "locality": "Whitefield",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-whitefield"
+    },
+    {
+      "distance_km": 0.16,
+      "locality": "Whitefield",
+      "name": "Paradise",
+      "outlet_type": "restaurant",
+      "slug": "paradise-whitefield"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Whitefield",
+      "name": "Barbeque Nation",
+      "outlet_type": "restaurant",
+      "slug": "barbeque-nation-whitefield"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": "+919620456616",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "sorse-whitefield",
+  "source_reference": "https://www.openstreetmap.org/node/8889472867",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-06-21",
+  "website": "https://sorse.in"
+}

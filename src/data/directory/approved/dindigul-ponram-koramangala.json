@@ -22,25 +22,25 @@
   "name": "Dindigul Ponram",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Koramangala",
+      "name": "Tim Hortons",
+      "outlet_type": "cafe",
+      "slug": "tim-hortons-koramangala"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-koramangala"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Koramangala",
       "name": "Amritsari",
       "outlet_type": "restaurant",
       "slug": "amritsari-koramangala"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Koramangala",
-      "name": "Fiero Pizza",
-      "outlet_type": "restaurant",
-      "slug": "fiero-pizza-koramangala"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Koramangala",
-      "name": "Thar - Rajasthani Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "thar-rajasthani-restaurant-koramangala"
     }
   ],
   "opening_hours": null,

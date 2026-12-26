@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-7035947782",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.928879,
+  "lng": 77.583758,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Upahara Darshini",
+  "nearby": [
+    {
+      "distance_km": 0.22,
+      "locality": "Jayanagar",
+      "name": "Juice And Chats",
+      "outlet_type": "fast_food",
+      "slug": "juice-and-chats-jayanagar"
+    },
+    {
+      "distance_km": 0.23,
+      "locality": "Jayanagar",
+      "name": "Cool Joint",
+      "outlet_type": "fast_food",
+      "slug": "cool-joint-jayanagar"
+    },
+    {
+      "distance_km": 0.24,
+      "locality": "Jayanagar",
+      "name": "Nandini",
+      "outlet_type": "restaurant",
+      "slug": "nandini-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "upahara-darshini-jayanagar",
+  "source_reference": "https://www.openstreetmap.org/node/7035947782",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-12-13",
+  "website": null
+}

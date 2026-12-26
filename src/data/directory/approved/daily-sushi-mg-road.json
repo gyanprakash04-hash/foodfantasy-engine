@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "asian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11035521589",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.975963,
+  "lng": 77.602613,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Daily Sushi",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "MG Road",
+      "name": "Church Street Social",
+      "outlet_type": "restaurant",
+      "slug": "church-street-social-mg-road"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "The Caffeine Baar",
+      "outlet_type": "cafe",
+      "slug": "the-caffeine-baar-mg-road"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "MG Road",
+      "name": "Biggies Burger",
+      "outlet_type": "fast_food",
+      "slug": "biggies-burger-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "daily-sushi-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/11035521589",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-07-29",
+  "website": null
+}

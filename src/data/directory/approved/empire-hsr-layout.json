@@ -32,18 +32,18 @@
       "slug": "cinnamon-hsr-layout"
     },
     {
+      "distance_km": 0.14,
+      "locality": "HSR Layout",
+      "name": "Swathi Spice and Ice",
+      "outlet_type": "restaurant",
+      "slug": "swathi-spice-and-ice-hsr-layout"
+    },
+    {
       "distance_km": 0.15,
       "locality": "HSR Layout",
       "name": "Star Biryani",
       "outlet_type": "restaurant",
       "slug": "star-biryani-hsr-layout"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "HSR Layout",
-      "name": "Anjappar Chettinad Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "anjappar-chettinad-restaurant-hsr-layout"
     }
   ],
   "opening_hours": null,

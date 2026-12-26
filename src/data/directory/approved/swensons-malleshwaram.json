@@ -24,25 +24,25 @@
   "name": "Swenson's",
   "nearby": [
     {
+      "distance_km": 0.52,
+      "locality": "Malleshwaram",
+      "name": "Indira Canteen",
+      "outlet_type": "fast_food",
+      "slug": "indira-canteen-malleshwaram"
+    },
+    {
+      "distance_km": 0.54,
+      "locality": "Malleshwaram",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-malleshwaram"
+    },
+    {
       "distance_km": 0.59,
       "locality": "Malleshwaram",
       "name": "New Fishland",
       "outlet_type": "restaurant",
       "slug": "new-fishland-malleshwaram"
-    },
-    {
-      "distance_km": 0.7,
-      "locality": "Malleshwaram",
-      "name": "By2Coffee",
-      "outlet_type": "fast_food",
-      "slug": "by2coffee-malleshwaram"
-    },
-    {
-      "distance_km": 0.83,
-      "locality": "Malleshwaram",
-      "name": "Sai Shakti",
-      "outlet_type": "restaurant",
-      "slug": "sai-shakti-malleshwaram"
     }
   ],
   "opening_hours": null,

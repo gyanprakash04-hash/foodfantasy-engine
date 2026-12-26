@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "momos"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-5915195090",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.936068,
+  "lng": 77.616004,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Bamey’s Restro Cafe",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Momoz",
+      "outlet_type": "restaurant",
+      "slug": "momoz-koramangala"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Koramangala",
+      "name": "Popeyes",
+      "outlet_type": "fast_food",
+      "slug": "popeyes-koramangala"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Koramangala",
+      "name": "Chung Wah Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-restaurant-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "bameys-restro-cafe-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/5915195090",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-09-25",
+  "website": "https://bameys.co/"
+}

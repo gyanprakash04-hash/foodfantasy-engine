@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "juices"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13227760615",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 13.00741,
+  "lng": 77.578418,
+  "locality": "Malleshwaram",
+  "locality_slug": "malleshwaram",
+  "must_try_dishes": [],
+  "name": "The Lassi Corner",
+  "nearby": [
+    {
+      "distance_km": 0.07,
+      "locality": "Malleshwaram",
+      "name": "Dakshin Express",
+      "outlet_type": "restaurant",
+      "slug": "dakshin-express-malleshwaram"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Malleshwaram",
+      "name": "Blue Tokai Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "blue-tokai-coffee-roasters-malleshwaram"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Malleshwaram",
+      "name": "New Shanthi Sagar",
+      "outlet_type": "restaurant",
+      "slug": "new-shanthi-sagar-malleshwaram"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "the-lassi-corner-malleshwaram",
+  "source_reference": "https://www.openstreetmap.org/node/13227760615",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-10-12",
+  "website": null
+}

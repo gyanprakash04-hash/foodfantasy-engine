@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9967388991",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.969909,
+  "lng": 77.609892,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Cafe Coffee Day",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-mg-road-bengaluru-2"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "MG Road",
+      "name": "Gopizza",
+      "outlet_type": "fast_food",
+      "slug": "gopizza-mg-road"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "MG Road",
+      "name": "Araku",
+      "outlet_type": "cafe",
+      "slug": "araku-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "cafe-coffee-day-mg-road-bengaluru-3",
+  "source_reference": "https://www.openstreetmap.org/node/9967388991",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-04-12",
+  "website": null
+}

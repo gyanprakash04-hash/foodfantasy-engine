@@ -24,6 +24,13 @@
   "name": "Indira Canteen",
   "nearby": [
     {
+      "distance_km": 0.53,
+      "locality": "HSR Layout",
+      "name": "Swathi Spice and Ice",
+      "outlet_type": "restaurant",
+      "slug": "swathi-spice-and-ice-hsr-layout"
+    },
+    {
       "distance_km": 0.59,
       "locality": "HSR Layout",
       "name": "Cinnamon",
@@ -36,13 +43,6 @@
       "name": "Taiki",
       "outlet_type": "restaurant",
       "slug": "taiki-hsr-layout"
-    },
-    {
-      "distance_km": 0.64,
-      "locality": "HSR Layout",
-      "name": "Pizza Hut Delivery",
-      "outlet_type": "fast_food",
-      "slug": "pizza-hut-delivery-hsr-layout"
     }
   ],
   "opening_hours": null,

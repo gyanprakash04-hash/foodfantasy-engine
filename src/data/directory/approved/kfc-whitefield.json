@@ -39,11 +39,11 @@
       "slug": "gloria-jeans-whitefield"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.1,
       "locality": "Whitefield",
-      "name": "Mitti Cafe",
-      "outlet_type": "cafe",
-      "slug": "mitti-cafe-whitefield"
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-whitefield"
     }
   ],
   "opening_hours": null,

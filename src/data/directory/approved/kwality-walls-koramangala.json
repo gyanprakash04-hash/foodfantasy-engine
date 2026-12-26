@@ -29,18 +29,18 @@
       "slug": "taste-of-bihar-koramangala"
     },
     {
+      "distance_km": 0.1,
+      "locality": "Koramangala",
+      "name": "Taco Bell",
+      "outlet_type": "fast_food",
+      "slug": "taco-bell-koramangala"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Koramangala",
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-koramangala"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "Koramangala",
-      "name": "Mitra Cafe",
-      "outlet_type": "restaurant",
-      "slug": "mitra-cafe-koramangala"
     }
   ],
   "opening_hours": null,

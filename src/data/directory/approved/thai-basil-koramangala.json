@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "thai"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12083603354",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.931399,
+  "lng": 77.632905,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Thai Basil",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Koramangala",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-koramangala-bengaluru"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Koramangala",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-koramangala-bengaluru"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Koramangala",
+      "name": "Al Taza",
+      "outlet_type": "fast_food",
+      "slug": "al-taza-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "thai-basil-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/12083603354",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-07-30",
+  "website": null
+}

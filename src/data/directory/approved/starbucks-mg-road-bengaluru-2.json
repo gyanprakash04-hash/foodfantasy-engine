@@ -24,6 +24,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-mg-road-bengaluru-3"
+    },
+    {
       "distance_km": 0.04,
       "locality": "MG Road",
       "name": "Gopizza",
@@ -36,13 +43,6 @@
       "name": "Araku",
       "outlet_type": "cafe",
       "slug": "araku-mg-road"
-    },
-    {
-      "distance_km": 0.34,
-      "locality": "MG Road",
-      "name": "Basaveshwar Khanavali",
-      "outlet_type": "restaurant",
-      "slug": "basaveshwar-khanavali-mg-road"
     }
   ],
   "opening_hours": null,

@@ -23,6 +23,13 @@
   "name": "Indian Coffee House",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "MG Road",
+      "name": "Brik Oven",
+      "outlet_type": "restaurant",
+      "slug": "brik-oven-mg-road"
+    },
+    {
       "distance_km": 0.03,
       "locality": "MG Road",
       "name": "Paris Panini",
@@ -30,18 +37,11 @@
       "slug": "paris-panini-mg-road"
     },
     {
-      "distance_km": 0.07,
+      "distance_km": 0.06,
       "locality": "MG Road",
-      "name": "Pachu’s Rolls",
-      "outlet_type": "fast_food",
-      "slug": "pachus-rolls-mg-road"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "MG Road",
-      "name": "Tribal Brew Coffee",
-      "outlet_type": "cafe",
-      "slug": "tribal-brew-coffee-mg-road"
+      "name": "Ruby Tuesday",
+      "outlet_type": "restaurant",
+      "slug": "ruby-tuesday-mg-road"
     }
   ],
   "opening_hours": null,

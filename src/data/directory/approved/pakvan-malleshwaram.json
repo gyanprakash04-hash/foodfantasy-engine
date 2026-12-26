@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4173839908",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 13.003392,
+  "lng": 77.578368,
+  "locality": "Malleshwaram",
+  "locality_slug": "malleshwaram",
+  "must_try_dishes": [],
+  "name": "Pakvan",
+  "nearby": [
+    {
+      "distance_km": 0.12,
+      "locality": "Malleshwaram",
+      "name": "Chung Wah",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-malleshwaram"
+    },
+    {
+      "distance_km": 0.17,
+      "locality": "Malleshwaram",
+      "name": "Hotel Ayodhya Upahar",
+      "outlet_type": "restaurant",
+      "slug": "hotel-ayodhya-upahar-malleshwaram"
+    },
+    {
+      "distance_km": 0.19,
+      "locality": "Malleshwaram",
+      "name": "California Burrito",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-malleshwaram"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "pakvan-malleshwaram",
+  "source_reference": "https://www.openstreetmap.org/node/4173839908",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2016-05-09",
+  "website": null
+}

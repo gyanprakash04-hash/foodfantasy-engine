@@ -24,6 +24,13 @@
     {
       "distance_km": 0.01,
       "locality": "Koramangala",
+      "name": "Lazeej",
+      "outlet_type": "restaurant",
+      "slug": "lazeej-koramangala"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Koramangala",
       "name": "Mama mia",
       "outlet_type": "restaurant",
       "slug": "mama-mia-koramangala"
@@ -34,13 +41,6 @@
       "name": "Golmal Paratha",
       "outlet_type": "restaurant",
       "slug": "golmal-paratha-koramangala"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Koramangala",
-      "name": "Roma Italian Deli",
-      "outlet_type": "restaurant",
-      "slug": "roma-italian-deli-koramangala"
     }
   ],
   "opening_hours": null,

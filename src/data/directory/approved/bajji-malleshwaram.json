@@ -29,18 +29,18 @@
       "slug": "la-pinoz-pizza-malleshwaram"
     },
     {
+      "distance_km": 0.29,
+      "locality": "Malleshwaram",
+      "name": "Amrut Ice-cream",
+      "outlet_type": "fast_food",
+      "slug": "amrut-ice-cream-malleshwaram"
+    },
+    {
       "distance_km": 0.43,
       "locality": "Malleshwaram",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-malleshwaram-bengaluru"
-    },
-    {
-      "distance_km": 0.46,
-      "locality": "Malleshwaram",
-      "name": "1947 Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "1947-restaurant-malleshwaram"
     }
   ],
   "opening_hours": null,

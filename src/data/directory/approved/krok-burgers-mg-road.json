@@ -22,6 +22,13 @@
   "name": "Krok Burgers",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "MG Road",
+      "name": "Ouro",
+      "outlet_type": "restaurant",
+      "slug": "ouro-mg-road"
+    },
+    {
       "distance_km": 0.01,
       "locality": "MG Road",
       "name": "Dishkeyaun",
@@ -34,13 +41,6 @@
       "name": "Ebisu",
       "outlet_type": "restaurant",
       "slug": "ebisu-mg-road"
-    },
-    {
-      "distance_km": 0.01,
-      "locality": "MG Road",
-      "name": "Klava",
-      "outlet_type": "cafe",
-      "slug": "klava-mg-road"
     }
   ],
   "opening_hours": "12:30-01:00",

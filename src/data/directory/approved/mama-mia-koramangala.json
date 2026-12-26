@@ -31,16 +31,16 @@
     {
       "distance_km": 0.01,
       "locality": "Koramangala",
+      "name": "Lazeej",
+      "outlet_type": "restaurant",
+      "slug": "lazeej-koramangala"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Koramangala",
       "name": "Tunday Kabab",
       "outlet_type": "restaurant",
       "slug": "tunday-kabab-koramangala"
-    },
-    {
-      "distance_km": 0.04,
-      "locality": "Koramangala",
-      "name": "Roma Italian Deli",
-      "outlet_type": "restaurant",
-      "slug": "roma-italian-deli-koramangala"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "kebabs"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12625811887",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.972127,
+  "lng": 77.607764,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Kef",
+  "nearby": [
+    {
+      "distance_km": 0.06,
+      "locality": "MG Road",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-mg-road-bengaluru"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "MG Road",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-mg-road"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "MG Road",
+      "name": "Dunkin'",
+      "outlet_type": "fast_food",
+      "slug": "dunkin-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "kef-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/12625811887",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-02-28",
+  "website": null
+}

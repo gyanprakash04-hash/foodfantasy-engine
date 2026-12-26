@@ -38,11 +38,11 @@
       "slug": "truffles-koramangala"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.07,
       "locality": "Koramangala",
-      "name": "Zheng",
-      "outlet_type": "restaurant",
-      "slug": "zheng-koramangala"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

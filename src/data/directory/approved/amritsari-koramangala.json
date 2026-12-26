@@ -29,18 +29,18 @@
       "slug": "thar-rajasthani-restaurant-koramangala"
     },
     {
+      "distance_km": 0.13,
+      "locality": "Koramangala",
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-koramangala"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Koramangala",
       "name": "Dindigul Ponram",
       "outlet_type": "restaurant",
       "slug": "dindigul-ponram-koramangala"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Koramangala",
-      "name": "Dyu Art Cafe",
-      "outlet_type": "cafe",
-      "slug": "dyu-art-cafe-koramangala"
     }
   ],
   "opening_hours": null,

@@ -25,6 +25,13 @@
   "name": "Popeyes",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Koramangala",
+      "name": "Bamey’s Restro Cafe",
+      "outlet_type": "restaurant",
+      "slug": "bameys-restro-cafe-koramangala"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Koramangala",
       "name": "Momoz",
@@ -37,13 +44,6 @@
       "name": "The Chocolate Room",
       "outlet_type": "cafe",
       "slug": "the-chocolate-room-koramangala"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Koramangala",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-koramangala"
     }
   ],
   "opening_hours": null,

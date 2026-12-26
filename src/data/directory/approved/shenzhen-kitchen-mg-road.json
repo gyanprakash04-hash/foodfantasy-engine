@@ -24,6 +24,13 @@
     {
       "distance_km": 0.0,
       "locality": "MG Road",
+      "name": "Kokoro",
+      "outlet_type": "fast_food",
+      "slug": "kokoro-mg-road"
+    },
+    {
+      "distance_km": 0.0,
+      "locality": "MG Road",
       "name": "Wendy's",
       "outlet_type": "fast_food",
       "slug": "wendys-mg-road"
@@ -34,13 +41,6 @@
       "name": "Tadka Singh",
       "outlet_type": "restaurant",
       "slug": "tadka-singh-mg-road"
-    },
-    {
-      "distance_km": 0.01,
-      "locality": "MG Road",
-      "name": "The Doner Company",
-      "outlet_type": "fast_food",
-      "slug": "the-doner-company-mg-road"
     }
   ],
   "opening_hours": null,

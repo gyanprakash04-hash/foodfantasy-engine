@@ -31,18 +31,18 @@
       "slug": "nandini-jayanagar"
     },
     {
+      "distance_km": 0.22,
+      "locality": "Jayanagar",
+      "name": "Upahara Darshini",
+      "outlet_type": "restaurant",
+      "slug": "upahara-darshini-jayanagar"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Jayanagar",
       "name": "Food Spring",
       "outlet_type": "restaurant",
       "slug": "food-spring-jayanagar"
-    },
-    {
-      "distance_km": 0.29,
-      "locality": "Jayanagar",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-jayanagar"
     }
   ],
   "opening_hours": null,

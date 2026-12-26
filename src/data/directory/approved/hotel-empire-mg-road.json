@@ -31,16 +31,16 @@
     {
       "distance_km": 0.43,
       "locality": "MG Road",
+      "name": "Daily Sushi",
+      "outlet_type": "restaurant",
+      "slug": "daily-sushi-mg-road"
+    },
+    {
+      "distance_km": 0.43,
+      "locality": "MG Road",
       "name": "Hard Rock Cafe",
       "outlet_type": "restaurant",
       "slug": "hard-rock-cafe-mg-road"
-    },
-    {
-      "distance_km": 0.45,
-      "locality": "MG Road",
-      "name": "Church Street Social",
-      "outlet_type": "restaurant",
-      "slug": "church-street-social-mg-road"
     }
   ],
   "opening_hours": null,

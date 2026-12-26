@@ -29,18 +29,18 @@
       "slug": "maiyas-malleshwaram"
     },
     {
+      "distance_km": 0.12,
+      "locality": "Malleshwaram",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-malleshwaram"
+    },
+    {
       "distance_km": 0.13,
       "locality": "Malleshwaram",
       "name": "Haldiram's",
       "outlet_type": "fast_food",
       "slug": "haldirams-malleshwaram"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "Malleshwaram",
-      "name": "Udupi Sri Krishnarajathadri",
-      "outlet_type": "restaurant",
-      "slug": "udupi-sri-krishnarajathadri-malleshwaram"
     }
   ],
   "opening_hours": null,

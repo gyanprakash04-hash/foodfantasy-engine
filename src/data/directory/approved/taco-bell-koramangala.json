@@ -1,0 +1,73 @@
+{
+  "address": "Koramangala Inner Ring Road",
+  "amenities": {
+    "air_conditioning": "yes",
+    "diet_vegetarian": "yes",
+    "outdoor_seating": "no",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "mexican"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1091310761",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.937623,
+  "lng": 77.626926,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Taco Bell",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Koramangala",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-koramangala"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Koramangala",
+      "name": "Taste of Bihar",
+      "outlet_type": "restaurant",
+      "slug": "taste-of-bihar-koramangala"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Koramangala",
+      "name": "Kwality Walls",
+      "outlet_type": "restaurant",
+      "slug": "kwality-walls-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "taco-bell-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/1091310761",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-11-28",
+  "website": null
+}

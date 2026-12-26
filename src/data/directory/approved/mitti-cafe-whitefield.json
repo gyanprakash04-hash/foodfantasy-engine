@@ -29,18 +29,18 @@
       "slug": "gopizza-whitefield"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Whitefield",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-whitefield"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Whitefield",
       "name": "Cream n Desserts",
       "outlet_type": "cafe",
       "slug": "cream-n-desserts-whitefield"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Whitefield",
-      "name": "Gloria Jean's",
-      "outlet_type": "cafe",
-      "slug": "gloria-jeans-whitefield"
     }
   ],
   "opening_hours": null,

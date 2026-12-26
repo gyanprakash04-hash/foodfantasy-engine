@@ -24,6 +24,13 @@
     {
       "distance_km": 0.19,
       "locality": "MG Road",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-mg-road"
+    },
+    {
+      "distance_km": 0.19,
+      "locality": "MG Road",
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-mg-road-bengaluru"
@@ -34,13 +41,6 @@
       "name": "Bangalore Thindies",
       "outlet_type": "restaurant",
       "slug": "bangalore-thindies-mg-road"
-    },
-    {
-      "distance_km": 0.73,
-      "locality": "MG Road",
-      "name": "Hotel Empire",
-      "outlet_type": "restaurant",
-      "slug": "hotel-empire-mg-road"
     }
   ],
   "opening_hours": null,

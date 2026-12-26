@@ -36,11 +36,11 @@
       "slug": "starbucks-koramangala"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.06,
       "locality": "Koramangala",
-      "name": "Boss Burger",
-      "outlet_type": "fast_food",
-      "slug": "boss-burger-koramangala"
+      "name": "Mangoa Coastal cuisine",
+      "outlet_type": "restaurant",
+      "slug": "mangoa-coastal-cuisine-koramangala"
     }
   ],
   "opening_hours": null,

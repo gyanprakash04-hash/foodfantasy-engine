@@ -31,18 +31,18 @@
       "slug": "hotel-empire-mg-road"
     },
     {
+      "distance_km": 0.38,
+      "locality": "MG Road",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-mg-road"
+    },
+    {
       "distance_km": 0.39,
       "locality": "MG Road",
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-mg-road-bengaluru"
-    },
-    {
-      "distance_km": 0.54,
-      "locality": "MG Road",
-      "name": "Cafe Coffe Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffe-day-mg-road"
     }
   ],
   "opening_hours": "08:00-21:30",

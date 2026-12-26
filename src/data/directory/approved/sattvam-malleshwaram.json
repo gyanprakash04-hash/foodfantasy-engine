@@ -22,6 +22,13 @@
   "name": "Sattvam",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Malleshwaram",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-malleshwaram-bengaluru-2"
+    },
+    {
       "distance_km": 0.19,
       "locality": "Malleshwaram",
       "name": "New Shanthi Sagar",
@@ -34,13 +41,6 @@
       "name": "Blue Tokai Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "blue-tokai-coffee-roasters-malleshwaram"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Malleshwaram",
-      "name": "Dakshin Express",
-      "outlet_type": "restaurant",
-      "slug": "dakshin-express-malleshwaram"
     }
   ],
   "opening_hours": null,

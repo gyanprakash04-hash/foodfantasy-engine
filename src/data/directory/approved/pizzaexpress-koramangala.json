@@ -24,6 +24,13 @@
     {
       "distance_km": 0.04,
       "locality": "Koramangala",
+      "name": "Fermentation Stories",
+      "outlet_type": "fast_food",
+      "slug": "fermentation-stories-koramangala"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Koramangala",
       "name": "Nagarjuna",
       "outlet_type": "restaurant",
       "slug": "nagarjuna-koramangala"
@@ -34,13 +41,6 @@
       "name": "Beijing Bites",
       "outlet_type": "restaurant",
       "slug": "beijing-bites-koramangala"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Koramangala",
-      "name": "Cafe Malabars",
-      "outlet_type": "restaurant",
-      "slug": "cafe-malabars-koramangala"
     }
   ],
   "opening_hours": null,

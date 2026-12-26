@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1474820319",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.996687,
+  "lng": 77.572332,
+  "locality": "Malleshwaram",
+  "locality_slug": "malleshwaram",
+  "must_try_dishes": [],
+  "name": "Domino's",
+  "nearby": [
+    {
+      "distance_km": 0.09,
+      "locality": "Malleshwaram",
+      "name": "New Fishland",
+      "outlet_type": "restaurant",
+      "slug": "new-fishland-malleshwaram"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "Malleshwaram",
+      "name": "Chandu's Deluxe",
+      "outlet_type": "restaurant",
+      "slug": "chandus-deluxe-malleshwaram"
+    },
+    {
+      "distance_km": 0.33,
+      "locality": "Malleshwaram",
+      "name": "Indira Canteen",
+      "outlet_type": "fast_food",
+      "slug": "indira-canteen-malleshwaram"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "dominos-malleshwaram",
+  "source_reference": "https://www.openstreetmap.org/node/1474820319",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-10-08",
+  "website": null
+}

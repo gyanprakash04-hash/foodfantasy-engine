@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "only",
+    "takeaway": "only"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11096818320",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.933433,
+  "lng": 77.621654,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Fermentation Stories",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Koramangala",
+      "name": "Beijing Bites",
+      "outlet_type": "restaurant",
+      "slug": "beijing-bites-koramangala"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Chianti",
+      "outlet_type": "restaurant",
+      "slug": "chianti-koramangala"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Koramangala",
+      "name": "PizzaExpress",
+      "outlet_type": "restaurant",
+      "slug": "pizzaexpress-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-26T06:26:02Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "fermentation-stories-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/11096818320",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-08-07",
+  "website": null
+}

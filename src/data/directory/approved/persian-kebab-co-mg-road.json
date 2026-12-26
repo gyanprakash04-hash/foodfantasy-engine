@@ -38,9 +38,9 @@
     {
       "distance_km": 0.04,
       "locality": "MG Road",
-      "name": "Shenzhen Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "shenzhen-kitchen-mg-road"
+      "name": "Kokoro",
+      "outlet_type": "fast_food",
+      "slug": "kokoro-mg-road"
     }
   ],
   "opening_hours": null,

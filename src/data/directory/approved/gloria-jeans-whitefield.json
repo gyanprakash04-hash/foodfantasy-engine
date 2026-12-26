@@ -32,18 +32,18 @@
       "slug": "beijing-bites-whitefield"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Whitefield",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-whitefield"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Whitefield",
       "name": "Mitti Cafe",
       "outlet_type": "cafe",
       "slug": "mitti-cafe-whitefield"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Whitefield",
-      "name": "KFC",
-      "outlet_type": "fast_food",
-      "slug": "kfc-whitefield"
     }
   ],
   "opening_hours": null,

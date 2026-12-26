@@ -32,18 +32,18 @@
       "slug": "tribal-brew-coffee-mg-road"
     },
     {
-      "distance_km": 0.07,
+      "distance_km": 0.01,
       "locality": "MG Road",
-      "name": "Indian Coffee House",
+      "name": "Ruby Tuesday",
       "outlet_type": "restaurant",
-      "slug": "indian-coffee-house-mg-road"
+      "slug": "ruby-tuesday-mg-road"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.06,
       "locality": "MG Road",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-mg-road"
+      "name": "Brik Oven",
+      "outlet_type": "restaurant",
+      "slug": "brik-oven-mg-road"
     }
   ],
   "opening_hours": null,

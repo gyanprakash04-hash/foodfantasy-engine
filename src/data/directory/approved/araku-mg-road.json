@@ -29,18 +29,18 @@
       "slug": "gopizza-mg-road"
     },
     {
+      "distance_km": 0.1,
+      "locality": "MG Road",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-mg-road-bengaluru-3"
+    },
+    {
       "distance_km": 0.11,
       "locality": "MG Road",
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-mg-road-bengaluru-2"
-    },
-    {
-      "distance_km": 0.27,
-      "locality": "MG Road",
-      "name": "Basaveshwar Khanavali",
-      "outlet_type": "restaurant",
-      "slug": "basaveshwar-khanavali-mg-road"
     }
   ],
   "opening_hours": null,

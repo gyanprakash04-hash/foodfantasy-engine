@@ -36,18 +36,18 @@
       "slug": "ullas-refreshment-mg-road"
     },
     {
+      "distance_km": 0.05,
+      "locality": "MG Road",
+      "name": "Chung Wah",
+      "outlet_type": "restaurant",
+      "slug": "chung-wah-mg-road"
+    },
+    {
       "distance_km": 0.12,
       "locality": "MG Road",
       "name": "Green Onion",
       "outlet_type": "restaurant",
       "slug": "green-onion-mg-road"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "MG Road",
-      "name": "Pākaśāla",
-      "outlet_type": "restaurant",
-      "slug": "p-ka-la-mg-road"
     }
   ],
   "opening_hours": "09:00-23:00",

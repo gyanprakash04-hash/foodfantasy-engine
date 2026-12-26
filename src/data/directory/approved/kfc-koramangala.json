@@ -27,6 +27,13 @@
   "name": "KFC",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Koramangala",
+      "name": "Taco Bell",
+      "outlet_type": "fast_food",
+      "slug": "taco-bell-koramangala"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Koramangala",
       "name": "Taste of Bihar",
@@ -39,13 +46,6 @@
       "name": "Kwality Walls",
       "outlet_type": "restaurant",
       "slug": "kwality-walls-koramangala"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Koramangala",
-      "name": "Mitra Cafe",
-      "outlet_type": "restaurant",
-      "slug": "mitra-cafe-koramangala"
     }
   ],
   "opening_hours": null,

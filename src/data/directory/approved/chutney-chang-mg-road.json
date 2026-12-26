@@ -29,18 +29,18 @@
       "slug": "amintri-cafe-and-pastries-mg-road"
     },
     {
+      "distance_km": 0.09,
+      "locality": "MG Road",
+      "name": "Muro",
+      "outlet_type": "restaurant",
+      "slug": "muro-mg-road"
+    },
+    {
       "distance_km": 0.12,
       "locality": "MG Road",
       "name": "Si Nonna's",
       "outlet_type": "restaurant",
       "slug": "si-nonnas-mg-road"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "MG Road",
-      "name": "Yazu",
-      "outlet_type": "restaurant",
-      "slug": "yazu-mg-road"
     }
   ],
   "opening_hours": null,

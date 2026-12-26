@@ -31,18 +31,18 @@
       "slug": "barista-koramangala-bengaluru"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Koramangala",
+      "name": "Thai Basil",
+      "outlet_type": "restaurant",
+      "slug": "thai-basil-koramangala"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Koramangala",
       "name": "Al Taza",
       "outlet_type": "fast_food",
       "slug": "al-taza-koramangala"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Koramangala",
-      "name": "Chai Point",
-      "outlet_type": "cafe",
-      "slug": "chai-point-koramangala-bengaluru"
     }
   ],
   "opening_hours": null,

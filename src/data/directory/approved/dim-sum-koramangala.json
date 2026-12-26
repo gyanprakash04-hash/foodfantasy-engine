@@ -22,25 +22,25 @@
   "name": "Dim Sum",
   "nearby": [
     {
+      "distance_km": 0.13,
+      "locality": "Koramangala",
+      "name": "Ksheera Sagar",
+      "outlet_type": "fast_food",
+      "slug": "ksheera-sagar-koramangala"
+    },
+    {
+      "distance_km": 0.35,
+      "locality": "Koramangala",
+      "name": "Tim Hortons",
+      "outlet_type": "cafe",
+      "slug": "tim-hortons-koramangala"
+    },
+    {
       "distance_km": 0.36,
       "locality": "Koramangala",
       "name": "Amritsari",
       "outlet_type": "restaurant",
       "slug": "amritsari-koramangala"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "Koramangala",
-      "name": "Dindigul Ponram",
-      "outlet_type": "restaurant",
-      "slug": "dindigul-ponram-koramangala"
-    },
-    {
-      "distance_km": 0.4,
-      "locality": "Koramangala",
-      "name": "Juice Maker",
-      "outlet_type": "cafe",
-      "slug": "juice-maker-koramangala"
     }
   ],
   "opening_hours": null,

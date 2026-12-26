@@ -24,6 +24,13 @@
   "name": "Haldiram's",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Malleshwaram",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-malleshwaram"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Malleshwaram",
       "name": "Udupi Sri Krishnarajathadri",
@@ -36,13 +43,6 @@
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-malleshwaram"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Malleshwaram",
-      "name": "Papa John's",
-      "outlet_type": "fast_food",
-      "slug": "papa-johns-malleshwaram"
     }
   ],
   "opening_hours": null,

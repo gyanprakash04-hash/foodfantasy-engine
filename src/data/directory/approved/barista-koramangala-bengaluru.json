@@ -38,11 +38,11 @@
       "slug": "al-taza-koramangala"
     },
     {
-      "distance_km": 0.06,
+      "distance_km": 0.05,
       "locality": "Koramangala",
-      "name": "Chai Point",
-      "outlet_type": "cafe",
-      "slug": "chai-point-koramangala-bengaluru"
+      "name": "Thai Basil",
+      "outlet_type": "restaurant",
+      "slug": "thai-basil-koramangala"
     }
   ],
   "opening_hours": null,
