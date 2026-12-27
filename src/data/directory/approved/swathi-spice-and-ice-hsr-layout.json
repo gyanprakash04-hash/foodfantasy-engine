@@ -36,11 +36,11 @@
       "slug": "cinnamon-hsr-layout"
     },
     {
-      "distance_km": 0.25,
+      "distance_km": 0.2,
       "locality": "HSR Layout",
-      "name": "Star Biryani",
+      "name": "Manjunatha Refreshments",
       "outlet_type": "restaurant",
-      "slug": "star-biryani-hsr-layout"
+      "slug": "manjunatha-refreshments-hsr-layout"
     }
   ],
   "opening_hours": null,

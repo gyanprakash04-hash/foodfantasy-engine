@@ -29,18 +29,18 @@
       "slug": "kuttanad-restaurant-koramangala"
     },
     {
+      "distance_km": 0.1,
+      "locality": "Koramangala",
+      "name": "Malabar cafe",
+      "outlet_type": "restaurant",
+      "slug": "malabar-cafe-koramangala"
+    },
+    {
       "distance_km": 0.13,
       "locality": "Koramangala",
       "name": "China Bowl restaurant",
       "outlet_type": "restaurant",
       "slug": "china-bowl-restaurant-koramangala"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Koramangala",
-      "name": "Willy Vanilli",
-      "outlet_type": "restaurant",
-      "slug": "willy-vanilli-koramangala"
     }
   ],
   "opening_hours": null,

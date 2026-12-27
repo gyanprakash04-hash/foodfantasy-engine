@@ -32,18 +32,18 @@
       "slug": "karnataka-bhel-house-jayanagar"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Jayanagar",
+      "name": "Goli Vada Pav",
+      "outlet_type": "fast_food",
+      "slug": "goli-vada-pav-jayanagar-bengaluru"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Jayanagar",
       "name": "Isobel",
       "outlet_type": "cafe",
       "slug": "isobel-jayanagar"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Jayanagar",
-      "name": "Bengaluru Cafe",
-      "outlet_type": "fast_food",
-      "slug": "bengaluru-cafe-jayanagar"
     }
   ],
   "opening_hours": "08:00-23:00",

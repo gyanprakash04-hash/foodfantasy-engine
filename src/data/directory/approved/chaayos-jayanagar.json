@@ -33,16 +33,16 @@
     {
       "distance_km": 0.12,
       "locality": "Jayanagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-jayanagar-bengaluru-3"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Jayanagar",
       "name": "Subway",
       "outlet_type": "fast_food",
       "slug": "subway-jayanagar"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Jayanagar",
-      "name": "KAHALE - Filter kaapi bar",
-      "outlet_type": "cafe",
-      "slug": "kahale-filter-kaapi-bar-jayanagar"
     }
   ],
   "opening_hours": null,

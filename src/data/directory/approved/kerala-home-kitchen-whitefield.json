@@ -30,18 +30,18 @@
       "slug": "emperor-whitefield"
     },
     {
+      "distance_km": 0.06,
+      "locality": "Whitefield",
+      "name": "Mothi Dauran",
+      "outlet_type": "fast_food",
+      "slug": "mothi-dauran-whitefield"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Whitefield",
       "name": "Bangalore Mandarin",
       "outlet_type": "restaurant",
       "slug": "bangalore-mandarin-whitefield"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Whitefield",
-      "name": "Mayuri Bar And Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "mayuri-bar-and-restaurant-whitefield"
     }
   ],
   "opening_hours": null,

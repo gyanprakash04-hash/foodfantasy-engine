@@ -31,16 +31,16 @@
     {
       "distance_km": 0.13,
       "locality": "Whitefield",
+      "name": "Five Star Chicken",
+      "outlet_type": "fast_food",
+      "slug": "five-star-chicken-whitefield"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Whitefield",
       "name": "Mayuri Bar And Restaurant",
       "outlet_type": "restaurant",
       "slug": "mayuri-bar-and-restaurant-whitefield"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Whitefield",
-      "name": "Kerala Home Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "kerala-home-kitchen-whitefield"
     }
   ],
   "opening_hours": null,

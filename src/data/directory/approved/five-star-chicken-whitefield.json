@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "chicken"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2623251183",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.970071,
+  "lng": 77.749797,
+  "locality": "Whitefield",
+  "locality_slug": "whitefield",
+  "must_try_dishes": [],
+  "name": "Five Star Chicken",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Whitefield",
+      "name": "Mayuri Bar And Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "mayuri-bar-and-restaurant-whitefield"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Whitefield",
+      "name": "Bangalore Mandarin",
+      "outlet_type": "restaurant",
+      "slug": "bangalore-mandarin-whitefield"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Whitefield",
+      "name": "Mothi Dauran",
+      "outlet_type": "fast_food",
+      "slug": "mothi-dauran-whitefield"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-27T06:16:19Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "five-star-chicken-whitefield",
+  "source_reference": "https://www.openstreetmap.org/node/2623251183",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-08-21",
+  "website": null
+}

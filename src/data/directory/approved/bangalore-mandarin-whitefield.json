@@ -22,25 +22,25 @@
   "name": "Bangalore Mandarin",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Whitefield",
+      "name": "Mothi Dauran",
+      "outlet_type": "fast_food",
+      "slug": "mothi-dauran-whitefield"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Whitefield",
+      "name": "Five Star Chicken",
+      "outlet_type": "fast_food",
+      "slug": "five-star-chicken-whitefield"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Whitefield",
       "name": "Mayuri Bar And Restaurant",
       "outlet_type": "restaurant",
       "slug": "mayuri-bar-and-restaurant-whitefield"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Whitefield",
-      "name": "Kerala Home Kitchen",
-      "outlet_type": "restaurant",
-      "slug": "kerala-home-kitchen-whitefield"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Whitefield",
-      "name": "Bhangarpet Snacks Point",
-      "outlet_type": "fast_food",
-      "slug": "bhangarpet-snacks-point-whitefield"
     }
   ],
   "opening_hours": null,

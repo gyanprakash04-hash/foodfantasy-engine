@@ -20,7 +20,29 @@
   "locality_slug": "sector-17",
   "must_try_dishes": [],
   "name": "Back To Source",
-  "nearby": [],
+  "nearby": [
+    {
+      "distance_km": 0.3,
+      "locality": "Sector 17",
+      "name": "Brother's Amritsari Kulcha Hub",
+      "outlet_type": "fast_food",
+      "slug": "brothers-amritsari-kulcha-hub-sector-17"
+    },
+    {
+      "distance_km": 0.58,
+      "locality": "Sector 17",
+      "name": "Sindhi Sweets",
+      "outlet_type": "restaurant",
+      "slug": "sindhi-sweets-sector-17"
+    },
+    {
+      "distance_km": 0.64,
+      "locality": "Sector 17",
+      "name": "Indian Coffee House",
+      "outlet_type": "restaurant",
+      "slug": "indian-coffee-house-sector-17"
+    }
+  ],
   "opening_hours": "Mo 14:00-23:00; Tu-Su 09:30-23:00",
   "outlet_type": "restaurant",
   "phone": null,

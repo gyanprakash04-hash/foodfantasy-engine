@@ -22,6 +22,13 @@
   "name": "கஸ்தூரி ஜுஸ் லேண்ட்",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "T. Nagar",
+      "name": "Indian Cofee House",
+      "outlet_type": "restaurant",
+      "slug": "indian-cofee-house-t-nagar"
+    },
+    {
       "distance_km": 0.2,
       "locality": "T. Nagar",
       "name": "அன்பழகன் பழக்கடை",
@@ -29,18 +36,11 @@
       "slug": "-t-nagar-chennai"
     },
     {
-      "distance_km": 0.7,
+      "distance_km": 0.49,
       "locality": "T. Nagar",
-      "name": "Cafe Coffee Day",
+      "name": "Candose Ice Cream Palour",
       "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-t-nagar-chennai-2"
-    },
-    {
-      "distance_km": 0.76,
-      "locality": "T. Nagar",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-t-nagar-chennai"
+      "slug": "candose-ice-cream-palour-t-nagar"
     }
   ],
   "opening_hours": "08:00-23:00",

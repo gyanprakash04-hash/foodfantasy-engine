@@ -39,11 +39,11 @@
       "slug": "bangalore-mandarin-whitefield"
     },
     {
-      "distance_km": 0.36,
+      "distance_km": 0.35,
       "locality": "Whitefield",
-      "name": "Mayuri Bar And Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "mayuri-bar-and-restaurant-whitefield"
+      "name": "Five Star Chicken",
+      "outlet_type": "fast_food",
+      "slug": "five-star-chicken-whitefield"
     }
   ],
   "opening_hours": null,

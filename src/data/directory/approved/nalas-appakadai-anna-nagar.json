@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Chennai",
+  "city_slug": "chennai",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2394703603",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 13.088349,
+  "lng": 80.217841,
+  "locality": "Anna Nagar",
+  "locality_slug": "anna-nagar",
+  "must_try_dishes": [],
+  "name": "Nalas Appakadai",
+  "nearby": [
+    {
+      "distance_km": 0.1,
+      "locality": "Anna Nagar",
+      "name": "Savoury Sea Shell",
+      "outlet_type": "restaurant",
+      "slug": "savoury-sea-shell-anna-nagar"
+    },
+    {
+      "distance_km": 0.24,
+      "locality": "Anna Nagar",
+      "name": "Quality Fast Food",
+      "outlet_type": "fast_food",
+      "slug": "quality-fast-food-anna-nagar"
+    },
+    {
+      "distance_km": 0.26,
+      "locality": "Anna Nagar",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-anna-nagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-27T06:16:19Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "nalas-appakadai-anna-nagar",
+  "source_reference": "https://www.openstreetmap.org/node/2394703603",
+  "state": "Tamil Nadu",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2013-07-24",
+  "website": null
+}

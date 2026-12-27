@@ -24,7 +24,29 @@
   "locality_slug": "r-s-puram",
   "must_try_dishes": [],
   "name": "Pizza Paradise",
-  "nearby": [],
+  "nearby": [
+    {
+      "distance_km": 0.34,
+      "locality": "R.S. Puram",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-r-s-puram"
+    },
+    {
+      "distance_km": 0.71,
+      "locality": "R.S. Puram",
+      "name": "Siruvani",
+      "outlet_type": "restaurant",
+      "slug": "siruvani-r-s-puram"
+    },
+    {
+      "distance_km": 0.75,
+      "locality": "R.S. Puram",
+      "name": "Bon Bon Ice Creams",
+      "outlet_type": "restaurant",
+      "slug": "bon-bon-ice-creams-r-s-puram"
+    }
+  ],
   "opening_hours": null,
   "outlet_type": "fast_food",
   "phone": "+91 98431 66700",

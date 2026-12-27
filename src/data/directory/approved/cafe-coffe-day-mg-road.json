@@ -22,6 +22,13 @@
   "name": "Cafe Coffe Day",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-mg-road"
+    },
+    {
       "distance_km": 0.19,
       "locality": "MG Road",
       "name": "KFC",
@@ -34,13 +41,6 @@
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-mg-road-bengaluru"
-    },
-    {
-      "distance_km": 0.54,
-      "locality": "MG Road",
-      "name": "Bangalore Thindies",
-      "outlet_type": "restaurant",
-      "slug": "bangalore-thindies-mg-road"
     }
   ],
   "opening_hours": null,

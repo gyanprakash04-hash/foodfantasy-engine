@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Chennai",
+  "city_slug": "chennai",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11610491969",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 13.040996,
+  "lng": 80.236396,
+  "locality": "T. Nagar",
+  "locality_slug": "t-nagar",
+  "must_try_dishes": [],
+  "name": "McDonald's",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "T. Nagar",
+      "name": "Geetha Cafe",
+      "outlet_type": "fast_food",
+      "slug": "geetha-cafe-t-nagar"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "T. Nagar",
+      "name": "Chintamani Softy and Juice Parlour",
+      "outlet_type": "fast_food",
+      "slug": "chintamani-softy-and-juice-parlour-t-nagar"
+    },
+    {
+      "distance_km": 0.21,
+      "locality": "T. Nagar",
+      "name": "That Mallu Joint",
+      "outlet_type": "restaurant",
+      "slug": "that-mallu-joint-t-nagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-27T06:16:19Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "mcdonalds-t-nagar",
+  "source_reference": "https://www.openstreetmap.org/node/11610491969",
+  "state": "Tamil Nadu",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-04-19",
+  "website": null
+}

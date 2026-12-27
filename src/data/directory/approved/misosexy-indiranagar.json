@@ -32,18 +32,18 @@
       "slug": "krispy-kreme-indiranagar"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Phobidden Fruit",
+      "outlet_type": "restaurant",
+      "slug": "phobidden-fruit-indiranagar"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Indiranagar",
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-indiranagar"
-    },
-    {
-      "distance_km": 0.04,
-      "locality": "Indiranagar",
-      "name": "Wakame",
-      "outlet_type": "restaurant",
-      "slug": "wakame-indiranagar"
     }
   ],
   "opening_hours": null,

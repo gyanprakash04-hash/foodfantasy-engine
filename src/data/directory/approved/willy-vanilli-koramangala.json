@@ -36,11 +36,11 @@
       "slug": "chung-wah-koramangala"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.06,
       "locality": "Koramangala",
-      "name": "Kuttanad Restaurant",
+      "name": "Malabar cafe",
       "outlet_type": "restaurant",
-      "slug": "kuttanad-restaurant-koramangala"
+      "slug": "malabar-cafe-koramangala"
     }
   ],
   "opening_hours": null,

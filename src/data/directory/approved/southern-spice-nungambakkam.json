@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Chennai",
+  "city_slug": "chennai",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12672392769",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 13.05821,
+  "lng": 80.247048,
+  "locality": "Nungambakkam",
+  "locality_slug": "nungambakkam",
+  "must_try_dishes": [],
+  "name": "Southern Spice",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Nungambakkam",
+      "name": "Golden Dragon",
+      "outlet_type": "restaurant",
+      "slug": "golden-dragon-nungambakkam"
+    },
+    {
+      "distance_km": 0.28,
+      "locality": "Nungambakkam",
+      "name": "Black Box",
+      "outlet_type": "fast_food",
+      "slug": "black-box-nungambakkam"
+    },
+    {
+      "distance_km": 0.4,
+      "locality": "Nungambakkam",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-nungambakkam"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-27T06:16:19Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "southern-spice-nungambakkam",
+  "source_reference": "https://www.openstreetmap.org/node/12672392769",
+  "state": "Tamil Nadu",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-03-17",
+  "website": null
+}

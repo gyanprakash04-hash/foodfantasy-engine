@@ -35,18 +35,18 @@
       "slug": "kfc-whitefield"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.14,
       "locality": "Whitefield",
-      "name": "Paradise",
-      "outlet_type": "restaurant",
-      "slug": "paradise-whitefield"
+      "name": "Bliss Chocolate Lounge",
+      "outlet_type": "cafe",
+      "slug": "bliss-chocolate-lounge-whitefield"
     },
     {
-      "distance_km": 0.17,
+      "distance_km": 0.14,
       "locality": "Whitefield",
-      "name": "Barbeque Nation",
-      "outlet_type": "restaurant",
-      "slug": "barbeque-nation-whitefield"
+      "name": "Dunkin'",
+      "outlet_type": "fast_food",
+      "slug": "dunkin-whitefield"
     }
   ],
   "opening_hours": null,

@@ -29,18 +29,18 @@
       "slug": "-t-nagar"
     },
     {
-      "distance_km": 0.61,
+      "distance_km": 0.23,
       "locality": "T. Nagar",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-t-nagar-chennai-2"
+      "name": "Indian Cofee House",
+      "outlet_type": "restaurant",
+      "slug": "indian-cofee-house-t-nagar"
     },
     {
-      "distance_km": 0.67,
+      "distance_km": 0.34,
       "locality": "T. Nagar",
-      "name": "Cafe Coffee Day",
+      "name": "Candose Ice Cream Palour",
       "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-t-nagar-chennai"
+      "slug": "candose-ice-cream-palour-t-nagar"
     }
   ],
   "opening_hours": null,

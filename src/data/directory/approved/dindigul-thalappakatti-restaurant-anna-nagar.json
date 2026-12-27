@@ -32,11 +32,18 @@
       "slug": "kimling-anna-nagar"
     },
     {
-      "distance_km": 1.33,
+      "distance_km": 0.44,
       "locality": "Anna Nagar",
-      "name": "Domino's",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-anna-nagar"
+    },
+    {
+      "distance_km": 0.61,
+      "locality": "Anna Nagar",
+      "name": "Gangotree",
       "outlet_type": "fast_food",
-      "slug": "dominos-anna-nagar"
+      "slug": "gangotree-anna-nagar"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

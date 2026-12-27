@@ -38,11 +38,11 @@
       "slug": "bhramins-thate-idly-shop-malleshwaram"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.1,
       "locality": "Malleshwaram",
-      "name": "Harmakki Coffee Company",
-      "outlet_type": "cafe",
-      "slug": "harmakki-coffee-company-malleshwaram"
+      "name": "Sai Chats",
+      "outlet_type": "fast_food",
+      "slug": "sai-chats-malleshwaram"
     }
   ],
   "opening_hours": "11:00-23:00",

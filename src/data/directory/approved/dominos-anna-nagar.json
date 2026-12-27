@@ -24,18 +24,25 @@
   "name": "Domino's",
   "nearby": [
     {
-      "distance_km": 0.91,
+      "distance_km": 0.01,
       "locality": "Anna Nagar",
-      "name": "KimLing",
-      "outlet_type": "restaurant",
-      "slug": "kimling-anna-nagar"
+      "name": "Papa John's",
+      "outlet_type": "fast_food",
+      "slug": "papa-johns-anna-nagar"
     },
     {
-      "distance_km": 1.33,
+      "distance_km": 0.02,
       "locality": "Anna Nagar",
-      "name": "Dindigul Thalappakatti Restaurant",
+      "name": "Cream & Fudge",
       "outlet_type": "restaurant",
-      "slug": "dindigul-thalappakatti-restaurant-anna-nagar"
+      "slug": "cream-and-fudge-anna-nagar"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Anna Nagar",
+      "name": "Quality Fast Food",
+      "outlet_type": "fast_food",
+      "slug": "quality-fast-food-anna-nagar"
     }
   ],
   "opening_hours": null,

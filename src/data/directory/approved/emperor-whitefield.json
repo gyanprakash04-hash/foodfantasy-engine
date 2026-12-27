@@ -24,23 +24,23 @@
     {
       "distance_km": 0.06,
       "locality": "Whitefield",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-whitefield"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Whitefield",
       "name": "Kerala Home Kitchen",
       "outlet_type": "restaurant",
       "slug": "kerala-home-kitchen-whitefield"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.09,
       "locality": "Whitefield",
-      "name": "Mayuri Bar And Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "mayuri-bar-and-restaurant-whitefield"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Whitefield",
-      "name": "Bangalore Mandarin",
-      "outlet_type": "restaurant",
-      "slug": "bangalore-mandarin-whitefield"
+      "name": "Mothi Dauran",
+      "outlet_type": "fast_food",
+      "slug": "mothi-dauran-whitefield"
     }
   ],
   "opening_hours": null,

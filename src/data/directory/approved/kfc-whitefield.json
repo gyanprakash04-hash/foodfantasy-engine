@@ -25,25 +25,25 @@
   "name": "KFC",
   "nearby": [
     {
-      "distance_km": 0.05,
+      "distance_km": 0.02,
       "locality": "Whitefield",
-      "name": "Beijing Bites",
+      "name": "Dunkin'",
       "outlet_type": "fast_food",
-      "slug": "beijing-bites-whitefield"
+      "slug": "dunkin-whitefield"
     },
     {
-      "distance_km": 0.06,
+      "distance_km": 0.03,
       "locality": "Whitefield",
-      "name": "Gloria Jean's",
+      "name": "Bliss Chocolate Lounge",
       "outlet_type": "cafe",
-      "slug": "gloria-jeans-whitefield"
+      "slug": "bliss-chocolate-lounge-whitefield"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.03,
       "locality": "Whitefield",
-      "name": "McDonald's",
+      "name": "Taj Express",
       "outlet_type": "fast_food",
-      "slug": "mcdonalds-whitefield"
+      "slug": "taj-express-whitefield"
     }
   ],
   "opening_hours": null,

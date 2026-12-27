@@ -22,6 +22,13 @@
   "name": "That Mallu Joint",
   "nearby": [
     {
+      "distance_km": 0.21,
+      "locality": "T. Nagar",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-t-nagar"
+    },
+    {
       "distance_km": 0.24,
       "locality": "T. Nagar",
       "name": "Geetha Cafe",
@@ -34,13 +41,6 @@
       "name": "Chintamani Softy and Juice Parlour",
       "outlet_type": "fast_food",
       "slug": "chintamani-softy-and-juice-parlour-t-nagar"
-    },
-    {
-      "distance_km": 0.46,
-      "locality": "T. Nagar",
-      "name": "Murugan Idli Shop",
-      "outlet_type": "restaurant",
-      "slug": "murugan-idli-shop-t-nagar"
     }
   ],
   "opening_hours": null,

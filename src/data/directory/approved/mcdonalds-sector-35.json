@@ -24,11 +24,25 @@
   "name": "McDonald's",
   "nearby": [
     {
-      "distance_km": 0.27,
+      "distance_km": 0.09,
       "locality": "Sector 35",
-      "name": "Domino's",
+      "name": "Ovenfresh",
+      "outlet_type": "restaurant",
+      "slug": "ovenfresh-sector-35"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Sector 35",
+      "name": "Burger King",
       "outlet_type": "fast_food",
-      "slug": "dominos-sector-35"
+      "slug": "burger-king-sector-35"
+    },
+    {
+      "distance_km": 0.18,
+      "locality": "Sector 35",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-sector-35"
     }
   ],
   "opening_hours": null,

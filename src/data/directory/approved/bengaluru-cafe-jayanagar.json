@@ -29,6 +29,13 @@
     {
       "distance_km": 0.03,
       "locality": "Jayanagar",
+      "name": "Goli Vada Pav",
+      "outlet_type": "fast_food",
+      "slug": "goli-vada-pav-jayanagar-bengaluru"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Jayanagar",
       "name": "Karnataka Bhel House",
       "outlet_type": "fast_food",
       "slug": "karnataka-bhel-house-jayanagar"
@@ -39,13 +46,6 @@
       "name": "Isobel",
       "outlet_type": "cafe",
       "slug": "isobel-jayanagar"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Jayanagar",
-      "name": "block two coffee",
-      "outlet_type": "cafe",
-      "slug": "block-two-coffee-jayanagar"
     }
   ],
   "opening_hours": null,

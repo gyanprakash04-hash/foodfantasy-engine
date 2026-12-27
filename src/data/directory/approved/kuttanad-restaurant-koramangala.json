@@ -24,6 +24,13 @@
   "name": "Kuttanad Restaurant",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Koramangala",
+      "name": "Malabar cafe",
+      "outlet_type": "restaurant",
+      "slug": "malabar-cafe-koramangala"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Koramangala",
       "name": "China Bowl restaurant",
@@ -36,13 +43,6 @@
       "name": "Fiero Pizza",
       "outlet_type": "restaurant",
       "slug": "fiero-pizza-koramangala"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Koramangala",
-      "name": "Willy Vanilli",
-      "outlet_type": "restaurant",
-      "slug": "willy-vanilli-koramangala"
     }
   ],
   "opening_hours": null,

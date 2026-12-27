@@ -24,6 +24,20 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Sector 35",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-sector-35"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "Sector 35",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-sector-35"
+    },
+    {
       "distance_km": 0.27,
       "locality": "Sector 35",
       "name": "McDonald's",

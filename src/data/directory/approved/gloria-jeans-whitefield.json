@@ -32,18 +32,18 @@
       "slug": "beijing-bites-whitefield"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Whitefield",
+      "name": "Bliss Chocolate Lounge",
+      "outlet_type": "cafe",
+      "slug": "bliss-chocolate-lounge-whitefield"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Whitefield",
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-whitefield"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Whitefield",
-      "name": "Mitti Cafe",
-      "outlet_type": "cafe",
-      "slug": "mitti-cafe-whitefield"
     }
   ],
   "opening_hours": null,

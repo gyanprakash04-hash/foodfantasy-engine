@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-5772000763",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.968485,
+  "lng": 77.749528,
+  "locality": "Whitefield",
+  "locality_slug": "whitefield",
+  "must_try_dishes": [],
+  "name": "Domino's",
+  "nearby": [
+    {
+      "distance_km": 0.06,
+      "locality": "Whitefield",
+      "name": "Emperor",
+      "outlet_type": "restaurant",
+      "slug": "emperor-whitefield"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Whitefield",
+      "name": "Kerala Home Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "kerala-home-kitchen-whitefield"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Whitefield",
+      "name": "Glen's Bakehouse",
+      "outlet_type": "restaurant",
+      "slug": "glens-bakehouse-whitefield"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-27T06:16:19Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "dominos-whitefield",
+  "source_reference": "https://www.openstreetmap.org/node/5772000763",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-05-24",
+  "website": null
+}

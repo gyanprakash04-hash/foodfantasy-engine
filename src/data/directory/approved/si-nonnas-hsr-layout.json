@@ -32,18 +32,18 @@
       "slug": "lassi-n-snacks-hsr-layout"
     },
     {
+      "distance_km": 0.22,
+      "locality": "HSR Layout",
+      "name": "Manjunatha Refreshments",
+      "outlet_type": "restaurant",
+      "slug": "manjunatha-refreshments-hsr-layout"
+    },
+    {
       "distance_km": 0.3,
       "locality": "HSR Layout",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-hsr-layout-bengaluru"
-    },
-    {
-      "distance_km": 0.33,
-      "locality": "HSR Layout",
-      "name": "Easy Bites by Empire",
-      "outlet_type": "fast_food",
-      "slug": "empire-hsr-layout"
     }
   ],
   "opening_hours": null,

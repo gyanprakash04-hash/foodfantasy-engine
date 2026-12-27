@@ -29,18 +29,18 @@
       "slug": "chai-point-jayanagar"
     },
     {
+      "distance_km": 0.1,
+      "locality": "Jayanagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-jayanagar-bengaluru-3"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Jayanagar",
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-jayanagar"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Jayanagar",
-      "name": "Chaayos",
-      "outlet_type": "cafe",
-      "slug": "chaayos-jayanagar"
     }
   ],
   "opening_hours": null,

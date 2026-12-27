@@ -26,6 +26,13 @@
   "name": "Geetha Cafe",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "T. Nagar",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-t-nagar"
+    },
+    {
       "distance_km": 0.05,
       "locality": "T. Nagar",
       "name": "Chintamani Softy and Juice Parlour",
@@ -38,13 +45,6 @@
       "name": "That Mallu Joint",
       "outlet_type": "restaurant",
       "slug": "that-mallu-joint-t-nagar"
-    },
-    {
-      "distance_km": 0.38,
-      "locality": "T. Nagar",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-t-nagar-chennai"
     }
   ],
   "opening_hours": null,

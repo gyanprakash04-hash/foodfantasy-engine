@@ -41,11 +41,11 @@
       "slug": "mcdonalds-whitefield"
     },
     {
-      "distance_km": 0.03,
+      "distance_km": 0.02,
       "locality": "Whitefield",
-      "name": "Mitti Cafe",
-      "outlet_type": "cafe",
-      "slug": "mitti-cafe-whitefield"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-whitefield"
     }
   ],
   "opening_hours": null,

@@ -23,25 +23,25 @@
   "name": "Black Box",
   "nearby": [
     {
-      "distance_km": 0.65,
+      "distance_km": 0.28,
       "locality": "Nungambakkam",
-      "name": "Kappa Chakka Kandhari",
+      "name": "Southern Spice",
       "outlet_type": "restaurant",
-      "slug": "kappa-chakka-kandhari-nungambakkam"
+      "slug": "southern-spice-nungambakkam"
     },
     {
-      "distance_km": 0.7,
+      "distance_km": 0.3,
       "locality": "Nungambakkam",
-      "name": "Blah Bistro",
+      "name": "Golden Dragon",
       "outlet_type": "restaurant",
-      "slug": "blah-bistro-nungambakkam"
+      "slug": "golden-dragon-nungambakkam"
     },
     {
-      "distance_km": 0.7,
+      "distance_km": 0.49,
       "locality": "Nungambakkam",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-nungambakkam"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-nungambakkam"
     }
   ],
   "opening_hours": null,

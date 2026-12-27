@@ -22,18 +22,25 @@
   "name": "KimLing",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Anna Nagar",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-anna-nagar"
+    },
+    {
+      "distance_km": 0.37,
+      "locality": "Anna Nagar",
+      "name": "Gangotree",
+      "outlet_type": "fast_food",
+      "slug": "gangotree-anna-nagar"
+    },
+    {
       "distance_km": 0.42,
       "locality": "Anna Nagar",
       "name": "Dindigul Thalappakatti Restaurant",
       "outlet_type": "restaurant",
       "slug": "dindigul-thalappakatti-restaurant-anna-nagar"
-    },
-    {
-      "distance_km": 0.91,
-      "locality": "Anna Nagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-anna-nagar"
     }
   ],
   "opening_hours": null,

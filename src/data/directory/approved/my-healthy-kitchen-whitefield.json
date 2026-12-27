@@ -42,11 +42,11 @@
       "slug": "chung-wah-whitefield"
     },
     {
-      "distance_km": 0.8,
+      "distance_km": 0.14,
       "locality": "Whitefield",
-      "name": "Street Chai",
-      "outlet_type": "cafe",
-      "slug": "street-chai-whitefield"
+      "name": "Khan Saheb",
+      "outlet_type": "restaurant",
+      "slug": "khan-saheb-whitefield"
     }
   ],
   "opening_hours": "Mo-Su 08:30-24:00",

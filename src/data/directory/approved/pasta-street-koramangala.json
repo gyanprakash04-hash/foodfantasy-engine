@@ -29,18 +29,18 @@
       "slug": "onesta-koramangala"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Koramangala",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-koramangala-bengaluru"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Koramangala",
       "name": "Brik Oven",
       "outlet_type": "restaurant",
       "slug": "brik-oven-koramangala"
-    },
-    {
-      "distance_km": 0.26,
-      "locality": "Koramangala",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-koramangala-bengaluru"
     }
   ],
   "opening_hours": null,

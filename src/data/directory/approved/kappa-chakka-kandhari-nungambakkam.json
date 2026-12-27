@@ -24,25 +24,25 @@
   "name": "Kappa Chakka Kandhari",
   "nearby": [
     {
+      "distance_km": 0.32,
+      "locality": "Nungambakkam",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-nungambakkam"
+    },
+    {
+      "distance_km": 0.51,
+      "locality": "Nungambakkam",
+      "name": "Hotel Raaj Bhavan",
+      "outlet_type": "restaurant",
+      "slug": "hotel-raaj-bhavan-nungambakkam"
+    },
+    {
       "distance_km": 0.53,
       "locality": "Nungambakkam",
       "name": "Blah Bistro",
       "outlet_type": "restaurant",
       "slug": "blah-bistro-nungambakkam"
-    },
-    {
-      "distance_km": 0.53,
-      "locality": "Nungambakkam",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-nungambakkam"
-    },
-    {
-      "distance_km": 0.65,
-      "locality": "Nungambakkam",
-      "name": "Black Box",
-      "outlet_type": "fast_food",
-      "slug": "black-box-nungambakkam"
     }
   ],
   "opening_hours": null,
