@@ -37,11 +37,11 @@
       "slug": "california-pizza-kitchen-koramangala"
     },
     {
-      "distance_km": 0.04,
+      "distance_km": 0.02,
       "locality": "Koramangala",
-      "name": "Chai Point",
+      "name": "Costa",
       "outlet_type": "cafe",
-      "slug": "chai-point-koramangala"
+      "slug": "costa-koramangala"
     }
   ],
   "opening_hours": null,

@@ -25,6 +25,13 @@
   "name": "Juice Cafe",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Indiranagar",
+      "name": "Ambur Biriyani",
+      "outlet_type": "restaurant",
+      "slug": "ambur-biriyani-indiranagar"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Indiranagar",
       "name": "Muru Muru",
@@ -37,13 +44,6 @@
       "name": "Al Zaid",
       "outlet_type": "restaurant",
       "slug": "al-zaid-indiranagar"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Indiranagar",
-      "name": "Chaithanya Express",
-      "outlet_type": "restaurant",
-      "slug": "chaithanya-express-indiranagar"
     }
   ],
   "opening_hours": null,

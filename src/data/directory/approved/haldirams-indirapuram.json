@@ -25,25 +25,25 @@
   "name": "Haldiram's",
   "nearby": [
     {
-      "distance_km": 1.31,
+      "distance_km": 0.82,
       "locality": "Indirapuram",
-      "name": "Rom's Pizza",
+      "name": "Hira Sweets",
       "outlet_type": "restaurant",
-      "slug": "roms-pizza-indirapuram"
+      "slug": "hira-sweets-indirapuram"
     },
     {
-      "distance_km": 1.74,
+      "distance_km": 0.86,
       "locality": "Indirapuram",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-indirapuram"
-    },
-    {
-      "distance_km": 1.75,
-      "locality": "Indirapuram",
-      "name": "Domino's",
+      "name": "McDonald's",
       "outlet_type": "fast_food",
-      "slug": "dominos-indirapuram"
+      "slug": "mcdonalds-indirapuram"
+    },
+    {
+      "distance_km": 1.0,
+      "locality": "Indirapuram",
+      "name": "Punjab Grill",
+      "outlet_type": "restaurant",
+      "slug": "punjab-grill-indirapuram"
     }
   ],
   "opening_hours": null,

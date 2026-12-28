@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Gurugram",
+  "city_slug": "gurugram",
+  "cons": [],
+  "cuisines": [
+    "chicken"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2686104583",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.469353,
+  "lng": 77.063364,
+  "locality": "Sector 29",
+  "locality_slug": "sector-29",
+  "must_try_dishes": [],
+  "name": "KFC",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Sector 29",
+      "name": "Black Mambaa",
+      "outlet_type": "restaurant",
+      "slug": "black-mambaa-sector-29"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Sector 29",
+      "name": "Gung the palace",
+      "outlet_type": "restaurant",
+      "slug": "gung-the-palace-sector-29"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Sector 29",
+      "name": "ADDA",
+      "outlet_type": "restaurant",
+      "slug": "adda-sector-29"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-28T07:10:45Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "kfc-sector-29",
+  "source_reference": "https://www.openstreetmap.org/node/2686104583",
+  "state": "Haryana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-05-27",
+  "website": null
+}

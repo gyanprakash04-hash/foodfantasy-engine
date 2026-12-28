@@ -25,25 +25,25 @@
   "name": "Copper Chimney",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Cyber Hub",
+      "name": "Nando's",
+      "outlet_type": "restaurant",
+      "slug": "nandos-cyber-hub"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Cyber Hub",
+      "name": "Vietnom",
+      "outlet_type": "restaurant",
+      "slug": "vietnom-cyber-hub"
+    },
+    {
       "distance_km": 0.02,
       "locality": "Cyber Hub",
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-cyber-hub-gurugram"
-    },
-    {
-      "distance_km": 0.03,
-      "locality": "Cyber Hub",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-cyber-hub"
-    },
-    {
-      "distance_km": 0.03,
-      "locality": "Cyber Hub",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-cyber-hub-gurugram"
     }
   ],
   "opening_hours": "Mo-Fr 12:00-16:00; Mo-Fi 18:30-23:00; Sa-Su 12:00-23:00",

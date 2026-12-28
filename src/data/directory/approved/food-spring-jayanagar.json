@@ -41,9 +41,9 @@
     {
       "distance_km": 0.27,
       "locality": "Jayanagar",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-jayanagar"
+      "name": "Desi Masala",
+      "outlet_type": "fast_food",
+      "slug": "desi-masala-jayanagar"
     }
   ],
   "opening_hours": null,

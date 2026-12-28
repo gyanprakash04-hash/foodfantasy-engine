@@ -29,18 +29,18 @@
       "slug": "bon-bon-ice-creams-r-s-puram"
     },
     {
+      "distance_km": 0.34,
+      "locality": "R.S. Puram",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-r-s-puram"
+    },
+    {
       "distance_km": 0.47,
       "locality": "R.S. Puram",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-r-s-puram"
-    },
-    {
-      "distance_km": 0.71,
-      "locality": "R.S. Puram",
-      "name": "Pizza Paradise",
-      "outlet_type": "fast_food",
-      "slug": "pizza-paradise-r-s-puram"
     }
   ],
   "opening_hours": null,

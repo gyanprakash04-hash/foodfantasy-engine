@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "outdoor_seating": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Gurugram",
+  "city_slug": "gurugram",
+  "cons": [],
+  "cuisines": [
+    "tea"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13283972699",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.460384,
+  "lng": 77.079876,
+  "locality": "DLF Phase 4",
+  "locality_slug": "dlf-phase-4",
+  "must_try_dishes": [],
+  "name": "Pehle Chai",
+  "nearby": [
+    {
+      "distance_km": 0.05,
+      "locality": "DLF Phase 4",
+      "name": "La Pino’z Pizza",
+      "outlet_type": "fast_food",
+      "slug": "la-pinoz-pizza-dlf-phase-4"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "DLF Phase 4",
+      "name": "Good Flippin’ Burgers",
+      "outlet_type": "fast_food",
+      "slug": "good-flippin-burgers-dlf-phase-4"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "DLF Phase 4",
+      "name": "Bucks",
+      "outlet_type": "restaurant",
+      "slug": "bucks-dlf-phase-4"
+    }
+  ],
+  "opening_hours": "06:00-02:00",
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-28T07:10:45Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "pehle-chai-dlf-phase-4",
+  "source_reference": "https://www.openstreetmap.org/node/13283972699",
+  "state": "Haryana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-09-04",
+  "website": null
+}

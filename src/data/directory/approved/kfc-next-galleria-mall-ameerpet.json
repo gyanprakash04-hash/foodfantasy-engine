@@ -26,6 +26,13 @@
     {
       "distance_km": 0.02,
       "locality": "Ameerpet",
+      "name": "California Burrito - Next Galleria Mall",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-next-galleria-mall-ameerpet"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Ameerpet",
       "name": "Taco Bell",
       "outlet_type": "fast_food",
       "slug": "taco-bell-ameerpet"
@@ -36,13 +43,6 @@
       "name": "Chop Stick",
       "outlet_type": "fast_food",
       "slug": "chop-stick-ameerpet"
-    },
-    {
-      "distance_km": 1.08,
-      "locality": "Banjara Hills",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-banjara-hills"
     }
   ],
   "opening_hours": null,

@@ -26,6 +26,13 @@
     {
       "distance_km": 0.52,
       "locality": "Ameerpet",
+      "name": "Bowl O China",
+      "outlet_type": "restaurant",
+      "slug": "bowl-o-china-ameerpet"
+    },
+    {
+      "distance_km": 0.52,
+      "locality": "Ameerpet",
       "name": "Good Luck Cafe",
       "outlet_type": "cafe",
       "slug": "good-luck-cafe-ameerpet"
@@ -36,13 +43,6 @@
       "name": "Haveli",
       "outlet_type": "restaurant",
       "slug": "haveli-ameerpet"
-    },
-    {
-      "distance_km": 0.67,
-      "locality": "Ameerpet",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-ameerpet"
     }
   ],
   "opening_hours": null,

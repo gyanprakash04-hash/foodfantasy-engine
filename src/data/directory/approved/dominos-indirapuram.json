@@ -31,18 +31,18 @@
       "slug": "pizza-hut-indirapuram"
     },
     {
-      "distance_km": 1.17,
+      "distance_km": 0.08,
       "locality": "Indirapuram",
-      "name": "Rom's Pizza",
-      "outlet_type": "restaurant",
-      "slug": "roms-pizza-indirapuram"
+      "name": "Kamine kebabs",
+      "outlet_type": "fast_food",
+      "slug": "kamine-kebabs-indirapuram"
     },
     {
-      "distance_km": 1.75,
+      "distance_km": 0.94,
       "locality": "Indirapuram",
-      "name": "Haldiram's",
-      "outlet_type": "fast_food",
-      "slug": "haldirams-indirapuram"
+      "name": "Hira Sweets",
+      "outlet_type": "restaurant",
+      "slug": "hira-sweets-indirapuram"
     }
   ],
   "opening_hours": null,

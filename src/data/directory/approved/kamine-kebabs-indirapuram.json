@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Ghaziabad",
+  "city_slug": "ghaziabad",
+  "cons": [],
+  "cuisines": [
+    "kebabs"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11694640178",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.638365,
+  "lng": 77.360768,
+  "locality": "Indirapuram",
+  "locality_slug": "indirapuram",
+  "must_try_dishes": [],
+  "name": "Kamine kebabs",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "Indirapuram",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-indirapuram"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Indirapuram",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-indirapuram"
+    },
+    {
+      "distance_km": 0.89,
+      "locality": "Indirapuram",
+      "name": "Hira Sweets",
+      "outlet_type": "restaurant",
+      "slug": "hira-sweets-indirapuram"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-28T07:10:45Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "kamine-kebabs-indirapuram",
+  "source_reference": "https://www.openstreetmap.org/node/11694640178",
+  "state": "Uttar Pradesh",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-03-05",
+  "website": null
+}

@@ -38,9 +38,9 @@
     {
       "distance_km": 0.06,
       "locality": "MG Road",
-      "name": "The Pizza Bakery",
-      "outlet_type": "restaurant",
-      "slug": "the-pizza-bakery-mg-road"
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-mg-road"
     }
   ],
   "opening_hours": null,

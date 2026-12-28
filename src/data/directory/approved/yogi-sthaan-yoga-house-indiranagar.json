@@ -24,6 +24,13 @@
     {
       "distance_km": 0.13,
       "locality": "Indiranagar",
+      "name": "Ambur Biriyani",
+      "outlet_type": "restaurant",
+      "slug": "ambur-biriyani-indiranagar"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Indiranagar",
       "name": "Cafe Bengaluru",
       "outlet_type": "restaurant",
       "slug": "cafe-bengaluru-indiranagar"
@@ -34,13 +41,6 @@
       "name": "Candice's Gourmet Sandwiches",
       "outlet_type": "restaurant",
       "slug": "candices-gourmet-sandwiches-indiranagar"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Indiranagar",
-      "name": "Chai Gali",
-      "outlet_type": "cafe",
-      "slug": "chai-gali-indiranagar"
     }
   ],
   "opening_hours": "08:00-21:00",

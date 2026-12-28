@@ -33,18 +33,18 @@
       "slug": "juice-cafe-indiranagar"
     },
     {
+      "distance_km": 0.08,
+      "locality": "Indiranagar",
+      "name": "Ambur Biriyani",
+      "outlet_type": "restaurant",
+      "slug": "ambur-biriyani-indiranagar"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Indiranagar",
       "name": "Yogi-sthaan (Yoga House)",
       "outlet_type": "cafe",
       "slug": "yogi-sthaan-yoga-house-indiranagar"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Indiranagar",
-      "name": "Candice's Gourmet Sandwiches",
-      "outlet_type": "restaurant",
-      "slug": "candices-gourmet-sandwiches-indiranagar"
     }
   ],
   "opening_hours": null,

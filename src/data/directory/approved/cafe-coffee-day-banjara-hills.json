@@ -38,11 +38,11 @@
       "slug": "starbucks-banjara-hills"
     },
     {
-      "distance_km": 1.41,
+      "distance_km": 1.4,
       "locality": "Ameerpet",
-      "name": "KFC - Next Galleria Mall",
-      "outlet_type": "fast_food",
-      "slug": "kfc-next-galleria-mall-ameerpet"
+      "name": "California Burrito - Next Galleria Mall",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-next-galleria-mall-ameerpet"
     }
   ],
   "opening_hours": null,

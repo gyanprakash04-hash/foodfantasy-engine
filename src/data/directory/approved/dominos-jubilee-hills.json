@@ -31,18 +31,18 @@
       "slug": "starbucks-jubilee-hills"
     },
     {
+      "distance_km": 2.27,
+      "locality": "Ameerpet",
+      "name": "Cake Exotica",
+      "outlet_type": "cafe",
+      "slug": "cake-exotica-ameerpet"
+    },
+    {
       "distance_km": 2.3,
       "locality": "Ameerpet",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-ameerpet-hyderabad"
-    },
-    {
-      "distance_km": 2.36,
-      "locality": "Ameerpet",
-      "name": "Universal Kababs & Biryani",
-      "outlet_type": "restaurant",
-      "slug": "universal-kababs-and-biryani-ameerpet"
     }
   ],
   "opening_hours": null,

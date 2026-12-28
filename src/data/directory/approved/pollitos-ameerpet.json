@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "chicken"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2521055369",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.441966,
+  "lng": 78.445956,
+  "locality": "Ameerpet",
+  "locality_slug": "ameerpet",
+  "must_try_dishes": [],
+  "name": "Pollito's",
+  "nearby": [
+    {
+      "distance_km": 0.1,
+      "locality": "Ameerpet",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-ameerpet"
+    },
+    {
+      "distance_km": 0.25,
+      "locality": "Ameerpet",
+      "name": "Good Luck Cafe",
+      "outlet_type": "cafe",
+      "slug": "good-luck-cafe-ameerpet"
+    },
+    {
+      "distance_km": 0.33,
+      "locality": "Ameerpet",
+      "name": "Bowl O China",
+      "outlet_type": "restaurant",
+      "slug": "bowl-o-china-ameerpet"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-28T07:10:45Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "pollitos-ameerpet",
+  "source_reference": "https://www.openstreetmap.org/node/2521055369",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2014-01-06",
+  "website": null
+}

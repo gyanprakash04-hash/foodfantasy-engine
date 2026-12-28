@@ -31,18 +31,18 @@
       "slug": "chaayos-dlf-phase-4"
     },
     {
-      "distance_km": 0.04,
+      "distance_km": 0.03,
       "locality": "DLF Phase 4",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-dlf-phase-4"
+      "name": "Wow! Momo",
+      "outlet_type": "fast_food",
+      "slug": "wow-momo-dlf-phase-4"
     },
     {
-      "distance_km": 0.05,
+      "distance_km": 0.04,
       "locality": "DLF Phase 4",
-      "name": "Starbucks",
+      "name": "Costa",
       "outlet_type": "cafe",
-      "slug": "starbucks-dlf-phase-4"
+      "slug": "costa-dlf-phase-4"
     }
   ],
   "opening_hours": "24/7",

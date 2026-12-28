@@ -26,25 +26,25 @@
   "name": "Rom's Pizza",
   "nearby": [
     {
-      "distance_km": 1.17,
+      "distance_km": 0.08,
       "locality": "Indirapuram",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-indirapuram"
+      "name": "Caffyn",
+      "outlet_type": "cafe",
+      "slug": "caffyn-indirapuram"
     },
     {
-      "distance_km": 1.17,
+      "distance_km": 0.46,
       "locality": "Indirapuram",
-      "name": "Pizza Hut",
+      "name": "Captain's vintage restro and cafe",
       "outlet_type": "restaurant",
-      "slug": "pizza-hut-indirapuram"
+      "slug": "captains-vintage-restro-and-cafe-indirapuram"
     },
     {
-      "distance_km": 1.31,
+      "distance_km": 0.79,
       "locality": "Indirapuram",
-      "name": "Haldiram's",
-      "outlet_type": "fast_food",
-      "slug": "haldirams-indirapuram"
+      "name": "Hira Sweets",
+      "outlet_type": "restaurant",
+      "slug": "hira-sweets-indirapuram"
     }
   ],
   "opening_hours": null,

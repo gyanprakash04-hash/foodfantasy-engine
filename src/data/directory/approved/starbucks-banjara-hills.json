@@ -38,11 +38,11 @@
       "slug": "cafe-coffee-day-banjara-hills-hyderabad"
     },
     {
-      "distance_km": 1.08,
+      "distance_km": 1.06,
       "locality": "Ameerpet",
-      "name": "KFC - Next Galleria Mall",
-      "outlet_type": "fast_food",
-      "slug": "kfc-next-galleria-mall-ameerpet"
+      "name": "California Burrito - Next Galleria Mall",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-next-galleria-mall-ameerpet"
     }
   ],
   "opening_hours": null,

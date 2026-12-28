@@ -22,25 +22,25 @@
   "name": "Pizza Hut",
   "nearby": [
     {
-      "distance_km": 0.14,
+      "distance_km": 0.06,
       "locality": "Sector 29",
-      "name": "Black Mambaa",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-sector-29"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Sector 29",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-sector-29"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Sector 29",
+      "name": "ADDA",
       "outlet_type": "restaurant",
-      "slug": "black-mambaa-sector-29"
-    },
-    {
-      "distance_km": 1.89,
-      "locality": "DLF Phase 4",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-dlf-phase-4"
-    },
-    {
-      "distance_km": 1.89,
-      "locality": "DLF Phase 4",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-dlf-phase-4"
+      "slug": "adda-sector-29"
     }
   ],
   "opening_hours": null,

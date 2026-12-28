@@ -24,6 +24,13 @@
     {
       "distance_km": 0.51,
       "locality": "Ameerpet",
+      "name": "California Burrito - Next Galleria Mall",
+      "outlet_type": "restaurant",
+      "slug": "california-burrito-next-galleria-mall-ameerpet"
+    },
+    {
+      "distance_km": 0.51,
+      "locality": "Ameerpet",
       "name": "Taco Bell",
       "outlet_type": "fast_food",
       "slug": "taco-bell-ameerpet"
@@ -34,13 +41,6 @@
       "name": "KFC - Next Galleria Mall",
       "outlet_type": "fast_food",
       "slug": "kfc-next-galleria-mall-ameerpet"
-    },
-    {
-      "distance_km": 0.93,
-      "locality": "Ameerpet",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-ameerpet-hyderabad"
     }
   ],
   "opening_hours": null,

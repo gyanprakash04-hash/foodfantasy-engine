@@ -31,18 +31,18 @@
       "slug": "malabar-cafe-koramangala"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Koramangala",
+      "name": "Desi Tadka",
+      "outlet_type": "restaurant",
+      "slug": "desi-tadka-koramangala"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Koramangala",
       "name": "China Bowl restaurant",
       "outlet_type": "restaurant",
       "slug": "china-bowl-restaurant-koramangala"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Koramangala",
-      "name": "Fiero Pizza",
-      "outlet_type": "restaurant",
-      "slug": "fiero-pizza-koramangala"
     }
   ],
   "opening_hours": null,

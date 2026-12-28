@@ -38,11 +38,11 @@
       "slug": "upahara-darshini-jayanagar"
     },
     {
-      "distance_km": 0.28,
+      "distance_km": 0.24,
       "locality": "Jayanagar",
-      "name": "Food Spring",
-      "outlet_type": "restaurant",
-      "slug": "food-spring-jayanagar"
+      "name": "Desi Masala",
+      "outlet_type": "fast_food",
+      "slug": "desi-masala-jayanagar"
     }
   ],
   "opening_hours": null,

@@ -25,6 +25,13 @@
   "name": "Kashgar",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "DLF Phase 4",
+      "name": "BraaiCraft Smokehouse",
+      "outlet_type": "restaurant",
+      "slug": "braaicraft-smokehouse-dlf-phase-4"
+    },
+    {
       "distance_km": 0.43,
       "locality": "DLF Phase 4",
       "name": "Blue Tokai Coffee Roasters",
@@ -37,13 +44,6 @@
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-dlf-phase-4"
-    },
-    {
-      "distance_km": 0.45,
-      "locality": "DLF Phase 4",
-      "name": "Chaayos",
-      "outlet_type": "cafe",
-      "slug": "chaayos-dlf-phase-4"
     }
   ],
   "opening_hours": "Mo-Su 11:00-22:30",

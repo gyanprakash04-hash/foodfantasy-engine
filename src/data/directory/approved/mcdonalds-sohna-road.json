@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Gurugram",
+  "city_slug": "gurugram",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10594437383",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.417993,
+  "lng": 77.039276,
+  "locality": "Sohna Road",
+  "locality_slug": "sohna-road",
+  "must_try_dishes": [],
+  "name": "McDonald's",
+  "nearby": [
+    {
+      "distance_km": 0.1,
+      "locality": "Sohna Road",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-sohna-road"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "Sohna Road",
+      "name": "Costa",
+      "outlet_type": "cafe",
+      "slug": "costa-sohna-road"
+    },
+    {
+      "distance_km": 0.75,
+      "locality": "Sohna Road",
+      "name": "Shri Ram Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "shri-ram-dhaba-sohna-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-28T07:10:45Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "mcdonalds-sohna-road",
+  "source_reference": "https://www.openstreetmap.org/node/10594437383",
+  "state": "Haryana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-01-30",
+  "website": null
+}

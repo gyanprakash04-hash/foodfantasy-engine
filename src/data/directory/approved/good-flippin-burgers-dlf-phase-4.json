@@ -1,0 +1,70 @@
+{
+  "address": "G-102, -, Sushant Shopping Arcade, Sushant Lok 1",
+  "amenities": {
+    "wheelchair": "limited"
+  },
+  "bayesian_score": 3.8,
+  "city": "Gurugram",
+  "city_slug": "gurugram",
+  "cons": [],
+  "cuisines": [
+    "burgers"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12091637026",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.460429,
+  "lng": 77.079207,
+  "locality": "DLF Phase 4",
+  "locality_slug": "dlf-phase-4",
+  "must_try_dishes": [],
+  "name": "Good Flippin’ Burgers",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "DLF Phase 4",
+      "name": "Bucks",
+      "outlet_type": "restaurant",
+      "slug": "bucks-dlf-phase-4"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "DLF Phase 4",
+      "name": "La Pino’z Pizza",
+      "outlet_type": "fast_food",
+      "slug": "la-pinoz-pizza-dlf-phase-4"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "DLF Phase 4",
+      "name": "Pehle Chai",
+      "outlet_type": "cafe",
+      "slug": "pehle-chai-dlf-phase-4"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-28T07:10:45Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "good-flippin-burgers-dlf-phase-4",
+  "source_reference": "https://www.openstreetmap.org/node/12091637026",
+  "state": "Haryana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-03-04",
+  "website": null
+}

@@ -30,25 +30,25 @@
   "name": "Black Mambaa",
   "nearby": [
     {
-      "distance_km": 0.14,
+      "distance_km": 0.04,
       "locality": "Sector 29",
-      "name": "Pizza Hut",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-sector-29"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Sector 29",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-sector-29"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Sector 29",
+      "name": "Gung the palace",
       "outlet_type": "restaurant",
-      "slug": "pizza-hut-sector-29"
-    },
-    {
-      "distance_km": 1.78,
-      "locality": "DLF Phase 4",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-dlf-phase-4"
-    },
-    {
-      "distance_km": 1.79,
-      "locality": "DLF Phase 4",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-dlf-phase-4"
+      "slug": "gung-the-palace-sector-29"
     }
   ],
   "opening_hours": "Everyday 12:00 PM to 1:00 AM",

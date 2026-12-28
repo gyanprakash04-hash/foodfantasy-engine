@@ -26,25 +26,25 @@
   "name": "Tim Hortons",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Cyber Hub",
+      "name": "Chili's",
+      "outlet_type": "restaurant",
+      "slug": "chilis-cyber-hub"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Cyber Hub",
+      "name": "Made In Punjab",
+      "outlet_type": "restaurant",
+      "slug": "made-in-punjab-cyber-hub"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Cyber Hub",
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-cyber-hub-gurugram"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Cyber Hub",
-      "name": "Copper Chimney",
-      "outlet_type": "restaurant",
-      "slug": "copper-chimney-cyber-hub"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Cyber Hub",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-cyber-hub-gurugram"
     }
   ],
   "opening_hours": null,

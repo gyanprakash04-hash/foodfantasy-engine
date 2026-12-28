@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "outdoor_seating": "yes",
+    "wheelchair": "limited"
+  },
+  "bayesian_score": 3.8,
+  "city": "Gurugram",
+  "city_slug": "gurugram",
+  "cons": [],
+  "cuisines": [
+    "chicken"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13293400555",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.495558,
+  "lng": 77.088503,
+  "locality": "Cyber Hub",
+  "locality_slug": "cyber-hub",
+  "must_try_dishes": [],
+  "name": "Nando's",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Cyber Hub",
+      "name": "Copper Chimney",
+      "outlet_type": "restaurant",
+      "slug": "copper-chimney-cyber-hub"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Cyber Hub",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-cyber-hub-gurugram"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "Cyber Hub",
+      "name": "Made In Punjab",
+      "outlet_type": "restaurant",
+      "slug": "made-in-punjab-cyber-hub"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-28T07:10:45Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "nandos-cyber-hub",
+  "source_reference": "https://www.openstreetmap.org/node/13293400555",
+  "state": "Haryana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-11-10",
+  "website": null
+}

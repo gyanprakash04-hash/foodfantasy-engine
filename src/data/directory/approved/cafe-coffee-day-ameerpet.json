@@ -24,6 +24,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.1,
+      "locality": "Ameerpet",
+      "name": "Pollito's",
+      "outlet_type": "fast_food",
+      "slug": "pollitos-ameerpet"
+    },
+    {
       "distance_km": 0.15,
       "locality": "Ameerpet",
       "name": "Good Luck Cafe",
@@ -31,18 +38,11 @@
       "slug": "good-luck-cafe-ameerpet"
     },
     {
-      "distance_km": 0.58,
+      "distance_km": 0.28,
       "locality": "Ameerpet",
-      "name": "Amaravathi Tiffens",
+      "name": "Bowl O China",
       "outlet_type": "restaurant",
-      "slug": "amaravathi-tiffens-ameerpet"
-    },
-    {
-      "distance_km": 0.65,
-      "locality": "Ameerpet",
-      "name": "Sai Darshini",
-      "outlet_type": "restaurant",
-      "slug": "sai-darshini-ameerpet"
+      "slug": "bowl-o-china-ameerpet"
     }
   ],
   "opening_hours": null,

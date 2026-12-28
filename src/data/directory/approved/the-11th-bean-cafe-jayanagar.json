@@ -22,6 +22,13 @@
   "name": "The 11th Bean Cafe",
   "nearby": [
     {
+      "distance_km": 0.42,
+      "locality": "Jayanagar",
+      "name": "Brewing Untold Stories",
+      "outlet_type": "cafe",
+      "slug": "brewing-untold-stories-jayanagar"
+    },
+    {
       "distance_km": 0.56,
       "locality": "Jayanagar",
       "name": "Namma SLN",
@@ -34,13 +41,6 @@
       "name": "Empire",
       "outlet_type": "restaurant",
       "slug": "empire-jayanagar"
-    },
-    {
-      "distance_km": 0.67,
-      "locality": "Jayanagar",
-      "name": "KUBO",
-      "outlet_type": "restaurant",
-      "slug": "kubo-jayanagar"
     }
   ],
   "opening_hours": null,

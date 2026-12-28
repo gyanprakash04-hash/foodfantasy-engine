@@ -23,7 +23,29 @@
   "locality_slug": "sohna-road",
   "must_try_dishes": [],
   "name": "Starbucks",
-  "nearby": [],
+  "nearby": [
+    {
+      "distance_km": 0.69,
+      "locality": "Sohna Road",
+      "name": "Shri Ram Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "shri-ram-dhaba-sohna-road"
+    },
+    {
+      "distance_km": 1.44,
+      "locality": "Sohna Road",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-sohna-road"
+    },
+    {
+      "distance_km": 1.53,
+      "locality": "Sohna Road",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-sohna-road"
+    }
+  ],
   "opening_hours": null,
   "outlet_type": "cafe",
   "phone": null,

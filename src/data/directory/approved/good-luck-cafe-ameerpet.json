@@ -29,18 +29,18 @@
       "slug": "cafe-coffee-day-ameerpet"
     },
     {
-      "distance_km": 0.52,
+      "distance_km": 0.24,
       "locality": "Ameerpet",
-      "name": "Sher-e-Punjab Dhaba",
+      "name": "Bowl O China",
       "outlet_type": "restaurant",
-      "slug": "sher-e-punjab-dhaba-ameerpet"
+      "slug": "bowl-o-china-ameerpet"
     },
     {
-      "distance_km": 0.71,
+      "distance_km": 0.25,
       "locality": "Ameerpet",
-      "name": "Amaravathi Tiffens",
-      "outlet_type": "restaurant",
-      "slug": "amaravathi-tiffens-ameerpet"
+      "name": "Pollito's",
+      "outlet_type": "fast_food",
+      "slug": "pollitos-ameerpet"
     }
   ],
   "opening_hours": null,

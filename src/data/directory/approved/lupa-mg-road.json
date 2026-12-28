@@ -28,6 +28,13 @@
   "name": "LUPA",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "MG Road",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-mg-road"
+    },
+    {
       "distance_km": 0.04,
       "locality": "MG Road",
       "name": "Coconut Grove",
@@ -40,13 +47,6 @@
       "name": "The Pizza Bakery",
       "outlet_type": "restaurant",
       "slug": "the-pizza-bakery-mg-road"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "MG Road",
-      "name": "ASEAN - On The Edge",
-      "outlet_type": "restaurant",
-      "slug": "asean-on-the-edge-mg-road"
     }
   ],
   "opening_hours": null,

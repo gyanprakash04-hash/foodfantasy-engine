@@ -1,0 +1,72 @@
+{
+  "address": null,
+  "amenities": {
+    "outdoor_seating": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Gurugram",
+  "city_slug": "gurugram",
+  "cons": [],
+  "cuisines": [
+    "italian",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-7008505642",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.469091,
+  "lng": 77.062174,
+  "locality": "Sector 29",
+  "locality_slug": "sector-29",
+  "must_try_dishes": [],
+  "name": "ADDA",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Sector 29",
+      "name": "Gung the palace",
+      "outlet_type": "restaurant",
+      "slug": "gung-the-palace-sector-29"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Sector 29",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-sector-29"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Sector 29",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-sector-29"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-28T07:10:45Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "adda-sector-29",
+  "source_reference": "https://www.openstreetmap.org/node/7008505642",
+  "state": "Haryana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-09-24",
+  "website": null
+}

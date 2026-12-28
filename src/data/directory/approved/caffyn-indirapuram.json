@@ -1,0 +1,72 @@
+{
+  "address": "23, Shakti Khand 2, Indirapuram 201014",
+  "amenities": {
+    "air_conditioning": "yes",
+    "outdoor_seating": "limited",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Ghaziabad",
+  "city_slug": "ghaziabad",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13528305299",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.646487,
+  "lng": 77.366356,
+  "locality": "Indirapuram",
+  "locality_slug": "indirapuram",
+  "must_try_dishes": [],
+  "name": "Caffyn",
+  "nearby": [
+    {
+      "distance_km": 0.08,
+      "locality": "Indirapuram",
+      "name": "Rom's Pizza",
+      "outlet_type": "restaurant",
+      "slug": "roms-pizza-indirapuram"
+    },
+    {
+      "distance_km": 0.54,
+      "locality": "Indirapuram",
+      "name": "Captain's vintage restro and cafe",
+      "outlet_type": "restaurant",
+      "slug": "captains-vintage-restro-and-cafe-indirapuram"
+    },
+    {
+      "distance_km": 0.83,
+      "locality": "Indirapuram",
+      "name": "Hira Sweets",
+      "outlet_type": "restaurant",
+      "slug": "hira-sweets-indirapuram"
+    }
+  ],
+  "opening_hours": "12:30-22:30",
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-28T07:10:45Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "caffyn-indirapuram",
+  "source_reference": "https://www.openstreetmap.org/node/13528305299",
+  "state": "Uttar Pradesh",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-09-11",
+  "website": null
+}
