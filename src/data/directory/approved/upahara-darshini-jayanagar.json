@@ -29,18 +29,18 @@
       "slug": "desi-masala-jayanagar"
     },
     {
+      "distance_km": 0.2,
+      "locality": "Jayanagar",
+      "name": "Goli Vada Pav",
+      "outlet_type": "fast_food",
+      "slug": "goli-vada-pav-jayanagar"
+    },
+    {
       "distance_km": 0.22,
       "locality": "Jayanagar",
       "name": "Juice And Chats",
       "outlet_type": "fast_food",
       "slug": "juice-and-chats-jayanagar"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "Jayanagar",
-      "name": "Cool Joint",
-      "outlet_type": "fast_food",
-      "slug": "cool-joint-jayanagar"
     }
   ],
   "opening_hours": null,

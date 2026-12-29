@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Gachibowli",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-gachibowli"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Gachibowli",
       "name": "Manpasand Veg restaurant",
@@ -36,13 +43,6 @@
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-gachibowli-hyderabad"
-    },
-    {
-      "distance_km": 0.15,
-      "locality": "Gachibowli",
-      "name": "Cafe Nandini",
-      "outlet_type": "restaurant",
-      "slug": "cafe-nandini-gachibowli"
     }
   ],
   "opening_hours": null,

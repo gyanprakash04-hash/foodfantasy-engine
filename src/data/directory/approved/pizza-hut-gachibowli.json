@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-5405056143",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.441448,
+  "lng": 78.358937,
+  "locality": "Gachibowli",
+  "locality_slug": "gachibowli",
+  "must_try_dishes": [],
+  "name": "Pizza Hut",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Gachibowli",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-gachibowli"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Gachibowli",
+      "name": "Manpasand Veg restaurant",
+      "outlet_type": "restaurant",
+      "slug": "manpasand-veg-restaurant-gachibowli"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Gachibowli",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-gachibowli-hyderabad"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-29T07:31:59Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "pizza-hut-gachibowli",
+  "source_reference": "https://www.openstreetmap.org/node/5405056143",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-05-15",
+  "website": null
+}

@@ -24,25 +24,25 @@
   "name": "Starbucks",
   "nearby": [
     {
-      "distance_km": 0.34,
+      "distance_km": 0.06,
       "locality": "Banjara Hills",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-banjara-hills"
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-banjara-hills"
     },
     {
-      "distance_km": 0.51,
+      "distance_km": 0.07,
       "locality": "Banjara Hills",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-banjara-hills-hyderabad"
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-banjara-hills"
     },
     {
-      "distance_km": 1.06,
-      "locality": "Ameerpet",
-      "name": "California Burrito - Next Galleria Mall",
+      "distance_km": 0.08,
+      "locality": "Banjara Hills",
+      "name": "Hard Rock Cafe",
       "outlet_type": "restaurant",
-      "slug": "california-burrito-next-galleria-mall-ameerpet"
+      "slug": "hard-rock-cafe-banjara-hills"
     }
   ],
   "opening_hours": null,

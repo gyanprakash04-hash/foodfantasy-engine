@@ -29,18 +29,18 @@
       "slug": "oysters-blue-kondapur"
     },
     {
-      "distance_km": 0.41,
+      "distance_km": 0.12,
       "locality": "Kondapur",
-      "name": "Heart Cup Coffee",
-      "outlet_type": "restaurant",
-      "slug": "heart-cup-coffee-kondapur"
+      "name": "Taco Bell",
+      "outlet_type": "fast_food",
+      "slug": "taco-bell-kondapur"
     },
     {
-      "distance_km": 0.6,
+      "distance_km": 0.13,
       "locality": "Kondapur",
-      "name": "Blue Fox",
-      "outlet_type": "restaurant",
-      "slug": "blue-fox-kondapur"
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-kondapur"
     }
   ],
   "opening_hours": null,

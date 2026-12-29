@@ -31,11 +31,18 @@
       "slug": "lassi-shop-kukatpally"
     },
     {
-      "distance_km": 1.52,
+      "distance_km": 0.83,
       "locality": "Kukatpally",
-      "name": "NFC",
-      "outlet_type": "cafe",
-      "slug": "nfc-kukatpally"
+      "name": "Chutneys",
+      "outlet_type": "restaurant",
+      "slug": "chutneys-kukatpally"
+    },
+    {
+      "distance_km": 0.97,
+      "locality": "Kukatpally",
+      "name": "Dominos's Pizza",
+      "outlet_type": "restaurant",
+      "slug": "dominoss-pizza-kukatpally"
     }
   ],
   "opening_hours": "Mo-Su 08:00-22:00",

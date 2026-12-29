@@ -1,0 +1,70 @@
+{
+  "address": "Road Number 45",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "italian",
+    "pizza",
+    "middle-eastern"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-14143947801",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.426585,
+  "lng": 78.407263,
+  "locality": "Jubilee Hills",
+  "locality_slug": "jubilee-hills",
+  "must_try_dishes": [],
+  "name": "Milano Ice cream, Jublee Hills",
+  "nearby": [
+    {
+      "distance_km": 0.52,
+      "locality": "Jubilee Hills",
+      "name": "The Pavilion Drive-In",
+      "outlet_type": "restaurant",
+      "slug": "the-pavilion-drive-in-jubilee-hills"
+    },
+    {
+      "distance_km": 0.55,
+      "locality": "Jubilee Hills",
+      "name": "Sri Vijaya Laxmi Food Court",
+      "outlet_type": "fast_food",
+      "slug": "sri-vijaya-laxmi-food-court-jubilee-hills"
+    },
+    {
+      "distance_km": 0.58,
+      "locality": "Jubilee Hills",
+      "name": "Ulavucharu",
+      "outlet_type": "restaurant",
+      "slug": "ulavucharu-jubilee-hills"
+    }
+  ],
+  "opening_hours": "Mo-Su 10:00-23:45",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-29T07:31:59Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "milano-ice-cream-jublee-hills-jubilee-hills",
+  "source_reference": "https://www.openstreetmap.org/node/14143947801",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-09-03",
+  "website": null
+}

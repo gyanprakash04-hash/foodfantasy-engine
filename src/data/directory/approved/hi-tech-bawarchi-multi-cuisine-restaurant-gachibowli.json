@@ -1,0 +1,69 @@
+{
+  "address": "Near KFC , Rajiv gandhi Nagar, Gachibowli, 500032",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "kebabs",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-6864399992",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.44376,
+  "lng": 78.358699,
+  "locality": "Gachibowli",
+  "locality_slug": "gachibowli",
+  "must_try_dishes": [],
+  "name": "Hi-Tech Bawarchi Multi Cuisine Restaurant",
+  "nearby": [
+    {
+      "distance_km": 0.19,
+      "locality": "Gachibowli",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-gachibowli"
+    },
+    {
+      "distance_km": 0.21,
+      "locality": "Gachibowli",
+      "name": "Manpasand Veg restaurant",
+      "outlet_type": "restaurant",
+      "slug": "manpasand-veg-restaurant-gachibowli"
+    },
+    {
+      "distance_km": 0.24,
+      "locality": "Gachibowli",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-gachibowli-hyderabad"
+    }
+  ],
+  "opening_hours": "Mo-Su 12:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": "088856 14567",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-29T07:31:59Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "hi-tech-bawarchi-multi-cuisine-restaurant-gachibowli",
+  "source_reference": "https://www.openstreetmap.org/node/6864399992",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2019-10-09",
+  "website": null
+}

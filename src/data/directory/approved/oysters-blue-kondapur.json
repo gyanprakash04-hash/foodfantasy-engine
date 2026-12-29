@@ -29,18 +29,18 @@
       "slug": "barbeque-nation-kondapur"
     },
     {
-      "distance_km": 0.31,
+      "distance_km": 0.16,
       "locality": "Kondapur",
-      "name": "Heart Cup Coffee",
+      "name": "Roll Cal",
       "outlet_type": "restaurant",
-      "slug": "heart-cup-coffee-kondapur"
+      "slug": "roll-cal-kondapur"
     },
     {
-      "distance_km": 0.54,
+      "distance_km": 0.18,
       "locality": "Kondapur",
-      "name": "Blue Fox",
-      "outlet_type": "restaurant",
-      "slug": "blue-fox-kondapur"
+      "name": "Taco Bell",
+      "outlet_type": "fast_food",
+      "slug": "taco-bell-kondapur"
     }
   ],
   "opening_hours": null,

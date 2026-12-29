@@ -24,6 +24,13 @@
   "name": "Cafe Levista",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-mg-road-bengaluru"
+    },
+    {
       "distance_km": 0.04,
       "locality": "MG Road",
       "name": "Domino's",
@@ -36,13 +43,6 @@
       "name": "Chai Point",
       "outlet_type": "cafe",
       "slug": "chai-point-mg-road-bengaluru"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "MG Road",
-      "name": "Queen's Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "queens-restaurant-mg-road"
     }
   ],
   "opening_hours": null,

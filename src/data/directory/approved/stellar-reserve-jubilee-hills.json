@@ -1,0 +1,72 @@
+{
+  "address": "303, Road No. 1, Nandagiri Hills, Jubilee Hills 500033",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "american",
+    "italian",
+    "asian",
+    "burgers",
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12695800228",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.422644,
+  "lng": 78.410973,
+  "locality": "Jubilee Hills",
+  "locality_slug": "jubilee-hills",
+  "must_try_dishes": [],
+  "name": "Stellar Reserve",
+  "nearby": [
+    {
+      "distance_km": 0.19,
+      "locality": "Jubilee Hills",
+      "name": "Ulavucharu",
+      "outlet_type": "restaurant",
+      "slug": "ulavucharu-jubilee-hills"
+    },
+    {
+      "distance_km": 0.59,
+      "locality": "Jubilee Hills",
+      "name": "Milano Ice cream, Jublee Hills",
+      "outlet_type": "restaurant",
+      "slug": "milano-ice-cream-jublee-hills-jubilee-hills"
+    },
+    {
+      "distance_km": 1.05,
+      "locality": "Jubilee Hills",
+      "name": "The Pavilion Drive-In",
+      "outlet_type": "restaurant",
+      "slug": "the-pavilion-drive-in-jubilee-hills"
+    }
+  ],
+  "opening_hours": "Mo-Su 07:00-24:00",
+  "outlet_type": "restaurant",
+  "phone": "+919030187773",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-29T07:31:59Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "stellar-reserve-jubilee-hills",
+  "source_reference": "https://www.openstreetmap.org/node/12695800228",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-03-24",
+  "website": "https://g.co/kgs/cVeFMcB"
+}

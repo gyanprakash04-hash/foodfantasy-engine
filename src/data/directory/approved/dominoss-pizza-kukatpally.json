@@ -1,0 +1,68 @@
+{
+  "address": "Shop No 108, Shop No.108(part), Ground Floor, Alluri trade center, Plot No.1-13 Survey no.167 & 169, Kukatpally 500072",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "pizza"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-7168590392",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.49317,
+  "lng": 78.403805,
+  "locality": "Kukatpally",
+  "locality_slug": "kukatpally",
+  "must_try_dishes": [],
+  "name": "Dominos's Pizza",
+  "nearby": [
+    {
+      "distance_km": 0.06,
+      "locality": "Kukatpally",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-kukatpally"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Kukatpally",
+      "name": "cafe shop",
+      "outlet_type": "cafe",
+      "slug": "cafe-shop-kukatpally"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Kukatpally",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-kukatpally"
+    }
+  ],
+  "opening_hours": "11:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": "1860 210 0000",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-29T07:31:59Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "dominoss-pizza-kukatpally",
+  "source_reference": "https://www.openstreetmap.org/node/7168590392",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2020-01-31",
+  "website": "https://www.dominos.co.in/"
+}

@@ -22,6 +22,13 @@
   "name": "Taste of Bihar",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Chalo Punjab",
+      "outlet_type": "restaurant",
+      "slug": "chalo-punjab-koramangala"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Koramangala",
       "name": "Kwality Walls",
@@ -34,13 +41,6 @@
       "name": "Taco Bell",
       "outlet_type": "fast_food",
       "slug": "taco-bell-koramangala"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Koramangala",
-      "name": "KFC",
-      "outlet_type": "fast_food",
-      "slug": "kfc-koramangala"
     }
   ],
   "opening_hours": null,

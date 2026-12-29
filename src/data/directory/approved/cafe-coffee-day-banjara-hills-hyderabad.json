@@ -31,18 +31,18 @@
       "slug": "cafe-coffee-day-banjara-hills"
     },
     {
-      "distance_km": 0.51,
+      "distance_km": 0.43,
       "locality": "Banjara Hills",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-banjara-hills"
+      "name": "Khan Saab",
+      "outlet_type": "restaurant",
+      "slug": "khan-saab-banjara-hills"
     },
     {
-      "distance_km": 1.57,
-      "locality": "Ameerpet",
-      "name": "California Burrito - Next Galleria Mall",
+      "distance_km": 0.44,
+      "locality": "Banjara Hills",
+      "name": "Hard Rock Cafe",
       "outlet_type": "restaurant",
-      "slug": "california-burrito-next-galleria-mall-ameerpet"
+      "slug": "hard-rock-cafe-banjara-hills"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "rolls",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-1459903876",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.445863,
+  "lng": 78.347044,
+  "locality": "Gachibowli",
+  "locality_slug": "gachibowli",
+  "must_try_dishes": [],
+  "name": "Badugu David's Canteen",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Gachibowli",
+      "name": "Bolledupati Sitaram and Brothers (BSB) Canteen",
+      "outlet_type": "fast_food",
+      "slug": "bolledupati-sitaram-and-brothers-bsb-canteen-gachibowli"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Gachibowli",
+      "name": "Yuktahar Mess",
+      "outlet_type": "fast_food",
+      "slug": "yuktahar-mess-gachibowli"
+    },
+    {
+      "distance_km": 0.15,
+      "locality": "Gachibowli",
+      "name": "Kadamba Mess",
+      "outlet_type": "fast_food",
+      "slug": "kadamba-mess-gachibowli"
+    }
+  ],
+  "opening_hours": "Mo-Sa 16:00-02:00",
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-29T07:31:59Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "badugu-davids-canteen-gachibowli",
+  "source_reference": "https://www.openstreetmap.org/way/1459903876",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-11-26",
+  "website": null
+}

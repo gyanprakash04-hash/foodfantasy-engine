@@ -38,11 +38,11 @@
       "slug": "baking-bad-indiranagar"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.15,
       "locality": "Indiranagar",
-      "name": "Onestà",
-      "outlet_type": "restaurant",
-      "slug": "onest-indiranagar"
+      "name": "Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "juice-junction-indiranagar"
     }
   ],
   "opening_hours": null,

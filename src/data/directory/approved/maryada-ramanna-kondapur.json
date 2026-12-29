@@ -36,11 +36,11 @@
       "slug": "barista-kondapur"
     },
     {
-      "distance_km": 0.04,
+      "distance_km": 0.02,
       "locality": "Kondapur",
-      "name": "Blue Fox",
-      "outlet_type": "restaurant",
-      "slug": "blue-fox-kondapur"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-kondapur"
     }
   ],
   "opening_hours": null,

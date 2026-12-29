@@ -25,6 +25,13 @@
   "name": "Baking Bad",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Indiranagar",
+      "name": "Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "juice-junction-indiranagar"
+    },
+    {
       "distance_km": 0.03,
       "locality": "Indiranagar",
       "name": "Beanlore Coffee Roasters",
@@ -37,13 +44,6 @@
       "name": "Onestà",
       "outlet_type": "restaurant",
       "slug": "onest-indiranagar"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Indiranagar",
-      "name": "Chai Point",
-      "outlet_type": "cafe",
-      "slug": "chai-point-indiranagar"
     }
   ],
   "opening_hours": null,

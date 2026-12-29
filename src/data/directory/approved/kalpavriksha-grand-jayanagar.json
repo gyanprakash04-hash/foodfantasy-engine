@@ -24,6 +24,13 @@
   "name": "Kalpavriksha Grand",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Jayanagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-jayanagar"
+    },
+    {
       "distance_km": 0.19,
       "locality": "Jayanagar",
       "name": "Taaza Thindi",
@@ -36,13 +43,6 @@
       "name": "Eshanya",
       "outlet_type": "restaurant",
       "slug": "eshanya-jayanagar"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Jayanagar",
-      "name": "Baithack",
-      "outlet_type": "cafe",
-      "slug": "baithack-jayanagar"
     }
   ],
   "opening_hours": null,

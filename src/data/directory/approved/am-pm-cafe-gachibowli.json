@@ -24,25 +24,25 @@
   "name": "Am- Pm cafe",
   "nearby": [
     {
-      "distance_km": 0.61,
+      "distance_km": 0.43,
       "locality": "Gachibowli",
-      "name": "Juice Canteen",
+      "name": "Vindhya Juice Canteen",
       "outlet_type": "fast_food",
-      "slug": "juice-canteen-gachibowli"
+      "slug": "vindhya-juice-canteen-gachibowli"
     },
     {
-      "distance_km": 0.61,
+      "distance_km": 0.53,
       "locality": "Gachibowli",
-      "name": "Yuktahar Mess",
-      "outlet_type": "fast_food",
-      "slug": "yuktahar-mess-gachibowli"
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-gachibowli"
     },
     {
-      "distance_km": 0.62,
+      "distance_km": 0.53,
       "locality": "Gachibowli",
-      "name": "Mojo Pizza",
+      "name": "Olive Kitchen",
       "outlet_type": "restaurant",
-      "slug": "mojo-pizza-gachibowli"
+      "slug": "olive-kitchen-gachibowli"
     }
   ],
   "opening_hours": "24/7",

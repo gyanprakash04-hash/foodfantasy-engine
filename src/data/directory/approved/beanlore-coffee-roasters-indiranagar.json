@@ -33,16 +33,16 @@
     {
       "distance_km": 0.04,
       "locality": "Indiranagar",
+      "name": "Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "juice-junction-indiranagar"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Indiranagar",
       "name": "Onestà",
       "outlet_type": "restaurant",
       "slug": "onest-indiranagar"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Indiranagar",
-      "name": "Chai Point",
-      "outlet_type": "cafe",
-      "slug": "chai-point-indiranagar"
     }
   ],
   "opening_hours": null,

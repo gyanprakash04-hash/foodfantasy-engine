@@ -38,9 +38,9 @@
     {
       "distance_km": 0.29,
       "locality": "Jayanagar",
-      "name": "Lassi Park",
-      "outlet_type": "cafe",
-      "slug": "lassi-park-jayanagar"
+      "name": "Goli Vada Pav",
+      "outlet_type": "fast_food",
+      "slug": "goli-vada-pav-jayanagar"
     }
   ],
   "opening_hours": null,

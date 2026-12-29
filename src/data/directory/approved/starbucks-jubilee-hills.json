@@ -24,25 +24,25 @@
   "name": "Starbucks",
   "nearby": [
     {
-      "distance_km": 1.04,
-      "locality": "Madhapur",
-      "name": "Cara Cara Hyderabad",
-      "outlet_type": "restaurant",
-      "slug": "cara-cara-hyderabad-madhapur"
+      "distance_km": 0.18,
+      "locality": "Jubilee Hills",
+      "name": "Sri Vijaya Laxmi Food Court",
+      "outlet_type": "fast_food",
+      "slug": "sri-vijaya-laxmi-food-court-jubilee-hills"
     },
     {
-      "distance_km": 1.06,
-      "locality": "Madhapur",
-      "name": "Nectar Kitchen & Bar",
-      "outlet_type": "restaurant",
-      "slug": "nectar-kitchen-and-bar-madhapur"
+      "distance_km": 0.67,
+      "locality": "Jubilee Hills",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-jubilee-hills"
     },
     {
-      "distance_km": 1.2,
-      "locality": "Madhapur",
-      "name": "Kshatriya Foods",
+      "distance_km": 0.7,
+      "locality": "Jubilee Hills",
+      "name": "Milano Ice cream, Jublee Hills",
       "outlet_type": "restaurant",
-      "slug": "kshatriya-foods-madhapur"
+      "slug": "milano-ice-cream-jublee-hills-jubilee-hills"
     }
   ],
   "opening_hours": null,

@@ -1,0 +1,72 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "outdoor_seating": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "italian",
+    "mexican"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12976261868",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.456542,
+  "lng": 78.376298,
+  "locality": "Kondapur",
+  "locality_slug": "kondapur",
+  "must_try_dishes": [],
+  "name": "Churrolto",
+  "nearby": [
+    {
+      "distance_km": 0.39,
+      "locality": "Kondapur",
+      "name": "Mamagoto",
+      "outlet_type": "restaurant",
+      "slug": "mamagoto-kondapur"
+    },
+    {
+      "distance_km": 0.47,
+      "locality": "Kondapur",
+      "name": "Figaro Pizza",
+      "outlet_type": "fast_food",
+      "slug": "figaro-pizza-kondapur"
+    },
+    {
+      "distance_km": 0.47,
+      "locality": "Kondapur",
+      "name": "Taara South Indian Kitchen",
+      "outlet_type": "restaurant",
+      "slug": "taara-south-indian-kitchen-kondapur"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-29T07:31:59Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "churrolto-kondapur",
+  "source_reference": "https://www.openstreetmap.org/node/12976261868",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-07-04",
+  "website": "https://www.churrolto.com/"
+}

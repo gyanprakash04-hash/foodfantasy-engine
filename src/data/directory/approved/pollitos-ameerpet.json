@@ -22,6 +22,13 @@
   "name": "Pollito's",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Ameerpet",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-ameerpet"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Ameerpet",
       "name": "Cafe Coffee Day",
@@ -29,18 +36,11 @@
       "slug": "cafe-coffee-day-ameerpet"
     },
     {
-      "distance_km": 0.25,
+      "distance_km": 0.14,
       "locality": "Ameerpet",
-      "name": "Good Luck Cafe",
-      "outlet_type": "cafe",
-      "slug": "good-luck-cafe-ameerpet"
-    },
-    {
-      "distance_km": 0.33,
-      "locality": "Ameerpet",
-      "name": "Bowl O China",
-      "outlet_type": "restaurant",
-      "slug": "bowl-o-china-ameerpet"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-ameerpet"
     }
   ],
   "opening_hours": null,

@@ -40,11 +40,11 @@
       "slug": "beanlore-coffee-roasters-indiranagar"
     },
     {
-      "distance_km": 0.09,
+      "distance_km": 0.05,
       "locality": "Indiranagar",
-      "name": "Chai Point",
-      "outlet_type": "cafe",
-      "slug": "chai-point-indiranagar"
+      "name": "Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "juice-junction-indiranagar"
     }
   ],
   "opening_hours": "12:30-23:00",

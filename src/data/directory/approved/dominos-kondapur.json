@@ -24,25 +24,25 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.23,
+      "locality": "Kondapur",
+      "name": "Wings n Fries",
+      "outlet_type": "fast_food",
+      "slug": "wings-n-fries-kondapur"
+    },
+    {
+      "distance_km": 0.34,
+      "locality": "Kondapur",
+      "name": "Tasty Food TamilNadu cuisine",
+      "outlet_type": "restaurant",
+      "slug": "tasty-food-tamilnadu-cuisine-kondapur"
+    },
+    {
       "distance_km": 0.45,
       "locality": "Kondapur",
       "name": "Heart Cup Coffee",
       "outlet_type": "restaurant",
       "slug": "heart-cup-coffee-kondapur"
-    },
-    {
-      "distance_km": 0.64,
-      "locality": "Kondapur",
-      "name": "Blue Fox",
-      "outlet_type": "restaurant",
-      "slug": "blue-fox-kondapur"
-    },
-    {
-      "distance_km": 0.67,
-      "locality": "Kondapur",
-      "name": "Maryada Ramanna",
-      "outlet_type": "restaurant",
-      "slug": "maryada-ramanna-kondapur"
     }
   ],
   "opening_hours": null,

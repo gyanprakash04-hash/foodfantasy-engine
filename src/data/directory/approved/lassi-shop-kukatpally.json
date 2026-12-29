@@ -23,18 +23,25 @@
   "name": "Lassi shop",
   "nearby": [
     {
-      "distance_km": 0.77,
+      "distance_km": 0.18,
       "locality": "Kukatpally",
-      "name": "NFC",
-      "outlet_type": "cafe",
-      "slug": "nfc-kukatpally"
+      "name": "Dominos's Pizza",
+      "outlet_type": "restaurant",
+      "slug": "dominoss-pizza-kukatpally"
     },
     {
-      "distance_km": 0.8,
+      "distance_km": 0.19,
       "locality": "Kukatpally",
-      "name": "KFC",
+      "name": "cafe shop",
+      "outlet_type": "cafe",
+      "slug": "cafe-shop-kukatpally"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "Kukatpally",
+      "name": "McDonald's",
       "outlet_type": "fast_food",
-      "slug": "kfc-kukatpally-hyderabad"
+      "slug": "mcdonalds-kukatpally"
     }
   ],
   "opening_hours": "11:30-23:00",

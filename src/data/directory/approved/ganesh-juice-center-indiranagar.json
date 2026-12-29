@@ -43,9 +43,9 @@
     {
       "distance_km": 0.33,
       "locality": "Indiranagar",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-indiranagar-bengaluru"
+      "name": "Juice Junction",
+      "outlet_type": "fast_food",
+      "slug": "juice-junction-indiranagar"
     }
   ],
   "opening_hours": null,

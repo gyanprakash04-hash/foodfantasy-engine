@@ -1,0 +1,72 @@
+{
+  "address": "Ramalayam Road Near Vishal Towers Kukatpally 500072",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "seafood",
+    "desserts",
+    "chicken",
+    "kebabs",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-5409161322",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.488594,
+  "lng": 78.413666,
+  "locality": "Kukatpally",
+  "locality_slug": "kukatpally",
+  "must_try_dishes": [],
+  "name": "Raja Vari Ruchulu",
+  "nearby": [
+    {
+      "distance_km": 0.67,
+      "locality": "Kukatpally",
+      "name": "NFC",
+      "outlet_type": "cafe",
+      "slug": "nfc-kukatpally"
+    },
+    {
+      "distance_km": 0.69,
+      "locality": "Kukatpally",
+      "name": "fast food",
+      "outlet_type": "fast_food",
+      "slug": "fast-food-kukatpally"
+    },
+    {
+      "distance_km": 1.06,
+      "locality": "Kukatpally",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-kukatpally"
+    }
+  ],
+  "opening_hours": "Mo-Su 11:00-22:00",
+  "outlet_type": "restaurant",
+  "phone": "04065881616",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-29T07:31:59Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "raja-vari-ruchulu-kukatpally",
+  "source_reference": "https://www.openstreetmap.org/node/5409161322",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2019-12-29",
+  "website": null
+}

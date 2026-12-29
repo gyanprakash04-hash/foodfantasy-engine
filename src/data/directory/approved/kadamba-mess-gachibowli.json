@@ -1,0 +1,69 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "south-indian",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-14208969543",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.447058,
+  "lng": 78.347702,
+  "locality": "Gachibowli",
+  "locality_slug": "gachibowli",
+  "must_try_dishes": [],
+  "name": "Kadamba Mess",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Gachibowli",
+      "name": "Yuktahar Mess",
+      "outlet_type": "fast_food",
+      "slug": "yuktahar-mess-gachibowli"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Gachibowli",
+      "name": "Dammam's Tea Stall",
+      "outlet_type": "cafe",
+      "slug": "dammams-tea-stall-gachibowli"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Gachibowli",
+      "name": "Juice Canteen",
+      "outlet_type": "fast_food",
+      "slug": "juice-canteen-gachibowli"
+    }
+  ],
+  "opening_hours": "Mo-Su 07:30-09:30,12:30-14:30,19:30-21:30",
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-29T07:31:59Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "kadamba-mess-gachibowli",
+  "source_reference": "https://www.openstreetmap.org/node/14208969543",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-10-29",
+  "website": null
+}

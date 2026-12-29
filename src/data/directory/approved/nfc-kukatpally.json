@@ -22,18 +22,25 @@
   "name": "NFC",
   "nearby": [
     {
-      "distance_km": 0.77,
+      "distance_km": 0.24,
       "locality": "Kukatpally",
-      "name": "Lassi shop",
-      "outlet_type": "restaurant",
-      "slug": "lassi-shop-kukatpally"
+      "name": "fast food",
+      "outlet_type": "fast_food",
+      "slug": "fast-food-kukatpally"
     },
     {
-      "distance_km": 1.52,
+      "distance_km": 0.5,
       "locality": "Kukatpally",
       "name": "KFC",
       "outlet_type": "fast_food",
-      "slug": "kfc-kukatpally-hyderabad"
+      "slug": "kfc-kukatpally"
+    },
+    {
+      "distance_km": 0.55,
+      "locality": "Kukatpally",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-kukatpally"
     }
   ],
   "opening_hours": null,

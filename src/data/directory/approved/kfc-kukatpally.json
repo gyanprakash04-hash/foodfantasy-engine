@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "chicken"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-3387485579",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.492797,
+  "lng": 78.404726,
+  "locality": "Kukatpally",
+  "locality_slug": "kukatpally",
+  "must_try_dishes": [],
+  "name": "KFC",
+  "nearby": [
+    {
+      "distance_km": 0.05,
+      "locality": "Kukatpally",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-kukatpally"
+    },
+    {
+      "distance_km": 0.11,
+      "locality": "Kukatpally",
+      "name": "Dominos's Pizza",
+      "outlet_type": "restaurant",
+      "slug": "dominoss-pizza-kukatpally"
+    },
+    {
+      "distance_km": 0.19,
+      "locality": "Kukatpally",
+      "name": "cafe shop",
+      "outlet_type": "cafe",
+      "slug": "cafe-shop-kukatpally"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-29T07:31:59Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "kfc-kukatpally",
+  "source_reference": "https://www.openstreetmap.org/node/3387485579",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-07-30",
+  "website": null
+}

@@ -24,25 +24,25 @@
   "name": "Domino's",
   "nearby": [
     {
-      "distance_km": 1.5,
+      "distance_km": 0.01,
       "locality": "Jubilee Hills",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-jubilee-hills"
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-jubilee-hills"
     },
     {
-      "distance_km": 2.27,
-      "locality": "Ameerpet",
-      "name": "Cake Exotica",
-      "outlet_type": "cafe",
-      "slug": "cake-exotica-ameerpet"
+      "distance_km": 1.22,
+      "locality": "Jubilee Hills",
+      "name": "Ulavucharu",
+      "outlet_type": "restaurant",
+      "slug": "ulavucharu-jubilee-hills"
     },
     {
-      "distance_km": 2.3,
-      "locality": "Ameerpet",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-ameerpet-hyderabad"
+      "distance_km": 1.41,
+      "locality": "Jubilee Hills",
+      "name": "Stellar Reserve",
+      "outlet_type": "restaurant",
+      "slug": "stellar-reserve-jubilee-hills"
     }
   ],
   "opening_hours": null,

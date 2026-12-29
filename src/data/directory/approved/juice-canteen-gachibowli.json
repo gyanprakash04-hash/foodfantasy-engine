@@ -22,25 +22,25 @@
   "name": "Juice Canteen",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Gachibowli",
+      "name": "Dammam's Tea Stall",
+      "outlet_type": "cafe",
+      "slug": "dammams-tea-stall-gachibowli"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Gachibowli",
+      "name": "Kadamba Mess",
+      "outlet_type": "fast_food",
+      "slug": "kadamba-mess-gachibowli"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Gachibowli",
       "name": "Yuktahar Mess",
       "outlet_type": "fast_food",
       "slug": "yuktahar-mess-gachibowli"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "Gachibowli",
-      "name": "Bolledupati Sitaram and Brothers (BSB) Canteen",
-      "outlet_type": "fast_food",
-      "slug": "bolledupati-sitaram-and-brothers-bsb-canteen-gachibowli"
-    },
-    {
-      "distance_km": 0.61,
-      "locality": "Gachibowli",
-      "name": "Am- Pm cafe",
-      "outlet_type": "cafe",
-      "slug": "am-pm-cafe-gachibowli"
     }
   ],
   "opening_hours": "Mo-Su 13:00-01:00",

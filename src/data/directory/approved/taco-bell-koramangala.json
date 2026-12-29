@@ -34,18 +34,18 @@
       "slug": "kfc-koramangala"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Chalo Punjab",
+      "outlet_type": "restaurant",
+      "slug": "chalo-punjab-koramangala"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Koramangala",
       "name": "Taste of Bihar",
       "outlet_type": "restaurant",
       "slug": "taste-of-bihar-koramangala"
-    },
-    {
-      "distance_km": 0.1,
-      "locality": "Koramangala",
-      "name": "Kwality Walls",
-      "outlet_type": "restaurant",
-      "slug": "kwality-walls-koramangala"
     }
   ],
   "opening_hours": null,

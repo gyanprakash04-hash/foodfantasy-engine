@@ -1,0 +1,73 @@
+{
+  "address": "1014/C, Rd No. 51, CBI Colony, Jubilee Hills, 500033",
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "burgers",
+    "pizza",
+    "italian",
+    "coffee",
+    "sandwiches",
+    "american"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-889543541",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.427446,
+  "lng": 78.402483,
+  "locality": "Jubilee Hills",
+  "locality_slug": "jubilee-hills",
+  "must_try_dishes": [],
+  "name": "The Pavilion Drive-In",
+  "nearby": [
+    {
+      "distance_km": 0.52,
+      "locality": "Jubilee Hills",
+      "name": "Milano Ice cream, Jublee Hills",
+      "outlet_type": "restaurant",
+      "slug": "milano-ice-cream-jublee-hills-jubilee-hills"
+    },
+    {
+      "distance_km": 0.61,
+      "locality": "Jubilee Hills",
+      "name": "Sri Vijaya Laxmi Food Court",
+      "outlet_type": "fast_food",
+      "slug": "sri-vijaya-laxmi-food-court-jubilee-hills"
+    },
+    {
+      "distance_km": 0.78,
+      "locality": "Jubilee Hills",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-jubilee-hills"
+    }
+  ],
+  "opening_hours": "Mo-Su 10:00-22:00",
+  "outlet_type": "restaurant",
+  "phone": "+91 9000680004",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-29T07:31:59Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "the-pavilion-drive-in-jubilee-hills",
+  "source_reference": "https://www.openstreetmap.org/way/889543541",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-08-20",
+  "website": "http://www.thepaviliondrivein.com"
+}

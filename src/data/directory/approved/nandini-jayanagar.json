@@ -29,18 +29,18 @@
       "slug": "pizza-hut-jayanagar"
     },
     {
+      "distance_km": 0.18,
+      "locality": "Jayanagar",
+      "name": "Goli Vada Pav",
+      "outlet_type": "fast_food",
+      "slug": "goli-vada-pav-jayanagar"
+    },
+    {
       "distance_km": 0.22,
       "locality": "Jayanagar",
       "name": "Juice And Chats",
       "outlet_type": "fast_food",
       "slug": "juice-and-chats-jayanagar"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Jayanagar",
-      "name": "Upahara Darshini",
-      "outlet_type": "restaurant",
-      "slug": "upahara-darshini-jayanagar"
     }
   ],
   "opening_hours": null,

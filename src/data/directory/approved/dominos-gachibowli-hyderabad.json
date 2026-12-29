@@ -24,25 +24,25 @@
   "name": "Domino's",
   "nearby": [
     {
-      "distance_km": 0.14,
+      "distance_km": 0.06,
       "locality": "Gachibowli",
-      "name": "Domino's",
+      "name": "Subway",
       "outlet_type": "fast_food",
-      "slug": "dominos-gachibowli"
+      "slug": "subway-gachibowli"
     },
     {
-      "distance_km": 0.17,
+      "distance_km": 0.12,
       "locality": "Gachibowli",
-      "name": "Manpasand Veg restaurant",
-      "outlet_type": "restaurant",
-      "slug": "manpasand-veg-restaurant-gachibowli"
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-gachibowli"
     },
     {
-      "distance_km": 0.28,
+      "distance_km": 0.13,
       "locality": "Gachibowli",
-      "name": "Cafe Nandini",
+      "name": "Pizza Hut",
       "outlet_type": "restaurant",
-      "slug": "cafe-nandini-gachibowli"
+      "slug": "pizza-hut-gachibowli"
     }
   ],
   "opening_hours": null,

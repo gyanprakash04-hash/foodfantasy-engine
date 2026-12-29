@@ -24,6 +24,13 @@
   "name": "Barista",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Kondapur",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-kondapur"
+    },
+    {
       "distance_km": 0.02,
       "locality": "Kondapur",
       "name": "Maryada Ramanna",
@@ -36,13 +43,6 @@
       "name": "Swaraaj military hotel",
       "outlet_type": "restaurant",
       "slug": "swaraaj-military-hotel-kondapur"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Kondapur",
-      "name": "Blue Fox",
-      "outlet_type": "restaurant",
-      "slug": "blue-fox-kondapur"
     }
   ],
   "opening_hours": null,

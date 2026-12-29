@@ -24,6 +24,13 @@
   "name": "Cafe Nandini",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Gachibowli",
+      "name": "Udupi Uphar",
+      "outlet_type": "restaurant",
+      "slug": "udupi-uphar-gachibowli"
+    },
+    {
       "distance_km": 0.13,
       "locality": "Gachibowli",
       "name": "Manpasand Veg restaurant",
@@ -36,13 +43,6 @@
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-gachibowli"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Gachibowli",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-gachibowli-hyderabad"
     }
   ],
   "opening_hours": null,

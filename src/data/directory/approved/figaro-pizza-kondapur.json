@@ -36,11 +36,11 @@
       "slug": "barista-kondapur"
     },
     {
-      "distance_km": 0.08,
+      "distance_km": 0.07,
       "locality": "Kondapur",
-      "name": "Maryada Ramanna",
-      "outlet_type": "restaurant",
-      "slug": "maryada-ramanna-kondapur"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-kondapur"
     }
   ],
   "opening_hours": null,

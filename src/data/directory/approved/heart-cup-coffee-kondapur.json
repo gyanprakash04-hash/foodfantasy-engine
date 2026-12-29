@@ -24,6 +24,13 @@
   "name": "Heart Cup Coffee",
   "nearby": [
     {
+      "distance_km": 0.28,
+      "locality": "Kondapur",
+      "name": "Roll Cal",
+      "outlet_type": "restaurant",
+      "slug": "roll-cal-kondapur"
+    },
+    {
       "distance_km": 0.31,
       "locality": "Kondapur",
       "name": "Oysters Blue",
@@ -36,13 +43,6 @@
       "name": "Blue Fox",
       "outlet_type": "restaurant",
       "slug": "blue-fox-kondapur"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "Kondapur",
-      "name": "Maryada Ramanna",
-      "outlet_type": "restaurant",
-      "slug": "maryada-ramanna-kondapur"
     }
   ],
   "opening_hours": "10:00-24:00",

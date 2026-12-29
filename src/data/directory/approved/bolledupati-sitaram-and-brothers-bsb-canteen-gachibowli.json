@@ -26,6 +26,13 @@
   "name": "Bolledupati Sitaram and Brothers (BSB) Canteen",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Gachibowli",
+      "name": "Badugu David's Canteen",
+      "outlet_type": "fast_food",
+      "slug": "badugu-davids-canteen-gachibowli"
+    },
+    {
       "distance_km": 0.13,
       "locality": "Gachibowli",
       "name": "Yuktahar Mess",
@@ -33,18 +40,11 @@
       "slug": "yuktahar-mess-gachibowli"
     },
     {
-      "distance_km": 0.23,
+      "distance_km": 0.14,
       "locality": "Gachibowli",
-      "name": "Juice Canteen",
+      "name": "Kadamba Mess",
       "outlet_type": "fast_food",
-      "slug": "juice-canteen-gachibowli"
-    },
-    {
-      "distance_km": 0.66,
-      "locality": "Gachibowli",
-      "name": "Am- Pm cafe",
-      "outlet_type": "cafe",
-      "slug": "am-pm-cafe-gachibowli"
+      "slug": "kadamba-mess-gachibowli"
     }
   ],
   "opening_hours": "Mo-Su 09:00-01:00",

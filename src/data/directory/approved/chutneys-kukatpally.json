@@ -1,0 +1,75 @@
+{
+  "address": "Kbhb main road,beside vishwanath theatre, kphb main road 500072",
+  "amenities": {
+    "air_conditioning": "yes",
+    "delivery": "yes",
+    "diet_vegetarian": "yes",
+    "takeaway": "yes",
+    "wheelchair": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "desserts",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11358156634",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.496308,
+  "lng": 78.396958,
+  "locality": "Kukatpally",
+  "locality_slug": "kukatpally",
+  "must_try_dishes": [],
+  "name": "Chutneys",
+  "nearby": [
+    {
+      "distance_km": 0.7,
+      "locality": "Kukatpally",
+      "name": "Lassi shop",
+      "outlet_type": "restaurant",
+      "slug": "lassi-shop-kukatpally"
+    },
+    {
+      "distance_km": 0.73,
+      "locality": "Kukatpally",
+      "name": "cafe shop",
+      "outlet_type": "cafe",
+      "slug": "cafe-shop-kukatpally"
+    },
+    {
+      "distance_km": 0.81,
+      "locality": "Kukatpally",
+      "name": "Dominos's Pizza",
+      "outlet_type": "restaurant",
+      "slug": "dominoss-pizza-kukatpally"
+    }
+  ],
+  "opening_hours": "Mo-Su 08:00-23:00",
+  "outlet_type": "restaurant",
+  "phone": "08374748484",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-29T07:31:59Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "chutneys-kukatpally",
+  "source_reference": "https://www.openstreetmap.org/node/11358156634",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-03-16",
+  "website": null
+}
