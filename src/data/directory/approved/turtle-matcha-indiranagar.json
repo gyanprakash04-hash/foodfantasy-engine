@@ -30,6 +30,13 @@
     {
       "distance_km": 0.09,
       "locality": "Indiranagar",
+      "name": "Annapoorani",
+      "outlet_type": "restaurant",
+      "slug": "annapoorani-indiranagar"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
       "name": "BUNGEO",
       "outlet_type": "cafe",
       "slug": "bungeo-indiranagar"
@@ -40,13 +47,6 @@
       "name": "Five Star Chicken",
       "outlet_type": "fast_food",
       "slug": "five-star-chicken-indiranagar"
-    },
-    {
-      "distance_km": 0.22,
-      "locality": "Indiranagar",
-      "name": "Nagarjuna",
-      "outlet_type": "restaurant",
-      "slug": "nagarjuna-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-22:00",

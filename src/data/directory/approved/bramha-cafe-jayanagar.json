@@ -34,18 +34,18 @@
       "slug": "south-foods-jayanagar"
     },
     {
+      "distance_km": 0.06,
+      "locality": "Jayanagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-jayanagar-bengaluru"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Jayanagar",
       "name": "Chats Adda",
       "outlet_type": "fast_food",
       "slug": "chats-adda-jayanagar"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Jayanagar",
-      "name": "Toffee & Talk",
-      "outlet_type": "restaurant",
-      "slug": "toffee-and-talk-jayanagar"
     }
   ],
   "opening_hours": null,

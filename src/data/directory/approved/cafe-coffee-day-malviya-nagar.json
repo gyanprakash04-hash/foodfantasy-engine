@@ -23,7 +23,22 @@
   "locality_slug": "malviya-nagar",
   "must_try_dishes": [],
   "name": "Cafe Coffee Day",
-  "nearby": [],
+  "nearby": [
+    {
+      "distance_km": 0.7,
+      "locality": "Malviya Nagar",
+      "name": "thadi",
+      "outlet_type": "fast_food",
+      "slug": "thadi-malviya-nagar"
+    },
+    {
+      "distance_km": 1.18,
+      "locality": "Malviya Nagar",
+      "name": "Town Coffee",
+      "outlet_type": "restaurant",
+      "slug": "town-coffee-malviya-nagar"
+    }
+  ],
   "opening_hours": null,
   "outlet_type": "cafe",
   "phone": null,

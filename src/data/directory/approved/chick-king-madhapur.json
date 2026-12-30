@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Hyderabad",
+  "city_slug": "hyderabad",
+  "cons": [],
+  "cuisines": [
+    "sandwiches"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2134522890",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 17.441174,
+  "lng": 78.391271,
+  "locality": "Madhapur",
+  "locality_slug": "madhapur",
+  "must_try_dishes": [],
+  "name": "Chick King",
+  "nearby": [
+    {
+      "distance_km": 0.02,
+      "locality": "Madhapur",
+      "name": "Dil Punjabi",
+      "outlet_type": "restaurant",
+      "slug": "dil-punjabi-madhapur"
+    },
+    {
+      "distance_km": 0.2,
+      "locality": "Madhapur",
+      "name": "Lucky Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "lucky-restaurant-madhapur"
+    },
+    {
+      "distance_km": 0.25,
+      "locality": "Madhapur",
+      "name": "Chai Point",
+      "outlet_type": "cafe",
+      "slug": "chai-point-madhapur"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-30T06:58:25Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "chick-king-madhapur",
+  "source_reference": "https://www.openstreetmap.org/node/2134522890",
+  "state": "Telangana",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2013-01-30",
+  "website": null
+}

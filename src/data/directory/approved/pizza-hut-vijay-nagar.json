@@ -29,18 +29,18 @@
       "slug": "dominos-vijay-nagar-indore"
     },
     {
-      "distance_km": 0.51,
+      "distance_km": 0.23,
       "locality": "Vijay Nagar",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-vijay-nagar"
+      "name": "2 CUT CHAI",
+      "outlet_type": "cafe",
+      "slug": "2-cut-chai-vijay-nagar"
     },
     {
-      "distance_km": 0.58,
+      "distance_km": 0.38,
       "locality": "Vijay Nagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-vijay-nagar-indore-2"
+      "name": "Mr. Singh's Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "mr-singhs-restaurant-vijay-nagar"
     }
   ],
   "opening_hours": null,

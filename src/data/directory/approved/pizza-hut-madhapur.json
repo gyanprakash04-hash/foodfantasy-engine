@@ -29,18 +29,18 @@
       "slug": "eat-country-style-madhapur"
     },
     {
+      "distance_km": 0.05,
+      "locality": "Madhapur",
+      "name": "Olive Garden",
+      "outlet_type": "restaurant",
+      "slug": "olive-garden-madhapur"
+    },
+    {
       "distance_km": 0.08,
       "locality": "Madhapur",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-madhapur"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Madhapur",
-      "name": "Spicy Hub",
-      "outlet_type": "restaurant",
-      "slug": "spicy-hub-madhapur"
     }
   ],
   "opening_hours": null,

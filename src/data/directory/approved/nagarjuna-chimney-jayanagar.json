@@ -31,18 +31,18 @@
       "slug": "chutney-chang-jayanagar"
     },
     {
+      "distance_km": 0.09,
+      "locality": "Jayanagar",
+      "name": "Subz",
+      "outlet_type": "restaurant",
+      "slug": "subz-jayanagar"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Jayanagar",
       "name": "Lassi Park",
       "outlet_type": "cafe",
       "slug": "lassi-park-jayanagar"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Jayanagar",
-      "name": "Java City Jayanagar",
-      "outlet_type": "cafe",
-      "slug": "java-city-jayanagar-jayanagar"
     }
   ],
   "opening_hours": null,

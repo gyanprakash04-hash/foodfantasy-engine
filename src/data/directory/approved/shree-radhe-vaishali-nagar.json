@@ -22,11 +22,25 @@
   "name": "Shree Radhe",
   "nearby": [
     {
-      "distance_km": 1.43,
+      "distance_km": 1.31,
       "locality": "Vaishali Nagar",
-      "name": "Domino's",
+      "name": "KFC",
       "outlet_type": "fast_food",
-      "slug": "dominos-vaishali-nagar"
+      "slug": "kfc-vaishali-nagar"
+    },
+    {
+      "distance_km": 1.31,
+      "locality": "Vaishali Nagar",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-vaishali-nagar"
+    },
+    {
+      "distance_km": 1.39,
+      "locality": "Vaishali Nagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-vaishali-nagar"
     }
   ],
   "opening_hours": null,

@@ -24,6 +24,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "Ballygunge",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-ballygunge"
+    },
+    {
       "distance_km": 1.08,
       "locality": "Ballygunge",
       "name": "Bohemian",
@@ -36,13 +43,6 @@
       "name": "Dhaba",
       "outlet_type": "restaurant",
       "slug": "dhaba-ballygunge"
-    },
-    {
-      "distance_km": 1.28,
-      "locality": "Ballygunge",
-      "name": "Kasturi",
-      "outlet_type": "restaurant",
-      "slug": "kasturi-ballygunge"
     }
   ],
   "opening_hours": null,

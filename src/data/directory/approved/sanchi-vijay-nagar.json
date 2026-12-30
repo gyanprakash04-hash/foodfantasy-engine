@@ -22,25 +22,25 @@
   "name": "Sanchi",
   "nearby": [
     {
-      "distance_km": 0.22,
+      "distance_km": 0.02,
       "locality": "Vijay Nagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-vijay-nagar"
+      "name": "Chopstick City",
+      "outlet_type": "restaurant",
+      "slug": "chopstick-city-vijay-nagar"
     },
     {
-      "distance_km": 0.68,
+      "distance_km": 0.03,
       "locality": "Vijay Nagar",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-vijay-nagar"
+      "name": "Mediterra",
+      "outlet_type": "restaurant",
+      "slug": "mediterra-vijay-nagar"
     },
     {
-      "distance_km": 0.71,
+      "distance_km": 0.06,
       "locality": "Vijay Nagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-vijay-nagar-indore-2"
+      "name": "Kebabsville",
+      "outlet_type": "restaurant",
+      "slug": "kebabsville-vijay-nagar"
     }
   ],
   "opening_hours": null,

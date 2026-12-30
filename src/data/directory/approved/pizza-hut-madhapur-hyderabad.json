@@ -36,11 +36,11 @@
       "slug": "kfc-madhapur"
     },
     {
-      "distance_km": 0.07,
+      "distance_km": 0.05,
       "locality": "Madhapur",
-      "name": "Chutneys",
-      "outlet_type": "restaurant",
-      "slug": "chutneys-madhapur"
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-madhapur"
     }
   ],
   "opening_hours": null,

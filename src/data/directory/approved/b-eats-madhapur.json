@@ -24,6 +24,13 @@
   "name": "B- Eats",
   "nearby": [
     {
+      "distance_km": 0.11,
+      "locality": "Madhapur",
+      "name": "Aadi Raghavendra Udupi Veg",
+      "outlet_type": "restaurant",
+      "slug": "aadi-raghavendra-udupi-veg-madhapur"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Madhapur",
       "name": "Soma's Kitchen",
@@ -36,13 +43,6 @@
       "name": "Spicy Hub",
       "outlet_type": "restaurant",
       "slug": "spicy-hub-madhapur"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "Madhapur",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-madhapur"
     }
   ],
   "opening_hours": null,

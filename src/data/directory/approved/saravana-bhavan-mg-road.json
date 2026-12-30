@@ -1,0 +1,72 @@
+{
+  "address": "Banerji Road",
+  "amenities": {
+    "diet_vegetarian": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Kochi",
+  "city_slug": "kochi",
+  "cons": [],
+  "cuisines": [
+    "south-indian",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2701412840",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 9.984758,
+  "lng": 76.276702,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Saravana Bhavan",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Raza Bakers and Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "raza-bakers-and-restaurant-mg-road"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "MG Road",
+      "name": "Big Fat Momo",
+      "outlet_type": "restaurant",
+      "slug": "big-fat-momo-mg-road"
+    },
+    {
+      "distance_km": 0.47,
+      "locality": "MG Road",
+      "name": "Sardarji Ka Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "sardarji-ka-dhaba-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-30T06:58:25Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "saravana-bhavan-mg-road",
+  "source_reference": "https://www.openstreetmap.org/node/2701412840",
+  "state": "Kerala",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-07-16",
+  "website": null
+}

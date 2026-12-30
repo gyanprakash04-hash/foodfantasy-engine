@@ -31,18 +31,18 @@
       "slug": "ace-iyengar-jayanagar"
     },
     {
+      "distance_km": 0.22,
+      "locality": "Jayanagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-jayanagar-bengaluru"
+    },
+    {
       "distance_km": 0.28,
       "locality": "Jayanagar",
       "name": "Bramha Cafe",
       "outlet_type": "fast_food",
       "slug": "bramha-cafe-jayanagar"
-    },
-    {
-      "distance_km": 0.3,
-      "locality": "Jayanagar",
-      "name": "Chats Adda",
-      "outlet_type": "fast_food",
-      "slug": "chats-adda-jayanagar"
     }
   ],
   "opening_hours": null,

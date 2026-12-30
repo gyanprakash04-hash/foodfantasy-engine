@@ -38,11 +38,11 @@
       "slug": "cafe-coffee-day-madhapur-hyderabad"
     },
     {
-      "distance_km": 0.73,
+      "distance_km": 0.07,
       "locality": "Madhapur",
-      "name": "Eat Country Style",
-      "outlet_type": "restaurant",
-      "slug": "eat-country-style-madhapur"
+      "name": "Dunkin'",
+      "outlet_type": "fast_food",
+      "slug": "dunkin-madhapur"
     }
   ],
   "opening_hours": null,

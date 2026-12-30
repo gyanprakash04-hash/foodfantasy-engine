@@ -29,18 +29,18 @@
       "slug": "lucky-restaurant-madhapur"
     },
     {
-      "distance_km": 0.39,
+      "distance_km": 0.25,
       "locality": "Madhapur",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-madhapur-hyderabad-2"
+      "name": "Chick King",
+      "outlet_type": "fast_food",
+      "slug": "chick-king-madhapur"
     },
     {
-      "distance_km": 0.49,
+      "distance_km": 0.25,
       "locality": "Madhapur",
-      "name": "Kshatriya Foods",
+      "name": "Dil Punjabi",
       "outlet_type": "restaurant",
-      "slug": "kshatriya-foods-madhapur"
+      "slug": "dil-punjabi-madhapur"
     }
   ],
   "opening_hours": null,

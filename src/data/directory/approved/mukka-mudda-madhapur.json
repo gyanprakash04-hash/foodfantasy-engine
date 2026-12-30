@@ -29,18 +29,18 @@
       "slug": "chai-point-madhapur-hyderabad"
     },
     {
-      "distance_km": 0.64,
+      "distance_km": 0.49,
       "locality": "Madhapur",
-      "name": "President Dhaba",
-      "outlet_type": "restaurant",
-      "slug": "president-dhaba-madhapur"
+      "name": "Fresh Juice",
+      "outlet_type": "fast_food",
+      "slug": "fresh-juice-madhapur"
     },
     {
-      "distance_km": 0.75,
+      "distance_km": 0.51,
       "locality": "Madhapur",
-      "name": "Spicy Hub",
+      "name": "Golconda Chef",
       "outlet_type": "restaurant",
-      "slug": "spicy-hub-madhapur"
+      "slug": "golconda-chef-madhapur"
     }
   ],
   "opening_hours": null,

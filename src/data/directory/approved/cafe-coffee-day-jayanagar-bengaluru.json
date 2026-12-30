@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-2649089254",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.921809,
+  "lng": 77.589386,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Cafe Coffee Day",
+  "nearby": [
+    {
+      "distance_km": 0.06,
+      "locality": "Jayanagar",
+      "name": "Bramha Cafe",
+      "outlet_type": "fast_food",
+      "slug": "bramha-cafe-jayanagar"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Jayanagar",
+      "name": "South Foods",
+      "outlet_type": "fast_food",
+      "slug": "south-foods-jayanagar"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Jayanagar",
+      "name": "Chats Adda",
+      "outlet_type": "fast_food",
+      "slug": "chats-adda-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-30T06:58:25Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "cafe-coffee-day-jayanagar-bengaluru",
+  "source_reference": "https://www.openstreetmap.org/node/2649089254",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-07-19",
+  "website": null
+}

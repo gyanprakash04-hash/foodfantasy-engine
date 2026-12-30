@@ -32,18 +32,18 @@
       "slug": "bramha-cafe-jayanagar"
     },
     {
+      "distance_km": 0.09,
+      "locality": "Jayanagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-jayanagar-bengaluru"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Jayanagar",
       "name": "Toffee & Talk",
       "outlet_type": "restaurant",
       "slug": "toffee-and-talk-jayanagar"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Jayanagar",
-      "name": "Chats Adda",
-      "outlet_type": "fast_food",
-      "slug": "chats-adda-jayanagar"
     }
   ],
   "opening_hours": null,

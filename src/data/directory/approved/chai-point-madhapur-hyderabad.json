@@ -31,18 +31,18 @@
       "slug": "mukka-mudda-madhapur"
     },
     {
-      "distance_km": 0.65,
+      "distance_km": 0.43,
       "locality": "Madhapur",
-      "name": "President Dhaba",
-      "outlet_type": "restaurant",
-      "slug": "president-dhaba-madhapur"
+      "name": "Fresh Juice",
+      "outlet_type": "fast_food",
+      "slug": "fresh-juice-madhapur"
     },
     {
-      "distance_km": 0.72,
+      "distance_km": 0.46,
       "locality": "Madhapur",
-      "name": "Spicy Hub",
+      "name": "Golconda Chef",
       "outlet_type": "restaurant",
-      "slug": "spicy-hub-madhapur"
+      "slug": "golconda-chef-madhapur"
     }
   ],
   "opening_hours": null,

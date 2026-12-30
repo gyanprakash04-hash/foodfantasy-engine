@@ -29,18 +29,18 @@
       "slug": "gingercourt-madhapur"
     },
     {
-      "distance_km": 0.44,
+      "distance_km": 0.2,
       "locality": "Madhapur",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-madhapur-hyderabad-2"
+      "name": "Chick King",
+      "outlet_type": "fast_food",
+      "slug": "chick-king-madhapur"
     },
     {
-      "distance_km": 0.53,
+      "distance_km": 0.2,
       "locality": "Madhapur",
-      "name": "Forget Me Not Cafe",
+      "name": "Dil Punjabi",
       "outlet_type": "restaurant",
-      "slug": "forget-me-not-cafe-madhapur"
+      "slug": "dil-punjabi-madhapur"
     }
   ],
   "opening_hours": null,

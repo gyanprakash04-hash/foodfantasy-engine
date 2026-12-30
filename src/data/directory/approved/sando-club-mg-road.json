@@ -29,18 +29,18 @@
       "slug": "araku-mg-road"
     },
     {
+      "distance_km": 0.27,
+      "locality": "MG Road",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-mg-road-bengaluru-2"
+    },
+    {
       "distance_km": 0.33,
       "locality": "MG Road",
       "name": "Gopizza",
       "outlet_type": "fast_food",
       "slug": "gopizza-mg-road"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "MG Road",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-mg-road-bengaluru-3"
     }
   ],
   "opening_hours": null,

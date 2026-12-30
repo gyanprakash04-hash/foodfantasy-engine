@@ -27,6 +27,13 @@
   "name": "McDonald's",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "MG Road",
+      "name": "Hotel Ceylon Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "hotel-ceylon-restaurant-mg-road"
+    },
+    {
       "distance_km": 0.25,
       "locality": "MG Road",
       "name": "Cafe Canopy by ABAD",
@@ -34,18 +41,11 @@
       "slug": "cafe-canopy-by-abad-mg-road"
     },
     {
-      "distance_km": 0.29,
+      "distance_km": 0.28,
       "locality": "MG Road",
-      "name": "Burger King",
+      "name": "Subway",
       "outlet_type": "fast_food",
-      "slug": "burger-king-mg-road"
-    },
-    {
-      "distance_km": 0.29,
-      "locality": "MG Road",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-mg-road"
+      "slug": "subway-mg-road-kochi"
     }
   ],
   "opening_hours": "Mo-Su 11:00-04:00",

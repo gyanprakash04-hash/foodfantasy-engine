@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-1474324439",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.936749,
+  "lng": 77.620007,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Coffee Lounge",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "China Bowl restaurant",
+      "outlet_type": "restaurant",
+      "slug": "china-bowl-restaurant-koramangala"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Desi Tadka",
+      "outlet_type": "restaurant",
+      "slug": "desi-tadka-koramangala"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Malabar cafe",
+      "outlet_type": "restaurant",
+      "slug": "malabar-cafe-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-30T06:58:25Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "coffee-lounge-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/1474324439",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2011-10-20",
+  "website": null
+}

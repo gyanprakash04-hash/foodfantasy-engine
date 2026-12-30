@@ -1,0 +1,63 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Jaipur",
+  "city_slug": "jaipur",
+  "cons": [],
+  "cuisines": [
+    "coffee",
+    "sandwiches",
+    "italian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13704865113",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 26.850213,
+  "lng": 75.802312,
+  "locality": "Malviya Nagar",
+  "locality_slug": "malviya-nagar",
+  "must_try_dishes": [],
+  "name": "Town Coffee",
+  "nearby": [
+    {
+      "distance_km": 1.18,
+      "locality": "Malviya Nagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-malviya-nagar"
+    },
+    {
+      "distance_km": 1.62,
+      "locality": "Malviya Nagar",
+      "name": "thadi",
+      "outlet_type": "fast_food",
+      "slug": "thadi-malviya-nagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-30T06:58:25Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "town-coffee-malviya-nagar",
+  "source_reference": "https://www.openstreetmap.org/node/13704865113",
+  "state": "Rajasthan",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-04-04",
+  "website": null
+}

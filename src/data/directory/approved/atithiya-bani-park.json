@@ -32,18 +32,18 @@
       "slug": "rajastani-thali-dal-baati-churma-bani-park"
     },
     {
-      "distance_km": 1.8,
-      "locality": "C-Scheme",
-      "name": "Annpoornam",
-      "outlet_type": "restaurant",
-      "slug": "annpoornam-c-scheme"
+      "distance_km": 0.26,
+      "locality": "Bani Park",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-bani-park"
     },
     {
-      "distance_km": 2.17,
-      "locality": "C-Scheme",
-      "name": "thali and more",
+      "distance_km": 0.37,
+      "locality": "Bani Park",
+      "name": "Umaid Bhawan",
       "outlet_type": "restaurant",
-      "slug": "thali-and-more-c-scheme"
+      "slug": "umaid-bhawan-bani-park"
     }
   ],
   "opening_hours": null,

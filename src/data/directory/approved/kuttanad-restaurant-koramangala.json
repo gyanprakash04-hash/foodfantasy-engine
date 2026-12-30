@@ -33,16 +33,16 @@
     {
       "distance_km": 0.05,
       "locality": "Koramangala",
+      "name": "Coffee Lounge",
+      "outlet_type": "cafe",
+      "slug": "coffee-lounge-koramangala"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Koramangala",
       "name": "Desi Tadka",
       "outlet_type": "restaurant",
       "slug": "desi-tadka-koramangala"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Koramangala",
-      "name": "China Bowl restaurant",
-      "outlet_type": "restaurant",
-      "slug": "china-bowl-restaurant-koramangala"
     }
   ],
   "opening_hours": null,

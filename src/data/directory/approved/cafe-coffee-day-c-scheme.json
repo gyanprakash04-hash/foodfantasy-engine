@@ -25,6 +25,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.22,
+      "locality": "C-Scheme",
+      "name": "Half Light Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "half-light-coffee-roasters-c-scheme"
+    },
+    {
       "distance_km": 1.01,
       "locality": "C-Scheme",
       "name": "thali and more",
@@ -37,13 +44,6 @@
       "name": "Annpoornam",
       "outlet_type": "restaurant",
       "slug": "annpoornam-c-scheme"
-    },
-    {
-      "distance_km": 1.27,
-      "locality": "C-Scheme",
-      "name": "Banana Leaf",
-      "outlet_type": "restaurant",
-      "slug": "banana-leaf-c-scheme"
     }
   ],
   "opening_hours": "11:00-23:00",

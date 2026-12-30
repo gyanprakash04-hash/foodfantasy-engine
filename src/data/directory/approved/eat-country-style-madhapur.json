@@ -42,11 +42,11 @@
       "slug": "cafe-coffee-day-madhapur"
     },
     {
-      "distance_km": 0.14,
+      "distance_km": 0.06,
       "locality": "Madhapur",
-      "name": "Spicy Hub",
+      "name": "Olive Garden",
       "outlet_type": "restaurant",
-      "slug": "spicy-hub-madhapur"
+      "slug": "olive-garden-madhapur"
     }
   ],
   "opening_hours": null,

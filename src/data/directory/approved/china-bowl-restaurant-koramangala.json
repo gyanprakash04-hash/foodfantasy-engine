@@ -36,11 +36,11 @@
       "slug": "willy-vanilli-koramangala"
     },
     {
-      "distance_km": 0.05,
+      "distance_km": 0.03,
       "locality": "Koramangala",
-      "name": "Chung wah",
-      "outlet_type": "restaurant",
-      "slug": "chung-wah-koramangala"
+      "name": "Coffee Lounge",
+      "outlet_type": "cafe",
+      "slug": "coffee-lounge-koramangala"
     }
   ],
   "opening_hours": null,

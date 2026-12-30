@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Kochi",
+  "city_slug": "kochi",
+  "cons": [],
+  "cuisines": [
+    "chinese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-992481932",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 9.985913,
+  "lng": 76.281051,
+  "locality": "MG Road",
+  "locality_slug": "mg-road",
+  "must_try_dishes": [],
+  "name": "Chiyang",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "MG Road",
+      "name": "Sardarji Ka Dhaba",
+      "outlet_type": "restaurant",
+      "slug": "sardarji-ka-dhaba-mg-road"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "MG Road",
+      "name": "Vappa's Jigarthanda",
+      "outlet_type": "fast_food",
+      "slug": "vappas-jigarthanda-mg-road"
+    },
+    {
+      "distance_km": 0.36,
+      "locality": "MG Road",
+      "name": "Frys",
+      "outlet_type": "restaurant",
+      "slug": "frys-mg-road"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-30T06:58:25Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "chiyang-mg-road",
+  "source_reference": "https://www.openstreetmap.org/way/992481932",
+  "state": "Kerala",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-06-18",
+  "website": null
+}

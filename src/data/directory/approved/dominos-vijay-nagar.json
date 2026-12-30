@@ -26,23 +26,23 @@
     {
       "distance_km": 0.22,
       "locality": "Vijay Nagar",
+      "name": "Chopstick City",
+      "outlet_type": "restaurant",
+      "slug": "chopstick-city-vijay-nagar"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "Vijay Nagar",
+      "name": "Mediterra",
+      "outlet_type": "restaurant",
+      "slug": "mediterra-vijay-nagar"
+    },
+    {
+      "distance_km": 0.22,
+      "locality": "Vijay Nagar",
       "name": "Sanchi",
       "outlet_type": "restaurant",
       "slug": "sanchi-vijay-nagar"
-    },
-    {
-      "distance_km": 0.55,
-      "locality": "Vijay Nagar",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-vijay-nagar"
-    },
-    {
-      "distance_km": 0.56,
-      "locality": "Vijay Nagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-vijay-nagar-indore"
     }
   ],
   "opening_hours": null,

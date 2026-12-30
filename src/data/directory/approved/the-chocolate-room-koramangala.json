@@ -31,6 +31,13 @@
   "name": "The Chocolate Room",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Sathyas Biriyani",
+      "outlet_type": "restaurant",
+      "slug": "sathyas-biriyani-koramangala"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Koramangala",
       "name": "Si Nonna's",
@@ -43,13 +50,6 @@
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-koramangala"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Koramangala",
-      "name": "Popeyes",
-      "outlet_type": "fast_food",
-      "slug": "popeyes-koramangala"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

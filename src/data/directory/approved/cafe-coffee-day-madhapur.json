@@ -38,11 +38,11 @@
       "slug": "pizza-hut-madhapur"
     },
     {
-      "distance_km": 0.18,
+      "distance_km": 0.11,
       "locality": "Madhapur",
-      "name": "Spicy Hub",
+      "name": "Olive Garden",
       "outlet_type": "restaurant",
-      "slug": "spicy-hub-madhapur"
+      "slug": "olive-garden-madhapur"
     }
   ],
   "opening_hours": null,

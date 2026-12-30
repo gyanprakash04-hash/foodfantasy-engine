@@ -34,18 +34,18 @@
       "slug": "somas-kitchen-madhapur"
     },
     {
+      "distance_km": 0.11,
+      "locality": "Madhapur",
+      "name": "Aadi Raghavendra Udupi Veg",
+      "outlet_type": "restaurant",
+      "slug": "aadi-raghavendra-udupi-veg-madhapur"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Madhapur",
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-madhapur"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Madhapur",
-      "name": "Eat Country Style",
-      "outlet_type": "restaurant",
-      "slug": "eat-country-style-madhapur"
     }
   ],
   "opening_hours": null,

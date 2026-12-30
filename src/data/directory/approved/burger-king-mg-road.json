@@ -27,25 +27,25 @@
   "name": "Burger King",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "MG Road",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-mg-road-kochi"
+    },
+    {
+      "distance_km": 0.02,
+      "locality": "MG Road",
+      "name": "Coffee Time",
+      "outlet_type": "cafe",
+      "slug": "coffee-time-mg-road"
+    },
+    {
       "distance_km": 0.02,
       "locality": "MG Road",
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-mg-road"
-    },
-    {
-      "distance_km": 0.04,
-      "locality": "MG Road",
-      "name": "Cafe Canopy by ABAD",
-      "outlet_type": "restaurant",
-      "slug": "cafe-canopy-by-abad-mg-road"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "MG Road",
-      "name": "Chariot Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "chariot-restaurant-mg-road"
     }
   ],
   "opening_hours": null,

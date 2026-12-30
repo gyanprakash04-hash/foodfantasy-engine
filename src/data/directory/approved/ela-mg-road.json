@@ -34,16 +34,16 @@
     {
       "distance_km": 0.62,
       "locality": "MG Road",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-mg-road-kochi"
+    },
+    {
+      "distance_km": 0.62,
+      "locality": "MG Road",
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-mg-road"
-    },
-    {
-      "distance_km": 0.64,
-      "locality": "MG Road",
-      "name": "Burger King",
-      "outlet_type": "fast_food",
-      "slug": "burger-king-mg-road"
     }
   ],
   "opening_hours": null,

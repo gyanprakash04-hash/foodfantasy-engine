@@ -25,6 +25,13 @@
   "name": "Five Star Chicken",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Indiranagar",
+      "name": "Annapoorani",
+      "outlet_type": "restaurant",
+      "slug": "annapoorani-indiranagar"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Indiranagar",
       "name": "New Roll Centre",
@@ -37,13 +44,6 @@
       "name": "BUNGEO",
       "outlet_type": "cafe",
       "slug": "bungeo-indiranagar"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Indiranagar",
-      "name": "Turtle Matcha",
-      "outlet_type": "restaurant",
-      "slug": "turtle-matcha-indiranagar"
     }
   ],
   "opening_hours": "Mo-Su 12:00-23:00",

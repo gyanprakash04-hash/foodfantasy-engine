@@ -26,25 +26,25 @@
   "name": "Make My Sandwich And Kulfi",
   "nearby": [
     {
-      "distance_km": 0.2,
+      "distance_km": 0.03,
       "locality": "Vijay Nagar",
-      "name": "Domino's",
+      "name": "Saawariya Sandwich",
       "outlet_type": "fast_food",
-      "slug": "dominos-vijay-nagar-indore-3"
+      "slug": "saawariya-sandwich-vijay-nagar"
     },
     {
-      "distance_km": 0.22,
+      "distance_km": 0.09,
       "locality": "Vijay Nagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-vijay-nagar-indore-4"
+      "name": "Cafe Tereza",
+      "outlet_type": "cafe",
+      "slug": "cafe-tereza-vijay-nagar"
     },
     {
-      "distance_km": 0.29,
+      "distance_km": 0.16,
       "locality": "Vijay Nagar",
-      "name": "Wayfare",
-      "outlet_type": "restaurant",
-      "slug": "wayfare-vijay-nagar"
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-vijay-nagar-indore"
     }
   ],
   "opening_hours": "10:30-23:00",
