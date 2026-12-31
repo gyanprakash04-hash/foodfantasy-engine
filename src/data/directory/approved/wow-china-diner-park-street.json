@@ -34,16 +34,16 @@
     {
       "distance_km": 0.01,
       "locality": "Park Street",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-park-street"
+      "name": "Bar-B-Q",
+      "outlet_type": "restaurant",
+      "slug": "bar-b-que-park-street"
     },
     {
       "distance_km": 0.01,
       "locality": "Park Street",
-      "name": "Wow! Momo",
-      "outlet_type": "fast_food",
-      "slug": "wow-momo-park-street-kolkata"
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-park-street"
     }
   ],
   "opening_hours": null,

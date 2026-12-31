@@ -24,25 +24,25 @@
   "name": "Wow! Momo",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Park Street",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-park-street-kolkata"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Park Street",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-park-street-kolkata"
+    },
+    {
       "distance_km": 0.01,
       "locality": "Park Street",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-park-street"
-    },
-    {
-      "distance_km": 0.02,
-      "locality": "Park Street",
-      "name": "Haldiram's",
-      "outlet_type": "fast_food",
-      "slug": "haldirams-park-street"
-    },
-    {
-      "distance_km": 0.03,
-      "locality": "Park Street",
-      "name": "Dosa Express",
-      "outlet_type": "fast_food",
-      "slug": "dosa-express-park-street"
     }
   ],
   "opening_hours": null,

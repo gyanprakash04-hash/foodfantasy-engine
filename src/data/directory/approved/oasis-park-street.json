@@ -34,16 +34,16 @@
     {
       "distance_km": 0.04,
       "locality": "Park Street",
+      "name": "Bar-B-Q",
+      "outlet_type": "restaurant",
+      "slug": "bar-b-que-park-street"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Park Street",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-park-street"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Park Street",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-park-street"
     }
   ],
   "opening_hours": null,

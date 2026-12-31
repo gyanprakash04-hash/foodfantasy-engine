@@ -22,25 +22,25 @@
   "name": "Peter Hu?",
   "nearby": [
     {
-      "distance_km": 0.1,
+      "distance_km": 0.06,
       "locality": "Park Street",
-      "name": "Golden Dragon",
+      "name": "Kareem's",
       "outlet_type": "restaurant",
-      "slug": "golden-dragon-park-street"
+      "slug": "kareems-park-street"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.07,
       "locality": "Park Street",
-      "name": "Koshe Kosha",
+      "name": "Don Giovanni's Pizza",
       "outlet_type": "restaurant",
-      "slug": "koshe-kosha-park-street"
+      "slug": "don-giovannis-pizza-park-street"
     },
     {
-      "distance_km": 0.12,
+      "distance_km": 0.08,
       "locality": "Park Street",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-park-street"
+      "name": "Arsalan",
+      "outlet_type": "restaurant",
+      "slug": "arsalan-park-street"
     }
   ],
   "opening_hours": null,

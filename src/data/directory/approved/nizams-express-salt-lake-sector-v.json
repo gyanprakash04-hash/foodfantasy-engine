@@ -24,7 +24,29 @@
   "locality_slug": "salt-lake-sector-v",
   "must_try_dishes": [],
   "name": "Nizams Express",
-  "nearby": [],
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Salt Lake Sector V",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-salt-lake-sector-v"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Salt Lake Sector V",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-salt-lake-sector-v"
+    },
+    {
+      "distance_km": 0.8,
+      "locality": "Salt Lake Sector V",
+      "name": "Nalban Food Court",
+      "outlet_type": "restaurant",
+      "slug": "nalban-food-court-salt-lake-sector-v"
+    }
+  ],
   "opening_hours": null,
   "outlet_type": "fast_food",
   "phone": null,

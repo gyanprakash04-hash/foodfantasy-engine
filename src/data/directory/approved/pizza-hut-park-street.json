@@ -29,18 +29,18 @@
       "slug": "kfc-park-street"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Park Street",
+      "name": "Waffle Wallah",
+      "outlet_type": "fast_food",
+      "slug": "waffle-wallah-park-street"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Park Street",
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-park-street"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Park Street",
-      "name": "Wow! Momo",
-      "outlet_type": "fast_food",
-      "slug": "wow-momo-park-street-kolkata"
     }
   ],
   "opening_hours": null,

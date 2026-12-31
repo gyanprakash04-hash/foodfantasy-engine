@@ -22,25 +22,25 @@
   "name": "Waldorf",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "Park Street",
+      "name": "Magnolia Gondhoraj",
+      "outlet_type": "restaurant",
+      "slug": "magnolia-gondhoraj-park-street"
+    },
+    {
+      "distance_km": 0.09,
+      "locality": "Park Street",
+      "name": "Cha Bar",
+      "outlet_type": "cafe",
+      "slug": "cha-bar-park-street"
+    },
+    {
       "distance_km": 0.09,
       "locality": "Park Street",
       "name": "Rajdhani",
       "outlet_type": "restaurant",
       "slug": "rajdhani-park-street"
-    },
-    {
-      "distance_km": 0.11,
-      "locality": "Park Street",
-      "name": "One Step Up",
-      "outlet_type": "restaurant",
-      "slug": "one-step-up-park-street"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Park Street",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-park-street-kolkata"
     }
   ],
   "opening_hours": null,

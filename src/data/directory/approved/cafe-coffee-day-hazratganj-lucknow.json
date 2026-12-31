@@ -31,18 +31,18 @@
       "slug": "indian-coffee-house-hazratganj"
     },
     {
-      "distance_km": 0.55,
+      "distance_km": 0.35,
       "locality": "Hazratganj",
-      "name": "Sharma ji ki Chai",
-      "outlet_type": "cafe",
-      "slug": "sharma-ji-ki-chai-hazratganj"
+      "name": "Aryans",
+      "outlet_type": "restaurant",
+      "slug": "aryans-hazratganj"
     },
     {
-      "distance_km": 0.61,
+      "distance_km": 0.36,
       "locality": "Hazratganj",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-hazratganj"
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-hazratganj"
     }
   ],
   "opening_hours": "Mo-Su 09:00-01:00",

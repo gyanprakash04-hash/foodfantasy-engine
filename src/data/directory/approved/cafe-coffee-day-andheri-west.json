@@ -25,6 +25,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.16,
+      "locality": "Andheri West",
+      "name": "Tea Shop",
+      "outlet_type": "cafe",
+      "slug": "tea-shop-andheri-west"
+    },
+    {
       "distance_km": 0.48,
       "locality": "Juhu",
       "name": "Benne",
@@ -37,13 +44,6 @@
       "name": "Barista",
       "outlet_type": "cafe",
       "slug": "barista-andheri-west"
-    },
-    {
-      "distance_km": 0.59,
-      "locality": "Juhu",
-      "name": "Amar Juice Centre",
-      "outlet_type": "restaurant",
-      "slug": "amar-juice-centre-andheri-west"
     }
   ],
   "opening_hours": "Mo-Su 09:00-21:00",

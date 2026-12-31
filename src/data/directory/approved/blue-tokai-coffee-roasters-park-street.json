@@ -33,18 +33,18 @@
       "slug": "dominos-park-street-kolkata"
     },
     {
+      "distance_km": 0.09,
+      "locality": "Park Street",
+      "name": "Taco Bell",
+      "outlet_type": "fast_food",
+      "slug": "taco-bell-park-street"
+    },
+    {
       "distance_km": 0.12,
       "locality": "Park Street",
       "name": "Kulture - Specialty Coffee & Bistro",
       "outlet_type": "cafe",
       "slug": "kulture-specialty-coffee-and-bistro-park-street"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Park Street",
-      "name": "Oudh 1590",
-      "outlet_type": "restaurant",
-      "slug": "oudh-1590-park-street"
     }
   ],
   "opening_hours": "Mo-Su 08:00-22:00",

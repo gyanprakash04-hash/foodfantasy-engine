@@ -1,0 +1,71 @@
+{
+  "address": "CD Barfiwala Road 400058",
+  "amenities": {
+    "outdoor_seating": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "tea",
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13111676275",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.115906,
+  "lng": 72.837205,
+  "locality": "Andheri West",
+  "locality_slug": "andheri-west",
+  "must_try_dishes": [],
+  "name": "Tea Shop",
+  "nearby": [
+    {
+      "distance_km": 0.16,
+      "locality": "Andheri West",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-andheri-west"
+    },
+    {
+      "distance_km": 0.53,
+      "locality": "Andheri West",
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-andheri-west"
+    },
+    {
+      "distance_km": 0.53,
+      "locality": "Juhu",
+      "name": "Benne",
+      "outlet_type": "restaurant",
+      "slug": "benne-andheri-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-31T07:01:49Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "tea-shop-andheri-west",
+  "source_reference": "https://www.openstreetmap.org/node/13111676275",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-09-07",
+  "website": null
+}

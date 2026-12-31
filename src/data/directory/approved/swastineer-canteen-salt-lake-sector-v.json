@@ -1,0 +1,73 @@
+{
+  "address": "Dakshin Dinajpur Zilla Parishad Bhawan, 6/1, Block EE, Sector 2, Saltlake 700091",
+  "amenities": {
+    "takeaway": "yes",
+    "wheelchair": "limited"
+  },
+  "bayesian_score": 3.8,
+  "city": "Kolkata",
+  "city_slug": "kolkata",
+  "cons": [],
+  "cuisines": [
+    "chicken",
+    "chinese",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12206764159",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 22.580968,
+  "lng": 88.424852,
+  "locality": "Salt Lake Sector V",
+  "locality_slug": "salt-lake-sector-v",
+  "must_try_dishes": [],
+  "name": "Swastineer Canteen",
+  "nearby": [
+    {
+      "distance_km": 0.79,
+      "locality": "Salt Lake Sector V",
+      "name": "Burger King",
+      "outlet_type": "fast_food",
+      "slug": "burger-king-salt-lake-sector-v"
+    },
+    {
+      "distance_km": 0.8,
+      "locality": "Salt Lake Sector V",
+      "name": "Nizams Express",
+      "outlet_type": "fast_food",
+      "slug": "nizams-express-salt-lake-sector-v"
+    },
+    {
+      "distance_km": 0.81,
+      "locality": "Salt Lake Sector V",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-salt-lake-sector-v"
+    }
+  ],
+  "opening_hours": "Mo-Su 08:00-22:00",
+  "outlet_type": "restaurant",
+  "phone": "+91 98302 02560",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-31T07:01:49Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "swastineer-canteen-salt-lake-sector-v",
+  "source_reference": "https://www.openstreetmap.org/node/12206764159",
+  "state": "West Bengal",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-09-28",
+  "website": null
+}

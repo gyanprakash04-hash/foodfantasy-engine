@@ -31,16 +31,16 @@
     {
       "distance_km": 0.02,
       "locality": "Park Street",
-      "name": "Haldiram's",
+      "name": "Burger King",
       "outlet_type": "fast_food",
-      "slug": "haldirams-park-street"
+      "slug": "burger-king-park-street"
     },
     {
       "distance_km": 0.02,
       "locality": "Park Street",
-      "name": "Manchow",
+      "name": "Haldiram's",
       "outlet_type": "fast_food",
-      "slug": "manchow-park-street"
+      "slug": "haldirams-park-street"
     }
   ],
   "opening_hours": null,

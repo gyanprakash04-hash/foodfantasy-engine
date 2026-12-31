@@ -1,0 +1,73 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes",
+    "wheelchair": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Kolkata",
+  "city_slug": "kolkata",
+  "cons": [],
+  "cuisines": [
+    "bengali",
+    "chinese",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-13290063396",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 22.553318,
+  "lng": 88.351961,
+  "locality": "Park Street",
+  "locality_slug": "park-street",
+  "must_try_dishes": [],
+  "name": "Magnolia Gondhoraj",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Park Street",
+      "name": "Rajdhani",
+      "outlet_type": "restaurant",
+      "slug": "rajdhani-park-street"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Park Street",
+      "name": "Oasis",
+      "outlet_type": "restaurant",
+      "slug": "oasis-park-street"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Park Street",
+      "name": "One Step Up",
+      "outlet_type": "restaurant",
+      "slug": "one-step-up-park-street"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-31T07:01:49Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "magnolia-gondhoraj-park-street",
+  "source_reference": "https://www.openstreetmap.org/node/13290063396",
+  "state": "West Bengal",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-11-09",
+  "website": null
+}

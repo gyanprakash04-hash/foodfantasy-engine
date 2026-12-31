@@ -41,11 +41,11 @@
       "slug": "yugo-sushi-bandra-west"
     },
     {
-      "distance_km": 0.49,
+      "distance_km": 0.33,
       "locality": "Bandra West",
-      "name": "Cafe Andora",
-      "outlet_type": "cafe",
-      "slug": "cafe-andora-bandra-west"
+      "name": "Chicken Affair",
+      "outlet_type": "fast_food",
+      "slug": "chicken-affair-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 09:00-22:00",

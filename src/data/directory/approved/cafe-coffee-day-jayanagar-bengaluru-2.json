@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "coffee"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-3004782370",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.928725,
+  "lng": 77.591257,
+  "locality": "Jayanagar",
+  "locality_slug": "jayanagar",
+  "must_try_dishes": [],
+  "name": "Cafe Coffee Day",
+  "nearby": [
+    {
+      "distance_km": 0.17,
+      "locality": "Jayanagar",
+      "name": "Five Star Chicken",
+      "outlet_type": "fast_food",
+      "slug": "five-star-chicken-jayanagar"
+    },
+    {
+      "distance_km": 0.33,
+      "locality": "Jayanagar",
+      "name": "The Bloom",
+      "outlet_type": "cafe",
+      "slug": "the-bloom-jayanagar"
+    },
+    {
+      "distance_km": 0.37,
+      "locality": "Jayanagar",
+      "name": "Katte Kulture",
+      "outlet_type": "cafe",
+      "slug": "katte-kulture-jayanagar"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-31T07:01:49Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "cafe-coffee-day-jayanagar-bengaluru-2",
+  "source_reference": "https://www.openstreetmap.org/node/3004782370",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2022-05-22",
+  "website": null
+}

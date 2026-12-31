@@ -24,25 +24,25 @@
   "name": "Koshe Kosha",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Park Street",
+      "name": "Arsalan",
+      "outlet_type": "restaurant",
+      "slug": "arsalan-park-street"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Park Street",
+      "name": "Kareem's",
+      "outlet_type": "restaurant",
+      "slug": "kareems-park-street"
+    },
+    {
       "distance_km": 0.1,
       "locality": "Park Street",
       "name": "Peter Hu?",
       "outlet_type": "restaurant",
       "slug": "peter-hu-park-street"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Park Street",
-      "name": "Golden Dragon",
-      "outlet_type": "restaurant",
-      "slug": "golden-dragon-park-street"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "Park Street",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-park-street"
     }
   ],
   "opening_hours": "11:00-23:00",

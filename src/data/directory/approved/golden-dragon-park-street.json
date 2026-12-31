@@ -22,25 +22,25 @@
   "name": "Golden Dragon",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Park Street",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-park-street"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Park Street",
+      "name": "Don Giovanni's Pizza",
+      "outlet_type": "restaurant",
+      "slug": "don-giovannis-pizza-park-street"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Park Street",
       "name": "Barista",
       "outlet_type": "cafe",
       "slug": "barista-park-street"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Park Street",
-      "name": "Wow! China Diner",
-      "outlet_type": "fast_food",
-      "slug": "wow-china-diner-park-street"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Park Street",
-      "name": "Wow! Momo",
-      "outlet_type": "fast_food",
-      "slug": "wow-momo-park-street-kolkata"
     }
   ],
   "opening_hours": null,

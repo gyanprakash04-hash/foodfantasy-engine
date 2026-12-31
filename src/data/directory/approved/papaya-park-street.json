@@ -22,6 +22,13 @@
   "name": "Papaya",
   "nearby": [
     {
+      "distance_km": 0.08,
+      "locality": "Park Street",
+      "name": "Barbeque Nation",
+      "outlet_type": "restaurant",
+      "slug": "barbeque-nation-park-street"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Park Street",
       "name": "Roll It Out",
@@ -34,13 +41,6 @@
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-park-street"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Park Street",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-park-street"
     }
   ],
   "opening_hours": null,

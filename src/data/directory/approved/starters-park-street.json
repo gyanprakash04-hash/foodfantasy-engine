@@ -23,6 +23,13 @@
   "name": "Starters",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Park Street",
+      "name": "Hunger Street",
+      "outlet_type": "fast_food",
+      "slug": "hunger-street-park-street"
+    },
+    {
       "distance_km": 0.13,
       "locality": "Park Street",
       "name": "Ilish",
@@ -35,13 +42,6 @@
       "name": "Bably's Fast Food",
       "outlet_type": "fast_food",
       "slug": "bablys-fast-food-park-street"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Park Street",
-      "name": "Papaya",
-      "outlet_type": "restaurant",
-      "slug": "papaya-park-street"
     }
   ],
   "opening_hours": null,

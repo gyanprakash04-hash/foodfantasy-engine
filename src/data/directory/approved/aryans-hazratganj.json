@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "delivery": "yes",
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Lucknow",
+  "city_slug": "lucknow",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-390965727",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 26.844006,
+  "lng": 80.947052,
+  "locality": "Hazratganj",
+  "locality_slug": "hazratganj",
+  "must_try_dishes": [],
+  "name": "Aryans",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Hazratganj",
+      "name": "Pizza Hut",
+      "outlet_type": "restaurant",
+      "slug": "pizza-hut-hazratganj"
+    },
+    {
+      "distance_km": 0.35,
+      "locality": "Hazratganj",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-hazratganj-lucknow"
+    },
+    {
+      "distance_km": 0.38,
+      "locality": "Hazratganj",
+      "name": "Indian Coffee House",
+      "outlet_type": "restaurant",
+      "slug": "indian-coffee-house-hazratganj"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-31T07:01:49Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "aryans-hazratganj",
+  "source_reference": "https://www.openstreetmap.org/way/390965727",
+  "state": "Uttar Pradesh",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2016-01-12",
+  "website": null
+}

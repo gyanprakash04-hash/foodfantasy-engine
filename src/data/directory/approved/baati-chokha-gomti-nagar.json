@@ -20,7 +20,22 @@
   "locality_slug": "gomti-nagar",
   "must_try_dishes": [],
   "name": "Baati Chokha",
-  "nearby": [],
+  "nearby": [
+    {
+      "distance_km": 0.25,
+      "locality": "Gomti Nagar",
+      "name": "Tamil Nadi Dosa",
+      "outlet_type": "restaurant",
+      "slug": "tamil-nadi-dosa-gomti-nagar"
+    },
+    {
+      "distance_km": 0.54,
+      "locality": "Gomti Nagar",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-gomti-nagar"
+    }
+  ],
   "opening_hours": "Mo-Su 10:00-23:00",
   "outlet_type": "restaurant",
   "phone": null,

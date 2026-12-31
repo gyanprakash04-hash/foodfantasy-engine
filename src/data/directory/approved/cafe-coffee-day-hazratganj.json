@@ -24,6 +24,13 @@
   "name": "Cafe Coffee Day",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Hazratganj",
+      "name": "Shivneri Chai",
+      "outlet_type": "cafe",
+      "slug": "shivneri-chai-hazratganj"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Hazratganj",
       "name": "Sharma ji ki Chai",
@@ -31,18 +38,11 @@
       "slug": "sharma-ji-ki-chai-hazratganj"
     },
     {
-      "distance_km": 0.61,
+      "distance_km": 0.52,
       "locality": "Hazratganj",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-hazratganj-lucknow"
-    },
-    {
-      "distance_km": 0.63,
-      "locality": "Hazratganj",
-      "name": "Indian Coffee House",
+      "name": "HONS All Day Dining",
       "outlet_type": "restaurant",
-      "slug": "indian-coffee-house-hazratganj"
+      "slug": "hons-all-day-dining-hazratganj"
     }
   ],
   "opening_hours": null,

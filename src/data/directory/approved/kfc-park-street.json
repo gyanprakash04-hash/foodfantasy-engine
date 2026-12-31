@@ -33,18 +33,18 @@
       "slug": "pizza-hut-park-street"
     },
     {
-      "distance_km": 0.06,
+      "distance_km": 0.05,
       "locality": "Park Street",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-park-street"
+      "name": "Waffle Wallah",
+      "outlet_type": "fast_food",
+      "slug": "waffle-wallah-park-street"
     },
     {
-      "distance_km": 0.07,
+      "distance_km": 0.06,
       "locality": "Park Street",
-      "name": "Roll It Out",
-      "outlet_type": "fast_food",
-      "slug": "roll-it-out-park-street"
+      "name": "Hard Rock Cafe",
+      "outlet_type": "restaurant",
+      "slug": "hard-rock-cafe-park-street"
     }
   ],
   "opening_hours": null,

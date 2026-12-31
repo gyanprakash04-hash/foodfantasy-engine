@@ -22,25 +22,25 @@
   "name": "Rajdhani",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Park Street",
+      "name": "Cha Bar",
+      "outlet_type": "cafe",
+      "slug": "cha-bar-park-street"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Park Street",
+      "name": "Magnolia Gondhoraj",
+      "outlet_type": "restaurant",
+      "slug": "magnolia-gondhoraj-park-street"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Park Street",
       "name": "Oasis",
       "outlet_type": "restaurant",
       "slug": "oasis-park-street"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Park Street",
-      "name": "One Step Up",
-      "outlet_type": "restaurant",
-      "slug": "one-step-up-park-street"
-    },
-    {
-      "distance_km": 0.09,
-      "locality": "Park Street",
-      "name": "Waldorf",
-      "outlet_type": "restaurant",
-      "slug": "waldorf-park-street"
     }
   ],
   "opening_hours": null,

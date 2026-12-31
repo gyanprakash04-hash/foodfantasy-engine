@@ -27,6 +27,13 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.03,
+      "locality": "Park Street",
+      "name": "Taco Bell",
+      "outlet_type": "fast_food",
+      "slug": "taco-bell-park-street"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Park Street",
       "name": "Blue Tokai Coffee Roasters",
@@ -34,18 +41,11 @@
       "slug": "blue-tokai-coffee-roasters-park-street"
     },
     {
-      "distance_km": 0.12,
+      "distance_km": 0.1,
       "locality": "Park Street",
-      "name": "Waldorf",
-      "outlet_type": "restaurant",
-      "slug": "waldorf-park-street"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Park Street",
-      "name": "Rajdhani",
-      "outlet_type": "restaurant",
-      "slug": "rajdhani-park-street"
+      "name": "Cha Bar",
+      "outlet_type": "cafe",
+      "slug": "cha-bar-park-street"
     }
   ],
   "opening_hours": null,

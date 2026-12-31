@@ -36,11 +36,11 @@
       "slug": "shakey-wakey-bandra-west"
     },
     {
-      "distance_km": 0.36,
+      "distance_km": 0.31,
       "locality": "Bandra West",
-      "name": "Jumbo King",
+      "name": "Burger King",
       "outlet_type": "fast_food",
-      "slug": "jumbo-king-bandra-west"
+      "slug": "burger-king-bandra-west"
     }
   ],
   "opening_hours": null,

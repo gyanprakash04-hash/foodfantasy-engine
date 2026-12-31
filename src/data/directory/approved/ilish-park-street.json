@@ -25,6 +25,13 @@
   "name": "Ilish",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Park Street",
+      "name": "Hunger Street",
+      "outlet_type": "fast_food",
+      "slug": "hunger-street-park-street"
+    },
+    {
       "distance_km": 0.13,
       "locality": "Park Street",
       "name": "Starters",
@@ -32,18 +39,11 @@
       "slug": "starters-park-street"
     },
     {
-      "distance_km": 0.23,
+      "distance_km": 0.16,
       "locality": "Park Street",
-      "name": "Papaya",
+      "name": "Barbeque Nation",
       "outlet_type": "restaurant",
-      "slug": "papaya-park-street"
-    },
-    {
-      "distance_km": 0.28,
-      "locality": "Park Street",
-      "name": "Bably's Fast Food",
-      "outlet_type": "fast_food",
-      "slug": "bablys-fast-food-park-street"
+      "slug": "barbeque-nation-park-street"
     }
   ],
   "opening_hours": "12:00-23:00",

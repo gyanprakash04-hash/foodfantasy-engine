@@ -27,6 +27,13 @@
     {
       "distance_km": 0.01,
       "locality": "Park Street",
+      "name": "Bar-B-Q",
+      "outlet_type": "restaurant",
+      "slug": "bar-b-que-park-street"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Park Street",
       "name": "Barista",
       "outlet_type": "cafe",
       "slug": "barista-park-street"
@@ -37,13 +44,6 @@
       "name": "Wow! China Diner",
       "outlet_type": "fast_food",
       "slug": "wow-china-diner-park-street"
-    },
-    {
-      "distance_km": 0.02,
-      "locality": "Park Street",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-park-street"
     }
   ],
   "opening_hours": null,

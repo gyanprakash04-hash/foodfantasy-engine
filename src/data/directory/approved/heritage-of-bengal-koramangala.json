@@ -22,6 +22,13 @@
   "name": "heritage of Bengal",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Koramangala",
+      "name": "Bhojohori manna",
+      "outlet_type": "restaurant",
+      "slug": "bhojohori-manna-koramangala"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Koramangala",
       "name": "Chinese Cottage",
@@ -34,13 +41,6 @@
       "name": "Naati oota",
       "outlet_type": "restaurant",
       "slug": "naati-oota-koramangala"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Koramangala",
-      "name": "Mitra Cafe",
-      "outlet_type": "restaurant",
-      "slug": "mitra-cafe-koramangala"
     }
   ],
   "opening_hours": null,

@@ -22,6 +22,13 @@
   "name": "Amar Juice Centre",
   "nearby": [
     {
+      "distance_km": 0.34,
+      "locality": "Andheri West",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-andheri-west"
+    },
+    {
       "distance_km": 0.55,
       "locality": "Juhu",
       "name": "LOYKA",
@@ -34,13 +41,6 @@
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-andheri-west"
-    },
-    {
-      "distance_km": 0.7,
-      "locality": "Andheri West",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-andheri-west"
     }
   ],
   "opening_hours": "Mo-Su 11:00-02:00",

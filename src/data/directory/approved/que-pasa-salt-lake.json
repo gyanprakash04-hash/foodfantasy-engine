@@ -47,11 +47,11 @@
       "slug": "aqua-java-air-salt-lake"
     },
     {
-      "distance_km": 0.64,
+      "distance_km": 0.62,
       "locality": "Salt Lake",
-      "name": "Bean Stop",
-      "outlet_type": "cafe",
-      "slug": "bean-stop-salt-lake"
+      "name": "Momo I Am",
+      "outlet_type": "restaurant",
+      "slug": "momo-i-am-salt-lake"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

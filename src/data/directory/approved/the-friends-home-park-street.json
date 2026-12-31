@@ -42,9 +42,9 @@
     {
       "distance_km": 0.03,
       "locality": "Park Street",
-      "name": "Manchow",
-      "outlet_type": "fast_food",
-      "slug": "manchow-park-street"
+      "name": "Barista",
+      "outlet_type": "cafe",
+      "slug": "barista-park-street-kolkata"
     }
   ],
   "opening_hours": null,

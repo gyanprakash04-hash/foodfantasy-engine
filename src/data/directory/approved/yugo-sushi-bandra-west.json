@@ -25,6 +25,13 @@
   "name": "Yugo Sushi",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Bandra West",
+      "name": "Chicken Affair",
+      "outlet_type": "fast_food",
+      "slug": "chicken-affair-bandra-west"
+    },
+    {
       "distance_km": 0.29,
       "locality": "Bandra West",
       "name": "Blue Tokai Coffee Roasters",
@@ -37,13 +44,6 @@
       "name": "vidhi'",
       "outlet_type": "cafe",
       "slug": "vidhi-bandra-west"
-    },
-    {
-      "distance_km": 0.46,
-      "locality": "Bandra West",
-      "name": "Javaphile",
-      "outlet_type": "cafe",
-      "slug": "javaphile-bandra-west"
     }
   ],
   "opening_hours": "Tu-Su 12:00-23:00",

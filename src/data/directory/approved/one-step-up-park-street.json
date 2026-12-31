@@ -42,9 +42,9 @@
     {
       "distance_km": 0.05,
       "locality": "Park Street",
-      "name": "Barista",
-      "outlet_type": "cafe",
-      "slug": "barista-park-street"
+      "name": "Bar-B-Q",
+      "outlet_type": "restaurant",
+      "slug": "bar-b-que-park-street"
     }
   ],
   "opening_hours": null,

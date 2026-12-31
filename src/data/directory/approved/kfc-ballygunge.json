@@ -24,6 +24,13 @@
   "name": "KFC",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Ballygunge",
+      "name": "Chili's",
+      "outlet_type": "restaurant",
+      "slug": "chilis-ballygunge"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Ballygunge",
       "name": "Domino's",
@@ -31,18 +38,11 @@
       "slug": "dominos-ballygunge"
     },
     {
-      "distance_km": 1.08,
+      "distance_km": 0.66,
       "locality": "Ballygunge",
-      "name": "Bohemian",
-      "outlet_type": "restaurant",
-      "slug": "bohemian-ballygunge"
-    },
-    {
-      "distance_km": 1.17,
-      "locality": "Ballygunge",
-      "name": "Dhaba",
-      "outlet_type": "restaurant",
-      "slug": "dhaba-ballygunge"
+      "name": "Haldiram's",
+      "outlet_type": "fast_food",
+      "slug": "haldirams-ballygunge"
     }
   ],
   "opening_hours": null,

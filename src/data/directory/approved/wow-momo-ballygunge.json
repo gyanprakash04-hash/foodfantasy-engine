@@ -1,0 +1,70 @@
+{
+  "address": "102, Ballygunge Gardens",
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Kolkata",
+  "city_slug": "kolkata",
+  "cons": [],
+  "cuisines": [
+    "momos"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-8011950454",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 22.51733,
+  "lng": 88.367197,
+  "locality": "Ballygunge",
+  "locality_slug": "ballygunge",
+  "must_try_dishes": [],
+  "name": "Wow! Momo",
+  "nearby": [
+    {
+      "distance_km": 0.7,
+      "locality": "Ballygunge",
+      "name": "Mirch Masala",
+      "outlet_type": "restaurant",
+      "slug": "mirch-masala-ballygunge"
+    },
+    {
+      "distance_km": 0.8,
+      "locality": "Ballygunge",
+      "name": "Tasty Corner",
+      "outlet_type": "restaurant",
+      "slug": "tasty-corner-ballygunge"
+    },
+    {
+      "distance_km": 0.85,
+      "locality": "Ballygunge",
+      "name": "7th Mandeville Multi Cuisine Restro",
+      "outlet_type": "restaurant",
+      "slug": "7th-mandeville-multi-cuisine-restro-ballygunge"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2026-12-31T07:01:49Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "wow-momo-ballygunge",
+  "source_reference": "https://www.openstreetmap.org/node/8011950454",
+  "state": "West Bengal",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-01-20",
+  "website": null
+}
