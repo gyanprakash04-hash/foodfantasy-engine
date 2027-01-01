@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "takeaway": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "tea"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11365091490",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.050855,
+  "lng": 72.827267,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Chaayos",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Bandra West",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-bandra-west"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Bandra West",
+      "name": "Marrakesh",
+      "outlet_type": "restaurant",
+      "slug": "marrakesh-bandra-west"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Bandra West",
+      "name": "Wow! Momo",
+      "outlet_type": "fast_food",
+      "slug": "wow-momo-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "cafe",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2027-01-01T07:26:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "chaayos-bandra-west-mumbai",
+  "source_reference": "https://www.openstreetmap.org/node/11365091490",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-11-20",
+  "website": null
+}

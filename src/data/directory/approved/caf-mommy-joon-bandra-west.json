@@ -36,11 +36,11 @@
       "slug": "tim-hortons-bandra-west"
     },
     {
-      "distance_km": 0.18,
+      "distance_km": 0.15,
       "locality": "Bandra West",
-      "name": "Vietnom Mumbai",
-      "outlet_type": "restaurant",
-      "slug": "vietnom-mumbai-bandra-west"
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-bandra-west-mumbai-2"
     }
   ],
   "opening_hours": null,

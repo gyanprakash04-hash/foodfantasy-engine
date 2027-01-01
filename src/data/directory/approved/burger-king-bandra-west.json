@@ -38,11 +38,11 @@
       "slug": "tossin-pizza-bandra-west"
     },
     {
-      "distance_km": 0.56,
+      "distance_km": 0.51,
       "locality": "Bandra West",
-      "name": "Shakey Wakey",
-      "outlet_type": "fast_food",
-      "slug": "shakey-wakey-bandra-west"
+      "name": "Jaihind Lunch Home",
+      "outlet_type": "restaurant",
+      "slug": "jaihind-lunch-home-bandra-west-mumbai"
     }
   ],
   "opening_hours": null,

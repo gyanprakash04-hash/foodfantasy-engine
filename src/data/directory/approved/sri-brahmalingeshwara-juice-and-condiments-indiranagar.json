@@ -31,18 +31,18 @@
       "slug": "tribe-roots-indiranagar"
     },
     {
+      "distance_km": 0.53,
+      "locality": "Indiranagar",
+      "name": "Coastal Delight",
+      "outlet_type": "restaurant",
+      "slug": "coastal-delight-indiranagar"
+    },
+    {
       "distance_km": 0.54,
       "locality": "Indiranagar",
       "name": "Good Flippin' Burgers",
       "outlet_type": "fast_food",
       "slug": "good-flippin-burgers-indiranagar"
-    },
-    {
-      "distance_km": 0.55,
-      "locality": "Indiranagar",
-      "name": "Nagarjuna",
-      "outlet_type": "restaurant",
-      "slug": "nagarjuna-indiranagar"
     }
   ],
   "opening_hours": null,

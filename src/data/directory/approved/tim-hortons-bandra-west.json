@@ -24,6 +24,13 @@
   "name": "Tim Hortons",
   "nearby": [
     {
+      "distance_km": 0.09,
+      "locality": "Bandra West",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-bandra-west-mumbai-2"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Bandra West",
       "name": "Vietnom Mumbai",
@@ -36,13 +43,6 @@
       "name": "Izumi",
       "outlet_type": "restaurant",
       "slug": "izumi-bandra-west"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Bandra West",
-      "name": "Café Mommy Joon",
-      "outlet_type": "restaurant",
-      "slug": "caf-mommy-joon-bandra-west"
     }
   ],
   "opening_hours": null,

@@ -32,18 +32,18 @@
       "slug": "cafe-coffee-day-colaba"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Colaba",
+      "name": "Kamats",
+      "outlet_type": "restaurant",
+      "slug": "kamats-colaba"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Colaba",
       "name": "The Village",
       "outlet_type": "restaurant",
       "slug": "the-village-colaba"
-    },
-    {
-      "distance_km": 1.34,
-      "locality": "Colaba",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-colaba-mumbai"
     }
   ],
   "opening_hours": null,

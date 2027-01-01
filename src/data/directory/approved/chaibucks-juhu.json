@@ -25,6 +25,13 @@
   "name": "chaibucks",
   "nearby": [
     {
+      "distance_km": 0.17,
+      "locality": "Juhu",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-juhu-mumbai"
+    },
+    {
       "distance_km": 0.33,
       "locality": "Juhu",
       "name": "LOYKA",
@@ -37,13 +44,6 @@
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-andheri-west"
-    },
-    {
-      "distance_km": 0.71,
-      "locality": "Juhu",
-      "name": "Amar Juice Centre",
-      "outlet_type": "restaurant",
-      "slug": "amar-juice-centre-andheri-west"
     }
   ],
   "opening_hours": "Mo-Su 10:00-22:00",

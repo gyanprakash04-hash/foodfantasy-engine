@@ -22,25 +22,25 @@
   "name": "Saffron",
   "nearby": [
     {
+      "distance_km": 0.11,
+      "locality": "Juhu",
+      "name": "The Class Thali",
+      "outlet_type": "restaurant",
+      "slug": "the-class-thali-juhu"
+    },
+    {
+      "distance_km": 0.15,
+      "locality": "Juhu",
+      "name": "Hit n Run",
+      "outlet_type": "restaurant",
+      "slug": "hit-n-run-juhu"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Juhu",
       "name": "Copper Chimney",
       "outlet_type": "restaurant",
       "slug": "copper-chimney-juhu"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Juhu",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-juhu"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "Juhu",
-      "name": "Subway",
-      "outlet_type": "fast_food",
-      "slug": "subway-juhu"
     }
   ],
   "opening_hours": null,

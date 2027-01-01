@@ -31,18 +31,18 @@
       "slug": "amar-juice-centre-andheri-west"
     },
     {
+      "distance_km": 0.53,
+      "locality": "Juhu",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-juhu-mumbai"
+    },
+    {
       "distance_km": 0.65,
       "locality": "Andheri West",
       "name": "Barista",
       "outlet_type": "cafe",
       "slug": "barista-andheri-west"
-    },
-    {
-      "distance_km": 0.66,
-      "locality": "Juhu",
-      "name": "chaibucks",
-      "outlet_type": "restaurant",
-      "slug": "chaibucks-juhu"
     }
   ],
   "opening_hours": null,

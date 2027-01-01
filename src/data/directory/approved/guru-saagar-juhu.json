@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "south-indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-9139914826",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.098109,
+  "lng": 72.826561,
+  "locality": "Juhu",
+  "locality_slug": "juhu",
+  "must_try_dishes": [],
+  "name": "Guru Saagar",
+  "nearby": [
+    {
+      "distance_km": 0.0,
+      "locality": "Juhu",
+      "name": "Mahalakshmi",
+      "outlet_type": "fast_food",
+      "slug": "mahalakshmi-juhu"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Juhu",
+      "name": "China Gate",
+      "outlet_type": "restaurant",
+      "slug": "china-gate-juhu"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Juhu",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-juhu"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2027-01-01T07:26:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "guru-saagar-juhu",
+  "source_reference": "https://www.openstreetmap.org/node/9139914826",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2021-10-02",
+  "website": null
+}

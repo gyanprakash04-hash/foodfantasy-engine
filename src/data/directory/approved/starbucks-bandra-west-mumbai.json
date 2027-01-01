@@ -24,25 +24,25 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Bandra West",
+      "name": "Tavaa Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "tavaa-restaurant-bandra-west"
+    },
+    {
+      "distance_km": 0.13,
+      "locality": "Bandra West",
+      "name": "Bombay Taco Company",
+      "outlet_type": "restaurant",
+      "slug": "bombay-taco-company-bandra-west"
+    },
+    {
       "distance_km": 0.19,
       "locality": "Bandra West",
       "name": "Arbab",
       "outlet_type": "restaurant",
       "slug": "arbab-bandra-west"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "Bandra West",
-      "name": "Stomach",
-      "outlet_type": "restaurant",
-      "slug": "stomach-bandra-west"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "Bandra West",
-      "name": "Sigdi",
-      "outlet_type": "restaurant",
-      "slug": "sigdi-bandra-west"
     }
   ],
   "opening_hours": null,

@@ -36,11 +36,11 @@
       "slug": "1441-restaurant-bandra-west"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.09,
       "locality": "Bandra West",
-      "name": "Sigdi",
-      "outlet_type": "restaurant",
-      "slug": "sigdi-bandra-west"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-bandra-west"
     }
   ],
   "opening_hours": null,

@@ -26,6 +26,13 @@
   "name": "Chaayos",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Connaught Place",
+      "name": "TGI Fridays",
+      "outlet_type": "restaurant",
+      "slug": "tgi-fridays-connaught-place"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Connaught Place",
       "name": "Blue Tokai Coffee Roasters",
@@ -38,13 +45,6 @@
       "name": "United Coffee House",
       "outlet_type": "restaurant",
       "slug": "united-coffee-house-connaught-place"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Connaught Place",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-connaught-place-new-delhi"
     }
   ],
   "opening_hours": "08:00-23:00",

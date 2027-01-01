@@ -38,11 +38,11 @@
       "slug": "upahara-darshini-jayanagar"
     },
     {
-      "distance_km": 0.24,
+      "distance_km": 0.23,
       "locality": "Jayanagar",
-      "name": "Desi Masala",
-      "outlet_type": "fast_food",
-      "slug": "desi-masala-jayanagar"
+      "name": "New Shanthi Sagar",
+      "outlet_type": "restaurant",
+      "slug": "new-shanthi-sagar-jayanagar"
     }
   ],
   "opening_hours": null,

@@ -25,25 +25,25 @@
   "name": "Starbucks",
   "nearby": [
     {
-      "distance_km": 0.39,
+      "distance_km": 0.01,
       "locality": "Juhu",
-      "name": "Saffron",
-      "outlet_type": "restaurant",
-      "slug": "saffron-juhu"
+      "name": "Kitchen Garden",
+      "outlet_type": "cafe",
+      "slug": "kitchen-garden-juhu"
     },
     {
-      "distance_km": 0.39,
+      "distance_km": 0.15,
       "locality": "Juhu",
-      "name": "Smokin' Joe's",
-      "outlet_type": "fast_food",
-      "slug": "smokin-joes-andheri-west"
+      "name": "Alfredo's",
+      "outlet_type": "restaurant",
+      "slug": "alfredos-juhu"
     },
     {
-      "distance_km": 0.51,
+      "distance_km": 0.22,
       "locality": "Juhu",
-      "name": "Facing East",
+      "name": "Mahesh Lunch Home",
       "outlet_type": "restaurant",
-      "slug": "facing-east-andheri-west"
+      "slug": "mahesh-lunch-home-juhu"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

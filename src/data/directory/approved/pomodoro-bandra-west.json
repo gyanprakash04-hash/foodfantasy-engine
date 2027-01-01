@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "italian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12923020640",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 19.064409,
+  "lng": 72.831033,
+  "locality": "Bandra West",
+  "locality_slug": "bandra-west",
+  "must_try_dishes": [],
+  "name": "Pomodoro",
+  "nearby": [
+    {
+      "distance_km": 0.01,
+      "locality": "Bandra West",
+      "name": "Tamari",
+      "outlet_type": "restaurant",
+      "slug": "tamari-bandra-west"
+    },
+    {
+      "distance_km": 0.14,
+      "locality": "Bandra West",
+      "name": "Bokka Coffee",
+      "outlet_type": "cafe",
+      "slug": "bokka-coffee-bandra-west"
+    },
+    {
+      "distance_km": 0.16,
+      "locality": "Bandra West",
+      "name": "Khane Khas",
+      "outlet_type": "restaurant",
+      "slug": "khane-khas-bandra-west"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2027-01-01T07:26:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "pomodoro-bandra-west",
+  "source_reference": "https://www.openstreetmap.org/node/12923020640",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-06-18",
+  "website": null
+}

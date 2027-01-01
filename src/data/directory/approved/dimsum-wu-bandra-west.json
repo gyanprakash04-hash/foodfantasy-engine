@@ -36,11 +36,11 @@
       "slug": "mokai-bandra-west"
     },
     {
-      "distance_km": 0.15,
+      "distance_km": 0.13,
       "locality": "Bandra West",
-      "name": "Starbucks",
+      "name": "Chaayos",
       "outlet_type": "cafe",
-      "slug": "starbucks-bandra-west"
+      "slug": "chaayos-bandra-west-mumbai"
     }
   ],
   "opening_hours": null,

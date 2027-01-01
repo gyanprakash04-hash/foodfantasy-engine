@@ -29,18 +29,18 @@
       "slug": "mcdonalds-andheri-west"
     },
     {
+      "distance_km": 0.53,
+      "locality": "Juhu",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-juhu-mumbai"
+    },
+    {
       "distance_km": 0.55,
       "locality": "Juhu",
       "name": "LOYKA",
       "outlet_type": "cafe",
       "slug": "loyka-juhu"
-    },
-    {
-      "distance_km": 0.59,
-      "locality": "Andheri West",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-andheri-west"
     }
   ],
   "opening_hours": "Mo-Su 11:00-02:00",

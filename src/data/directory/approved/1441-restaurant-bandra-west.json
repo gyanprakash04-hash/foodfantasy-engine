@@ -36,11 +36,11 @@
       "slug": "goh-jia-ting-bandra-west"
     },
     {
-      "distance_km": 0.14,
+      "distance_km": 0.1,
       "locality": "Bandra West",
-      "name": "Bombay Coffee House",
-      "outlet_type": "cafe",
-      "slug": "bombay-coffee-house-bandra-west"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-bandra-west"
     }
   ],
   "opening_hours": null,

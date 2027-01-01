@@ -29,18 +29,18 @@
       "slug": "vietnom-mumbai-bandra-west"
     },
     {
+      "distance_km": 0.1,
+      "locality": "Bandra West",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-bandra-west-mumbai-2"
+    },
+    {
       "distance_km": 0.14,
       "locality": "Bandra West",
       "name": "KFC",
       "outlet_type": "fast_food",
       "slug": "kfc-bandra-west"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Bandra West",
-      "name": "McDonald's",
-      "outlet_type": "fast_food",
-      "slug": "mcdonalds-bandra-west"
     }
   ],
   "opening_hours": null,

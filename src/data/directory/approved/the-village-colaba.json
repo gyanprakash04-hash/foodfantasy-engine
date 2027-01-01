@@ -24,25 +24,25 @@
   "name": "The Village",
   "nearby": [
     {
+      "distance_km": 0.07,
+      "locality": "Colaba",
+      "name": "Flamboyanté",
+      "outlet_type": "restaurant",
+      "slug": "flamboyant-colaba"
+    },
+    {
+      "distance_km": 0.23,
+      "locality": "Colaba",
+      "name": "Kamats",
+      "outlet_type": "restaurant",
+      "slug": "kamats-colaba"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Colaba",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-colaba"
-    },
-    {
-      "distance_km": 0.25,
-      "locality": "Colaba",
-      "name": "Santoor",
-      "outlet_type": "restaurant",
-      "slug": "santoor-colaba"
-    },
-    {
-      "distance_km": 1.35,
-      "locality": "Colaba",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-colaba-mumbai"
     }
   ],
   "opening_hours": null,

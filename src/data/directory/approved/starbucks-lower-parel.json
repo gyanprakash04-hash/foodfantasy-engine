@@ -24,6 +24,13 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.14,
+      "locality": "Lower Parel",
+      "name": "Border Bean Barbecue",
+      "outlet_type": "restaurant",
+      "slug": "border-bean-barbecue-lower-parel"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Lower Parel",
       "name": "Banana Leaf",
@@ -31,18 +38,11 @@
       "slug": "banana-leaf-lower-parel"
     },
     {
-      "distance_km": 0.6,
+      "distance_km": 0.23,
       "locality": "Lower Parel",
-      "name": "Delhi Highway",
+      "name": "Nando's",
       "outlet_type": "restaurant",
-      "slug": "delhi-highway-lower-parel"
-    },
-    {
-      "distance_km": 1.08,
-      "locality": "Lower Parel",
-      "name": "Firki",
-      "outlet_type": "restaurant",
-      "slug": "firki-lower-parel"
+      "slug": "nandos-lower-parel"
     }
   ],
   "opening_hours": null,

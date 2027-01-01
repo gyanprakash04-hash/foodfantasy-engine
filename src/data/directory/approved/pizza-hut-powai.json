@@ -24,25 +24,25 @@
   "name": "Pizza Hut",
   "nearby": [
     {
+      "distance_km": 0.46,
+      "locality": "Powai",
+      "name": "Taftoon",
+      "outlet_type": "restaurant",
+      "slug": "taftoon-powai"
+    },
+    {
+      "distance_km": 0.51,
+      "locality": "Powai",
+      "name": "Smokin' Joe's",
+      "outlet_type": "fast_food",
+      "slug": "smokin-joes-powai"
+    },
+    {
       "distance_km": 0.57,
       "locality": "Powai",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-powai-mumbai"
-    },
-    {
-      "distance_km": 0.69,
-      "locality": "Powai",
-      "name": "The Nutcracker",
-      "outlet_type": "restaurant",
-      "slug": "the-nutcracker-powai"
-    },
-    {
-      "distance_km": 0.8,
-      "locality": "Powai",
-      "name": "Aromas",
-      "outlet_type": "restaurant",
-      "slug": "aromas-powai"
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-powai"
     }
   ],
   "opening_hours": null,

@@ -22,6 +22,13 @@
   "name": "Tamari",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Bandra West",
+      "name": "Pomodoro",
+      "outlet_type": "restaurant",
+      "slug": "pomodoro-bandra-west"
+    },
+    {
       "distance_km": 0.13,
       "locality": "Bandra West",
       "name": "Bokka Coffee",
@@ -34,13 +41,6 @@
       "name": "Khane Khas",
       "outlet_type": "restaurant",
       "slug": "khane-khas-bandra-west"
-    },
-    {
-      "distance_km": 0.16,
-      "locality": "Bandra West",
-      "name": "Salim's Shahi Sigdi",
-      "outlet_type": "restaurant",
-      "slug": "salims-shahi-sigdi-bandra-west"
     }
   ],
   "opening_hours": null,

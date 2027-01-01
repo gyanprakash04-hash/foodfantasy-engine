@@ -27,25 +27,25 @@
   "name": "Banana Leaf",
   "nearby": [
     {
-      "distance_km": 0.16,
+      "distance_km": 0.02,
       "locality": "Lower Parel",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-lower-parel"
+      "name": "Border Bean Barbecue",
+      "outlet_type": "restaurant",
+      "slug": "border-bean-barbecue-lower-parel"
     },
     {
-      "distance_km": 0.46,
+      "distance_km": 0.09,
       "locality": "Lower Parel",
-      "name": "Delhi Highway",
+      "name": "Nando's",
       "outlet_type": "restaurant",
-      "slug": "delhi-highway-lower-parel"
+      "slug": "nandos-lower-parel"
     },
     {
-      "distance_km": 1.03,
+      "distance_km": 0.1,
       "locality": "Lower Parel",
-      "name": "Firki",
+      "name": "Veronica’s",
       "outlet_type": "restaurant",
-      "slug": "firki-lower-parel"
+      "slug": "veronicas-lower-parel"
     }
   ],
   "opening_hours": "Mo-Su 10:30-23:00",

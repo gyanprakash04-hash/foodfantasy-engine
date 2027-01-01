@@ -36,11 +36,11 @@
       "slug": "saffron-juhu"
     },
     {
-      "distance_km": 0.21,
+      "distance_km": 0.19,
       "locality": "Juhu",
-      "name": "Subway",
+      "name": "Sbarro",
       "outlet_type": "fast_food",
-      "slug": "subway-juhu"
+      "slug": "sbarro-juhu"
     }
   ],
   "opening_hours": null,

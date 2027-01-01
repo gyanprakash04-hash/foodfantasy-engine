@@ -36,11 +36,11 @@
       "slug": "turtle-matcha-indiranagar"
     },
     {
-      "distance_km": 0.54,
+      "distance_km": 0.53,
       "locality": "Indiranagar",
-      "name": "Good Flippin' Burgers",
-      "outlet_type": "fast_food",
-      "slug": "good-flippin-burgers-indiranagar"
+      "name": "Coastal Delight",
+      "outlet_type": "restaurant",
+      "slug": "coastal-delight-indiranagar"
     }
   ],
   "opening_hours": null,

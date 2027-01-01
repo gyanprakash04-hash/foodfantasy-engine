@@ -24,6 +24,13 @@
     {
       "distance_km": 0.08,
       "locality": "Jayanagar",
+      "name": "New Shanthi Sagar",
+      "outlet_type": "restaurant",
+      "slug": "new-shanthi-sagar-jayanagar"
+    },
+    {
+      "distance_km": 0.08,
+      "locality": "Jayanagar",
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-jayanagar"
@@ -34,13 +41,6 @@
       "name": "Goli Vada Pav",
       "outlet_type": "fast_food",
       "slug": "goli-vada-pav-jayanagar"
-    },
-    {
-      "distance_km": 0.22,
-      "locality": "Jayanagar",
-      "name": "Juice And Chats",
-      "outlet_type": "fast_food",
-      "slug": "juice-and-chats-jayanagar"
     }
   ],
   "opening_hours": null,

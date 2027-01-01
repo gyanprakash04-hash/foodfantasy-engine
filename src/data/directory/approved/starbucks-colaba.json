@@ -41,11 +41,11 @@
       "slug": "cafe-coffee-day-colaba-mumbai"
     },
     {
-      "distance_km": 1.64,
+      "distance_km": 0.49,
       "locality": "Colaba",
-      "name": "Santoor",
-      "outlet_type": "restaurant",
-      "slug": "santoor-colaba"
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-colaba"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

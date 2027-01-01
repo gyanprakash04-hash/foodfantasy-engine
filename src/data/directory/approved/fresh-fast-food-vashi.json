@@ -27,7 +27,22 @@
   "locality_slug": "vashi",
   "must_try_dishes": [],
   "name": "Fresh Fast Food",
-  "nearby": [],
+  "nearby": [
+    {
+      "distance_km": 0.17,
+      "locality": "Vashi",
+      "name": "Jyoti",
+      "outlet_type": "fast_food",
+      "slug": "jyoti-vashi"
+    },
+    {
+      "distance_km": 0.27,
+      "locality": "Vashi",
+      "name": "McDonald's",
+      "outlet_type": "fast_food",
+      "slug": "mcdonalds-vashi"
+    }
+  ],
   "opening_hours": null,
   "outlet_type": "fast_food",
   "phone": null,

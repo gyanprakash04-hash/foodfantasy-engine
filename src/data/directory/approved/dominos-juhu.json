@@ -24,25 +24,25 @@
   "name": "Domino's",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Juhu",
+      "name": "New York Burrito Company",
+      "outlet_type": "fast_food",
+      "slug": "new-york-burrito-company-juhu"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Juhu",
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-juhu"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Juhu",
       "name": "Subway",
       "outlet_type": "fast_food",
       "slug": "subway-juhu"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "Juhu",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-juhu"
-    },
-    {
-      "distance_km": 0.23,
-      "locality": "Juhu",
-      "name": "Copper Chimney",
-      "outlet_type": "restaurant",
-      "slug": "copper-chimney-juhu"
     }
   ],
   "opening_hours": null,

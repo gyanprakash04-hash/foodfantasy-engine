@@ -22,25 +22,25 @@
   "name": "PizzaExpress",
   "nearby": [
     {
-      "distance_km": 0.08,
+      "distance_km": 0.01,
       "locality": "Powai",
-      "name": "Aromas",
+      "name": "Chili's",
       "outlet_type": "restaurant",
-      "slug": "aromas-powai"
+      "slug": "chilis-powai"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.02,
       "locality": "Powai",
-      "name": "Poetry by Love and Cheesecake",
+      "name": "Sigree Global Grill",
       "outlet_type": "restaurant",
-      "slug": "poetry-by-love-and-cheesecake-powai"
+      "slug": "sigree-global-grill-powai"
     },
     {
-      "distance_km": 0.33,
+      "distance_km": 0.05,
       "locality": "Powai",
       "name": "Starbucks",
       "outlet_type": "cafe",
-      "slug": "starbucks-powai-mumbai"
+      "slug": "starbucks-powai"
     }
   ],
   "opening_hours": null,

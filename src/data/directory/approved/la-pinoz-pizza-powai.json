@@ -22,25 +22,25 @@
   "name": "La Pinoz Pizza",
   "nearby": [
     {
+      "distance_km": 0.59,
+      "locality": "Powai",
+      "name": "China Valley",
+      "outlet_type": "restaurant",
+      "slug": "china-valley-powai"
+    },
+    {
+      "distance_km": 0.61,
+      "locality": "Powai",
+      "name": "Bayroute",
+      "outlet_type": "restaurant",
+      "slug": "bayroute-powai"
+    },
+    {
       "distance_km": 0.64,
       "locality": "Powai",
       "name": "The Nutcracker",
       "outlet_type": "restaurant",
       "slug": "the-nutcracker-powai"
-    },
-    {
-      "distance_km": 0.89,
-      "locality": "Powai",
-      "name": "Poetry by Love and Cheesecake",
-      "outlet_type": "restaurant",
-      "slug": "poetry-by-love-and-cheesecake-powai"
-    },
-    {
-      "distance_km": 0.93,
-      "locality": "Powai",
-      "name": "PizzaExpress",
-      "outlet_type": "restaurant",
-      "slug": "pizzaexpress-powai"
     }
   ],
   "opening_hours": null,

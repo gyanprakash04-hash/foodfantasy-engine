@@ -34,18 +34,18 @@
       "slug": "vidhi-bandra-west"
     },
     {
+      "distance_km": 0.27,
+      "locality": "Bandra West",
+      "name": "Abokado",
+      "outlet_type": "cafe",
+      "slug": "abokado-bandra-west"
+    },
+    {
       "distance_km": 0.29,
       "locality": "Bandra West",
       "name": "Yugo Sushi",
       "outlet_type": "restaurant",
       "slug": "yugo-sushi-bandra-west"
-    },
-    {
-      "distance_km": 0.33,
-      "locality": "Bandra West",
-      "name": "Chicken Affair",
-      "outlet_type": "fast_food",
-      "slug": "chicken-affair-bandra-west"
     }
   ],
   "opening_hours": "Mo-Su 09:00-22:00",

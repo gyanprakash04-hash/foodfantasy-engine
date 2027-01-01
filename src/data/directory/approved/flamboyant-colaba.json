@@ -1,0 +1,70 @@
+{
+  "address": "TL Wasvani Road 400005",
+  "amenities": {
+    "takeaway": "no"
+  },
+  "bayesian_score": 3.8,
+  "city": "Mumbai",
+  "city_slug": "mumbai",
+  "cons": [],
+  "cuisines": [
+    "italian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4048759441",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 18.913907,
+  "lng": 72.818284,
+  "locality": "Colaba",
+  "locality_slug": "colaba",
+  "must_try_dishes": [],
+  "name": "Flamboyanté",
+  "nearby": [
+    {
+      "distance_km": 0.07,
+      "locality": "Colaba",
+      "name": "The Village",
+      "outlet_type": "restaurant",
+      "slug": "the-village-colaba"
+    },
+    {
+      "distance_km": 0.3,
+      "locality": "Colaba",
+      "name": "Kamats",
+      "outlet_type": "restaurant",
+      "slug": "kamats-colaba"
+    },
+    {
+      "distance_km": 0.31,
+      "locality": "Colaba",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-colaba"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2027-01-01T07:26:53Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "flamboyant-colaba",
+  "source_reference": "https://www.openstreetmap.org/node/4048759441",
+  "state": "Maharashtra",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2026-03-12",
+  "website": null
+}

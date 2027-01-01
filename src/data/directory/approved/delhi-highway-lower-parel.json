@@ -25,25 +25,25 @@
   "name": "Delhi Highway",
   "nearby": [
     {
-      "distance_km": 0.46,
+      "distance_km": 0.26,
       "locality": "Lower Parel",
-      "name": "Banana Leaf",
+      "name": "Toast Pasta Bar",
       "outlet_type": "restaurant",
-      "slug": "banana-leaf-lower-parel"
+      "slug": "toast-pasta-bar-lower-parel"
     },
     {
-      "distance_km": 0.6,
+      "distance_km": 0.37,
       "locality": "Lower Parel",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-lower-parel"
+      "name": "Veronica’s",
+      "outlet_type": "restaurant",
+      "slug": "veronicas-lower-parel"
     },
     {
-      "distance_km": 0.72,
+      "distance_km": 0.38,
       "locality": "Lower Parel",
-      "name": "Firki",
+      "name": "Nando's",
       "outlet_type": "restaurant",
-      "slug": "firki-lower-parel"
+      "slug": "nandos-lower-parel"
     }
   ],
   "opening_hours": "Mo-Su 11:30-23:30",

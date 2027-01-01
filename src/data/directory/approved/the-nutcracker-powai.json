@@ -22,25 +22,25 @@
   "name": "The Nutcracker",
   "nearby": [
     {
-      "distance_km": 0.42,
+      "distance_km": 0.05,
       "locality": "Powai",
-      "name": "Aromas",
+      "name": "Bayroute",
       "outlet_type": "restaurant",
-      "slug": "aromas-powai"
+      "slug": "bayroute-powai"
     },
     {
-      "distance_km": 0.44,
+      "distance_km": 0.22,
       "locality": "Powai",
-      "name": "PizzaExpress",
+      "name": "China Valley",
       "outlet_type": "restaurant",
-      "slug": "pizzaexpress-powai"
+      "slug": "china-valley-powai"
     },
     {
-      "distance_km": 0.45,
+      "distance_km": 0.23,
       "locality": "Powai",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-powai-mumbai"
+      "name": "Taftoon",
+      "outlet_type": "restaurant",
+      "slug": "taftoon-powai"
     }
   ],
   "opening_hours": "08:00-00:00",

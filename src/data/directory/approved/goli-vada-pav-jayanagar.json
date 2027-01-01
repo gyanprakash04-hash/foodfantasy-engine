@@ -26,6 +26,13 @@
     {
       "distance_km": 0.12,
       "locality": "Jayanagar",
+      "name": "New Shanthi Sagar",
+      "outlet_type": "restaurant",
+      "slug": "new-shanthi-sagar-jayanagar"
+    },
+    {
+      "distance_km": 0.12,
+      "locality": "Jayanagar",
       "name": "Pizza Hut",
       "outlet_type": "restaurant",
       "slug": "pizza-hut-jayanagar"
@@ -36,13 +43,6 @@
       "name": "Nandini",
       "outlet_type": "restaurant",
       "slug": "nandini-jayanagar"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Jayanagar",
-      "name": "Upahara Darshini",
-      "outlet_type": "restaurant",
-      "slug": "upahara-darshini-jayanagar"
     }
   ],
   "opening_hours": null,

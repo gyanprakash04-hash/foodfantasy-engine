@@ -38,11 +38,11 @@
       "slug": "hakkasan-bandra-west"
     },
     {
-      "distance_km": 0.19,
+      "distance_km": 0.16,
       "locality": "Bandra West",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-bandra-west-mumbai"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-bandra-west"
     }
   ],
   "opening_hours": null,

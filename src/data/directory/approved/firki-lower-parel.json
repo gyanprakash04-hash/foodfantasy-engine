@@ -27,6 +27,13 @@
   "name": "Firki",
   "nearby": [
     {
+      "distance_km": 0.45,
+      "locality": "Lower Parel",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-lower-parel"
+    },
+    {
       "distance_km": 0.72,
       "locality": "Lower Parel",
       "name": "Delhi Highway",
@@ -34,18 +41,11 @@
       "slug": "delhi-highway-lower-parel"
     },
     {
-      "distance_km": 1.03,
+      "distance_km": 0.93,
       "locality": "Lower Parel",
-      "name": "Banana Leaf",
+      "name": "Toast Pasta Bar",
       "outlet_type": "restaurant",
-      "slug": "banana-leaf-lower-parel"
-    },
-    {
-      "distance_km": 1.08,
-      "locality": "Lower Parel",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-lower-parel"
+      "slug": "toast-pasta-bar-lower-parel"
     }
   ],
   "opening_hours": "Mo-Su 12:00-15:30,18:30-23:30",

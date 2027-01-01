@@ -31,18 +31,18 @@
       "slug": "shakey-wakey-bandra-west"
     },
     {
+      "distance_km": 0.19,
+      "locality": "Bandra West",
+      "name": "Jaihind Lunch Home",
+      "outlet_type": "restaurant",
+      "slug": "jaihind-lunch-home-bandra-west-mumbai"
+    },
+    {
       "distance_km": 0.21,
       "locality": "Bandra West",
       "name": "Tossin Pizza",
       "outlet_type": "fast_food",
       "slug": "tossin-pizza-bandra-west"
-    },
-    {
-      "distance_km": 0.32,
-      "locality": "Bandra West",
-      "name": "Meraki",
-      "outlet_type": "restaurant",
-      "slug": "meraki-bandra-west"
     }
   ],
   "opening_hours": null,

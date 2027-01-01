@@ -31,18 +31,18 @@
       "slug": "copper-chimney-juhu"
     },
     {
+      "distance_km": 0.15,
+      "locality": "Juhu",
+      "name": "Sbarro",
+      "outlet_type": "fast_food",
+      "slug": "sbarro-juhu"
+    },
+    {
       "distance_km": 0.16,
       "locality": "Juhu",
       "name": "Subway",
       "outlet_type": "fast_food",
       "slug": "subway-juhu"
-    },
-    {
-      "distance_km": 0.19,
-      "locality": "Juhu",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-juhu"
     }
   ],
   "opening_hours": "Mo-Su 07:00-01:00",

@@ -29,18 +29,18 @@
       "slug": "yugo-sushi-bandra-west"
     },
     {
+      "distance_km": 0.06,
+      "locality": "Bandra West",
+      "name": "Abokado",
+      "outlet_type": "cafe",
+      "slug": "abokado-bandra-west"
+    },
+    {
       "distance_km": 0.33,
       "locality": "Bandra West",
       "name": "Blue Tokai Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "blue-tokai-coffee-roasters-bandra-west"
-    },
-    {
-      "distance_km": 0.36,
-      "locality": "Bandra West",
-      "name": "vidhi'",
-      "outlet_type": "cafe",
-      "slug": "vidhi-bandra-west"
     }
   ],
   "opening_hours": null,

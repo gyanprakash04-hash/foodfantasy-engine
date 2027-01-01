@@ -26,25 +26,25 @@
   "name": "Starbucks",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Powai",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-powai"
+    },
+    {
+      "distance_km": 0.07,
+      "locality": "Powai",
+      "name": "Smokin' Joe's",
+      "outlet_type": "fast_food",
+      "slug": "smokin-joes-powai"
+    },
+    {
       "distance_km": 0.25,
       "locality": "Powai",
       "name": "Aromas",
       "outlet_type": "restaurant",
       "slug": "aromas-powai"
-    },
-    {
-      "distance_km": 0.33,
-      "locality": "Powai",
-      "name": "PizzaExpress",
-      "outlet_type": "restaurant",
-      "slug": "pizzaexpress-powai"
-    },
-    {
-      "distance_km": 0.45,
-      "locality": "Powai",
-      "name": "The Nutcracker",
-      "outlet_type": "restaurant",
-      "slug": "the-nutcracker-powai"
     }
   ],
   "opening_hours": "Mo-Su 09:00-21:00",

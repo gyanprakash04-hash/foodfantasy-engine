@@ -36,11 +36,11 @@
       "slug": "bombay-coffee-house-bandra-west"
     },
     {
-      "distance_km": 0.16,
+      "distance_km": 0.03,
       "locality": "Bandra West",
-      "name": "1441 Restaurant",
-      "outlet_type": "restaurant",
-      "slug": "1441-restaurant-bandra-west"
+      "name": "Mad Over Donuts",
+      "outlet_type": "fast_food",
+      "slug": "mad-over-donuts-bandra-west"
     }
   ],
   "opening_hours": null,

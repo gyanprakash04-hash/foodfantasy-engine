@@ -34,16 +34,16 @@
     {
       "distance_km": 0.1,
       "locality": "Bandra West",
+      "name": "Starbucks",
+      "outlet_type": "cafe",
+      "slug": "starbucks-bandra-west-mumbai-2"
+    },
+    {
+      "distance_km": 0.1,
+      "locality": "Bandra West",
       "name": "Vietnom Mumbai",
       "outlet_type": "restaurant",
       "slug": "vietnom-mumbai-bandra-west"
-    },
-    {
-      "distance_km": 0.14,
-      "locality": "Bandra West",
-      "name": "Los Cavos",
-      "outlet_type": "restaurant",
-      "slug": "los-cavos-bandra-west"
     }
   ],
   "opening_hours": null,

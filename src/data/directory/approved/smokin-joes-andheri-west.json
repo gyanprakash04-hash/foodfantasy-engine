@@ -31,18 +31,18 @@
       "slug": "facing-east-andheri-west"
     },
     {
-      "distance_km": 0.39,
+      "distance_km": 0.24,
       "locality": "Juhu",
-      "name": "Starbucks",
-      "outlet_type": "cafe",
-      "slug": "starbucks-juhu-mumbai-2"
+      "name": "Alfredo's",
+      "outlet_type": "restaurant",
+      "slug": "alfredos-juhu"
     },
     {
-      "distance_km": 0.44,
+      "distance_km": 0.39,
       "locality": "Juhu",
-      "name": "Dakshinayan",
-      "outlet_type": "restaurant",
-      "slug": "dakshinayan-andheri-west"
+      "name": "Kitchen Garden",
+      "outlet_type": "cafe",
+      "slug": "kitchen-garden-juhu"
     }
   ],
   "opening_hours": null,
