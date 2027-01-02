@@ -37,16 +37,16 @@
     {
       "distance_km": 0.08,
       "locality": "Connaught Place",
-      "name": "The Art House Cafe",
+      "name": "Chili's",
       "outlet_type": "restaurant",
-      "slug": "the-art-house-cafe-connaught-place"
+      "slug": "chilis-connaught-place"
     },
     {
-      "distance_km": 0.12,
+      "distance_km": 0.08,
       "locality": "Connaught Place",
-      "name": "Gupta Foods",
-      "outlet_type": "restaurant",
-      "slug": "gupta-foods-connaught-place"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 07:30-23:00",

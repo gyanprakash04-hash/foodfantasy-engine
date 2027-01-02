@@ -38,11 +38,11 @@
       "slug": "mcdonalds-hauz-khas"
     },
     {
-      "distance_km": 0.79,
+      "distance_km": 0.07,
       "locality": "Hauz Khas",
-      "name": "Chicago Pizza",
+      "name": "Dunkin'",
       "outlet_type": "fast_food",
-      "slug": "chicago-pizza-hauz-khas"
+      "slug": "dunkin-hauz-khas"
     }
   ],
   "opening_hours": null,

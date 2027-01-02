@@ -24,23 +24,23 @@
     {
       "distance_km": 0.04,
       "locality": "Lajpat Nagar",
+      "name": "Agasi",
+      "outlet_type": "restaurant",
+      "slug": "agasi-lajpat-nagar"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Lajpat Nagar",
+      "name": "Taco Bell",
+      "outlet_type": "fast_food",
+      "slug": "taco-bell-lajpat-nagar"
+    },
+    {
+      "distance_km": 0.04,
+      "locality": "Lajpat Nagar",
       "name": "Tossin Pizza",
       "outlet_type": "fast_food",
       "slug": "tossin-pizza-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Lajpat Nagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.17,
-      "locality": "Lajpat Nagar",
-      "name": "Beliram Degchiwala",
-      "outlet_type": "fast_food",
-      "slug": "beliram-degchiwala-lajpat-nagar"
     }
   ],
   "opening_hours": null,

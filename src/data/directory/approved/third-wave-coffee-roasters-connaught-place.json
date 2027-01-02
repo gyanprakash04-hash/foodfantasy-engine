@@ -44,9 +44,9 @@
     {
       "distance_km": 0.06,
       "locality": "Connaught Place",
-      "name": "Shake Square",
-      "outlet_type": "restaurant",
-      "slug": "shake-square-connaught-place"
+      "name": "Halka Fulka",
+      "outlet_type": "fast_food",
+      "slug": "halka-fulka-connaught-place"
     }
   ],
   "opening_hours": null,

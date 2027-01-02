@@ -38,11 +38,11 @@
       "slug": "barista-hauz-khas"
     },
     {
-      "distance_km": 0.92,
+      "distance_km": 0.46,
       "locality": "Hauz Khas",
-      "name": "Lama Kitchen Himalayan Cook House",
-      "outlet_type": "restaurant",
-      "slug": "lama-kitchen-himalayan-cook-house-hauz-khas"
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-hauz-khas"
     }
   ],
   "opening_hours": null,

@@ -43,11 +43,11 @@
       "slug": "united-coffee-house-connaught-place"
     },
     {
-      "distance_km": 0.12,
+      "distance_km": 0.06,
       "locality": "Connaught Place",
-      "name": "TGI Fridays",
+      "name": "Berco's",
       "outlet_type": "restaurant",
-      "slug": "tgi-fridays-connaught-place"
+      "slug": "bercos-connaught-place"
     }
   ],
   "opening_hours": null,

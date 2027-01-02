@@ -29,25 +29,25 @@
   "name": "Cafe Sandoz",
   "nearby": [
     {
+      "distance_km": 0.01,
+      "locality": "Hauz Khas",
+      "name": "Chaayos",
+      "outlet_type": "cafe",
+      "slug": "chaayos-hauz-khas"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Hauz Khas",
+      "name": "Mr. Sub",
+      "outlet_type": "fast_food",
+      "slug": "mr-sub-hauz-khas"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Hauz Khas",
       "name": "Barista",
       "outlet_type": "cafe",
       "slug": "barista-hauz-khas"
-    },
-    {
-      "distance_km": 0.45,
-      "locality": "Hauz Khas",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-hauz-khas"
-    },
-    {
-      "distance_km": 0.84,
-      "locality": "Hauz Khas",
-      "name": "Gangsta Pizzeria",
-      "outlet_type": "fast_food",
-      "slug": "gangsta-pizzeria-hauz-khas"
     }
   ],
   "opening_hours": null,

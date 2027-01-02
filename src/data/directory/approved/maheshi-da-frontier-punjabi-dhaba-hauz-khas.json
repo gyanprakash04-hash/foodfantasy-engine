@@ -36,11 +36,11 @@
       "slug": "jai-mata-di-hauz-khas"
     },
     {
-      "distance_km": 0.22,
+      "distance_km": 0.01,
       "locality": "Hauz Khas",
-      "name": "Cafe Doma",
-      "outlet_type": "cafe",
-      "slug": "cafe-doma-hauz-khas"
+      "name": "Lunia Ita-Chi",
+      "outlet_type": "restaurant",
+      "slug": "lunia-ita-chi-hauz-khas"
     }
   ],
   "opening_hours": null,

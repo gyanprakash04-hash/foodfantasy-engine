@@ -26,25 +26,25 @@
   "name": "Chaayos",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Connaught Place",
+      "name": "Chili's",
+      "outlet_type": "restaurant",
+      "slug": "chilis-connaught-place"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-connaught-place"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Connaught Place",
       "name": "TGI Fridays",
       "outlet_type": "restaurant",
       "slug": "tgi-fridays-connaught-place"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Connaught Place",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-connaught-place"
-    },
-    {
-      "distance_km": 0.12,
-      "locality": "Connaught Place",
-      "name": "United Coffee House",
-      "outlet_type": "restaurant",
-      "slug": "united-coffee-house-connaught-place"
     }
   ],
   "opening_hours": "08:00-23:00",

@@ -24,6 +24,13 @@
   "name": "Yakuza Cafe",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Hauz Khas",
+      "name": "Welcome Point",
+      "outlet_type": "fast_food",
+      "slug": "welcome-point-hauz-khas"
+    },
+    {
       "distance_km": 0.01,
       "locality": "Hauz Khas",
       "name": "Lama Kitchen Himalayan Cook House",
@@ -36,13 +43,6 @@
       "name": "Gangsta Pizzeria",
       "outlet_type": "fast_food",
       "slug": "gangsta-pizzeria-hauz-khas"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Hauz Khas",
-      "name": "Burger Bar",
-      "outlet_type": "fast_food",
-      "slug": "fork-you-steakhouse-and-burger-bar-hauz-khas"
     }
   ],
   "opening_hours": null,

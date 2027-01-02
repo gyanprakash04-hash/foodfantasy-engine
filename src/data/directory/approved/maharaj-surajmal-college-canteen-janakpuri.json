@@ -1,0 +1,77 @@
+{
+  "address": "Janakpuri 110058",
+  "amenities": {
+    "delivery": "no",
+    "outdoor_seating": "no",
+    "wheelchair": "limited"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "burgers",
+    "chinese",
+    "coffee",
+    "sandwiches",
+    "desserts",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-way-538065799",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.621243,
+  "lng": 77.092912,
+  "locality": "Janakpuri",
+  "locality_slug": "janakpuri",
+  "must_try_dishes": [],
+  "name": "Maharaj Surajmal College Canteen",
+  "nearby": [
+    {
+      "distance_km": 0.78,
+      "locality": "Janakpuri",
+      "name": "Aggarwal Sweets Centre",
+      "outlet_type": "fast_food",
+      "slug": "aggarwal-sweets-centre-janakpuri"
+    },
+    {
+      "distance_km": 0.93,
+      "locality": "Janakpuri",
+      "name": "Raju Chur Chur Naan",
+      "outlet_type": "restaurant",
+      "slug": "raju-chur-chur-naan-janakpuri"
+    },
+    {
+      "distance_km": 1.34,
+      "locality": "Janakpuri",
+      "name": "Talli Station Janakpuri",
+      "outlet_type": "restaurant",
+      "slug": "talli-station-janakpuri-janakpuri"
+    }
+  ],
+  "opening_hours": "Mo-Sa 08:30-17:00",
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2027-01-02T06:55:04Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "maharaj-surajmal-college-canteen-janakpuri",
+  "source_reference": "https://www.openstreetmap.org/way/538065799",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2017-11-03",
+  "website": null
+}

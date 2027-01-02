@@ -31,11 +31,18 @@
       "slug": "raju-chur-chur-naan-janakpuri"
     },
     {
-      "distance_km": 1.44,
+      "distance_km": 0.71,
       "locality": "Janakpuri",
-      "name": "Khan Chacha",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-janakpuri"
+    },
+    {
+      "distance_km": 0.78,
+      "locality": "Janakpuri",
+      "name": "Maharaj Surajmal College Canteen",
       "outlet_type": "restaurant",
-      "slug": "khan-chacha-janakpuri"
+      "slug": "maharaj-surajmal-college-canteen-janakpuri"
     }
   ],
   "opening_hours": "Mo-Su 08:30-22:30",

@@ -29,18 +29,18 @@
       "slug": "cafe-coffee-day-connaught-place-new-delhi-4"
     },
     {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "Barbeque Nation",
+      "outlet_type": "restaurant",
+      "slug": "barbeque-nation-connaught-place"
+    },
+    {
       "distance_km": 0.02,
       "locality": "Connaught Place",
       "name": "Domino's",
       "outlet_type": "fast_food",
       "slug": "dominos-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.08,
-      "locality": "Connaught Place",
-      "name": "Pind Balluchi",
-      "outlet_type": "restaurant",
-      "slug": "pind-balluchi-connaught-place"
     }
   ],
   "opening_hours": null,

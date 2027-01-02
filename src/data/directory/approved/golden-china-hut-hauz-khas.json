@@ -23,6 +23,13 @@
   "name": "Golden China Hut",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Hauz Khas",
+      "name": "Lunia Ita-Chi",
+      "outlet_type": "restaurant",
+      "slug": "lunia-ita-chi-hauz-khas"
+    },
+    {
       "distance_km": 0.01,
       "locality": "Hauz Khas",
       "name": "Jai Mata Di",
@@ -35,13 +42,6 @@
       "name": "Maheshi Da Frontier Punjabi Dhaba",
       "outlet_type": "restaurant",
       "slug": "maheshi-da-frontier-punjabi-dhaba-hauz-khas"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Hauz Khas",
-      "name": "Cafe Doma",
-      "outlet_type": "cafe",
-      "slug": "cafe-doma-hauz-khas"
     }
   ],
   "opening_hours": null,

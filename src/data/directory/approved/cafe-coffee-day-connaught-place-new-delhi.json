@@ -35,18 +35,18 @@
       "slug": "po-connaught-place"
     },
     {
+      "distance_km": 0.04,
+      "locality": "Connaught Place",
+      "name": "Yeti",
+      "outlet_type": "restaurant",
+      "slug": "yeti-connaught-place"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Connaught Place",
       "name": "Dhaba",
       "outlet_type": "restaurant",
       "slug": "dhaba-connaught-place"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Connaught Place",
-      "name": "Third Wave Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "third-wave-coffee-roasters-connaught-place"
     }
   ],
   "opening_hours": "PH open",

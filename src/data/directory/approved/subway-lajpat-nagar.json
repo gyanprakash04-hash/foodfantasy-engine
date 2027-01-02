@@ -24,6 +24,13 @@
   "name": "Subway",
   "nearby": [
     {
+      "distance_km": 0.04,
+      "locality": "Lajpat Nagar",
+      "name": "KFC",
+      "outlet_type": "fast_food",
+      "slug": "kfc-lajpat-nagar-new-delhi"
+    },
+    {
       "distance_km": 0.07,
       "locality": "Lajpat Nagar",
       "name": "Jumbo King",
@@ -31,18 +38,11 @@
       "slug": "jumbo-king-lajpat-nagar"
     },
     {
-      "distance_km": 0.18,
+      "distance_km": 0.15,
       "locality": "Lajpat Nagar",
-      "name": "Madras Coffee Hoise",
+      "name": "Subway",
       "outlet_type": "fast_food",
-      "slug": "madras-coffee-hoise-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.24,
-      "locality": "Lajpat Nagar",
-      "name": "Chicago Pizza",
-      "outlet_type": "fast_food",
-      "slug": "chicago-pizza-lajpat-nagar"
+      "slug": "subway-lajpat-nagar-new-delhi"
     }
   ],
   "opening_hours": "Mo-Su 10:00-23:00",

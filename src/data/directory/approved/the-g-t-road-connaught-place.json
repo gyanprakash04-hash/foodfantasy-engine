@@ -24,6 +24,13 @@
   "name": "The G.T. Road",
   "nearby": [
     {
+      "distance_km": 0.0,
+      "locality": "Connaught Place",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-connaught-place"
+    },
+    {
       "distance_km": 0.01,
       "locality": "Connaught Place",
       "name": "The Imperial Spice",
@@ -31,18 +38,11 @@
       "slug": "the-imperial-spice-connaught-place"
     },
     {
-      "distance_km": 0.06,
+      "distance_km": 0.05,
       "locality": "Connaught Place",
-      "name": "Kalsang",
+      "name": "Mount Fuji",
       "outlet_type": "restaurant",
-      "slug": "kalsang-connaught-place"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Connaught Place",
-      "name": "Jalish Shahi Chicken Biryani",
-      "outlet_type": "fast_food",
-      "slug": "jalish-shahi-chicken-biryani-connaught-place"
+      "slug": "mount-fuji-connaught-place"
     }
   ],
   "opening_hours": null,

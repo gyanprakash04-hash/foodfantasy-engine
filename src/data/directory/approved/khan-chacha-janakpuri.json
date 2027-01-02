@@ -22,18 +22,25 @@
   "name": "Khan Chacha",
   "nearby": [
     {
+      "distance_km": 0.57,
+      "locality": "Janakpuri",
+      "name": "Talli Station Janakpuri",
+      "outlet_type": "restaurant",
+      "slug": "talli-station-janakpuri-janakpuri"
+    },
+    {
+      "distance_km": 1.06,
+      "locality": "Janakpuri",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-janakpuri"
+    },
+    {
       "distance_km": 1.42,
       "locality": "Janakpuri",
       "name": "Raju Chur Chur Naan",
       "outlet_type": "restaurant",
       "slug": "raju-chur-chur-naan-janakpuri"
-    },
-    {
-      "distance_km": 1.44,
-      "locality": "Janakpuri",
-      "name": "Aggarwal Sweets Centre",
-      "outlet_type": "fast_food",
-      "slug": "aggarwal-sweets-centre-janakpuri"
     }
   ],
   "opening_hours": "Mo-Su 11:00-23:00",

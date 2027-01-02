@@ -1,0 +1,68 @@
+{
+  "address": null,
+  "amenities": {},
+  "bayesian_score": 3.8,
+  "city": "Bengaluru",
+  "city_slug": "bengaluru",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-7293804847",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 12.932906,
+  "lng": 77.613466,
+  "locality": "Koramangala",
+  "locality_slug": "koramangala",
+  "must_try_dishes": [],
+  "name": "Taste of Rampur",
+  "nearby": [
+    {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Hyderabad House",
+      "outlet_type": "restaurant",
+      "slug": "hyderabad-house-koramangala"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-koramangala"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Koramangala",
+      "name": "Gully Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "gully-coffee-roasters-koramangala"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2027-01-02T06:55:04Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "taste-of-rampur-koramangala",
+  "source_reference": "https://www.openstreetmap.org/node/7293804847",
+  "state": "Karnataka",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2020-03-14",
+  "website": null
+}

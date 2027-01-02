@@ -41,11 +41,11 @@
       "slug": "united-coffee-house-connaught-place"
     },
     {
-      "distance_km": 0.1,
+      "distance_km": 0.06,
       "locality": "Connaught Place",
-      "name": "Andhra Canteen",
-      "outlet_type": "restaurant",
-      "slug": "andhra-canteen-connaught-place"
+      "name": "Recharge Zone",
+      "outlet_type": "fast_food",
+      "slug": "recharge-zone-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 09:00-24:00",

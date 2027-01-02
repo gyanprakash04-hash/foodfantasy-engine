@@ -1,0 +1,70 @@
+{
+  "address": null,
+  "amenities": {
+    "air_conditioning": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-12512265744",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.590277,
+  "lng": 77.058601,
+  "locality": "Dwarka",
+  "locality_slug": "dwarka",
+  "must_try_dishes": [],
+  "name": "Kake Da Hotel",
+  "nearby": [
+    {
+      "distance_km": 1.01,
+      "locality": "Dwarka",
+      "name": "Capital Coffee",
+      "outlet_type": "cafe",
+      "slug": "capital-coffee-dwarka"
+    },
+    {
+      "distance_km": 1.37,
+      "locality": "Dwarka",
+      "name": "God's Gift South Indian Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "gods-gift-south-indian-restaurant-dwarka"
+    },
+    {
+      "distance_km": 1.45,
+      "locality": "Dwarka",
+      "name": "Pizza Hut",
+      "outlet_type": "fast_food",
+      "slug": "pizza-hut-dwarka"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2027-01-02T06:55:04Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-10",
+  "review_count": 0,
+  "slug": "kake-da-hotel-dwarka",
+  "source_reference": "https://www.openstreetmap.org/node/12512265744",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-02-17",
+  "website": null
+}

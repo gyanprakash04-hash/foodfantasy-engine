@@ -32,18 +32,18 @@
       "slug": "chaayos-connaught-place-new-delhi"
     },
     {
-      "distance_km": 0.11,
+      "distance_km": 0.05,
       "locality": "Connaught Place",
-      "name": "The G.T. Road",
+      "name": "Chili's",
       "outlet_type": "restaurant",
-      "slug": "the-g-t-road-connaught-place"
+      "slug": "chilis-connaught-place"
     },
     {
-      "distance_km": 0.12,
+      "distance_km": 0.05,
       "locality": "Connaught Place",
-      "name": "Blue Tokai Coffee Roasters",
-      "outlet_type": "cafe",
-      "slug": "blue-tokai-coffee-roasters-connaught-place"
+      "name": "Subway",
+      "outlet_type": "fast_food",
+      "slug": "subway-connaught-place"
     }
   ],
   "opening_hours": null,

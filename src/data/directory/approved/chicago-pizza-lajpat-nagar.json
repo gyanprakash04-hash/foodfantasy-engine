@@ -27,25 +27,25 @@
   "name": "Chicago Pizza",
   "nearby": [
     {
-      "distance_km": 0.2,
+      "distance_km": 0.05,
       "locality": "Lajpat Nagar",
-      "name": "Madras Coffee Hoise",
-      "outlet_type": "fast_food",
-      "slug": "madras-coffee-hoise-lajpat-nagar"
+      "name": "Relax Restaurant",
+      "outlet_type": "restaurant",
+      "slug": "relax-restaurant-lajpat-nagar"
     },
     {
-      "distance_km": 0.21,
+      "distance_km": 0.09,
       "locality": "Lajpat Nagar",
-      "name": "Jumbo King",
+      "name": "Somveer Chat Bhandar",
       "outlet_type": "fast_food",
-      "slug": "jumbo-king-lajpat-nagar"
+      "slug": "somveer-chat-bhandar-lajpat-nagar"
     },
     {
-      "distance_km": 0.24,
+      "distance_km": 0.13,
       "locality": "Lajpat Nagar",
-      "name": "Subway",
+      "name": "Domino's",
       "outlet_type": "fast_food",
-      "slug": "subway-lajpat-nagar"
+      "slug": "dominos-lajpat-nagar-new-delhi"
     }
   ],
   "opening_hours": null,

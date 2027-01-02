@@ -34,18 +34,18 @@
       "slug": "saravana-bhavan-connaught-place-new-delhi"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Connaught Place",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-connaught-place-new-delhi-2"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Connaught Place",
       "name": "McDonald's",
       "outlet_type": "fast_food",
       "slug": "mcdonalds-connaught-place-new-delhi-3"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Connaught Place",
-      "name": "Pizza Hut",
-      "outlet_type": "restaurant",
-      "slug": "pizza-hut-connaught-place"
     }
   ],
   "opening_hours": null,

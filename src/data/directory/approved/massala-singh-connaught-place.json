@@ -40,9 +40,9 @@
     {
       "distance_km": 0.07,
       "locality": "Connaught Place",
-      "name": "Rajasthali",
-      "outlet_type": "restaurant",
-      "slug": "rajasthali-connaught-place"
+      "name": "Halka Fulka",
+      "outlet_type": "fast_food",
+      "slug": "halka-fulka-connaught-place"
     }
   ],
   "opening_hours": null,

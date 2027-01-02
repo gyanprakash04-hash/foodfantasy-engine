@@ -36,18 +36,18 @@
       "slug": "rajasthali-connaught-place"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Connaught Place",
+      "name": "Halka Fulka",
+      "outlet_type": "fast_food",
+      "slug": "halka-fulka-connaught-place"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Connaught Place",
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-connaught-place"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Connaught Place",
-      "name": "Massala Singh",
-      "outlet_type": "restaurant",
-      "slug": "massala-singh-connaught-place"
     }
   ],
   "opening_hours": null,

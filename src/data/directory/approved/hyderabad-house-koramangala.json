@@ -29,18 +29,18 @@
       "slug": "subway-koramangala"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Koramangala",
+      "name": "Taste of Rampur",
+      "outlet_type": "restaurant",
+      "slug": "taste-of-rampur-koramangala"
+    },
+    {
       "distance_km": 0.06,
       "locality": "Koramangala",
       "name": "Gully Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "gully-coffee-roasters-koramangala"
-    },
-    {
-      "distance_km": 0.13,
-      "locality": "Koramangala",
-      "name": "Truffles",
-      "outlet_type": "fast_food",
-      "slug": "truffles-koramangala"
     }
   ],
   "opening_hours": null,

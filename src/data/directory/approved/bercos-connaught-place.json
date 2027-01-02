@@ -1,0 +1,71 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "chinese",
+    "thai"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-11397955923",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.6321,
+  "lng": 77.221327,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "Berco's",
+  "nearby": [
+    {
+      "distance_km": 0.0,
+      "locality": "Connaught Place",
+      "name": "QBA",
+      "outlet_type": "restaurant",
+      "slug": "qba-connaught-place"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Connaught Place",
+      "name": "United Coffee House",
+      "outlet_type": "restaurant",
+      "slug": "united-coffee-house-connaught-place"
+    },
+    {
+      "distance_km": 0.06,
+      "locality": "Connaught Place",
+      "name": "Third Wave Coffee Roasters",
+      "outlet_type": "cafe",
+      "slug": "third-wave-coffee-roasters-connaught-place-new-delhi"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2027-01-02T06:55:04Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "bercos-connaught-place",
+  "source_reference": "https://www.openstreetmap.org/node/11397955923",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2023-12-22",
+  "website": null
+}

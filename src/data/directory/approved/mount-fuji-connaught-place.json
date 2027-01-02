@@ -1,0 +1,72 @@
+{
+  "address": "41/2, Block M",
+  "amenities": {
+    "diet_vegan": "yes",
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "asian",
+    "japanese"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-10924124873",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.633089,
+  "lng": 77.222182,
+  "locality": "Connaught Place",
+  "locality_slug": "connaught-place",
+  "must_try_dishes": [],
+  "name": "Mount Fuji",
+  "nearby": [
+    {
+      "distance_km": 0.04,
+      "locality": "Connaught Place",
+      "name": "Recharge Zone",
+      "outlet_type": "fast_food",
+      "slug": "recharge-zone-connaught-place"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Connaught Place",
+      "name": "Domino's",
+      "outlet_type": "fast_food",
+      "slug": "dominos-connaught-place"
+    },
+    {
+      "distance_km": 0.05,
+      "locality": "Connaught Place",
+      "name": "The G.T. Road",
+      "outlet_type": "restaurant",
+      "slug": "the-g-t-road-connaught-place"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "restaurant",
+  "phone": null,
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2027-01-02T06:55:04Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-01",
+  "review_count": 0,
+  "slug": "mount-fuji-connaught-place",
+  "source_reference": "https://www.openstreetmap.org/node/10924124873",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2025-12-21",
+  "website": null
+}

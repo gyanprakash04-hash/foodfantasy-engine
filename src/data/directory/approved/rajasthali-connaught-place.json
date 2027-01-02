@@ -35,18 +35,18 @@
       "slug": "shake-square-connaught-place"
     },
     {
+      "distance_km": 0.02,
+      "locality": "Connaught Place",
+      "name": "Halka Fulka",
+      "outlet_type": "fast_food",
+      "slug": "halka-fulka-connaught-place"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Connaught Place",
       "name": "Third Wave Coffee Roasters",
       "outlet_type": "cafe",
       "slug": "third-wave-coffee-roasters-connaught-place"
-    },
-    {
-      "distance_km": 0.07,
-      "locality": "Connaught Place",
-      "name": "Massala Singh",
-      "outlet_type": "restaurant",
-      "slug": "massala-singh-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 12:00-16:00 \"lunch\", 19:00-23:00 \"dinner\"",

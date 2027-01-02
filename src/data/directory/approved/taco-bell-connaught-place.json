@@ -41,11 +41,11 @@
       "slug": "starbucks-connaught-place-new-delhi"
     },
     {
-      "distance_km": 0.06,
+      "distance_km": 0.04,
       "locality": "Connaught Place",
-      "name": "DS Dosa Factory",
-      "outlet_type": "restaurant",
-      "slug": "ds-dosa-factory-connaught-place"
+      "name": "Qureshi Kabab",
+      "outlet_type": "fast_food",
+      "slug": "qureshi-kabab-connaught-place"
     }
   ],
   "opening_hours": null,

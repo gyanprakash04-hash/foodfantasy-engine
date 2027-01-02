@@ -1,0 +1,72 @@
+{
+  "address": null,
+  "amenities": {
+    "diet_vegetarian": "yes"
+  },
+  "bayesian_score": 3.8,
+  "city": "New Delhi",
+  "city_slug": "new-delhi",
+  "cons": [],
+  "cuisines": [
+    "chicken",
+    "kebabs",
+    "indian"
+  ],
+  "data_source": "openstreetmap",
+  "editorial_summary": "",
+  "faqs": [],
+  "id": "osm-node-4421756193",
+  "is_claimed": false,
+  "is_pure_veg": false,
+  "lat": 28.55358,
+  "lng": 77.194327,
+  "locality": "Hauz Khas",
+  "locality_slug": "hauz-khas",
+  "must_try_dishes": [],
+  "name": "Welcome Point",
+  "nearby": [
+    {
+      "distance_km": 0.0,
+      "locality": "Hauz Khas",
+      "name": "Yakuza Cafe",
+      "outlet_type": "cafe",
+      "slug": "yakuza-cafe-hauz-khas"
+    },
+    {
+      "distance_km": 0.01,
+      "locality": "Hauz Khas",
+      "name": "Lama Kitchen Himalayan Cook House",
+      "outlet_type": "restaurant",
+      "slug": "lama-kitchen-himalayan-cook-house-hauz-khas"
+    },
+    {
+      "distance_km": 0.03,
+      "locality": "Hauz Khas",
+      "name": "Gangsta Pizzeria",
+      "outlet_type": "fast_food",
+      "slug": "gangsta-pizzeria-hauz-khas"
+    }
+  ],
+  "opening_hours": null,
+  "outlet_type": "fast_food",
+  "phone": "+917428990669",
+  "price_for_two": null,
+  "pros": [],
+  "published_at": "2027-01-02T06:55:04Z",
+  "rating": null,
+  "rating_source": "none",
+  "retrieved_at": "2026-12-02",
+  "review_count": 0,
+  "slug": "welcome-point-hauz-khas",
+  "source_reference": "https://www.openstreetmap.org/node/4421756193",
+  "state": "Delhi",
+  "status": "published",
+  "tags": {
+    "family_friendly": false,
+    "late_night": false,
+    "parking_available": false,
+    "rooftop": false
+  },
+  "verified_at": "2024-07-24",
+  "website": null
+}

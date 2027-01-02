@@ -38,9 +38,9 @@
     {
       "distance_km": 0.09,
       "locality": "Connaught Place",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-connaught-place-new-delhi-4"
+      "name": "Barbeque Nation",
+      "outlet_type": "restaurant",
+      "slug": "barbeque-nation-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 12:00-23:00",

@@ -26,6 +26,13 @@
   "name": "Beliram Degchiwala",
   "nearby": [
     {
+      "distance_km": 0.13,
+      "locality": "Lajpat Nagar",
+      "name": "Pind Balluchi",
+      "outlet_type": "restaurant",
+      "slug": "pind-balluchi-lajpat-nagar"
+    },
+    {
       "distance_km": 0.17,
       "locality": "Lajpat Nagar",
       "name": "Pizza Hut",
@@ -33,18 +40,11 @@
       "slug": "pizza-hut-lajpat-nagar"
     },
     {
-      "distance_km": 0.2,
+      "distance_km": 0.18,
       "locality": "Lajpat Nagar",
-      "name": "Tossin Pizza",
-      "outlet_type": "fast_food",
-      "slug": "tossin-pizza-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.21,
-      "locality": "Lajpat Nagar",
-      "name": "Domino's",
-      "outlet_type": "fast_food",
-      "slug": "dominos-lajpat-nagar"
+      "name": "Agasi",
+      "outlet_type": "restaurant",
+      "slug": "agasi-lajpat-nagar"
     }
   ],
   "opening_hours": null,

@@ -31,18 +31,18 @@
       "slug": "taco-bell-connaught-place"
     },
     {
+      "distance_km": 0.03,
+      "locality": "Connaught Place",
+      "name": "Qureshi Kabab",
+      "outlet_type": "fast_food",
+      "slug": "qureshi-kabab-connaught-place"
+    },
+    {
       "distance_km": 0.04,
       "locality": "Connaught Place",
       "name": "Starbucks",
       "outlet_type": "cafe",
       "slug": "starbucks-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.05,
-      "locality": "Connaught Place",
-      "name": "Tirumala",
-      "outlet_type": "restaurant",
-      "slug": "tirumala-connaught-place"
     }
   ],
   "opening_hours": "Mo-Su 10:00-12:00",

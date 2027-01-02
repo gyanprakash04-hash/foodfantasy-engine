@@ -39,11 +39,11 @@
       "slug": "pizza-hut-lajpat-nagar"
     },
     {
-      "distance_km": 0.2,
+      "distance_km": 0.04,
       "locality": "Lajpat Nagar",
-      "name": "Beliram Degchiwala",
+      "name": "Taco Bell",
       "outlet_type": "fast_food",
-      "slug": "beliram-degchiwala-lajpat-nagar"
+      "slug": "taco-bell-lajpat-nagar"
     }
   ],
   "opening_hours": null,

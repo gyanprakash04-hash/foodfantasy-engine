@@ -25,6 +25,13 @@
   "name": "Madras Coffee Hoise",
   "nearby": [
     {
+      "distance_km": 0.05,
+      "locality": "Lajpat Nagar",
+      "name": "Kathi Roll Corner 44",
+      "outlet_type": "fast_food",
+      "slug": "kathi-roll-corner-44-lajpat-nagar"
+    },
+    {
       "distance_km": 0.11,
       "locality": "Lajpat Nagar",
       "name": "Jumbo King",
@@ -32,18 +39,11 @@
       "slug": "jumbo-king-lajpat-nagar"
     },
     {
-      "distance_km": 0.18,
+      "distance_km": 0.11,
       "locality": "Lajpat Nagar",
-      "name": "Subway",
+      "name": "Somveer Chat Bhandar",
       "outlet_type": "fast_food",
-      "slug": "subway-lajpat-nagar"
-    },
-    {
-      "distance_km": 0.2,
-      "locality": "Lajpat Nagar",
-      "name": "Chicago Pizza",
-      "outlet_type": "fast_food",
-      "slug": "chicago-pizza-lajpat-nagar"
+      "slug": "somveer-chat-bhandar-lajpat-nagar"
     }
   ],
   "opening_hours": null,

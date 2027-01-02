@@ -35,18 +35,18 @@
       "slug": "po-connaught-place"
     },
     {
+      "distance_km": 0.01,
+      "locality": "Connaught Place",
+      "name": "Yeti",
+      "outlet_type": "restaurant",
+      "slug": "yeti-connaught-place"
+    },
+    {
       "distance_km": 0.05,
       "locality": "Connaught Place",
       "name": "Cafe Coffee Day",
       "outlet_type": "cafe",
       "slug": "cafe-coffee-day-connaught-place-new-delhi"
-    },
-    {
-      "distance_km": 0.06,
-      "locality": "Connaught Place",
-      "name": "Cafe Coffee Day",
-      "outlet_type": "cafe",
-      "slug": "cafe-coffee-day-connaught-place-new-delhi-3"
     }
   ],
   "opening_hours": null,

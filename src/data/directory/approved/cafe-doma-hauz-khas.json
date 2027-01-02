@@ -22,6 +22,13 @@
   "name": "Cafe Doma",
   "nearby": [
     {
+      "distance_km": 0.02,
+      "locality": "Hauz Khas",
+      "name": "Hinoki - Slow Bar",
+      "outlet_type": "cafe",
+      "slug": "hinoki-slow-bar-hauz-khas"
+    },
+    {
       "distance_km": 0.18,
       "locality": "Hauz Khas",
       "name": "Chak-Khum",
@@ -34,13 +41,6 @@
       "name": "Dear Naga",
       "outlet_type": "restaurant",
       "slug": "dear-naga-hauz-khas"
-    },
-    {
-      "distance_km": 0.18,
-      "locality": "Hauz Khas",
-      "name": "Dine Estee",
-      "outlet_type": "restaurant",
-      "slug": "dine-estee-hauz-khas"
     }
   ],
   "opening_hours": "Mo-Su 12:00-22:30",

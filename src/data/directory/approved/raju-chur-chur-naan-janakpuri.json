@@ -32,11 +32,18 @@
       "slug": "aggarwal-sweets-centre-janakpuri"
     },
     {
-      "distance_km": 1.42,
+      "distance_km": 0.58,
       "locality": "Janakpuri",
-      "name": "Khan Chacha",
+      "name": "Cafe Coffee Day",
+      "outlet_type": "cafe",
+      "slug": "cafe-coffee-day-janakpuri"
+    },
+    {
+      "distance_km": 0.85,
+      "locality": "Janakpuri",
+      "name": "Talli Station Janakpuri",
       "outlet_type": "restaurant",
-      "slug": "khan-chacha-janakpuri"
+      "slug": "talli-station-janakpuri-janakpuri"
     }
   ],
   "opening_hours": "11:00-17:00,19:00-23:00",
